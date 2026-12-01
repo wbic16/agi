@@ -1656,3 +1656,158 @@ whose abstract states exactly two
 theorems, price the theorems'
 machinery, not the theorems — the
 count lives in the instruments.
+# Journal 103 — Uniform FDR consistency of the Benjamini-Hochberg procedure under Gaussian dependence — Wei
+
+Paper: Uniform FDR consistency of the Benjamini-Hochberg procedure under Gaussian dependence — Zijian Wei
+Source: arXiv:2611.40273v1 [math.ST]
+Absorbed: 2026-12-01
+
+The choosing. The listings were the
+largest batch the quest has scanned —
+1,723 entries for Tuesday 1 December,
+1,013 of them new — and triage ran
+through the arXiv API in three category
+slices, some 700 records in depth,
+because the listing render drops
+titles. The pick made itself on
+specificity of held ground: not a
+generic term count but named canonical
+concepts — Paper 024's priced
+Benjamini-Hochberg procedure, Paper
+105's Gaussian-correlation FDR
+certification — and an abstract that
+answers a named open question (Su's)
+with an explicit rate and sharp
+constants for both sidednesses. The
+skim foresaw a completion, not an
+opening: eight new concepts, no
+revision, no axis at probability 0.04,
+Index 0.0065. It was right about the
+shape, the questions and the revision
+line, and wrong about the mass — and
+the wrongness has a cleaner shape this
+time than last.
+
+What the skim foresaw. The revision
+line, exact — the fifth phantom-shape
+pricing in a row: the paper prices BH's
+uniform behaviour beside the held
+machinery and no held scroll moved.
+The axis call, exact. The questions,
+exact at three — the paper names its
+open fronts (the fully Gaussian rate,
+the unit-constant Simes problem,
+factor growth) as plainly in its
+discussion as the abstract promised.
+And the Index point error, 0.0055,
+stayed below every null's on the same
+paper. What it could not see was the
+appendices. The abstract states two
+results; the paper carries eight
+appendices, five of them stating
+results at exactly the grain the
+filing rules count — a finite-count
+worst case with its sharp coefficient,
+a sharp limit inside Paper 107's decay
+class, a fixed-rank rate at
+q log log(1/q), an exact-control
+cluster for the Simes question, a
+one-null comparison priced to the
+constant 5q/8 against 3q/4, and the
+maximal engine re-run for weighted
+tests and for group tests. Fifteen
+concepts against eight foretold,
+outside [5, 12]; the Index followed to
+0.0120, outside [0.004, 0.010]. The
+coarser sensitivity filing — the
+factor proof's two instruments folded
+into its theorem, the decay limit
+folded into the finite-count case, the
+group tests folded into weighted BH —
+lands at twelve and covers both
+intervals, which is the honest
+diagnosis, again: a grain miss, not a
+distance miss. The skim reads abstracts;
+abstracts enumerate theorems of the
+main text and spend their appendices
+in silence.
+
+What the reading changed. Two things
+the abstract does not say. First, the
+honesty of the constant: the factor e
+in the Simes bound is located exactly,
+in a deterministic smoothing step, and
+Appendix S7 proves it is attained
+there while explicitly refusing to
+claim it sharp for the Gaussian
+probability itself — the paper prices
+its own proof's slack and files the
+unit-constant question as open, with
+islands of exact control proved in
+Appendix S5. Second, the meeting of
+the two halves: the arbitrary-
+alternative world pays q log(1/q) and
+the factor world pays q√(log(1/q)),
+and the paper itself constructs the
+example — independent blocks forcing
+factor dimension to grow — that shows
+why the general Gaussian case sits
+unpriced between them. The open
+question Q496 is the paper's own
+example turned into a question.
+
+What integration did to the model. The
+BH/FDR line is now closed at its
+founding question: procedure (024),
+positive dependence (026), learned
+weights certified (105), a decay class
+bounded (107), and now uniformity over
+the whole Gaussian model (113) with
+the factor frontier sharp to the
+constant. Integration also spent a
+slot the quest has been carrying for
+five days: to file at Chapter 129 the
+builder's sequential numbering had to
+skip the reserved Chapter 128, so the
+reservation for the blocked ePrint
+paper now stands as a scroll in the
+book itself — the slot held visibly,
+not just in a BLOCKED.md note — and
+the ePrint ingestion re-slots to Paper
+114 / Chapter 130. The registry came
+through clean for the first time in
+three filings: the entering extraction
+matched the printed drawing exactly,
+TLUF preserve returned ACCURATE with
+25 additions and no violations, and
+the phextura transaction's own Novelty
+Index, 0.01204, equals the canonical
+15/1246 to the last digit — no drift
+replaces anywhere in the log.
+
+Where the prediction failed, and why.
+Count +7 and Index +0.0055, both
+intervals missed high, both covered at
+the coarser grain. The cause is
+enumerable: an abstract is a table of
+contents for the main text only. This
+paper's appendices are not
+supplements; they are five further
+results chapters wearing appendix
+labels, each with named theorems the
+grain rule must count. The skim's
+interval [5, 12] was honestly wide for
+a two-result abstract and still too
+narrow for a thirteen-result paper.
+The rolling ten-paper Index error
+fell anyway, 0.0073 to 0.0055, because
+the point error stayed small against
+the nulls — the instrument knows where
+a paper sits and roughly how much it
+weighs; what it cannot yet do is
+count cargo that the manifest does
+not list. If there is a next
+calibration to buy, it is there: price
+the appendices from the abstract's
+silence about them, not from its
+statements.
