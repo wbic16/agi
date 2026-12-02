@@ -49,7 +49,8 @@ def fmt(coord):
 
 
 def explode(data: bytes):
-    """bytes -> {coord_tuple: text} for non-empty scrolls.
+    """bytes -> {coord_tuple: text} for every scroll holding any bytes
+    (a whitespace-only scroll is kept — the merge never drops text).
     Inverse of implode: a delimiter at level L increments component L
     and resets all deeper components to 1."""
     scrolls = {}
@@ -69,6 +70,16 @@ def explode(data: bytes):
     if buf:
         scrolls[tuple(state)] = buf.decode("utf-8")
     return scrolls
+
+
+def content_scrolls(scrolls):
+    """The scroll accounting (R6, Will's ruling 2026-12-02): count only
+    scrolls whose text carries content. Empty and whitespace-only
+    scrolls are merged and preserved byte-for-byte like any other
+    scroll, but they are filtered out of the accounting, so the
+    builder's count and the independent parser's non-empty count
+    measure the same thing."""
+    return sum(1 for t in scrolls.values() if t.strip())
 
 
 def implode(scrolls):
@@ -115,7 +126,8 @@ def build():
         stats[name] = {
             "sha256": hashlib.sha256(raw).hexdigest(),
             "bytes": len(raw),
-            "scrolls": len(scrolls),
+            "scrolls": content_scrolls(scrolls),
+            "carried": len(scrolls),
         }
         for coord in sorted(scrolls):
             text = scrolls[coord]
@@ -160,9 +172,12 @@ def build():
             f"- {i} {name} ({fname}): sha256 {s['sha256'][:12]}…, "
             f"{s['bytes']} bytes, {s['scrolls']} scrolls, home annex {s.get('home_annex', '—')}"
         )
+    content_total = content_scrolls(merged) + 1  # +1: this Home, which carries content
+    blank_carried = (len(merged) + 1) - content_total
     lines += [
         "",
-        f"Merged scrolls: {len(merged) + 1} (incl. this Home)",
+        f"Merged scrolls: {content_total} (incl. this Home)",
+        f"Whitespace-only scrolls carried, uncounted (R6): {blank_carried}",
         f"Identical duplicates folded (R3): {deduped}",
         f"Conflicts resolved by annex displacement (R4): {len(displaced)}",
     ]
@@ -178,7 +193,7 @@ def build():
     # Round-trip verification: explode(output) must equal the merged map.
     back = explode(blob)
     assert back == merged, "round-trip mismatch: merge is not lossless"
-    return blob, stats, deduped, displaced, len(merged)
+    return blob, stats, deduped, displaced, content_scrolls(merged)
 
 
 def main():

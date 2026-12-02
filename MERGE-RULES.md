@@ -51,6 +51,13 @@ is wrong and gets fixed — after the disagreement is reported.
   round-trips its own output (explode ∘ implode == the merged map)
   on every run and fails loudly otherwise. The independent parser
   (`parse_phext.py`) must agree on the non-empty scroll count.
+  **Accounting (Will's ruling, 2026-12-02): scroll counts — the
+  builder's, the manifest's, and the parser's alike — cover
+  content-bearing scrolls only. A scroll whose text is empty or
+  whitespace-only is filtered out of the accounting. It is still
+  merged and preserved byte-for-byte like any other scroll (R1–R4
+  and the round-trip cover the full map); only the counting
+  excludes it.**
 
 ## Changing the rules
 

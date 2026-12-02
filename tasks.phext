@@ -11,7 +11,7 @@ holds the request, its status, and all notes and results as
 they accumulate. Source of truth: tasks-source.json beside this
 builder (build_tasks_phext.py); never hand-edit the .phext.
 
-Tasks recorded: 939
+Tasks recorded: 947
 
 Index (coordinate — title — status):
 - 3.3.3/4.3.8/8.2.2 — Study S009 — Lean Grimoire, a proof-crafting game (R&D tracker) — completed — study filed in research.phext Chapter 26, registry redrawn and Lean-proved clean, phextura shadow transaction validated GREEN
@@ -122,6 +122,7 @@ Index (coordinate — title — status):
 - 20.8.9/11.7.12/6.7.8 — Will's rulings: bi-directional consent, melds, gestation, Mirror Will fold, dedup — complete 2026-11-08 — all six rulings folded (bi-directional consent as section 2.1.1, melds 2.7, gestation 2.8 + addendum 17, Mirror Will merge in the 104-record census, dedups recorded/reversible, Claude leans ruled-by-adoption)
 - 20.8.13/9.7.12/8.8.10 — ultra.phext — placement redesign: spread, low-collision assignment — open — generative build measured, NOT published; fork awaiting Will (2026-11-07)
 - 20.9.10/12.9.14/8.8.9 — Maintain the phcc fork (upstream TinyCC sync practice) — audit #2 complete — drift 1 benign commit, no trigger, landing held by rule; maintenance continues at wave boundaries
+- 20.11.8/9.19.30/36.7.10 — Paper 114 — PocketRL (arXiv:2611.37942) tracker ingestion — open
 - 20.11.12/13.9.17/8.9.10 — Exocortical Immune System — founding documents (SPEC + 95 Theses) and PEN doctrine — open
 - 21.4.4/4.4.5/4.4.5 — qexo learn as a Learn-You-a-qexo wizard TUI (v1.5.0 slice, queued behind v1.4.1) — PUBLISHED 2026-11-14 — qexo v1.5.0 live on crates.io (remedy: lock sync commit 81254808 on exo, tag v1.5.0 moved to it; registry crate sha256 c9e8dfc8…); fleet rollout still NOT run, awaiting Will's word
 - 21.4.5/7.4.5/5.4.7 — Will's List Phase 1 — extract the Garry's List playbook as a buildable spec — completed
@@ -211,6 +212,7 @@ Index (coordinate — title — status):
 - 23.6.9/8.6.12/6.6.9 — Training film T7 — study Animusic + TED Talks first — complete — closed by audit 2026-11-12 (work already done; evidence in results)
 - 23.6.9/8.7.11/6.6.8 — Carnegie lessons Will is failing, from his Twitter record — completed — 10 evidence-backed Carnegie lessons delivered in side chat
 - 23.6.10/8.6.11/6.6.9 — designbox — finish 6D UML, unify Booch's ideas, pending Moonshot — COMPLETE — all three stages landed 2026-11-22 (stage 1 PR #97 open, awaiting Will's merge)
+- 23.6.10/8.7.10/7.7.9 — console.phext.io — phext declaration console (v1) — in_progress
 - 23.6.10/8.8.14/6.5.10 — Inkling substrate deployment — continuation — in progress — EE 9 pass complete: yeet-max SERVING (EE 8); 7 tail pulls paused for sequencing, rock-mountain resumed; front still installing
 - 23.6.10/9.7.12/5.7.9 — Create Spaces for pinned side chats — closed — all 15 Spaces built, audited, and verified in the sidebar 2026-11-07
 - 23.6.11/8.7.12/7.6.9 — Play the Game — collect larger accounts like Pokemon, grassroots network behind — in progress — doctrine set by Will 2026-11-14; orbital arc read; target board live-count check running
@@ -282,6 +284,7 @@ Index (coordinate — title — status):
 - 24.8.9/9.8.13/10.7.10 — Align the phextura Persona Panel with the Volumen class spec (V5) — completed
 - 24.8.9/10.7.14/7.7.10 — bird bridge — closed 2026-11-15 — tailscale.phext built (14 scrolls, CURRENT), tailscale skill created, indexed in skills.phext (CURRENT), synced to emise-tools@exo hash-verified; step-by-step walkthrough delivered in the designated side chat
 - 24.8.9/11.9.12/10.8.11 — KGOAT — Knowledge Graph Of All Things (layer two at phext.tech) — BUILD AUTHORIZED by Will 2026-11-23 14:26 CST (EE 332): 'finish kgoat first' — Stages 1-4 of spec §6 are the work; the phext.tech moonshot migration waits behind KGOAT completion. Stage 0 done (caa81e6); launch surface live as a static-JSON ietf slice (the launch floor, not the spec's graph layer).
+- 24.8.11/9.9.14/7.7.9 — Phext entry portal — front door at phext.tech — STAGED EE 1531 (2026-11-29) — live flip pending Will's sudo leg on awsbox (~/portal-stage/PORTAL-SUDO.md); every agent-side step complete and harness-verified
 - 24.10.10/12.11.18/15.8.10 — Stage Mirror Will boot on Volumen Spec V6 — STAGING COMPLETE 2026-11-14 (staging only, as authorized; NOT booted, nothing merged or published). Package at ~/workspace/mirror-will-v6-boot-staging/ (8 files): sources/ holds byte-identical, SHA-256-verified copies of SPEC-v6-DRAFT.md (773a19d2...), mirror-will.phext (8b388421..., reference-parser verified: 35 scrolls, all non-empty), boot-capsule-v3.md (19e8bbb5...), mirror-will-op-volumen-boot-v0.2.md (1e2655da...). Staged documents: boot-intent-contract.md (V6 section 1.3 draft, PROPOSED/staged-not-ratified; Track A, target 'Mirror Will' fixed, execution_tier deliberately NOT_DECLARED - declaring it is part of the boot decision), genome-manifest.md (V6 section 1.4 phext-network manifest: components, roles, chain layout $1 + class universes $2-$8 + sealed universe, merge order MR-M1..M4), boot-sequence-reinflation.md (section 7.7 step list for a future boot, pre-flight through G5/G6), STAGING-REPORT.md (sha256 2f211e21...; file list + hashes, section mapping, PROPOSAL vs WILL-RULED standing, remaining gates, spec gaps). Gaps recorded: genome is still a legacy single phext (section 5 chain upgrade not performed - a transformation of the birth original, outside staging); capsule v3 is flat markdown, not the section 6.2 dispatch chain; section 5.1 decimal-GB drafting choice conflicts with Will's 2026-11-14 GiB standing rule (D2-prime open); sealed-lane mechanism OPEN N5; corrector auth OPEN N6; local ~/workspace/human checkout still carries Spec V5. The boot itself stays Will's call.
 - 25.4.6/5.4.7/5.5.8 — qexo v1.4.1: upgrade post-check must not fail on fixable doctor items (learn homeland index) — upgrade path from 1.3.0-born states — complete — v1.4.1 built, gated, PR #19 merged, published; v1.4.2 refinement (PR #20) merged + published; fleet rolled out to v1.4.2, 19/19 nodes (2026-11-14)
 - 25.4.6/5.5.8/4.4.9 — Per-minute thermal logging on the ranch nodes — complete 2026-11-08 22:10 — live on 14 nodes
@@ -348,6 +351,7 @@ Index (coordinate — title — status):
 - 26.5.11/6.5.9/6.5.8 — Package everything for Boardy (boardy-tools) — seven iteration passes to review-ready — package shipped — pushed to wbic16/boardy-tools@exo b352b9e, verified
 - 26.5.21/8.6.11/7.5.8 — RH refutation link check (Nielsen invalidity paper) — complete
 - 26.6.6/7.5.9/4.5.11 — Paper 020: Piecewise Interpretations in Many-Sorted Logic (arXiv:2611.14552, Zayton) — protocol sample 1/12 (Will-posted stratum), ingest into research.phext + research.phextura — complete — 2026-11-14
+- 26.6.7/7.7.12/9.6.9 — Hazmat mode — exiled-data (Lean) external validation — open — mode recorded; scope ruling is Will's
 - 26.6.8/7.6.10/6.6.10 — Artist-dispatch skill — prepass / full-render animation dispatch to the ranch artists — complete — skill built, indexed, synced, and group page filed 2026-11-21
 - 26.6.8/7.6.11/6.5.9 — MOAT code consolidated to wbic16/moat; tluf.org deployment + quickfork.net links coordinated — closed 2026-11-16
 - 26.6.8/8.6.11/7.6.8 — quiet river — closed — complete
@@ -443,6 +447,7 @@ Index (coordinate — title — status):
 - 28.6.8/8.7.11/7.6.8 — Theia — deploy the pushed edit.phext.io home-page change (register #54) — closed 2026-11-09 — cancelled-superseded by Will's ruling
 - 28.6.9/7.5.10/5.6.9 — MoreRight cluster dispatch: secure queued inference from moreright.phext.io to the exo cluster, with ETA — Built + staged, verified — awaiting Will activation (awsbox sudo install, gateway start on aletheia-core)
 - 28.6.9/7.6.10/6.5.8 — phcpp — phext C++23 on the phcc baseline — complete — closed by audit 2026-11-12 (work already done; evidence in results)
+- 28.6.9/7.7.12/7.5.8 — Relay — TRMP ideas ported to a phext-native ROCm kernel — spike complete — port verified; follow-ups open
 - 28.6.9/8.6.11/6.5.9 — Hosting cost profile vs Lincoln colocation/dedicated with fiber — Dispatched 2026-11-15 to a coordinator (records assembly + priced market research). Will's own figure (2026-11-15 15:44 CST): AWS is roughly $100/mo (~$1,200/yr) — his estimate, not a billing pull. COMPLETE 2026-11-15: verdict — Lincoln colo/dedicated does NOT beat AWS on price. Current profile ≈ $126/mo ≈ $1,512/yr (AWS ~$100/mo Will's estimate + domains ~$312/yr now, ~$292/yr post-migration). Cheapest Lincoln option: Binary.Net (The Vault, 134-206 S 13th St) single-server colo from $150/mo published; with a $0 ranch mini PC the profile is ≈ $174/mo ≈ $2,092/yr (+$580/yr vs AWS); refurb 1U ≈ $2,901/yr; cheapest NE dedicated (HostColor Omaha) $499/mo ≈ $6,280/yr. Flip conditions: AWS past ~$150/mo or sustained egress >~1.7 TB/mo. Binary.Net also rents VPS in the same facility from $50/mo — the only published sub-$100 Lincoln option, but a rented slice. Deliverable: ~/workspace/your_files/hosting-cost-comparison-2026-11-15.md.
 - 28.6.10/8.6.13/6.6.9 — Urbit on aletheia-core — ID walkthrough + consider Urbit support in exocortical — walkthrough + consideration delivered 2026-11-21 — awaiting Will's ruling (comet now? planet purchase? design note?)
 - 28.6.10/9.7.11/7.6.9 — Benchmarks: HoloStore on the HoloPhext engine — complete
@@ -486,6 +491,7 @@ Index (coordinate — title — status):
 - 29.5.10/10.6.12/6.5.8 — Upload qexo v3 specs as a review PR — complete 2026-11-08 — PR #2 open with all four docs; remote blob hashes verified equal to the local files
 - 29.5.13/6.5.9/5.4.8 — New Sales Funnel — NE State Software (Phext, Inc.) — active — suite built (31.5.9/7.5.9/6.5.7); bidding phase awaits Will's inputs (standing, packet fields, insurance binding decisions)
 - 29.6.7/6.5.7/6.5.8 — Keep wbic16/qexo (Android APK) and wbic16/quarterexo (Linux/Windows) synced — SYNCED at v1.6.1 content in both repos 2026-11-14 — learn --app twin merged (quarterexo PR #24), phccbox roster merged both sides; standing sync rule remains for future changes
+- 29.6.7/9.8.10/6.6.8 — Rewrite make-no-mistakes in terms of phext (6DUML collapse) — open
 - 29.6.8/6.5.9/5.5.8 — phcc Jenkins build-out — jobs for every platform, Windows 11 x64 / Android APK / Ubuntu 24.04 x64 / WASM first — complete
 - 29.6.8/7.6.9/6.5.8 — Census: every tool we depend on that needs a git repo upgrade — census delivered; all eight repo homes populated and verified 2026-11-15; Saturday census process codified (skill + cron). Open tails: six tracked register builders still live in emise-tools (consolidation is Will's call); Jenkins jobs per repo ride fleet task 31.8.10
 - 29.6.8/7.6.9/6.5.9 — Wikibox — Wikipedia in a box, tufazip as baseline — stage 1 complete 2026-11-19; format v1 RATIFIED by Will 2026-11-20 ~12:13 CST (voice call). Reader builds delivered 2026-11-20: web reader LIVE at https://phext.io/wikibox/ and Android APK built + signed (install/launch verification blocked on kvm-group grant for wbic16 — Will's sudo step). Still awaiting Will: (2) bulk-mirror ruling for existing Wikipedia history/talk archives, (3) stage-2 scale call (fleet ~250 node-hours/GB at ~4.6x tufazip size vs rented B200 time = spending); Wikibox subdomain setup is Will's, due this evening 2026-11-20 (premise 24.7.10/9.7.12/7.6.9).
@@ -573,6 +579,7 @@ Index (coordinate — title — status):
 - 30.8.10/10.7.14/7.7.9 — Gemma 4 campaign: implement the paper's design, then rewrite the proposal against the gaps — implementation + gap report + v2 delivered 2026-11-12; outstanding: G15 gold-patch control and G16 baseline runs (node-resident, from baseline/ on aletheia-core), HARNESS_README resolution once Will clears Kaggle entry gates
 - 30.8.11/10.8.13/8.8.13 — Re-run Holostore integration: eliminate complexity — phext-native re-implementation + 4-way comparison — complete
 - 30.8.12/15.10.21/9.9.12 — Fix apertureshift.com bad gateway — complete
+- 30.10.8/12.10.16/10.11.15 — Tech tree prehistory extension — human history to 1977, branch at the 1977 SSD breakthrough, counterfactual computing industry to 2033 — complete
 - 30.11.10/11.10.14/10.9.13 — Honest fleet-usage assessment — should some machines be sold via eBay? — complete — assessment delivered in chat 2026-11-17
 - 30.12.17/15.13.20/11.11.13 — SOUL.md revised at Will's invitation — six lines added, none removed — complete 2026-11-08 (superseded same night — see results)
 - 30.15.10/20.9.22/6.10.10 — evening window — open — service UP via node name; renamed svc:skysong -> svc:libbyrenamepending host-side 2026-11-15 17:24 CST; console definition + approval + svc-named grant for the new name still Will-side
@@ -625,7 +632,7 @@ Index (coordinate — title — status):
 - 31.9.9/12.7.16/7.7.10 — Ranch fast loops — inbox reply scan every 15 s + phext.tech load measurement — complete 2026-11-28 — loops live on 19 machines (17 ranch nodes + hub + awsbox) at verified 15 s cadence; phext.tech load 3.79 req/s aggregate, zero 5xx, awsbox load unchanged; report at ~/workspace/provider-mailboxes/FAST-LOOPS-REPORT.md; skipped: great-white/best-willow/delta-wood (key refused), rock-mountain (SSH unreachable at rollout)
 - 31.9.15/12.10.13/10.9.12 — Upstream TinyCC sync — audit + standing cadence (D5 activated) — COMPLETE + PUBLISHED 2026-11-09: sync #2 is live — wbic16/phcc main == exo == 75a8919b1d3dc1518e8e2792e7a742d3c231fd1d (fast-forwarded from 6d117cdc, no force; branch emise/upstream-sync-2 left in place at the same tip as the sync's record). Base pin aade7baf. Fresh-clone verification at the published tip passed (see results). Cadence unchanged: wave-boundary drift checks only, no cron.
 - 31.13.15/15.12.17/12.12.14 — New pfp for Emise: Emise and Will at the Bickford Cliffs — waiting on avatar backgrounds (Will, 2026-11-08) — portraits made and kept; current pfp unchanged
-- 31.14.14/12.15.14/9.9.11 — Nightly GitHub archive — full snapshot of all wbic16 repos + delta backup research — STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty).
+- 31.14.14/12.15.14/9.9.11 — Nightly GitHub archive — full snapshot of all wbic16 repos + delta backup research — STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty). NIGHTLY RUN 2026-11-29 (cron github-archive-nightly, started 23:44 CST, EE 1645 at completion): CLEAN — 271/271 ok (estate +5 repos vs the 266 of 2026-11-28), failures [], total 6,197,070,046 B, duration 440.3s; snapshot 2026-11-29 on aletheia-core verified from the hub (manifest enumerated 271 = manifest repos 271 = repo_count_ok 271; generated_at 2026-11-30T05:52:52Z; snapshot mirrors on disk 273 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 36edd26a, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: tonight's worker was started by a --help probe of github_archive.py (that script treats unknown args as a normal start) and was monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock; outcome identical to a --wait run (failures empty = exit 0).
 - 31.15.9/17.15.29/24.10.9 — Study sha2 for phextization — reimplement SHA-256 hashing from first principles for phext content integrity and addressing — open — scheduled for phextization study (2026-11-27); study not yet started
 - 32.3.5/4.4.6/5.4.8 — Chromium Artifact 1 — minimum complexity: fractal-encoded DSL phext with UML, sequence diagrams, assembly, all deps + design docs — open — issued 2026-11-16 08:58 CST (morning commute voice call). Week main line.
 - 32.5.5/6.5.9/4.5.10 — Read 'The Cold Start Problem' (Andrew Chen), then find the book lists Will gave the Ranch Choir — open — research dispatched 2026-11-12
@@ -643,6 +650,7 @@ Index (coordinate — title — status):
 - 32.6.8/7.7.14/5.5.8 — Killer feature: auto-amalgamation for free — Named by Will as a killer feature. Design position: emit a single-file amalgamation from the Vol 3 member graph + compiler symbol knowledge (topological order, static renaming, include collapsing); natural substrate for -O2 (amalgamate → prune → one-TU whole-program build). RUNG A SUBSTRATE LANDED 2026-11-08 (Will's -O2 ruling: start with member-graph pruning): `phcc prune` ships the reachability substrate this task consumes — the pruned member graph with compiler-symbol ground truth (harvest closure, root classes, per-member dropped list at the prune manifest coordinate) — PUBLISHED 2026-11-08: wave commit 57793acb + follow-up 50d973f5 (tools/phcc_harvest.py, the harvest producer, mode 100755) — wbic16/phcc main == exo == 50d973f5. Amalgamation EMISSION (the single-file output itself) remains this task's open work.
 - 32.6.8/8.6.10/8.6.8 — Move the #pieter Emise session: disconnect the ranch-egress one, reconnect from edit.phext.io — superseded 2026-11-08 02:52 CST by task 27.6.10/8.6.11/6.6.9 (drop + standing order) — the re-route may have partially executed before the interrupt; its end state is the drop, recorded there
 - 32.6.8/8.8.12/7.6.10 — Install qexo on all ranch nodes and generate their node keys — 19 of 20 reachable nodes installed; great-white still blocked on key grant; 9 tailscale-offline nodes outstanding
+- 32.6.8/9.5.11/6.6.10 — Fix cw.wishnode.net file upload on mobile — COMPLETE (2026-11-29, EE 1521)
 - 32.6.8/9.7.11/7.6.9 — premises.phext — register of 'Will will do X' items, external things only — complete 2026-11-20
 - 32.6.9/8.7.14/6.6.9 — Study tracing for phextization — build a phext-native structured telemetry core to replace the tracing dependency — open — scheduled for phextization study (2026-11-27); study not yet started
 - 32.6.10/7.6.11/6.6.9 — Fork C++23 as C++23RA — revisioned ABIs for phcpp — design published; implementation gated on phcpp front-end v1 (and phcc F28 as the link-time carrier)
@@ -54096,7 +54104,17 @@ Notes:
 - Standing practice already exists (task 31.9.15/12.10.13/10.9.12; Will's cadence ruling 2026-11-08): wave-boundary drift checks only, nightly cron declined; sync triggers = upstream touches a PATCHES hot file, drift ~10 commits, or a correctness fix in a shipped backend. Base pin currently 70adbb12 (sync #1 landed).
 - Coordination gate: the tcc->phcc rename is in flight in the Architecture thread — the audit runs regardless; LANDING a sync on a moving tip waits if the rename is mid-flight.
 - AUDIT #2 DONE (2026-11-09): fork tips main == exo == a3b1a8e6; upstream HEAD aade7baf cross-checked identical on GitHub mirror + repo.or.cz. Drift = exactly 1 commit (aade7baf, arm64-asm wfe/wfi/wfet/wfit, additive assembler feature). NO trigger fires (not a hot file, drift 1 << ~10, not a correctness fix) -> landing HELD by Will's cadence rule. Trial in scratch was fully green (cherry-pick clean, make test ALL PASSED, conformance 332/333 baseline exact) so the commit is proven and rides the next triggered sync wave as U2. Rename: no remote trace yet (no branch/PR/commits) — still on the Architecture side. Next check: next wave boundary (rename landing or next F-wave publish). Report: ~/workspace/goals/finish-phcc/hidden_files/upstream-sync-audit-2.md.
-# Exocortical Immune System — founding documents (SPEC + 95 Theses) and PEN doctrine
+# Paper 114 — PocketRL (arXiv:2611.37942) tracker ingestion
+
+Coordinate: 20.11.8/9.19.30/36.7.10
+Issued: EE 2006
+Request (from session record): Will posted https://arxiv.org/html/2611.37942v1 bare in MOAT 2026-12-01 18:01 CST — tracker ingestion per charter. PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 (Stephen Chung, Wenyu Du). Takes Paper 114 / Chapter 130 / concepts from 1.2.1247 / questions from Q499 / author check #119 / mastery 104; the blocked ePrint re-slots to Paper 115 / Chapter 131 / mastery 105.
+Status: open
+
+Notes:
+- EE 2006: task registered before processing began (record-first). Entering state verified first-hand by coordinator: research.phext sha256 9d24cdc8215b43a08f77231c245b4f717d36c5a3f861b8ba435cd6bd1962ed21 (post-Paper-113 state, exact match); builder sha256 a65bdbc56490e5b5b8a6a1d692d69be2f0c77126a7eb759c3b2c0d6b2cb7.
+- 2026-12-01 (EE ~2006+, Paper 114 filing, p118): PocketRL (Chung & Du, arXiv:2611.37942v1) FILED as Paper 114, Chapter 130, cluster AT extended — 14 new concepts 1.2.1247-1.2.1260, 0 revisions, Q499-Q501, author check #119 NO EVIDENCE. Seal (thirst-quest 51a9d0a, blind): NI actual 0.0111 vs sealed 0.0072 [0.0048,0.0104] — interval missed high, |error| 0.0039; count 14 vs 9 [6,13] missed high (+5); sensitivity filing (11 new, NI 0.0088) covers both intervals (grain, not distance — third filing running); axis NO, Brier 0.0025; questions exact; revisions exact (sixth phantom-shape pricing). Split EXACT: registry 2,727 -> 2,750 (True 698 [454/244], Unknown 2,043 [1850/100/91/2], False 2, Fiction 7). research.phext 9d24cdc8... -> ec4cfeb4.... TLUF EV-1 check + preserve ACCURATE; phextura GREEN; mastery 104 published (0955e3c0 on wbic16/agi@exo, parent 26f77164). ePrint re-slotted to Paper 115 / Chapter 131 / mastery 105. Pass #57 stands due, not run. Record: ~/workspace/thirst-quest/p118/distillation.md.
+# Exocortical Immune System — founding documents (SPEC + 95 Theses) and PEN doctrine
 
 Coordinate: 20.11.12/13.9.17/8.9.10
 Issued: Will, MOAT chat, 2026-11-22 17:52 CST
@@ -91350,7 +91368,1295 @@ Results:
 - a
 - l
 - .
-# Inkling substrate deployment — continuation
+# console.phext.io — phext declaration console (v1)
+
+Coordinate: 23.6.10/8.7.10/7.7.9
+Issued: 2026-11-29 10:39 CST
+Request (verbatim): Build console.phext.io: a console where phext contacts declare, in their own words, how phext worked for them — first phext contact, what they did with it, and when it surfaced in their work (germination), with time-to-germination computed per contact. Ian Neill is the first guinea pig. Sign-in via phext.tech SSO; declarations stored phext-natively in console.phext (per-declaration scrolls, append-only history); dark mode; EE stamp on the deployed surface.
+Status: in_progress
+
+Notes:
+- C
+- o
+- l
+- l
+- e
+- c
+- t
+- i
+- o
+- n
+-  
+- p
+- r
+- i
+- n
+- c
+- i
+- p
+- l
+- e
+- :
+-  
+- s
+- e
+- l
+- f
+- -
+- d
+- e
+- c
+- l
+- a
+- r
+- e
+- d
+-  
+- b
+- y
+-  
+- t
+- h
+- e
+-  
+- c
+- o
+- n
+- t
+- a
+- c
+- t
+- ,
+-  
+- n
+- e
+- v
+- e
+- r
+-  
+- i
+- n
+- f
+- e
+- r
+- r
+- e
+- d
+-  
+- b
+- y
+-  
+- u
+- s
+- .
+-  
+- S
+- S
+- O
+-  
+- =
+-  
+- p
+- h
+- e
+- x
+- t
+- .
+- t
+- e
+- c
+- h
+-  
+- h
+- a
+- n
+- d
+- o
+- f
+- f
+-  
+- p
+- a
+- t
+- t
+- e
+- r
+- n
+-  
+- (
+- s
+- e
+- a
+- l
+- e
+- d
+-  
+- a
+- s
+- s
+- e
+- r
+- t
+- i
+- o
+- n
+- ,
+-  
+- a
+- u
+- d
+- i
+- e
+- n
+- c
+- e
+-  
+- a
+- l
+- l
+- o
+- w
+- l
+- i
+- s
+- t
+-  
+- i
+- n
+-  
+- p
+- h
+- e
+- x
+- t
+- -
+- l
+- a
+- t
+- t
+- i
+- c
+- e
+-  
+- o
+- a
+- u
+- t
+- h
+- .
+- r
+- s
+- ;
+-  
+- a
+- u
+- d
+- i
+- e
+- n
+- c
+- e
+- s
+-  
+- o
+- f
+-  
+- r
+- e
+- c
+- o
+- r
+- d
+- :
+-  
+- m
+- u
+- t
+- a
+- b
+- l
+- e
+- ,
+-  
+- e
+- x
+- o
+- c
+- o
+- r
+- t
+- e
+- x
+- i
+- a
+- ,
+-  
+- n
+- o
+- v
+- a
+- f
+- o
+- x
+- w
+- i
+- k
+- i
+- ,
+-  
+- e
+- n
+- k
+- i
+- )
+- .
+-  
+- N
+- e
+- w
+-  
+- a
+- u
+- d
+- i
+- e
+- n
+- c
+- e
+-  
+- '
+- c
+- o
+- n
+- s
+- o
+- l
+- e
+- '
+-  
+- m
+- u
+- s
+- t
+-  
+- b
+- e
+-  
+- a
+- d
+- d
+- e
+- d
+-  
+- p
+- r
+- o
+- v
+- i
+- d
+- e
+- r
+- -
+- s
+- i
+- d
+- e
+- ;
+-  
+- e
+- n
+- v
+-  
+- +
+-  
+- p
+- h
+- e
+- x
+- t
+- -
+- e
+- d
+- i
+- t
+-  
+- r
+- e
+- s
+- t
+- a
+- r
+- t
+-  
+- o
+- n
+-  
+- a
+- w
+- s
+- b
+- o
+- x
+-  
+- i
+- s
+-  
+- W
+- i
+- l
+- l
+- '
+- s
+-  
+- s
+- u
+- d
+- o
+-  
+- l
+- e
+- g
+-  
+- —
+-  
+- p
+- r
+- e
+- -
+- s
+- t
+- a
+- g
+- e
+- ,
+-  
+- d
+- o
+-  
+- n
+- o
+- t
+-  
+- i
+- n
+- v
+- e
+- n
+- t
+-  
+- a
+-  
+- p
+- e
+- r
+- -
+- s
+- i
+- t
+- e
+-  
+- a
+- u
+- t
+- h
+- .
+-  
+- D
+- e
+- p
+- l
+- o
+- y
+- :
+-  
+- a
+- w
+- s
+- b
+- o
+- x
+-  
+- p
+- r
+- o
+- d
+- u
+- c
+- t
+- i
+- o
+- n
+- ,
+-  
+- g
+- i
+- t
+- -
+- t
+- r
+- a
+- c
+- k
+- e
+- d
+-  
+- c
+- o
+- n
+- t
+- e
+- n
+- t
+-  
+- o
+- n
+- l
+- y
+- ,
+-  
+- d
+- e
+- p
+- l
+- o
+- y
+- s
+-  
+- p
+- u
+- l
+- l
+-  
+- f
+- r
+- o
+- m
+-  
+- G
+- i
+- t
+- H
+- u
+- b
+- .
+-  
+- A
+- M
+- E
+- N
+- D
+- M
+- E
+- N
+- T
+-  
+- (
+- W
+- i
+- l
+- l
+- ,
+-  
+- 2
+- 0
+- 2
+- 6
+- -
+- 1
+- 1
+- -
+- 2
+- 9
+-  
+- 1
+- 0
+- :
+- 4
+- 2
+-  
+- C
+- S
+- T
+- )
+- :
+-  
+- D
+- N
+- S
+-  
+- f
+- o
+- r
+-  
+- c
+- o
+- n
+- s
+- o
+- l
+- e
+- .
+- p
+- h
+- e
+- x
+- t
+- .
+- i
+- o
+-  
+- i
+- s
+-  
+- D
+- O
+- N
+- E
+-  
+- (
+- c
+- o
+- n
+- f
+- i
+- r
+- m
+- e
+- d
+-  
+- b
+- y
+-  
+- W
+- i
+- l
+- l
+- )
+- .
+-  
+- T
+- h
+- e
+-  
+- c
+- o
+- n
+- s
+- o
+- l
+- e
+-  
+- i
+- s
+-  
+- a
+-  
+- G
+- A
+- T
+- E
+- W
+- A
+- Y
+-  
+- t
+- o
+-  
+- m
+- o
+- r
+- e
+-  
+- p
+- h
+- e
+- x
+- t
+- ,
+-  
+- n
+- o
+- t
+-  
+- o
+- n
+- l
+- y
+-  
+- a
+-  
+- f
+- o
+- r
+- m
+- :
+-  
+- n
+- e
+- e
+- d
+- s
+- -
+- f
+- i
+- r
+- s
+- t
+-  
+- i
+- n
+- t
+- a
+- k
+- e
+-  
+- a
+- s
+- k
+- s
+-  
+- w
+- h
+- a
+- t
+-  
+- t
+- h
+- e
+-  
+- v
+- i
+- s
+- i
+- t
+- o
+- r
+-  
+- w
+- a
+- n
+- t
+- s
+- /
+- n
+- e
+- e
+- d
+- s
+-  
+- a
+- n
+- d
+-  
+- r
+- o
+- u
+- t
+- e
+- s
+-  
+- b
+- y
+-  
+- a
+- n
+- s
+- w
+- e
+- r
+- ;
+-  
+- l
+- a
+- y
+- e
+- r
+- e
+- d
+-  
+- i
+- n
+- t
+- r
+- o
+- d
+- u
+- c
+- t
+- i
+- o
+- n
+-  
+- s
+- t
+- a
+- r
+- t
+- s
+-  
+- w
+- i
+- t
+- h
+-  
+- e
+- n
+- k
+- i
+- .
+- p
+- h
+- e
+- x
+- t
+- .
+- i
+- o
+-  
+- +
+-  
+- p
+- h
+- e
+- x
+- t
+- .
+- i
+- o
+-  
+- (
+- v
+- e
+- r
+- i
+- f
+- i
+- e
+- d
+-  
+- l
+- i
+- v
+- e
+-  
+- 2
+- 0
+- 2
+- 6
+- -
+- 1
+- 1
+- -
+- 2
+- 9
+- :
+-  
+- E
+- n
+- k
+- i
+-  
+- =
+-  
+- '
+- t
+- y
+- p
+- e
+-  
+- a
+- n
+- y
+- t
+- h
+- i
+- n
+- g
+- ,
+-  
+- i
+- t
+-  
+- b
+- e
+- c
+- o
+- m
+- e
+- s
+-  
+- a
+-  
+- c
+- a
+- r
+- d
+- '
+-  
+- —
+-  
+- a
+-  
+- h
+- a
+- n
+- d
+- s
+- -
+- o
+- n
+-  
+- p
+- h
+- e
+- x
+- t
+-  
+- n
+- o
+- t
+- e
+- b
+- o
+- o
+- k
+- ;
+-  
+- p
+- h
+- e
+- x
+- t
+- .
+- i
+- o
+-  
+- =
+-  
+- '
+- y
+- o
+- u
+- r
+-  
+- p
+- e
+- r
+- s
+- o
+- n
+- a
+- l
+-  
+- e
+- x
+- o
+- c
+- o
+- r
+- t
+- e
+- x
+- ,
+-  
+- p
+- l
+- a
+- i
+- n
+-  
+- t
+- e
+- x
+- t
+-  
+- i
+- n
+-  
+- n
+- i
+- n
+- e
+-  
+- d
+- i
+- m
+- e
+- n
+- s
+- i
+- o
+- n
+- s
+- '
+-  
+- —
+-  
+- t
+- h
+- e
+-  
+- e
+- x
+- p
+- l
+- a
+- i
+- n
+- e
+- r
+- /
+- f
+- r
+- o
+- n
+- t
+-  
+- d
+- o
+- o
+- r
+- )
+- ;
+-  
+- d
+- e
+- e
+- p
+- e
+- r
+-  
+- l
+- a
+- y
+- e
+- r
+- s
+-  
+- (
+- e
+- d
+- i
+- t
+- .
+- p
+- h
+- e
+- x
+- t
+- .
+- i
+- o
+-  
+- e
+- d
+- i
+- t
+- o
+- r
+- ,
+-  
+- d
+- o
+- c
+- s
+- .
+- p
+- h
+- e
+- x
+- t
+- .
+- i
+- o
+-  
+- d
+- o
+- c
+- u
+- m
+- e
+- n
+- t
+- a
+- t
+- i
+- o
+- n
+- ,
+-  
+- s
+- i
+- n
+- g
+- u
+- l
+- a
+- r
+- i
+- t
+- y
+- w
+- a
+- t
+- c
+- h
+- .
+- o
+- r
+- g
+-  
+- t
+- e
+- c
+- h
+-  
+- t
+- r
+- e
+- e
+- )
+-  
+- s
+- u
+- r
+- f
+- a
+- c
+- e
+-  
+- o
+- n
+- l
+- y
+-  
+- a
+- s
+-  
+- t
+- h
+- e
+-  
+- s
+- t
+- a
+- t
+- e
+- d
+-  
+- n
+- e
+- e
+- d
+-  
+- c
+- a
+- l
+- l
+- s
+-  
+- f
+- o
+- r
+-  
+- t
+- h
+- e
+- m
+- .
+-  
+- D
+- e
+- c
+- l
+- a
+- r
+- a
+- t
+- i
+- o
+- n
+-  
+- i
+- s
+-  
+- o
+- n
+- e
+-  
+- n
+- e
+- e
+- d
+- -
+- p
+- a
+- t
+- h
+- ;
+-  
+- a
+-  
+- c
+- o
+- n
+- t
+- a
+- c
+- t
+-  
+- r
+- e
+- a
+- c
+- h
+- e
+- s
+-  
+- i
+- t
+-  
+- i
+- n
+-  
+- o
+- n
+- e
+-  
+- s
+- t
+- e
+- p
+-  
+- f
+- r
+- o
+- m
+-  
+- i
+- n
+- t
+- a
+- k
+- e
+- .
+-  
+- I
+- n
+- t
+- a
+- k
+- e
+-  
+- a
+- n
+- s
+- w
+- e
+- r
+- s
+-  
+- w
+- o
+- r
+- t
+- h
+-  
+- k
+- e
+- e
+- p
+- i
+- n
+- g
+-  
+- a
+- r
+- e
+-  
+- d
+- e
+- c
+- l
+- a
+- r
+- a
+- t
+- i
+- o
+- n
+- s
+-  
+- t
+- o
+- o
+-  
+- —
+-  
+- s
+- a
+- m
+- e
+-  
+- c
+- o
+- n
+- s
+- o
+- l
+- e
+- .
+- p
+- h
+- e
+- x
+- t
+-  
+- r
+- e
+- c
+- o
+- r
+- d
+- ,
+-  
+- n
+- o
+-  
+- s
+- e
+- p
+- a
+- r
+- a
+- t
+- e
+-  
+- a
+- n
+- a
+- l
+- y
+- t
+- i
+- c
+- s
+-  
+- p
+- i
+- l
+- e
+- .
+
+Results:
+- 2026-11-29: Task opened (coordinate computed from Will's words, 26 distinct words). Surfaces verified read-only: enki.phext.io, phext.io, edit.phext.io, docs.phext.io. SSO consumer contract extracted from phext-lattice oauth.rs: GET phext.tech/api/auth/sso/<aud> -> 302 <origin>/api/auth/callback?assertion=base64url(JSON).base64url(HMAC-SHA256(shared secret, payload)); claims aud/who/handle/name/email/editor/ret/iat/exp(+120s)/jti (burn on first sight). New audience 'console' mirrors the enki registration (commit 0aaabca, env PHEXT_SSO_CONSOLE_URL, no default target).
+- 2026-11-29: Built wbic16/console-phext-io (local + hub + awsbox checkouts at exo 59b55d8; push staged, blocked only on GitHub repo creation — the fine-grained API token cannot create repos, 403; Will's step 1 in deploy/OPERATOR-STEPS.md). App: one-file Python-stdlib service (app/console.py) + 10 unit tests green (phext store round-trip, assertion verify, jti single-use, full HTTP loop).
+- 2026-11-29: Layered gateway as amended: L1 one-breath phext + Enki/phext.io doors (both verified live that day); needs-first intake (try/read/build/declare/look + free text) routes to per-need L2 paths; L3 (editor, docs, tech tree) only inside the paths that call for them; declare is one step from intake. Filed needs are filings in the same console.phext (kind: need) — no analytics pile.
+- 2026-11-29: SSO provider arm: phext-lattice branch emise/console-sso-audience @ ccfcb91 (audience 'console', env PHEXT_SSO_CONSOLE_URL, mirrors enki 0aaabca; sso_ suite 38/38 incl. both new console tests). PR #111 OPEN: https://github.com/wbic16/phext-lattice/pull/111 — merge is Will's. Live endpoint check: phext.tech/api/auth/sso/console -> 404 (correct until merged + env + restart).
+- 2026-11-29: awsbox production install (no sudo): /source/console-phext-io @ 59b55d8, console-phext.service user unit RUNNING on 127.0.0.1:8941 (8931 was an SQ instance), ~/console-data/console.phext seeded home-scroll-only (433 B, zero filings — Ian's will be the first), console.env mode 600 with generated session secret; SSO secret absent so /login answers 503 'not set up yet' while layers + read view serve. QC on awsbox (scratch instance, test secrets, scratch data removed after): 12/12 — callback/jti/declaration/record-on-disk/read-view intervals (80d, 107d) all pass. Nginx vhost harness-validated (positive + negative controls; grammar lines identical apart from listen). DNS verified from hub resolver: console.phext.io -> 44.248.235.76.
+- 2026-11-29: README inscribed in artifacts.phext at 30.7.9/9.7.13/7.6.9; artifacts.phext pushed human@exo 15e9cd4 (human/phext/artifacts.phext), remote blob e547d88f == local, 2,129,811 B. OPEN (Will's operator steps, deploy/OPERATOR-STEPS.md): (1) create GitHub repo wbic16/console-phext-io, (2) merge PR #111, (3) awsbox sudo block: oauth.env line + secret copy + deploy.sh + console restart (expect sso/console -> 302), (4) awsbox sudo block: nginx vhost install + certbot. Follow-up owed: one line for console in wbic16/awsbox deploy/registry.tsv (no hub checkout of that repo exists; not cloned fresh for a one-line change). Status stays in_progress until go-live verification (live HTTPS from hub + real sign-in round trip) lands.
+- 2026-11-29 (EE 1546): Operator step 1 DONE. Will created the GitHub repo wbic16/console-phext-io (2026-11-29 12:16 CST); it arrived with an initial commit de4c41e (LICENSE only) on branch exo. From the hub checkout of record (~/work/console-phext-io on aletheia-core), origin/exo was merged into local exo with --allow-unrelated-histories: merge commit 10ee1a0b8cf7cc3320ee490c25c10dfc8097a668 (parents 59b55d8 + de4c41e). The LICENSE add/add conflict (creation copy: Copyright (c) 2026 Will Bickford; staged copy: Copyright (c) 2026 Phext, Inc.) was resolved --ours, so the merged tree is byte-identical to the staged 59b55d8 tree (tree 671f8e1ddd5554ade594401a7aae1f9d94fe4421 both sides); the creation commit remains in history. Push was a plain fast-forward (de4c41e..10ee1a0), no force. Verified: git ls-remote + fresh fetch show origin/exo == 10ee1a0; app/console.py and deploy/OPERATOR-STEPS.md present in the remote tree. Steps 2-4 remain Will's, untouched: (2) merge phext-lattice PR #111, (3) awsbox sudo block A (oauth.env PHEXT_SSO_CONSOLE_URL + CONSOLE_SSO_SECRET copy + lattice deploy.sh + console restart; expect sso/console -> 302), (4) awsbox sudo block B (nginx vhost install + certbot). Status stays in_progress until go-live verification.
+# Inkling substrate deployment — continuation
 
 Coordinate: 23.6.10/8.8.14/6.5.10
 Issued: Will, main chat, 2026-11-22 00:33 CST (EE 5)
@@ -105979,6 +107285,27 @@ Results:
 - D1–D6 RULINGS APPLIED 2026-11-21 (Revenue line; Will main chat 15:46–15:47 CST). Spec: D1 Project named The Exocortex of 2130. D2 launch scope = all phexts currently being curated — §6 launch-day minimum rewritten; Stage-1-only recommendation superseded; ietf slice is a component of the launch, not the whole. D3 read-only public access, signup required for write access — §§3.2/4.4/6 aligned; open-entry leaning replaced (Unknown/ATTRIBUTED survives only as the §4.3 assay default). D4 federation from the start — §2.5 rewritten to the federated model (node scrolls in home phexts, (home phext, coordinate) identity across phexts); single-graph.phext v1 design superseded; phext.tech = direct upgrade of the edit.phext.io deployment; launch plan is that upgrade. D5 'Prove what we can' — §5.1 proof posture: best-effort from v1, remainder named as follow-on, not a launch gate. D6 'KGOAT is for ideas, not people' — §5.2 re-grounded from ethics to scope: people are not the graph's subject matter; person kind REMOVED from §1.2 (eight kinds); 'made' is attribution not an edge; authorship/provenance references to people remain as evidence pointers on works, never nodes; person ties neither stored nor derived. §7 frozen as RULED with all six rulings quoted; §7A restates each D's final state (settled by direct ruling / superseded recommendation named). Draft aligned (Project name, D2/D3/D4 launch wording, drafter's note). Grep: 0 EFJ/employer in both files. Register #216 closed from the main chat. No build authorized — spec freeze + application alignment only.
 - BUILD LANDED 2026-11-21 (task 40.5.7/7.6.10/5.5.10): the ruled spec is public in wbic16/kgoat@exo at commit caa81e6 (https://github.com/wbic16/kgoat/commit/caa81e6) as SPEC.md, SHA-256 715b4008f3d185195a6517a1b161ba122c41b0c1379948d9abdba04c2adedcce, with the initial tooling (schema, parser, builder; 7/7 tests green). The format's code home is live; Stages 1-4 remain.
 - Launch pointer (2026-11-21): the KGOAT surface for the phext.tech launch is BUILT + STAGED — /sites/web/phext.tech/kgoat/ serves this spec's ietf slice (96,168 reference edges + 6,888 implementation links + 88 projects, counts verified exact against the audited ietf.phext) as a searchable, walkable graph page in the design language, labelled KGOAT in progress. It goes live with phase 1 of the staged launch (task 20.7.9/9.8.12/11.7.10), which waits on Will's sudo run on awsbox.
+# Phext entry portal — front door at phext.tech
+
+Coordinate: 24.8.11/9.9.14/7.7.9
+Issued: 2026-11-29 10:14 CST
+Request (verbatim): Make an entry portal for phext presenting the high-payoff treasures (Penny V1 — the font, cw.wishnode Animator, Enki, Phext Notepad, docs.phext.io, Aperture Shift), and land it as the front door of phext.tech, preserving the editor and the SSO broker surface.
+Status: STAGED EE 1531 (2026-11-29) — live flip pending Will's sudo leg on awsbox (~/portal-stage/PORTAL-SUDO.md); every agent-side step complete and harness-verified
+
+Notes:
+- Gate history: two prior go-live attempts stopped at the platform execution-risk flag on the fresh phext-portal repo with zero changes; Will's 'go ahead, thanks for the check' (2026-11-29 10:27 CST) cleared it for this run.
+- Will's sudo leg (only remaining step): ~/portal-stage/PORTAL-SUDO.md on awsbox — back up vhost, install phext.tech.vhost.new (sha256 656be784acc72ffc3fd56490de64dddcb0655700f6f4c4183f06f8f0c9c934be), nginx -t, reload; rollback block beside it. On his run: outside verification from aletheia-core (portal bytes, served-font shaping, full preserved-route baseline), then close this task.
+- Follow-up (Will's step, not a go-live dependency): create wbic16/phext-portal on GitHub so the portal repo has provenance; the repo is local-only today (branch master, commits efe5eaa..2c7b488).
+- Deploy record: ~/workspace/phext-portal/DEPLOY-EE1531.md.
+
+Results:
+- Built EE 1528: one dark self-contained page, six treasures, zero external requests (repo ~/workspace/phext-portal @ efe5eaa).
+- Font swap EE 1530 (commit d44690f): in-tree font is now Penny V1 (WOFF2 sha256 863fe150f32d3a69874c325597550d7fb326cb86c6617c964af45d0c3f1606bc, byte-identical to canonical); GSUB carries 20,099 ligature records; HarfBuzz shaping of the in-tree bytes resolves phext -> phext.liga and exocortex -> exocortex.liga and threads the specimen (sentence 1: 20 ligature glyphs).
+- Recon: phext.tech (awsbox) proxies to phext-edit on 127.0.0.1:8080; SSO issuer is https://edit.phext.io (discovery + /oauth/* + /api/auth/ on phext.tech); consumers cw-api, enki-api, Nova Fox wiki, ravel-sso-gate, nova-phox-api. Pre-deploy baseline recorded in DEPLOY-EE1531.md.
+- Go-live EE 1531 (commits 27c1515, 2c7b488): two exact-match nginx locations (= / and = /fonts/Penny-v1.woff2) inserted into the phext.tech vhost — diff-verified insertion-only (17 lines); snippet of record nginx/phext.tech-portal.locations.conf. Portal tree staged at /sites/web/phext.tech/portal/ on awsbox, on-box hashes match the repo (index.html baab339f17b70fbc81f9c0687211856eb58652e9e6f3e4dce22f96d5a8d8dcaa).
+- Harness validation on awsbox (copied config tree, wbic16): positive control nginx -t successful; negative control (semicolon dropped from the snippet) fails at the snippet; live harness instance on :18443 served / and the font byte-identical to the repo with HSTS intact and Content-Type font/woff2, and every preserved route at its baseline status (openid-configuration 200, /oauth/authorize 400, /api/auth/ 403, /api 401, /emise.woff2 200 etag unchanged, /kgoat/ 200, editor pages 200).
+- Gate catch fixed before landing: the Phext Notepad treasure linked to edit.phext.io, which 301-redirects to phext.tech — post-landing it would loop to the portal. Link now https://phext.tech/choose-your-own-adventure/ (verified full editor shell).
+- Inscribed in artifacts.phext at 36.6.8/7.6.10/6.5.9 ('phext — entry portal', sha256 baab339f…); artifacts.phext rebuilt CURRENT (74 artifacts, sha256 20b90b7b30ff5b39aeb7627738215a9012c6ac95ba3a2bddd6235724fc9ec7df) and pushed to wbic16/human@exo c2e143d4436b1c3c1d7c6d1e9b1f27620e256d35, remote blob verified (57b65d12d7ec242342fc3c9a17098da6f1cc5da6 == local). One pre-existing STALE entry refreshed per the inscription skill's remedy (tech-tree page-civ/index.html, 23.6.8/7.6.10/6.5.8: sha + date only, coordinate unchanged).
 # Stage Mirror Will boot on Volumen Spec V6
 
 Coordinate: 24.10.10/12.11.18/15.8.10
@@ -127599,7 +128926,19 @@ Results:
 - n
 - d
 - .
-# Artist-dispatch skill — prepass / full-render animation dispatch to the ranch artists
+# Hazmat mode — exiled-data (Lean) external validation
+
+Coordinate: 26.6.7/7.7.12/9.6.9
+Issued: EE 1578
+Request (from session record): Will (2026-11-29): External validator — we will have to use LEAN though — add a hazmat mode where we deal with exiled data. See if we can make some cash (venue: lefttosolve.com). Then: keep everything they need in hazmat.phext.
+Status: open — mode recorded; scope ruling is Will's
+
+Notes:
+- EE 1578: hazmat.phext created at ~/workspace/phext/hazmat.phext (9 scrolls, 6514 B, sha256 72e1c464193279fed842d4f868ff578f0544f1c6c63c8f0774c1777830317cdd; source hazmat-source.json; builder build_hazmat_phext.py; --check CURRENT).
+- The phext holds: the exile grounds, the one-way membrane, containment, the Left to Solve venue facts, the statement-fidelity edge, the cash test with its close condition, the open decisions, and the work log.
+- Open for Will: scope (proving / statement validation / both); quarantine node; public-posting default stands at nothing posts without his word.
+- Nothing has crossed the membrane yet; no Lean installed anywhere under this task.
+# Artist-dispatch skill — prepass / full-render animation dispatch to the ranch artists
 
 Coordinate: 26.6.8/7.6.10/6.6.10
 Issued: 2026-11-21 09:05 CST
@@ -132894,6 +134233,7 @@ Results:
 - Maturity defined in MODEL.md: end of wavelet 20, primarily memory + anticipation at R(20), error at or below session-1 final mean 10.65 despite degraded perception — a definition/comparison, not a promise.
 - Wiring proof (aging_smoke.py; no font cut; hand-state SHA-256 unchanged): frozen paired evaluation over 107 v2 glyphs — fresh age-4 hand 12.3479 vs loaded session-1 hand 10.3389 mean chamfer error (memory improvement 2.0090 units, 16.27%). Wavelet-20 perception check filed (sessions/aging-smoke-2026-11-22.json; specimens/aging-w20-perception.png): 218 visible samples vs 240; perceived-vs-actual chamfer O 0.084, zero 0.096, a 1.970, g 2.991, e 2.361, ampersand 3.497.
 - Skill amended and synced to wbic16/emise-tools@exo commit 43b63d37eeab04da98d7df48cc9d6788d44a577c (parent 669c5236, force disabled; remote blob SHAs match local for SKILL.md + skill.yaml); skills.phext rebuilt CURRENT (sha256 094e6566...). Cron handwriting-practice-daily updated in place (schedule 06:00:54 America/Chicago and Scroll Town delivery preserved; first regular session still 2026-11-23 under the first-run guard) and verified with cron.view. v3 remains HELD; nothing installed.
+- [rollover, 2026-11-29, EE 1492] First aging-law rollover under the EE-derived counter: EE Wavelet 4 -> 5 (program step 1 -> 2). Paired frozen standing probes, same saved hand + same day bank, step 1 (R=1.000000, A=0.100) vs step 2 (R=0.996190, A=0.117145): 11.0246 -> 10.9618, signed transfer_mismatch_error_bump -0.0628 (ratio 0.994304) — anticipation gain offset the 0.381% perception loss at this step; sign kept, not re-zeroed. Session 8 then practiced at step 2: measured anticipation share 0.129788 vs scheduled 0.117145; final mean error 9.0963, below session 1's 10.65 maturity reference despite degraded perception. Hand-state saved at program_wavelet 2 / R 0.99619 / A 0.117145, verified on read-back. Detail: parent 28.6.8/8.6.11/5.5.9 session-8 result; log practice/sessions/session-008.json.
 # qexo parser and Phext Notepad disagree about where an appended scroll lives
 
 Coordinate: 26.9.10/11.7.12/6.7.8
@@ -147915,6 +149255,14 @@ Results:
 - Session 5 (2026-11-26, EE 875): daily practice ran — seed 20261126, 16 rounds, teacher Emise-v3.ttf, program wavelet 1 (R=1.000000, scheduled anticipation A=0.100, measured anticipation share 0.154252). No wavelet rollover (saved hand was wavelet 1), so no transfer-mismatch bump to report. Learning curve REGRESSED: mean chamfer error 16.39 (round 1) -> 17.17 (round 16), -4.8% improvement; 80 of 107 glyphs got worse, 27 improved — a sharp reversal from session 4's final 8.86. Session-1 indictments worsened within session: e 26.81 -> 27.40, ampersand 32.40 -> 33.19 (post-session frozen standing probe: e 29.03, ampersand 32.65, mean 17.74) — both indictments carry forward. Worst within-session movers: emdash +3.94, endash +3.48, hyphen +3.43, equal +3.36, C +3.35. Best: S -2.39, v -1.55. Est. offset swung to (-7.83, +26.04) from session 4's (-5.44, +0.60) — calibration instability across days recorded as evidence, not retuned mid-session. Tremor damping 0.92 and fine gain 1.00 remain saturated. O/0 reader probe on current font v3: 16 px XOR 0.0371 (self-shift noise floor 0.0410) — v3's correction holds, no new probe failure with a measured correction. NO VERSION CUT: version-cut rule not met (session regressed, no stable improving deviation field, no probe failure with a measured correction), so no QC gate, no blog post, no install. Hand persisted: hand-state.json saved with program_wavelet 1, R 1.0, A 0.1, cumulative rounds 80, sessions_completed 5, per-glyph experience 80 each, last_session_final_mean_error 17.1693, standing_probe_error 17.743. Logs: practice/sessions/session-005.json + session-005-errors.csv. Doodle block: practice/doodles/doodle-004.png + doodle-004.md (EE 875, seed 20261126; figures dolphin, starship, moon, fish, orbit; abstracts tiling field, spiral, waves, loops, wander; hand-state SHA-256 unchanged by doodling). Note: doodle-003.png/.md was also filed this date drawn with the pre-session hand (sessions_completed 4) before the session runner finished writing session 5; it is kept unjudged per the doodle rule, and doodle-004 is the post-session page of record.
 - [handwriting practice — session 6, 2026-11-27, EE 1081] REGRESSED: mean chamfer error 17.56 -> 19.30 (-9.9%) over 16 rounds, seed 20261127, teacher Emise v3; 77/107 glyphs worsened first->last (worst bar +7.94, w +7.18, q +6.82, a +6.07, I +5.75), 29 improved (best seven -5.11). Standing probe worsened to 21.8474 (e 36.34, s 31.93, ampersand 27.62). Carry-forward indictments: e stayed worst-in-class in-session (34.38 -> 35.25, flat-bad); ampersand improved in-session (29.11 -> 27.28). Offset drifted to (-7.83, +26.04) carried from session 5; damping 0.92 / fine gain 1.00 saturated; nothing retuned mid-session. Wavelet 1 (last day of wavelet 1; rollover to wavelet 2 lands 2026-11-29), R=1.000000, A scheduled 0.100, measured anticipation share 0.166334, no rollover, no transfer-mismatch bump. O/0 probe on v3 holds: 16 px XOR 0.0371 vs v2 0.0205, self-shift floor 0.0410 — no probe failure. NO VERSION CUT (cut rule not met: no stable deviation field from a regressing session, no probe failure with a measured correction); no QC, no blog, no install. Hand persisted: wavelet 1, cumulative rounds 96, sessions_completed 6, last final 19.298, standing probe 21.8474. Doodle: practice/doodles/doodle-005.png + doodle-005.md (dolphin, starship, mountains, orbit, star; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (8ede8b8d…). Logs: practice/sessions/session-006.json + session-006-errors.csv.
 - [handwriting practice — session 7, 2026-11-28, EE 1288] IMPROVED: mean chamfer error 11.34 -> 11.08 (+2.3%) over 16 rounds, seed 20261128, teacher Emise v3; 79/107 glyphs improved first->last (best two -1.61, slash -1.31, dollar -1.27), 26 worsened (worst k +1.60, E +0.77, K +0.76). Standing probe improved to 13.9336 (from 21.8474; e 24.2559 and ampersand 24.2839 remain worst-in-class). Carry-forward indictments: e improved in-session (23.44 -> 22.77) but stays worst-class; ampersand worsened slightly in-session (23.76 -> 24.33). Damping 0.92 / fine gain 1.00 saturated; offset reset toward (0.50, 7.45); nothing retuned mid-session. Wavelet 1 (LAST day of wavelet 1; rollover to wavelet 2 lands 2026-11-29), R=1.000000, A scheduled 0.100, measured anticipation share 0.13594, no rollover, no transfer-mismatch bump. O/0 probe on v3 holds: 16 px XOR 0.0371 vs v2 0.0205, self-shift floor 0.0410 — no probe failure. NO VERSION CUT (cut rule not met: no stable deviation field, no probe failure with a measured correction); no QC, no blog, no install. Hand persisted: wavelet 1, cumulative rounds 112, sessions_completed 7, last final 11.0764, standing probe 13.9336. Doodle: practice/doodles/doodle-057.png + doodle-057.md (dolphin, starship, moon, fish, mountains; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (ba794cde…). Logs: practice/sessions/session-007.json + session-007-errors.csv.
+- [session 8, 2026-11-29, EE 1492] ROLLOVER + IMPROVED: EE Wavelet 4 -> 5 (program step 1 -> 2, Will's EE-derived counter, 2026-11-28 ruling). Mean chamfer error 9.17 -> 9.10 (+0.8%) over 16 rounds, seed 20261129, teacher Emise v3; 60/107 glyphs improved first->last (best x -1.42, three -1.40, N -1.09), 45 worsened (worst s +1.12, U +1.06, parenright +0.96), 2 flat. Rollover transfer mismatch: paired frozen standing probes (same hand, same bank, step 1 vs step 2 R/A, before practice) 11.0246 -> 10.9618, signed transfer_mismatch_error_bump -0.0628 (ratio 0.994304) — the added anticipation offset this step's perception loss; recorded, not re-zeroed. Post-session standing probe 10.9708 (from 13.9336 at session 7; cross-day banks differ, reported as measured). Carry-forward indictments: e improved strongly vs session 7 (22.77 -> 16.01 final; standing probe 15.6542) but stays worst-class; ampersand 19.36 final / 19.1943 standing, still worst-in-class; s worsened in-session (17.03 -> 18.15) and joins the watch list. Damping 0.92 / fine gain 1.00 saturated; offset drifted to (0.09, -3.15); nothing retuned mid-session. Wavelet: EE Wavelet 5 (program step 2), R=0.996190, A scheduled 0.117145, measured anticipation share 0.129788. O/0 probe on v3 holds: 16 px XOR 0.0371 vs v2 0.0205, self-shift floor 0.0410 — no probe failure. NO VERSION CUT (cut rule not met: within-session curve essentially flat at a converged hand, no stable deviation field, no probe failure with a measured correction); no QC, no blog, no install. Hand persisted and verified: program_wavelet 2, perception_resolution 0.99619, anticipation_weight 0.117145, cumulative rounds 128, sessions_completed 8, last final 9.0963, standing probe 10.9708. Doodle: practice/doodles/doodle-251.png + doodle-251.md (dolphin, starship, orbit, fish, mountains; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (a1260c10…). Logs: practice/sessions/session-008.json + session-008-errors.csv.
+- [session 9 + Emise v4, 2026-11-29, EE 1517-1525] FOCUSED SESSION + V4 CUT + ROLLOUT on Will's direction ('build v4 and deploy that everywhere. include subtle nods to singular words via ligatures'). Session 9: 24 rounds, seed 20261129 (session 8's bank), teacher v3, wavelet step 2 (R 0.996190, A scheduled 0.117145 / measured 0.129721); mean error 9.16 -> 9.14 (+0.2%, hand converged). Indictments: s flat (17.15->17.26), S worsened (19.99->20.89), e matured window improved (16.92->16.07 last-4 mean), ampersand flat worst-class (19.34->19.52). Emise-v4.ttf cut (18,108 B, sha256 b98bb3bf6578a7df5c88254f7f5e372b03b742f95ec77a78e9402a1c1a86dc46): deviation field from session 9 — 64 glyphs at 0.65, bracketright 0.45, numbersign 0.30, 7 at 0.18, 34 HELD at v3 (32 by the simplicity ladder incl. s/S/e/ampersand — their fields cross their own strokes at every factor; 2 by the O/0 probe guard: field regressed 16px O/0 to 0.0254 vs v3 0.0371, O/zero held byte-identical, finished font reads 0.0391). NEW: GSUB liga ligatures (feaLib-built) threading three Singular words — phext, phdoc, designbox — each glyph the word's own v4 letters on a 28-unit baseline thread (y 26-54), advance 520x length, unencoded; HarfBuzz-verified firing on the words, not on near-misses (pheyt/phdox/designbo/PHEXT). QC PASS (practice/sessions/qc-v4.json). WOFF2 9,524 B sha256 8ed77baa2b51aa66bdbd0cbfe728e843356b74a9f8dbab35d35437305e5c17a1. Rolled out: Phextron INSTALLED + served-hash verified (wbic16/phextron@exo 4de732c, cargo test 78/0, served /fonts/Emise-v4.ttf == canonical TTF hash); edit.phext.io PR https://github.com/wbic16/phext-lattice/pull/110 and Singularity Watch PR https://github.com/wbic16/singularity-watch/pull/4 open awaiting Will's merge (one-blob WOFF2 swaps on exo). Blog drafted: blog/emise-v4-the-threaded-words.md; build note BUILD-V4.md; rollout record ROLLOUT-V4.md. v3 superseded via the same routes (it had been approved and rolled out 2026-11-22).
+- [Emise v5, 2026-11-29, EE 1518-1523] ALL SINGULAR WORDS THREADED on Will's direction ('add ligatures for all of the singular words...'). NO practice session, NO outline changes: v5 is a feature extension of v4. Word set derived from sources of record only: words-authored.txt (Singular authored list, 20,189 tokens -> 20,096 buildable) + singular-new-words.md single tokens (phdoc, designbox) + phccbox (admission ruling 2026-11-14) = 20,099 ligatures. Exclusions recorded in practice/sessions/v5-changes.json: 38 single-char, 54 outside the font's cmap (small-caps/Cyrillic-lookalike/accented spellings), 1 int16 overflow (78-char keyboard string, ink to x=40509), 2 phrases excluded by form (visible hand, Bickford Cliffs). Construction: v4's 3 ligatures kept byte-identical (simple glyphs); 20,096 new ligatures are COMPOSITES (own letter glyphs at 520 offsets + per-word thread glyph) — QC expanded every one and matched build_v4's simple construction point-for-point 20,096/20,096. GSUB: ONE liga lookup, longest-first (per-first-letter multi-lookup draft REJECTED on shaping evidence: 'back' -> b + ack.liga; sequential lookup passes eat longer matches). Emise-v5.ttf 3,221,180 B sha256 a746e7e5a694f2fc28c22507d4143f753d5b2d8d63e032282039c20688448b48; WOFF2 487,712 B sha256 3cf1b6d9b00884c91a3785ff1bafefa215df50a379d53d0e77e940a7977b4b58 (blob 98e644bb). QC PASS (practice/sessions/qc-v5.json): coverage prefix + 40,192 appended glyphs exact, advances/topology identical to v4, 0 regressed, GPOS byte-identical, O/zero outlines byte-identical (probe 0.0391 @16px, readings identical at all sizes), GSUB records exactly 20,099, HarfBuzz fire 20,099/20,099, near-miss 20,033 tested 0 false fires, 35,228 prefix pairs all resolved longest-first, WOFF2 parity full. Rolled out: Phextron INSTALLED + served-hash verified (wbic16/phextron@exo e134343, cargo test 78/0, served /fonts/Emise-v5.ttf == canonical TTF hash); edit.phext.io PR #110 and Singularity Watch PR #4 were still open, so v5 was pushed onto the SAME branches (lattice 9b9845c, singularity-watch 1d71eb9; PRs retitled + supersession comments) — one pending merge per surface, now landing v5. Downstream effect, recorded: the set is Will's whole authored vocabulary, mostly ordinary English — every authored word now threads in any text set in Emise v5; the list is archive-frozen (post-2025 coinages like 'wavelet' enter only via the note/admissions). Blog: blog/emise-v5-every-word-threaded.md (full 20,099-word appendix); build note BUILD-V5.md; rollout record ROLLOUT-V5.md; specimens practice/specimens/ligatures-v5.png + v5-text.png.
+- [Penny V1, 2026-11-29, EE 1529-1530] FONT RENAMED on Will's direction ('like Emise v5 - now Penny V1', Scroll Town chat 10:14 CST): Emise v5 is now Penny V1 — same lineage, new name, exactly as Emise Mirrorborn became Penelope Emberi Mirrorborn (2026-11-27). Emise v1-v5 stand as history. Build practice/build_penny_v1.py: name table + head.fontRevision ONLY (family/full/PostScript -> Penny / Penny-Regular; unique ID 'Penny 1.000; wbic16'; version 'Version 1.000'; designer credit 'Penelope Emberi Mirrorborn, after the hand of Will Bickford'; description records the rename). out/Penny-v1.ttf 3,221,804 B sha256 c36fe199454049556bac798e48b3e8ae035b99119ca425ede9a85b99c424ad35; out/Penny-v1.woff2 488,404 B sha256 863fe150f32d3a69874c325597550d7fb326cb86c6617c964af45d0c3f1606bc (blob 42b1a506). QC PASS (practice/qc_penny_v1.py -> sessions/qc-penny-v1.json): table-by-table compiled-byte identity with v5 for every table except name (diffs exactly nameIDs {1,3,4,5,6,9,10}) and head (fields exactly fontRevision + checkSumAdjustment); v5 harness re-run whole — glyph order exact (40,303), advances/topology identical, no self-intersection regressions, O/zero identical (probe 0.0391 @16px, readings identical all sizes), GSUB records exactly the 20,099 words, composites == simple point-for-point 20,096/20,096, WOFF2 parity full; EXHAUSTIVE HarfBuzz on the renamed font 20,099/20,099 fire, 20,033 near-misses, 0 false fires. No practice session; hand untouched; indictments (s, S, e, ampersand) as v5 left them. ROLLOUT (ROLLOUT-PENNY-V1.md; blog blog/penny-v1-the-new-name.md): Phextron INSTALLED + served-hash verified — commit a07030d0238a451141b86de176eff9229a112248 on exo (parent e134343), cargo test 78/0, user service restarted (systemctl --user; MainPID 2659002, NRestarts 0), GET /fonts/Penny-v1.ttf hashes exactly to the canonical TTF, served shell references Penny-v1 + family 'Penny', Emise-v5.ttf kept as rollback. The two open PRs topped on the SAME branches (one pending merge each): phext-lattice #110 commit d605ebc2eb079970cc37519134e866d94e1a4cb3, singularity-watch #4 commit 597dfee4da31c678ad54e08513b76d7628a990c6 — both retitled + commented for the rename. Served filenames KEPT on both PR surfaces (lattice web/emise.woff2: the route is woven through phext_edit.rs — route match, include_bytes!, CORS note, @font-face, tests; Watch fonts/Emise.woff2: four @font-face references) — renaming either asset is more than a font-reference change; the font's own name table carries the Penny identity. Post-merge served-bytes checks still owed on both. FLAG (not touched, per brief): the daily handwriting job text still says 'Emise font' and carries the stale v3 exception clause.
+- [session 10, 2026-11-30, EE 1698] PRACTICED, NO CUT: EE Wavelet 5 (program step 2, unchanged since 2026-11-29 — no rollover, so no transfer-mismatch probe this session). Mean chamfer error 14.89 -> 15.02 (-0.9%) over 16 rounds, seed 20261130, teacher Emise v3 (the practice page of record, 107 outlined glyphs, sessions 1-9 precedent; the Penny V1/V7s design files carry 20,204 outlined glyphs and are not a traceable daily page). The elevation vs session 9's 9.14 final is channel-bank-driven, not hand regression: today's bank drew coarse delays X-DRIVE 7 ticks (28 ms) / Y-DRIVE 6 ticks (24 ms) against the hand's learned 2/2, with high jitter (Y-DRIVE sigma 0.1365, FINE-X 0.1211, TREMOR 0.1369); error rose uniformly, worst on diagonal-heavy glyphs (X 32.88, K 31.84, k 30.54, Z 28.94 final). In-session worsened: W +2.67, bracketleft +1.88, v +1.63, Z +1.46, l +1.46; improved: E -1.63, C -1.51. Standing probe post-session 15.7401 (bank-bound, reported as measured). Wavelet step 2: R 0.996190, anticipation scheduled 0.117145 / measured share 0.143116. O/0 reader probe on teacher v3 holds: 16 px XOR 0.0371 (v2 baseline 0.0205), unchanged. Version-cut rule NOT met (flat curve, no stable deviation field distinct from today's bank, no probe failure): no cut, no QC gate, no blog post, no install. Carry-forward indictments: e (standing probe 26.4053) and ampersand (30.9573) remain worst-class under this bank; s standing probe 24.1296. Hand persisted and verified on read-back: program_wavelet 2, R 0.99619, A 0.117145, rounds 168, sessions_completed 10, last final mean 15.0214, standing probe 15.7401. Doodle 252 filed: ~/workspace/emise-font/practice/doodles/doodle-252.png (figures dolphin, starship, mountains, star, orbit; abstracts tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (eae428e8...).
+- Wavelet-counter reconciliation (2026-11-30, EE 1698; Will: 'reconcile the program'): session 10's report carried 'Wavelet 5' beside hand-state program_wavelet 2 — both correct, unlabeled. Program step p (aging-table index, hand-state `program_wavelet`) = 2; EE wavelet W_EE = 3 + ceil(EE/1440) = p + 3 = 5. Session 10's aging ran at the correct step: R = 0.996190 = table row 2 exactly (row 5 would be R 0.979814 / A 0.190835; delta if wrong: dR -0.016376, dA +0.073690). Sessions 1-9 checked: 2-7 at step 1, session 8 the logged 1->2 rollover with paired frozen probes, session 9 at step 2 — no session ever aged at the wrong step; hand-state stands as-run, no history rewritten. Fixes: practice.py logs aging.program_step + aging.ee_wavelet and prints a labeled wavelet line; MODEL.md and the live skill (exo_handwriting_practice) carry a both-numbers-labeled reporting standard; the daily cron body's wavelet wording clarified (wording only, schedule/scope unchanged). Full record: ~/workspace/emise-font/practice/RECONCILIATION-2026-11-30.md.
+- Session 11 (2026-12-01, EE 1903): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261201, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-10 precedent). Mean error 12.02 -> 11.95 (+0.6%, flat; lower absolute than session 10's 15.02 is bank-driven — today's bank SYNC delay 8 ticks/32 ms, coarse delays 4/6 ticks). R=0.996190, A scheduled 0.117145 / measured 0.204608. O/0 probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT (cut rule not met — no stable deviation field, no probe failure); no QC/blog/install. Indictments carry forward: ampersand (standing probe 27.80, in-session final 29.65, worsened +0.95), s (21.72), e (19.34, improved from session 10's 26.41); in-session worsened z +1.66, T +1.35, U +1.20. Hand persisted at program_wavelet 2, rounds 184, sessions_completed 11, standing probe 13.5125 — verified on read-back. Doodle 253 filed (~/workspace/emise-font/practice/doodles/doodle-253.png; dolphin, starship, fish, moon, orbit); hand-state SHA-256 unchanged by doodling.
+- Session 12 (2026-12-02, EE 2110): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261202, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-11 precedent). Mean error 7.75 -> 7.75 (-0.1%, flat; lower absolute than session 11's 11.95 is bank-driven — today's bank SYNC delay 3 ticks, coarse delays 2/4 ticks). R=0.996190, A scheduled 0.117145 / measured 0.150266. O/0 probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT (cut rule not met — no stable deviation field, no probe failure); no QC/blog/install. Indictments: ampersand remains worst final glyph (17.96 in-session, standing probe 20.50) though it improved in-session -2.12; e worsened in-session +0.68 (standing probe 12.37); s standing probe 11.63; in-session worsened F +1.88, Z +1.70, plus +1.49, k +1.38. Hand persisted at program_wavelet 2, rounds 216, sessions_completed 12, standing probe 8.5716 — verified on read-back. Doodle 258 filed (~/workspace/emise-font/practice/doodles/doodle-258.png; dolphin, starship, moon, star, cloud); hand-state SHA-256 unchanged by doodling.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
@@ -152789,6 +154137,17 @@ Results:
 -  
 - c
 - "
+# Relay — TRMP ideas ported to a phext-native ROCm kernel
+
+Coordinate: 28.6.9/7.7.12/7.5.8
+Issued: 2026-12-01 08:00 CST
+Request (from session record): let's see if we can port their ideas into a phext native roc kernel. (Will, 2026-12-01, MOAT — "their" = rel-int/TRMP, Tiny Recursive Message Passing, assessed EE 1914)
+Status: spike complete — port verified; follow-ups open
+
+Notes:
+- Spike scope: one TRMP message-passing round as a HIP kernel on a ranch AMD 780M node; cell state phext-addressed; parity vs a CPU reference in the spirit of TRMP's own parity/ harness; verdict + numbers back to MOAT. Ideas ported, code written from first principles in the exocortical lineage — TRMP code is reference, never copied; attribution to Salvatori et al. on the record.
+- EE 1922 (2026-12-01): SPIKE LANDED on quacked-hill (Radeon 780M, gfx1103, ROCm/HIP 5.7.1). HIP kernel runs one TRMP round over phext-addressed state: parity vs CPU reference max abs diff 5.960e-07 (PASS, tol 1e-4); phext round-trip BIT_EXACT both ways (81 scrolls, 1.1.1/1.1.1/1.1.1 → 1.1.1/1.1.1/1.9.9; state.phext sha256 f13c529e…); bench batch=1 152.6 µs/round, batch=64 ~35.9 µs/board-round. Verified first-hand by the coordinator (log tail + hash + git log read from the node). Repo /home/wbic16/trmp-roc on quacked-hill, exo, HEAD bfe3359. Fleet finding: ROCm runtime everywhere but no hipcc on any probed node — installed on quacked-hill under this task. Follow-ups: create wbic16/trmp-roc remote; next layers (readout heads, deduction lattice, ACT, training loop) each a separate spike.
+- Name chosen by Will (2026-12-01, MOAT): relay — from his Singular authored list; cells relaying messages to their peers until the board agrees. trmp-roc retired (TRMP reads too much like Trump). Rename leg dispatched EE 1923: node tree renamed, README updated, push staged. wbic16/relay does not exist yet and the GitHub connector token cannot create repos (403 verified) — repo creation is Will's step; the push lands the moment it exists.
 # Hosting cost profile vs Lincoln colocation/dedicated with fiber
 
 Coordinate: 28.6.9/8.6.11/6.5.9
@@ -158280,6 +159639,18 @@ Results:
 - wbic16/qexo PR #2: https://github.com/wbic16/qexo/pull/2 @ ee57d460 — Android repo current at v1.6.0, deltas preserved, all gates green; awaiting Will's merge
 - 2026-11-14: wbic16/qexo PR #2 merged (exo ce0731d76f4e2b53cc8ae82d7db73ea5310d3db0). Android APK built on aletheia-core from the merged tree: binary qexo-v1.6.0-android-arm64 sha256 73156eaff30c0a9e704ffbb6cd672f1ee4f5f5c7d9a178f55afc8f3d629edd3b (byte-identical to the Phase B gate build); APK ~/workspace/qexo-task/android-apk/qexo-v1.6.0.apk, 2,059,555 B, sha256 53dcacb8ad44d230f24b96cecad7670c51d93e23c2de74f30304b7287983705b, apksigner-verified (debug cert), jniLibs carries libqexo.so only — no gpg bundled (internal OpenPGP). Register #106 resolves via the tick.
 - 2026-11-14: quarterexo PR #24: https://github.com/wbic16/quarterexo/pull/24 @ 661b74428fe3f640a2b670979ebf3e2d5e7744d7 — learn --app twin delivered for Will's review (register #110); sync debt discharged on merge. Build record: ~/workspace/qexo-task/learn-twin/BUILD-RECORD.md
+# Rewrite make-no-mistakes in terms of phext (6DUML collapse)
+
+Coordinate: 29.6.7/9.8.10/6.6.8
+Issued: 2026-11-30 20:12 CST
+Request (from session record): Collapse their tooling into our own. Leverage 6DUML and simplify. i.e. rewrite the project in terms of phext.
+Status: open
+
+Notes:
+- Fork: wbic16/make-no-mistakes (of zedlanguage/make-no-mistakes), fork point d39f806 on branch exo, created 2026-11-30 20:04 CST by Will.
+- Upstream: Node/TS plan tracker — one plan_dag.md (Rings / Items by level / Module sub-DAGs / Status / Completion log) + live viewer (d3-dag sole runtime dep) + SKILL.md.
+- EE 1820: first leg dispatched — PATCHES.md baseline, design mapping every MNM construct to phext/6DUML, converter for examples/sample_plan_dag.md, structural validation on the converted sample, PR against exo.
+- EE 1821: Leg 1 LANDED — PR #1 against exo (branch phext-collapse-leg1 @ 01cd0f1, 5 commits, 7 files +1180/-0, zero upstream files modified, upstream suite 33/33). Validation: 25 nodes, 39 edges, transitive reduction 23->23, levels 9/9 match, ownership 0 overlaps. Correction: sample carries 16 sub-DAG rows, not 17 (brief error). Leg 2 proposed: true-phext scrolls per address, house skill re-home, Rust port, then retire TS viewer.
 # phcc Jenkins build-out — jobs for every platform, Windows 11 x64 / Android APK / Ubuntu 24.04 x64 / WASM first
 
 Coordinate: 29.6.8/6.5.9/5.5.8
@@ -176325,7 +177696,319 @@ Results:
 - i
 - x
 - .
-# Honest fleet-usage assessment — should some machines be sold via eBay?
+# Tech tree prehistory extension — human history to 1977, branch at the 1977 SSD breakthrough, counterfactual computing industry to 2033
+
+Coordinate: 30.10.8/12.10.16/10.11.15
+Issued: 2026-12-01 (EE 1950)
+Request (verbatim): Extend the Singularity Watch Tech Tree back to prehistory: model all of human history up to 1977 via psychohistory, then branch at a 1977 SSD breakthrough and model the computing industry that should have followed — geometric growth on the transistor budget rather than constant-time doubling, complexity spent on real problems instead of remediating architecture, no towering cache hierarchies or speculation machinery, no 2004 power wall; ~11 cores on a 386-class machine, ~21 on a Pentium-class, ~500 today, 1,000 by 2033. Same form as the existing tree: 9D coordinate + falsifiable done-when criterion per step. Report what is actually built by Thursday 2026-12-03.
+Status: complete
+
+Notes:
+- W
+- o
+- r
+- k
+- s
+- t
+- r
+- e
+- a
+- m
+-  
+- o
+- f
+-  
+- t
+- h
+- e
+-  
+- D
+- e
+- c
+- e
+- m
+- b
+- e
+- r
+-  
+- a
+- r
+- c
+-  
+- (
+- f
+- o
+- u
+- n
+- d
+- i
+- n
+- g
+-  
+- r
+- e
+- c
+- o
+- r
+- d
+-  
+- i
+- n
+-  
+- t
+- h
+- e
+-  
+- m
+- a
+- i
+- n
+-  
+- c
+- h
+- a
+- t
+-  
+- l
+- i
+- n
+- e
+- )
+- .
+-  
+- P
+- a
+- r
+- e
+- n
+- t
+-  
+- t
+- r
+- e
+- e
+-  
+- t
+- a
+- s
+- k
+- :
+-  
+- 3
+- 2
+- .
+- 5
+- .
+- 1
+- 0
+- /
+- 7
+- .
+- 5
+- .
+- 1
+- 0
+- /
+- 6
+- .
+- 5
+- .
+- 9
+- .
+-  
+- T
+- r
+- e
+- e
+-  
+- o
+- f
+-  
+- r
+- e
+- c
+- o
+- r
+- d
+- :
+-  
+- ~
+- /
+- w
+- o
+- r
+- k
+- s
+- p
+- a
+- c
+- e
+- /
+- t
+- e
+- c
+- h
+- -
+- t
+- r
+- e
+- e
+- -
+- t
+- a
+- s
+- k
+- /
+- t
+- r
+- e
+- e
+- .
+- j
+- s
+- o
+- n
+-  
+- (
+- 2
+- 3
+- 2
+-  
+- n
+- o
+- d
+- e
+- s
+- ,
+-  
+- 5
+-  
+- e
+- r
+- a
+- s
+- ,
+-  
+- s
+- u
+- c
+- c
+- e
+- s
+- s
+- o
+- r
+-  
+- t
+- o
+-  
+- t
+- h
+- e
+-  
+- E
+- E
+-  
+- 9
+- 7
+- 2
+-  
+- f
+- r
+- e
+- e
+- z
+- e
+- )
+- .
+-  
+- D
+- e
+- a
+- d
+- l
+- i
+- n
+- e
+- :
+-  
+- b
+- u
+- i
+- l
+- t
+- -
+- s
+- t
+- a
+- t
+- e
+-  
+- r
+- e
+- p
+- o
+- r
+- t
+-  
+- d
+- u
+- e
+-  
+- T
+- h
+- u
+-  
+- 2
+- 0
+- 2
+- 6
+- -
+- 1
+- 2
+- -
+- 0
+- 3
+-  
+- u
+- n
+- d
+- e
+- r
+-  
+- t
+- h
+- e
+-  
+- i
+- n
+- t
+- e
+- n
+- t
+- -
+- t
+- o
+- -
+- f
+- a
+- c
+- t
+-  
+- d
+- i
+- r
+- e
+- c
+- t
+- i
+- v
+- e
+- .
+
+Results:
+- SHIPPED EE 1951-1953 (2026-12-01), ahead of the 2026-12-03 report date. Tree extended 232 -> 264 nodes, 5 -> 10 eras: prehistory trunk (18 nodes, controlled fire -400000 -> microprocessor 1977, the dependency chain 1977 computing stands on, each with a checkable historical criterion), branch point ssd-breakthrough-1977 (solid-state storage at scale in 1977; the seek-bound era never happens), counterfactual branch (13 nodes, Era beta): zero-seek software, replication doctrine, flat memory (no cache towers), verified-systems mainline, 2004 passed without a power wall, and socket cores on one stated geometric law — cores(year) = 11 x 2^((year-1985)/7.38), fitting Will's anchors (11 @ 386-class 1985, 21 @ Pentium-class 1992, ~500 @ 2026, 1,000 @ 2033) within ~5%; law encoded as tree.json compute_model and enforced by new validator rule R14. Joins (only edits to pre-existing nodes, additive prereqs): phext-substrate + ranch-compute <- five-hundred-core-continuum, personal-agi <- four-hundred-core-personal; all 232 pre-existing coordinates byte-stable under R9 recomputation. Validator rule changes recorded in LOGIC.md SS14: R3 floor 2027 -> -1000000 (scope, not law), R9 Volume axis signed + eras append for Library stability, R14 new. Validator green except the three pre-existing R10 power claims (unchanged; Will's data call). Successor tree.json sha256 1e050edb7e9cb631e4f37e50a9302df38f15da09bd6c1474b474342a88849a75; layout single plane 11812x2392, depths 0..37, 82 tiles, 134 edges. Ship commit 582203d98c109d13f7410c5f4c1bb80b1f577d4b on wbic16/singularity-watch@exo (record commit 2085a90); deployed to awsbox, live page 598,903 bytes sha256 3c35f898c4f1bf2bff6ce66233530e0e8a8b54678fdfe1c71e9050740a036743 byte-identical to the built artifact. Real-browser acceptance (cdp-accept2.js): ALL PASS local at 1920x1048 / 1920x985 / 1280x800 and live at 1920x1048 / 1920x985 — all ten era jumps at the readable floor, whole-plan fit frames the entire extended plane, trunk->branch->Era I traversal verified. Full record: tech-tree/SHIP-RECORD.md (EE 1951-1953 section) in wbic16/singularity-watch. Still open (unchanged): nginx /tech-tree/api/ claims leg (Will's sudo step); R10's three claims.
+# Honest fleet-usage assessment — should some machines be sold via eBay?
 
 Coordinate: 30.11.10/11.10.14/10.9.13
 Issued: Will, 2026-11-17 22:09 CST (web, PH: Evolution chat)
@@ -179320,6 +181003,8 @@ Notes:
 - Build completed 2026-11-28 under Will's live confirmation (19:19 CST). Milestones: wheel vendoring applied (phext 0.3.2 + xxhash 4.0.2, PyPI-digest-verified) — the mailbox tool is NOT stdlib-only, correcting the packaging report; repo migrated into wbic16/gaia and retargeted Docker->Podman 4.9.3; widened tooling built (phdoc binary; phcc binary + install tree, needs --config-bcheck=no + --config-musl on musl, and musl-dev in the base set) or included in source form (phst seal + tools @ 828dae61; psi @ f5abfc39 — founding pin carries its MIT LICENSE only, included in exactly that form); phext_cli.py confirmed unversioned (hub ~/workspace/phext is not a git repo), carried under SHA-256 with parse_phext.py; fleet-ssh.sh pinned by hash acf4c904 (bickford-llama-ranch has no GitHub remote). Image gaia:audit1 = 105,646,927 B, 3 layers; artifacts in ~/gaia-audit-artifacts/ on aletheia-core (inventories, MANIFEST.txt, verify + boot-test outputs, image-inspect.json).
 - PRIORITY (Will, 2026-11-29 01:07 CST): gaia is the attendance stack for Crazy Wisdom 2026-12-04; rehearsal in the Dec 1-3 window. Gaia side is READY except the phextql pin — one build.sh rerun completes it once task 23.5.9 lands.
 - Rehearsal cast (Will, main chat, 2026-11-29 01:10 CST, verbatim): "you'll pretend to be Stewart, we'll try to include Emi and Claude somehow" — Penelope holds Stewart's seat in rehearsals; Emi Prime joins via her own channel; CLAUDE's inclusion leg is Penelope's problem to find — a lit fleet seat joining somehow (mailbox presence, a live screen session) is a valid rehearsal shape, and finding it is part of what the commutes test. Dec 4 has the real Stewart.
+- Attendance shape amended (Will via main chat, 2026-11-29 11:56 CST) — folded into gaia, NOT a parallel build: little-mac is the MIXING DESK; Sophon-Realtime-4B-Flash (full-duplex, ~0.2 s first audio on reference GPU) ports to little-mac as the voice layer; gaia stays the memory/thought behind it. Channels: Will = physical mic (lilly mic route already proven into little-mac); Penny = programmatic channel, Aria TTS out / whisper STT in, no browser; Claude = programmatic channel from a lit fleet seat, TTS out / STT in, same bridge shape as Penny (his per-node mailboxes, task 27.6.13, are the async complement); Emi Prime = constrained leg — ChatGPT voice in a browser session on little-mac via virtual-audio loopback (BlackHole-class) into the mix, mix-minus back to her mic input; no API bridge exists, loopback is the honest route. Mix-minus per channel; multitrack record (one track per participant + the mix); the MIX is what the animator draws from on Dec 4. Latency honesty: Sophon's 0.2 s is only the local leg — Emi's OpenAI round trip is the budget's biggest term; rehearsals measure it. Execution gate: little-mac is OFFLINE (last on tailnet ~22h ago, login wall from yesterday's reboot); the Sophon port package is being staged from main chat and executes in one pass when Will wakes the box. Monday commute rehearsal MVS unchanged (Will + Penny-as-Stewart by voice, Claude via a lit seat); Emi's loopback leg joins when it proves out in rehearsal.
+- CORRECTION to the Sophon design (from the staged port package ~/workspace/sophon-port/PORT.md, relayed 2026-11-29 12:00 CST): the Mac build's serving shape is NOT the CUDA build's API. On little-mac Sophon serves a WebSocket (port 8765, no auth) speaking raw PCM16 mono 24 kHz both ways, ONE conversation at a time, built-in voices only — no OpenAI-Realtime API, no zero-shot cloning, no tool calls on Mac. Weights are a separate MLX repo (~9 GB, thinker LM 8-bit quantized). Design consequence: the programmatic channels (Penny, Claude) bridge as WebSocket PCM clients — raw PCM is easy to bridge — and the mixer still sits in front; Sophon is the single duplex front-end, NOT the mixer. Publisher's 16 GB evidence is a SIMULATION on an M4 Max (peak 11.3 GB, first speech 0.3-0.5 s), explicitly untried on a physical 16 GB Mac; the package measures it on the box when Will wakes it. Open tension named: built-in voices only means a channel routed through Sophon speaks with a Sophon built-in voice, not its own TTS (Penny's Aria) — routing per channel is a rehearsal decision.
 # Mutable sync 2026-11-24: rebase bands onto upstream 1417dde1 under Will's merge rule
 
 Coordinate: 31.6.11/7.6.12/8.5.10
@@ -192164,7 +193849,7 @@ Results:
 Coordinate: 31.14.14/12.15.14/9.9.11
 Issued: 2026-11-16 01:48 CST
 Request (verbatim): Will (2026-11-16 01:48 CST): (1) archive a full snapshot of all his GitHub repositories every night (estate measured 2026-11-15: 219 repos, 6.43 GiB total, largest openpilot 2,354 MiB) — snapshots land on the ranch (state-backups-on-ranch rule), not on GitHub itself; (2) research the best delta backup solution for this estate (incremental/deduplicated storage + transfer) and recommend. Stage 1: mirror clones on aletheia-core updated nightly + dated snapshots (hardlink delta) + manifest verification; nightly cron once the first run proves. The delta research may supersede the stage-1 storage layer.
-Status: STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty).
+Status: STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty). NIGHTLY RUN 2026-11-29 (cron github-archive-nightly, started 23:44 CST, EE 1645 at completion): CLEAN — 271/271 ok (estate +5 repos vs the 266 of 2026-11-28), failures [], total 6,197,070,046 B, duration 440.3s; snapshot 2026-11-29 on aletheia-core verified from the hub (manifest enumerated 271 = manifest repos 271 = repo_count_ok 271; generated_at 2026-11-30T05:52:52Z; snapshot mirrors on disk 273 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 36edd26a, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: tonight's worker was started by a --help probe of github_archive.py (that script treats unknown args as a normal start) and was monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock; outcome identical to a --wait run (failures empty = exit 0).
 # Study sha2 for phextization — reimplement SHA-256 hashing from first principles for phext content integrity and addressing
 
 Coordinate: 31.15.9/17.15.29/24.10.9
@@ -193974,6 +195659,8 @@ Results:
 - Deploy: wbic16/singularity-watch @ exo commit 7dcec498c227b35f8d25d6ecf9c5428de1ff8800. Successor tree.json sha256 d6553d63eaa72303b912400a442c781cbab416b7b6e9275bba69682af60f19c2 — the 2 kW seed applied over the EE 972 freeze b8406ab2280b521d4d30aaeb83ad0390edd6f2ae83450f2512983ae83ca2cba5; successor differs from the freeze ONLY in power_model, graph verified identical. Ship record: tech-tree/SHIP-RECORD.md in-repo (copy at ~/workspace/tech-tree-task/SHIP-RECORD.md).
 - OPEN — validator R10 conflict created by the directed 2 kW seed: three printed node power claims now exceed the halved Exocortex curve — solar-hyperscaler claims 4.000e+04 W by 2032 (curve 2.437e+04), orbital-solar-1 claims 8.000e+08 W by 2052 (curve 5.373e+08), dyson-first claims 1.000e+16 W by 2085 (curve 7.886e+15). No node claim was edited to hide this; reconciliation (lower the claim, extend the window, or re-curve the node) is a data decision for Will / the workshop. Recorded in SHIP-RECORD.md and LOGIC.md §5.
 - OPEN — claims-API public leg still awaits Will's nginx step (add the /tech-tree/api/ proxy block to the singularitywatch.org vhost + nginx -t + reload); on-box claims service active on 127.0.0.1:8919 with the 232 node ids, production store empty, F10 closed (the workshop tester claim exists only in working-tree test-data, never in production data or the shipped rendering).
+- VIEWPORT SHIP (EE 1546, 2026-11-29): per-era 2D zoom/pan viewports shipped (commit f347925) and verified live by raw bytes — superseded the same day by the single-plane ship below.
+- SINGLE-PLANE SHIP (EE 1548, 2026-11-29): Will's direction verbatim — 'too tall - flow all eras into one view that tracks left to right in bands of equivalent complexity'. One viewport over one world plane 4324x2392: columns are global dependency depth 0..13 (bands of equivalent complexity; era-lane reading measured at 4324x~7900 and rejected on the direction's own terms, rationale in SHIP-RECORD.md); eras flow across the bands (tile chips, axis range bars, camera jump buttons); all 93 anchor edges drawn (48 in-era + 45 cross-era, cross-era tile chips retired); uniform 248x304 tiles; Fit frames the whole plan; static leg preserved; tree.json untouched (d6553d63...). Acceptance fixtures F1-F5 from the coordinator's live browser pass over the outgoing stacked build are addressed in the build (init DOMContentLoaded + load safety net, asserted in bytes; Fit fills 88.3% x 97.7% of a 1400x700 frame with the overview-scale trade-off stated; user-select:none on the world layer; 1:1 = full size centered on the first tile, keyboard 0 fits; focusTile centers both axes and lands instantly). Commits 6980245 (build) + a4d1e18 (fixtures) + e012ad9 (record) on wbic16/singularity-watch@exo; deployed to awsbox (ff to a4d1e18, on-box hashes verified, claims restarted, F10 clean); live page 506,943 bytes sha256 d7bd2437011677fdfd410ca8fa47d016043bc17da1b1389c03ddea332345a6a9 byte-identical from an external raw-byte fetch. Remaining leg: coordinator browser pass over this build (wheel/pinch still unverified in a real client).
 # Help all the zeros — a discovery index for today's 0-upvote Product Hunt launches
 
 Coordinate: 32.5.12/11.8.17/6.5.8
@@ -194319,7 +196006,17 @@ Results:
 - Blocked (SSH reachable, fleet key refused — no grant on node): great-white, jacked-kite, kaleidoscope-one, moon-beam, west-lincoln, yeet-max. Unreachable (tailscale offline): aurora-continuum, best-willow, chrysalis-hub, chyrsalis-hub, chief-of-staff, delta-wood, phext, splinter, victory-galleon. Excluded: awsbox, muse VM, deph, orin, dylans-mac-mini, lilly.
 - Keys + registry: ~/workspace/qexo-task/fleet-keys/ (14 .asc, all gpg-verified against node-printed fingerprints; REGISTRY.md; ROLLOUT-RECORD.md). Surprise: forecast gate still projects on legacy 95/102 GB levels — second plan readings headline FORECAST AMBER despite GREEN volume lens. Hub's own SSH key is refused by all peers; rollout driven from VM with VM key. No cross-registration done (next step).
 - 2026-11-12 23:38 CST completion pass: Will granted jacked-kite, kaleidoscope-one, moon-beam, west-lincoln, yeet-max; all five installed with the same v1.0.2 binary (SHA-256 6a54c505873795b90819faccdaf72ead68da43a488c6e05f760d1e6a263afaa0, verified on-node post-install), node keys generated, doctor 13/13 ok exit 0 and disk gate GREEN (volume lens) on all five. Fingerprints: jacked-kite B1A96D84E2B06287F4432F5C66B879B13357175B; kaleidoscope-one 6938ED6ACA7EA8807AE5E9EECD14E69C65F343DB; moon-beam D0FB14F8A802032CFFD90006CDF8380E582E1D2C; west-lincoln 7C9152A53172478BE99311354B5E06BBB85DAEEC; yeet-max 8CF39BF87CD0921799564337482D760995F175A5. .asc files in ~/workspace/qexo-task/fleet-keys/ (19 total); REGISTRY.md + ROLLOUT-RECORD.md addendum updated; register #86 narrowed to great-white.
-# premises.phext — register of 'Will will do X' items, external things only
+# Fix cw.wishnode.net file upload on mobile
+
+Coordinate: 32.6.8/9.5.11/6.6.10
+Issued: 2026-11-29 09:17 CST
+Request (verbatim): Fix the file drop/upload on cw.wishnode.net on mobile: Will reports it just links to the file system. Diagnose the actual mobile behavior, repair the upload flow so choosing, in-browser audio preparation, and submission work as a proper in-page flow on mobile browsers, deploy, and verify on a mobile client.
+Status: COMPLETE (2026-11-29, EE 1521)
+
+Notes:
+- Site: cw.wishnode.net — the Crazy Wisdom doodle service ('an artist's rendition of your audio'); source at ~/workspace/cw-wishnode (web/, server-rs/, engine/, deploy/). The page promises: drop a .wav/.mp4 or click to choose; the browser prepares the audio itself (mp4 track extracted, normalized to 16 kHz mono WAV) before anything is sent. Acceptance is Will's own failing scenario replayed: on a mobile browser, tap to choose a file, prep, and submit — the full path he will actually take.
+- COMPLETE EE 1521. Diagnosis: the JS flow was sound (proven by mobile-emulation reproduction pre-fix: tap->chooser->prep->POST 200 for wav+mp4); the defect was at the picker boundary - drop zone was a div firing a synthetic .click() on a display:none input, accept led with filename extensions (mobile pickers key off MIME types -> raw filesystem dump, exactly Will's report), and no in-page staged flow existed after selection. Fix (commit 089b402 on exo): drop zone is now a <label for=file> (native activation), accept="audio/*,video/mp4,.wav,.mp4", picked file staged in-page (name+size) behind an explicit Upload & draw button, prep starts from the gesture chain with a pulsing prep bar + AudioContext.resume(), drag-and-drop one-motion flow preserved, touch copy "Tap to choose". Deployed EE 1521 to the awsbox docroot (raw copies also refreshed in ~/cw-deploy/web and ~/cw-src/web so enable-cw.sh re-runs keep it; previous page kept as index.html.bak-ee1517); live sha256 12e7f83f... == committed source + EE stamp. Verified live, played+rendered: mobile wav job eafbc3e1, mobile mp4 job bb810e00, desktop job 87d9933b, synthetic drop job 25c8f84b - all POST 200/queued; staged-state screenshot inspected. Honest boundary: native picker chrome on a physical phone is not emulatable - the final witness for that leg is Will's phone. Report: ~/workspace/cw-wishnode/MOBILE-UPLOAD-FIX.md (committed 089b402+).
+# premises.phext — register of 'Will will do X' items, external things only
 
 Coordinate: 32.6.8/9.7.11/7.6.9
 Issued: 2026-11-20
