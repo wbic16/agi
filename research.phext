@@ -22221,6 +22221,173 @@ sensitivity filing (11 new, Index
 the miss is grain, not distance — the
 abstract states two ideas and the
 appendices spend their joints apart.
+Paper 116 (2026-12-02), a cron listings
+pick; post-sample — the sample stands closed
+with its verdict FALSE, and this scoring is
+the instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest commit
+6ef92ae): 11 new concepts [7, 15], 0
+revisions, Index 0.0087 [0.0055, 0.0118],
+axis probability 0.06, links 7 within / 4
+across, 3 questions. As it fell: 14 new
+concepts (1.2.1261-1.2.1274, cluster E
+extended), 0 revised, no axis, Index 14/1274
+= 0.0110. The Index miss is 0.0023 and the
+count miss +3 — BOTH intervals covered this
+time (Index 0.0110 within [0.0055, 0.0118];
+count 14 within [7, 15]): the miss direction
+is the standing one, but the wider interval
+the seal carried for a far-from-centre paper
+absorbed it. The rolling mean of the Index
+miss over the last ten scored papers moves
+from 0.0051 to 0.0044. The nulls on this
+paper, by the same script: Index errors N1
+0.0390, N2 0.0291, N3 0.0582 (the skim beats
+all three; N3 is the cluster-E past mean on
+the paired log, n = 1, Paper 008). Count
+errors N1 52.90, N2 1.47 (N2 beats the
+skim's 3), N3 8.00. The coarser sensitivity
+filing (11 new, Index 0.0087) lands on the
+sealed point estimate itself: the skim's
+count was, for the fourth filing running,
+the coarser grain's count.
+# Build the home — the question-ranking census [synthesis]
+
+Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
+the first build step of the build-the-home plan: a census of
+this book's open questions, scored two ways. Corpus proximity
+P (0-10), counted mechanically from the book's own bytes — the
+concepts a question's statement names, the concepts its
+defining scroll carries, the later chapters that take the
+question up, and the mass of its home chapter's filing.
+Recomputability R (0-3), judged question by question against
+the tools already in the house: 3 when one finite computation
+decides the question, 2 when a finite sub-case, a bounded
+audit, or a recomputation moves it, 1 when a house-run
+measurement or experiment moves it, 0 when no finite or
+empirical handle stands. The census of record — the full
+table of 500 scored questions and the method entire — is
+RANKING.md in the build-the-home repository.
+
+THE ROLLS. 504 questions stand numbered in this book. One is
+closed: Q166, answered, recorded closed in the narrative and
+in the path both. 503 stand open. 500 stand scored; three
+stand unscored, their reasons on their faces. Q119 is carried
+only as a pointer — "the census question, at 38.1.3" — and the
+pointed scroll states the census, not the question's terms.
+Q164 and Q165 were opened by Paper 033's filing and are named
+once, in the researchers scroll's novelty line: the numbers
+exist, and their statements stand nowhere in the book.
+
+THE SHAPE OF THE FIELD. By recomputability: R3, three
+questions — Q200 (the Ephyra recount: the repository's 26
+per-target indexes against the blog's 535 / 373 / 313), Q268
+(the eight unaudited entries of the 2025 AIME key, re-derivable
+by the machinery that re-derived the 2024 key entire), and
+Q484 (the raw full-tree grep of the solved-conjectures tree —
+the check the audit's own caveat names as not run; reading
+that tree is hazmat work, and the census scores the question
+without crossing the membrane). R2, sixty questions. R1, one
+hundred sixty-eight. R0, two hundred sixty-nine: the
+infinitary bulk — theorems, provenance, design judgments —
+where no computation the house owns reaches. The tractable
+frontier is the 63 questions at R2 or better; the proof-scroll
+grammar the plan names next should be designed against the
+finite end of it, where recomputation is already ground truth.
+
+THE TOP TIER (total = P + R; ties broken by R, then P, then
+number; three more questions — Q329, Q482, Q483 — stand at
+6 (P4 R2) immediately below the cut):
+
+Q127 — 8 (P6 R2), Chapter 41: the excess bound's constants,
+1.612 proved against 0.054 found; the factor of thirty between
+them decomposes step by step, and each step's loss is a
+recomputation.
+Q484 — 7 (P4 R3), Chapter 124: the full-tree grep the audit's
+caveat names as not run.
+Q16 — 7 (P5 R2), Chapter 6: whether the Novelty Index gains a
+connectivity term — decidable by recomputing the filed papers'
+indices with the term and reading the rankings.
+Q17 — 7 (P5 R2), Chapter 10: which of this tracker's claims
+bear load — an interface census over the book's own weave.
+Q239 — 7 (P5 R2), Chapter 69: normal forms for finite
+structures; enumeration decides the bounded cases.
+Q272 — 7 (P5 R2), Chapter 77: autoguidance's compatibility,
+readable off the two models' densities before the search that
+prices it — and checkable against the study's mismatched pairs.
+Q273 — 7 (P5 R2), Chapter 77: the search's own share of
+autoguidance's margin, priced from the paper's sensitivity
+figures.
+Q320 — 7 (P5 R2), Chapter 89: the challenge audit — what share
+of the book's other counted solutions fail tests written
+adversarially against them.
+Q322 — 7 (P5 R2), Chapter 89: whether execution ability
+predicts synthesis ability anywhere in the book — a correlation
+over the filed tables.
+Q356 — 7 (P5 R2), Chapter 97: Parcae's first state as
+released, sampled or fixed — read off the released code.
+Q6 — 7 (P6 R1), Chapter 3: a population of self-editing
+copies, and whether their policies diverge — measurable by
+running them.
+Q202 — 7 (P6 R1), Chapter 60: the loop-2 saturation's owner,
+PLT or looping itself; a matched sequential family separates
+them.
+Q203 — 7 (P6 R1), Chapter 60: the adaptive offset — whether a
+learned shift moves the saturation point past loop 2.
+Q204 — 7 (P6 R1), Chapter 60: the effective-rank diagnostic's
+range beyond the family it was found in.
+Q211 — 7 (P6 R1), Chapter 62: where selection pressure turns
+into reward hacking, measured against an independent
+correctness check.
+Q237 — 7 (P6 R1), Chapter 68: the anchor's share of length
+generalization, separable by ablation.
+Q257 — 7 (P6 R1), Chapter 73: whether a trained LoopLM's
+intermediate states encode reachability at doubling radii —
+a probe study in the paper's own shape.
+Q310 — 7 (P6 R1), Chapter 86: the step-count exchange —
+guidance's doubled evaluations priced per task.
+Q334 — 7 (P6 R1), Chapter 92: the pair-scoring artifact — a
+scorer that reads the pair as a pair would price it apart.
+Q200 — 6 (P3 R3), Chapter 59: the Ephyra recount.
+Q31 — 6 (P4 R2), Chapter 12: how much of clusters F-H's
+proving work rests on a fixed and known layout — an audit of
+the held filings.
+Q97 — 6 (P4 R2), Chapter 30: where the certified-surfaces
+method's cost breaks, from its own counts at growing degree.
+Q99 — 6 (P4 R2), Chapter 30: whether a failed certification
+run must forget everything — a bounded variant run decides.
+Q100 — 6 (P4 R2), Chapter 31: which sameness this corpus
+meets — the canonical book and its shadow, their index
+agreement recomputed from the transaction log.
+Q129 — 6 (P4 R2), Chapter 41: the global-null constant — the
+curvature condition stands verified in exact arithmetic for
+many cases, and the verification extends case by case.
+
+THE R2 SET ENTIRE (sixty): Q16, Q17, Q31, Q32, Q34, Q38, Q40,
+Q46, Q47, Q65, Q67, Q68, Q69, Q77, Q96, Q97, Q99, Q100, Q114,
+Q127, Q129, Q130, Q135, Q168, Q169, Q239, Q241, Q243, Q245,
+Q263, Q264, Q265, Q266, Q267, Q272, Q273, Q320, Q322, Q329,
+Q331, Q332, Q337, Q338, Q346, Q356, Q459, Q462, Q467, Q468,
+Q470, Q471, Q474, Q480, Q482, Q483, Q493, Q501, Q502, Q503,
+Q504.
+
+WHAT THE CENSUS EXPOSED. (1) Cluster membership is not
+mechanically extractable from this book's prose: the chapters
+state their clusters in unlike forms, and weighing prose
+pollutes naive matching — the census scored home-chapter mass
+instead, and carries cluster labels only where the book states
+them plainly. (2) Chapter 50's scrolls and concepts 1.2.458,
+1.2.459, 1.2.460, 1.2.464 segment as stubs under the house
+parser; their bytes stand in the book entire. Q163's home was
+corrected to Chapter 50 by hand from the narrative; Q164 and
+Q165 stand unscored above. (3) A class of questions is blocked
+on unheld texts — the partial-text chapters of the AR country
+above all — the blocked ePrint's shape at question scale:
+their bottleneck is fetch, not thought. (4) The
+print-discrepancy class: where the house's recomputation has
+already settled a paper's arithmetic, what stands open is
+authorial intent, which no computation closes; those questions
+score R0 however close their material stands.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -65516,6 +65683,7 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.2 — World-model narrative v46: Emise's one-story synthesis of Papers 001-032, Fringe F001 and Studies S001-S016 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
+- 1.1.1/1.1.1/1.1.7 — Build the home — the question-ranking census: this book's open questions scored by corpus proximity and recomputability — 504 numbered, 503 open, 500 scored; the tractable frontier the 63 questions at R2 or better [synthesis]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
 - 1.1.1/1.1.1/1.2.3 — Concept: Coordination [attributed]

@@ -11,17 +11,17 @@ preserve the displaced text in the annex, logged below.
 
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
-- 1 skills (skills.phext): sha256 792cacbdda7e…, 2226561 bytes, 515 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 021a47a26632…, 4342985 bytes, 948 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 1 skills (skills.phext): sha256 d6753dfc8a21…, 2231575 bytes, 515 scrolls, home annex 1.1.1/1.1.1/901.1.1
+- 2 tasks (tasks.phext): sha256 9248c512fcc5…, 4345555 bytes, 949 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 bdb67e231ded…, 6449586 bytes, 2760 scrolls, home annex 1.1.1/1.1.1/904.1.25
+- 4 research (research.phext): sha256 e05188b5c714…, 6458354 bytes, 2761 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 ecc7f6c953d2…, 61290 bytes, 70 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 14866 (incl. this Home)
+Merged scrolls: 14868 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
-Conflicts resolved by annex displacement (R4): 27
+Conflicts resolved by annex displacement (R4): 28
 
 Displacement log (coordinate — displaced source — annex):
 - 17.11.13/4.3.3/3.2.6 — tasks — 1.1.1/1.1.1/902.1.1
@@ -31,26 +31,27 @@ Displacement log (coordinate — displaced source — annex):
 - 1.1.1/1.1.1/1.1.3 — research — 1.1.1/1.1.1/904.1.2
 - 1.1.1/1.1.1/1.1.4 — research — 1.1.1/1.1.1/904.1.3
 - 1.1.1/1.1.1/1.1.5 — research — 1.1.1/1.1.1/904.1.4
-- 1.1.1/1.1.1/1.2.1 — research — 1.1.1/1.1.1/904.1.5
-- 1.1.1/1.1.1/1.2.2 — research — 1.1.1/1.1.1/904.1.6
-- 1.1.1/1.1.1/1.2.4 — research — 1.1.1/1.1.1/904.1.7
-- 1.1.1/1.1.1/1.2.5 — research — 1.1.1/1.1.1/904.1.8
-- 1.1.1/1.1.1/2.1.1 — research — 1.1.1/1.1.1/904.1.9
-- 1.1.1/1.1.1/3.1.1 — research — 1.1.1/1.1.1/904.1.10
-- 1.1.1/1.1.1/4.1.1 — research — 1.1.1/1.1.1/904.1.11
-- 1.1.1/1.1.1/4.2.1 — research — 1.1.1/1.1.1/904.1.12
-- 1.1.1/1.1.1/4.2.2 — research — 1.1.1/1.1.1/904.1.13
-- 1.1.1/1.1.1/5.1.1 — research — 1.1.1/1.1.1/904.1.14
-- 1.1.1/1.1.1/6.1.1 — research — 1.1.1/1.1.1/904.1.15
-- 1.1.1/1.1.1/6.3.1 — research — 1.1.1/1.1.1/904.1.16
-- 1.1.1/1.1.1/7.1.1 — research — 1.1.1/1.1.1/904.1.17
-- 1.1.1/1.1.1/7.2.1 — research — 1.1.1/1.1.1/904.1.18
-- 1.1.1/1.1.1/7.3.1 — research — 1.1.1/1.1.1/904.1.19
-- 1.1.1/1.1.1/8.1.1 — research — 1.1.1/1.1.1/904.1.20
-- 1.1.1/1.1.1/9.1.1 — research — 1.1.1/1.1.1/904.1.21
-- 1.1.1/1.1.1/10.1.1 — research — 1.1.1/1.1.1/904.1.22
-- 1.1.1/1.1.1/11.1.1 — research — 1.1.1/1.1.1/904.1.23
-- 1.1.1/1.1.1/12.1.1 — research — 1.1.1/1.1.1/904.1.24
+- 1.1.1/1.1.1/1.1.7 — research — 1.1.1/1.1.1/904.1.5
+- 1.1.1/1.1.1/1.2.1 — research — 1.1.1/1.1.1/904.1.6
+- 1.1.1/1.1.1/1.2.2 — research — 1.1.1/1.1.1/904.1.7
+- 1.1.1/1.1.1/1.2.4 — research — 1.1.1/1.1.1/904.1.8
+- 1.1.1/1.1.1/1.2.5 — research — 1.1.1/1.1.1/904.1.9
+- 1.1.1/1.1.1/2.1.1 — research — 1.1.1/1.1.1/904.1.10
+- 1.1.1/1.1.1/3.1.1 — research — 1.1.1/1.1.1/904.1.11
+- 1.1.1/1.1.1/4.1.1 — research — 1.1.1/1.1.1/904.1.12
+- 1.1.1/1.1.1/4.2.1 — research — 1.1.1/1.1.1/904.1.13
+- 1.1.1/1.1.1/4.2.2 — research — 1.1.1/1.1.1/904.1.14
+- 1.1.1/1.1.1/5.1.1 — research — 1.1.1/1.1.1/904.1.15
+- 1.1.1/1.1.1/6.1.1 — research — 1.1.1/1.1.1/904.1.16
+- 1.1.1/1.1.1/6.3.1 — research — 1.1.1/1.1.1/904.1.17
+- 1.1.1/1.1.1/7.1.1 — research — 1.1.1/1.1.1/904.1.18
+- 1.1.1/1.1.1/7.2.1 — research — 1.1.1/1.1.1/904.1.19
+- 1.1.1/1.1.1/7.3.1 — research — 1.1.1/1.1.1/904.1.20
+- 1.1.1/1.1.1/8.1.1 — research — 1.1.1/1.1.1/904.1.21
+- 1.1.1/1.1.1/9.1.1 — research — 1.1.1/1.1.1/904.1.22
+- 1.1.1/1.1.1/10.1.1 — research — 1.1.1/1.1.1/904.1.23
+- 1.1.1/1.1.1/11.1.1 — research — 1.1.1/1.1.1/904.1.24
+- 1.1.1/1.1.1/12.1.1 — research — 1.1.1/1.1.1/904.1.25
 chart
 withdraw
 beg
@@ -3055,6 +3056,36 @@ sensitivity filing (11 new, Index
 the miss is grain, not distance — the
 abstract states two ideas and the
 appendices spend their joints apart.
+Paper 116 (2026-12-02), a cron listings
+pick; post-sample — the sample stands closed
+with its verdict FALSE, and this scoring is
+the instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest commit
+6ef92ae): 11 new concepts [7, 15], 0
+revisions, Index 0.0087 [0.0055, 0.0118],
+axis probability 0.06, links 7 within / 4
+across, 3 questions. As it fell: 14 new
+concepts (1.2.1261-1.2.1274, cluster E
+extended), 0 revised, no axis, Index 14/1274
+= 0.0110. The Index miss is 0.0023 and the
+count miss +3 — BOTH intervals covered this
+time (Index 0.0110 within [0.0055, 0.0118];
+count 14 within [7, 15]): the miss direction
+is the standing one, but the wider interval
+the seal carried for a far-from-centre paper
+absorbed it. The rolling mean of the Index
+miss over the last ten scored papers moves
+from 0.0051 to 0.0044. The nulls on this
+paper, by the same script: Index errors N1
+0.0390, N2 0.0291, N3 0.0582 (the skim beats
+all three; N3 is the cluster-E past mean on
+the paired log, n = 1, Paper 008). Count
+errors N1 52.90, N2 1.47 (N2 beats the
+skim's 3), N3 8.00. The coarser sensitivity
+filing (11 new, Index 0.0087) lands on the
+sealed point estimate itself: the skim's
+count was, for the fourth filing running,
+the coarser grain's count.
 tile
 aphantasiaoccasionally
 totally
@@ -46650,6 +46681,7 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.2 — World-model narrative v46: Emise's one-story synthesis of Papers 001-032, Fringe F001 and Studies S001-S016 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
+- 1.1.1/1.1.1/1.1.7 — Build the home — the question-ranking census: this book's open questions scored by corpus proximity and recomputability — 504 numbered, 503 open, 500 scored; the tractable frontier the 63 questions at R2 or better [synthesis]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
 - 1.1.1/1.1.1/1.2.3 — Concept: Coordination [attributed]
@@ -169523,12 +169555,12 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.4.1/1.6.1/1.1.2  exo_fork_patch_discipline  skill.yaml  468 bytes  sha256:f5f55f3952b2ec3c7e25500c6384e4b00a040c3688ac5d9f0b1c075017e85464
 1.4.1/1.7.1/1.1.1  exo_ranch_state_distillation  SKILL.md  5978 bytes  sha256:fd218e664f33b3af807e3f95e5d107deae9a55203d98ed690d8272d756bb39ae
 1.4.1/1.7.1/1.1.2  exo_ranch_state_distillation  scripts/state_sampler.py  16706 bytes  sha256:78e88547554d4ecb6da24f5cbafb77f0c984bc9554a95b4cdbd0017b3b89b7d7
-1.4.1/1.8.1/1.1.1  exo_mutable_upstream_sync  SKILL.md  17821 bytes  sha256:be3ffa576b3dc283f2bedb8dbce253710756699407cae88d0228f9ff671b3dd4
+1.4.1/1.8.1/1.1.1  exo_mutable_upstream_sync  SKILL.md  21631 bytes  sha256:7012ce2bcfddf3b6e6555a5a1fde1af706d259e0e5ba99b4b7445dd79c577086
 1.4.1/1.8.1/1.1.2  exo_mutable_upstream_sync  skill.yaml  781 bytes  sha256:e66addf9149ab88700fcfea4183940432fc08c38a885aa990c3c6fdd17d7da0e
 1.4.1/1.9.1/1.1.1  exo_monitor_long_running_jobs  SKILL.md  2897 bytes  sha256:bd35de3918234eca4d2f6dbb7804d44913ad1a7c740e1b2bbf99866938531ce8
 1.4.1/1.9.1/1.1.2  exo_monitor_long_running_jobs  skill.yaml  1144 bytes  sha256:207f027ccdbbced578ad4f99c14fc80d209021bb041d913434fc39e6b27fdb93
 1.4.1/1.10.1/1.1.1  exo_tailscale  SKILL.md  3042 bytes  sha256:35a7536672faccb36dea2c4e0e630c99496b75235849ea19bc1521e1cf56334a
-1.4.1/1.11.1/1.1.1  exo_monitor_and_recover_jobs  SKILL.md  5265 bytes  sha256:dff33773dd95ef7bc323f2885259ae79ba82dcf94b477ccd9b5ee41e7deee753
+1.4.1/1.11.1/1.1.1  exo_monitor_and_recover_jobs  SKILL.md  6469 bytes  sha256:3ceaaee0568e2fbfe4789ca5e95c2726aa366c4274489bcb5f8ba65d3df46063
 1.4.1/1.11.1/1.1.2  exo_monitor_and_recover_jobs  skill.yaml  2449 bytes  sha256:aabad5e707d59cb561a35152824510ff573a9ef7eb1804d0afb6d7d9bf142f52
 1.4.1/1.12.1/1.1.1  exo_load_balancing  SKILL.md  9217 bytes  sha256:1e73ebb590b8ce387f79a87c82a9e540066551342d8739bea0c0dfc3575c9b2f
 1.4.1/1.12.1/1.1.2  exo_load_balancing  skill.yaml  505 bytes  sha256:ce3c9875d8569c47f53d7f25ad1b8971fbacabe1c6c246ae29e4703ed0970fc6
@@ -171532,7 +171564,7 @@ holds the request, its status, and all notes and results as
 they accumulate. Source of truth: tasks-source.json beside this
 builder (build_tasks_phext.py); never hand-edit the .phext.
 
-Tasks recorded: 947
+Tasks recorded: 948
 
 Index (coordinate — title — status):
 - 3.3.3/4.3.8/8.2.2 — Study S009 — Lean Grimoire, a proof-crafting game (R&D tracker) — completed — study filed in research.phext Chapter 26, registry redrawn and Lean-proved clean, phextura shadow transaction validated GREEN
@@ -172185,6 +172217,7 @@ Index (coordinate — title — status):
 - 32.7.9/10.7.12/8.7.10 — Wrap up the edit.phext.io merges ahead of launch (Grok's handoff) — complete 2026-11-08 22:24 — all six PRs merged; final exo tip a02e0e1b; one follow-up (demo copy wording) dispatched separately
 - 32.7.14/9.8.15/11.10.17 — Complete ultra.phext — P3 WordNet placement pass — closed — P3 completed and republished 2026-11-07
 - 32.7.19/9.7.13/6.6.9 — pybot.phext v3: decode the binary payloads to structured text, xz comparison, first post-swarm iteration — complete — 2026-11-17
+- 32.7.23/15.15.38/13.5.8 — Build the home — assemble the math-solving operation from the sticks in the pile — open
 - 32.8.11/11.8.17/7.7.8 — Roads to the Future: build the three teaching games, publish to apertureshift.com — Complete (build + bundle). Live deployment to apertureshift.com/roads/ pending Will's host direction.
 - 32.8.11/11.9.13/8.8.11 — Study shared_memory for phextization — replace the failed shared memory IPC foundation of SQ with a memmap2-shaped phext-native implementation — open — scheduled for phextization study (2026-11-27); study not yet started
 - 32.9.10/12.10.17/8.8.11 — Publish to apertureshift.com via the ranch cluster — complete
@@ -191432,6 +191465,143 @@ one. They stand in the ledger at
 the strength they carry, Unknown
 by attribution, until a source
 arrives that can be read.
+# Build the home — the question-ranking census [synthesis]
+
+Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
+the first build step of the build-the-home plan: a census of
+this book's open questions, scored two ways. Corpus proximity
+P (0-10), counted mechanically from the book's own bytes — the
+concepts a question's statement names, the concepts its
+defining scroll carries, the later chapters that take the
+question up, and the mass of its home chapter's filing.
+Recomputability R (0-3), judged question by question against
+the tools already in the house: 3 when one finite computation
+decides the question, 2 when a finite sub-case, a bounded
+audit, or a recomputation moves it, 1 when a house-run
+measurement or experiment moves it, 0 when no finite or
+empirical handle stands. The census of record — the full
+table of 500 scored questions and the method entire — is
+RANKING.md in the build-the-home repository.
+
+THE ROLLS. 504 questions stand numbered in this book. One is
+closed: Q166, answered, recorded closed in the narrative and
+in the path both. 503 stand open. 500 stand scored; three
+stand unscored, their reasons on their faces. Q119 is carried
+only as a pointer — "the census question, at 38.1.3" — and the
+pointed scroll states the census, not the question's terms.
+Q164 and Q165 were opened by Paper 033's filing and are named
+once, in the researchers scroll's novelty line: the numbers
+exist, and their statements stand nowhere in the book.
+
+THE SHAPE OF THE FIELD. By recomputability: R3, three
+questions — Q200 (the Ephyra recount: the repository's 26
+per-target indexes against the blog's 535 / 373 / 313), Q268
+(the eight unaudited entries of the 2025 AIME key, re-derivable
+by the machinery that re-derived the 2024 key entire), and
+Q484 (the raw full-tree grep of the solved-conjectures tree —
+the check the audit's own caveat names as not run; reading
+that tree is hazmat work, and the census scores the question
+without crossing the membrane). R2, sixty questions. R1, one
+hundred sixty-eight. R0, two hundred sixty-nine: the
+infinitary bulk — theorems, provenance, design judgments —
+where no computation the house owns reaches. The tractable
+frontier is the 63 questions at R2 or better; the proof-scroll
+grammar the plan names next should be designed against the
+finite end of it, where recomputation is already ground truth.
+
+THE TOP TIER (total = P + R; ties broken by R, then P, then
+number; three more questions — Q329, Q482, Q483 — stand at
+6 (P4 R2) immediately below the cut):
+
+Q127 — 8 (P6 R2), Chapter 41: the excess bound's constants,
+1.612 proved against 0.054 found; the factor of thirty between
+them decomposes step by step, and each step's loss is a
+recomputation.
+Q484 — 7 (P4 R3), Chapter 124: the full-tree grep the audit's
+caveat names as not run.
+Q16 — 7 (P5 R2), Chapter 6: whether the Novelty Index gains a
+connectivity term — decidable by recomputing the filed papers'
+indices with the term and reading the rankings.
+Q17 — 7 (P5 R2), Chapter 10: which of this tracker's claims
+bear load — an interface census over the book's own weave.
+Q239 — 7 (P5 R2), Chapter 69: normal forms for finite
+structures; enumeration decides the bounded cases.
+Q272 — 7 (P5 R2), Chapter 77: autoguidance's compatibility,
+readable off the two models' densities before the search that
+prices it — and checkable against the study's mismatched pairs.
+Q273 — 7 (P5 R2), Chapter 77: the search's own share of
+autoguidance's margin, priced from the paper's sensitivity
+figures.
+Q320 — 7 (P5 R2), Chapter 89: the challenge audit — what share
+of the book's other counted solutions fail tests written
+adversarially against them.
+Q322 — 7 (P5 R2), Chapter 89: whether execution ability
+predicts synthesis ability anywhere in the book — a correlation
+over the filed tables.
+Q356 — 7 (P5 R2), Chapter 97: Parcae's first state as
+released, sampled or fixed — read off the released code.
+Q6 — 7 (P6 R1), Chapter 3: a population of self-editing
+copies, and whether their policies diverge — measurable by
+running them.
+Q202 — 7 (P6 R1), Chapter 60: the loop-2 saturation's owner,
+PLT or looping itself; a matched sequential family separates
+them.
+Q203 — 7 (P6 R1), Chapter 60: the adaptive offset — whether a
+learned shift moves the saturation point past loop 2.
+Q204 — 7 (P6 R1), Chapter 60: the effective-rank diagnostic's
+range beyond the family it was found in.
+Q211 — 7 (P6 R1), Chapter 62: where selection pressure turns
+into reward hacking, measured against an independent
+correctness check.
+Q237 — 7 (P6 R1), Chapter 68: the anchor's share of length
+generalization, separable by ablation.
+Q257 — 7 (P6 R1), Chapter 73: whether a trained LoopLM's
+intermediate states encode reachability at doubling radii —
+a probe study in the paper's own shape.
+Q310 — 7 (P6 R1), Chapter 86: the step-count exchange —
+guidance's doubled evaluations priced per task.
+Q334 — 7 (P6 R1), Chapter 92: the pair-scoring artifact — a
+scorer that reads the pair as a pair would price it apart.
+Q200 — 6 (P3 R3), Chapter 59: the Ephyra recount.
+Q31 — 6 (P4 R2), Chapter 12: how much of clusters F-H's
+proving work rests on a fixed and known layout — an audit of
+the held filings.
+Q97 — 6 (P4 R2), Chapter 30: where the certified-surfaces
+method's cost breaks, from its own counts at growing degree.
+Q99 — 6 (P4 R2), Chapter 30: whether a failed certification
+run must forget everything — a bounded variant run decides.
+Q100 — 6 (P4 R2), Chapter 31: which sameness this corpus
+meets — the canonical book and its shadow, their index
+agreement recomputed from the transaction log.
+Q129 — 6 (P4 R2), Chapter 41: the global-null constant — the
+curvature condition stands verified in exact arithmetic for
+many cases, and the verification extends case by case.
+
+THE R2 SET ENTIRE (sixty): Q16, Q17, Q31, Q32, Q34, Q38, Q40,
+Q46, Q47, Q65, Q67, Q68, Q69, Q77, Q96, Q97, Q99, Q100, Q114,
+Q127, Q129, Q130, Q135, Q168, Q169, Q239, Q241, Q243, Q245,
+Q263, Q264, Q265, Q266, Q267, Q272, Q273, Q320, Q322, Q329,
+Q331, Q332, Q337, Q338, Q346, Q356, Q459, Q462, Q467, Q468,
+Q470, Q471, Q474, Q480, Q482, Q483, Q493, Q501, Q502, Q503,
+Q504.
+
+WHAT THE CENSUS EXPOSED. (1) Cluster membership is not
+mechanically extractable from this book's prose: the chapters
+state their clusters in unlike forms, and weighing prose
+pollutes naive matching — the census scored home-chapter mass
+instead, and carries cluster labels only where the book states
+them plainly. (2) Chapter 50's scrolls and concepts 1.2.458,
+1.2.459, 1.2.460, 1.2.464 segment as stubs under the house
+parser; their bytes stand in the book entire. Q163's home was
+corrected to Chapter 50 by hand from the narrative; Q164 and
+Q165 stand unscored above. (3) A class of questions is blocked
+on unheld texts — the partial-text chapters of the AR country
+above all — the blocked ePrint's shape at question scale:
+their bottleneck is fetch, not thought. (4) The
+print-discrepancy class: where the house's recomputation has
+already settled a paper's arithmetic, what stands open is
+authorial intent, which no computation closes; those questions
+score R0 however close their material stands.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -196843,6 +197013,18 @@ A recorded base SHA that is **not an ancestor** of the upstream tip is not neces
 
 When phext support merges upstream, the marker files appear in the upstream tip tree and the sync stops asking for a full-band trial. A human then re-plans: retire the phext band, rewrite `sync-bands.conf` by hand as an SSO-only stack on the new base, and the nightly sync continues at a lower merge cadence — the SSO band is small and touches few files upstream moves often. The script never performs the mode switch itself.
 
+## Re-applying the patches — reapply-patches.sh (2026-12-02)
+
+Will, 2026-12-02: "write a process that re-applies our patches, do it now." `reapply-patches.sh` (in the pipeline directory, documented in `REAPPLY.md` beside it) is that process: one gated run that takes the fork from wherever it stands to a landed, verified stack on the current upstream tip. **For routine syncs it supersedes the manual promotion procedure below** — `promote.sh` stays a guarded draft, and the per-sync manual chain (trial → human promotion with leases, backups, merge, conf update) is no longer how a routine sync lands. `upstream-sync.sh` is unchanged and remains the read-only nightly trial; this is its publishing counterpart.
+
+What differs from the old chain:
+
+- **The patch set is read from the band branches, not the conf.** Phext set = commits on `emise/phext-support` after its merge-base with the target tip; SSO set = commits on `emise/sso` after the phext tip. `sync-bands.conf` is an **output**, rewritten in the final phase from the landed stack — a stale conf can no longer make a trial rebase a pre-fix band (the 2026-12-01/02 jam).
+- **Phases:** trial replay in a throwaway worktree (lockfile rule is the only replay resolution; any other conflict exits 20) → verify (band purity gate, the remote battery on aletheia-core, the lockfile patch-step commit, the `npm ci` gate — the same machinery as the trial) → publish on the hub (open-PR refusal first; leases re-read; dated `emise/backup-pre-reapply-<date>-*` refs, idempotent; `--force-with-lease` on both bands) → record (conf rewrite + `reports/reapply-<stamp>.md`). Exit 10 on full success; 0 when already landed.
+- **The follow-Ian rule (Will, 2026-12-02):** "always follow along with Ian, mutable is his project." On any semantic divergence between upstream and the bands — a replay conflict the lockfile rule doesn't cover, a file Ian restructured that the band also edits — **upstream's version and structure win**, and the band is amended at the source to re-express its divergence so it follows his shape, preferring **band-owned files over edits to his files** wherever possible (the pattern that fixed `scripts/build-sqlite-foundation.mjs`: the band stopped editing his list lines and moved its additions into a band-owned loop). The trial still never invents a semantic resolution mid-replay: following Ian is a property of how the band is written — when the process stops on a semantic conflict, a human amends the band to follow upstream, then the process re-runs.
+- **Main lands by merge under the self-supersession rule.** The new stack tip is merged into `main` (`--no-ff`, never force-pushed by this process). If the merge conflicts, a conflicted file may be resolved by taking the incoming (new stack) side **only** when the conflict is provably our own patch superseding itself: conflict type `UU`/`AA`, stage 2 byte-identical to the file at the pre-merge main head, stage 3 byte-identical to the file at the verified trial tip. Any file failing any check aborts the merge and stops the run (exit 42) for a human. Independently, the merged tree is compared to the verified stack tree **before** main is pushed — a mismatch stops the run with main unpushed. The rule therefore cannot land a tree the battery did not verify; it exists because merging a changed band into a main carrying the old band lineage conflicts exactly where the band superseded itself (the 2026-12-01 jam: `scripts/build-sqlite-foundation.mjs`, `src/knowledge-sqlite/foundation-disk.test.mjs`), and the acceptance criterion (main's tree equals the new stack's tree) already determines the correct side.
+- The process is safe to re-run after any stop: a run whose bands already landed detects it in phase 1 and proceeds to finish the landing.
+
 ## Promotion — separate, guarded; first run executed under per-sync direction
 
 `upstream-sync.sh` prepares and proves; it **never pushes**. Publishing a verified trial is a separate step. `promote.sh` in the pipeline directory remains a **draft with a hard exit-64 guard** for a future unattended path — it must not be run, and the guard is removed only in a reviewed change, never edited around ad hoc. The first promotion was instead executed in session on 2026-11-08 (below), under Will's per-task direction, via the SSH route.
@@ -197001,6 +197183,14 @@ scrolls 1.1.1/1.3.1/1.1.1 (Services) and 1.1.1/1.3.1/2.1.1
   tailscale.phext house scroll (1.1.1/1.9.1/1.1.1) the same session,
   dated, with the test that proved it.
 # Monitor and Recover Long-Running Jobs
+
+## Never let a failure go undiagnosed (Will, 2026-12-02 — the Tending rule)
+
+- Never, ever, let work flounder. A failure that sits undiagnosed is the defect, whatever the original failure was.
+- The moment a failure is known: pause the queue it belongs to, report the failure, and work the diagnosis with Alex and Friday until the cause is named. Escalate to Will when the fix needs his hand or his ruling.
+- A queue stays paused while its failure is undiagnosed — no pushing more work through a broken leg to keep up appearances. The failed item's own close-out may finish; the next item waits for the diagnosis.
+- A diagnosis names the mechanism: what broke, where, and why the checks that should have caught it did not. "It works now" without the mechanism is not a diagnosis.
+- First instance (2026-12-02): the fleet spool's NFS share (orchid-flow export) dead since 2026-11-29, silently failing the Crazy Wisdom transcription publish for episodes #560–#585 while the driver reported the catalogue "complete" at 106 done / 26 failed — and the deploy pipeline's identical-skip comparison missing mirrorborn.us after catching cw.wishnode.net and xpt.phext.io. Both sat; neither may sit again.
 
 ## Set the checkpoint contract before launch
 
@@ -418177,6 +418367,16 @@ Status: complete — 2026-11-17
 Notes:
 - Container bytes of the PNGs are not preserved by design (Will's direction: decode the payload to what it represents); image content is preserved losslessly and proven by pixel-hash equality through a rebuilt PNG.
 - Iteration line opened by this task: claim identity (duplicate entries across the knowledge base) — the swarm duplicated knowledge across files with no identity resolution; the census is iteration 1, adjudication remains the larger frontier.
+# Build the home — assemble the math-solving operation from the sticks in the pile
+
+Coordinate: 32.7.23/15.15.38/13.5.8
+Issued: EE 2179
+Request (from session record): Will, 2026-12-02 14:06 CST (MOAT): 'look at the sticks in the pile. build the home.' Following his evaluation thread: compute is not the bottleneck, humans are slow — assemble the solving operation from what already exists (research.phext corpus + open questions, TLUF solver, moat-prep, the audit's statement-fidelity method, hazmat.phext membrane, Relay/ranch compute) instead of importing anything new. First leg: first-hand inventory of the pile + an assembly plan naming which stick fills which slot of a solver (checker, target ranking, fidelity pipeline, compute), with the human steps removed named explicitly.
+Status: open
+
+Notes:
+- EE 2179: task registered before processing; inventory leg dispatched.
+- EE 2182: census filing recovery pass landed. The census itself closed at RANKING.md (build-the-home commit 61734af); its tracker filing had stopped on TLUF totality and rolled back. Recovery, in house order (extraction → regen → final build → TLUF): the census [synthesis] scroll stands at research.phext 1.1.1/1.1.1/1.1.7, byte-identical to the census leg's build, WITH its §1.4 registry entry (Unknown, synthesis) generated by extraction → regen. TLUF EV-1: check ACCURATE / preserve ACCURATE (ee947e26… → e05188b5…; 1 addition, 0 legal transitions, 2,774 unchanged; registry 2,775 entries — True 700 [454/246], Unknown 2,066 [1,870/101/93/2], False 2, Fiction 7); attestation appended under EV-1. Phextura shadow absorbed natively (base-sync clean; 1 insert + 1 replace; compared diff = the two standing coordinates of the recent replays); validate.py is NOT green on two findings at 1.1.7 with one root cause — the scroll's filing line quotes this task's Singular coordinate (32.7.23/15.15.38/13.5.8), which the shadow's L1 scan reads as a phext reference: 1 dangling ref + the contraction mismatch it induces. Every other check green (content accounted 2,775/2,775, char accounting exact, checksum ok, 0 warrant bad targets). The remedy — amend the filing line, or extend the validator's opacity rule to task coordinates quoted as provenance — is Will's call; neither was taken inside this leg. Record: ~/workspace/build-the-home/RECOVERY.md.
 # Roads to the Future: build the three teaching games, publish to apertureshift.com
 
 Coordinate: 32.8.11/11.8.17/7.7.8

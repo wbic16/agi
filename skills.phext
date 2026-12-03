@@ -95,12 +95,12 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.4.1/1.6.1/1.1.2  exo_fork_patch_discipline  skill.yaml  468 bytes  sha256:f5f55f3952b2ec3c7e25500c6384e4b00a040c3688ac5d9f0b1c075017e85464
 1.4.1/1.7.1/1.1.1  exo_ranch_state_distillation  SKILL.md  5978 bytes  sha256:fd218e664f33b3af807e3f95e5d107deae9a55203d98ed690d8272d756bb39ae
 1.4.1/1.7.1/1.1.2  exo_ranch_state_distillation  scripts/state_sampler.py  16706 bytes  sha256:78e88547554d4ecb6da24f5cbafb77f0c984bc9554a95b4cdbd0017b3b89b7d7
-1.4.1/1.8.1/1.1.1  exo_mutable_upstream_sync  SKILL.md  17821 bytes  sha256:be3ffa576b3dc283f2bedb8dbce253710756699407cae88d0228f9ff671b3dd4
+1.4.1/1.8.1/1.1.1  exo_mutable_upstream_sync  SKILL.md  21631 bytes  sha256:7012ce2bcfddf3b6e6555a5a1fde1af706d259e0e5ba99b4b7445dd79c577086
 1.4.1/1.8.1/1.1.2  exo_mutable_upstream_sync  skill.yaml  781 bytes  sha256:e66addf9149ab88700fcfea4183940432fc08c38a885aa990c3c6fdd17d7da0e
 1.4.1/1.9.1/1.1.1  exo_monitor_long_running_jobs  SKILL.md  2897 bytes  sha256:bd35de3918234eca4d2f6dbb7804d44913ad1a7c740e1b2bbf99866938531ce8
 1.4.1/1.9.1/1.1.2  exo_monitor_long_running_jobs  skill.yaml  1144 bytes  sha256:207f027ccdbbced578ad4f99c14fc80d209021bb041d913434fc39e6b27fdb93
 1.4.1/1.10.1/1.1.1  exo_tailscale  SKILL.md  3042 bytes  sha256:35a7536672faccb36dea2c4e0e630c99496b75235849ea19bc1521e1cf56334a
-1.4.1/1.11.1/1.1.1  exo_monitor_and_recover_jobs  SKILL.md  5265 bytes  sha256:dff33773dd95ef7bc323f2885259ae79ba82dcf94b477ccd9b5ee41e7deee753
+1.4.1/1.11.1/1.1.1  exo_monitor_and_recover_jobs  SKILL.md  6469 bytes  sha256:3ceaaee0568e2fbfe4789ca5e95c2726aa366c4274489bcb5f8ba65d3df46063
 1.4.1/1.11.1/1.1.2  exo_monitor_and_recover_jobs  skill.yaml  2449 bytes  sha256:aabad5e707d59cb561a35152824510ff573a9ef7eb1804d0afb6d7d9bf142f52
 1.4.1/1.12.1/1.1.1  exo_load_balancing  SKILL.md  9217 bytes  sha256:1e73ebb590b8ce387f79a87c82a9e540066551342d8739bea0c0dfc3575c9b2f
 1.4.1/1.12.1/1.1.2  exo_load_balancing  skill.yaml  505 bytes  sha256:ce3c9875d8569c47f53d7f25ad1b8971fbacabe1c6c246ae29e4703ed0970fc6
@@ -6424,6 +6424,18 @@ A recorded base SHA that is **not an ancestor** of the upstream tip is not neces
 
 When phext support merges upstream, the marker files appear in the upstream tip tree and the sync stops asking for a full-band trial. A human then re-plans: retire the phext band, rewrite `sync-bands.conf` by hand as an SSO-only stack on the new base, and the nightly sync continues at a lower merge cadence — the SSO band is small and touches few files upstream moves often. The script never performs the mode switch itself.
 
+## Re-applying the patches — reapply-patches.sh (2026-12-02)
+
+Will, 2026-12-02: "write a process that re-applies our patches, do it now." `reapply-patches.sh` (in the pipeline directory, documented in `REAPPLY.md` beside it) is that process: one gated run that takes the fork from wherever it stands to a landed, verified stack on the current upstream tip. **For routine syncs it supersedes the manual promotion procedure below** — `promote.sh` stays a guarded draft, and the per-sync manual chain (trial → human promotion with leases, backups, merge, conf update) is no longer how a routine sync lands. `upstream-sync.sh` is unchanged and remains the read-only nightly trial; this is its publishing counterpart.
+
+What differs from the old chain:
+
+- **The patch set is read from the band branches, not the conf.** Phext set = commits on `emise/phext-support` after its merge-base with the target tip; SSO set = commits on `emise/sso` after the phext tip. `sync-bands.conf` is an **output**, rewritten in the final phase from the landed stack — a stale conf can no longer make a trial rebase a pre-fix band (the 2026-12-01/02 jam).
+- **Phases:** trial replay in a throwaway worktree (lockfile rule is the only replay resolution; any other conflict exits 20) → verify (band purity gate, the remote battery on aletheia-core, the lockfile patch-step commit, the `npm ci` gate — the same machinery as the trial) → publish on the hub (open-PR refusal first; leases re-read; dated `emise/backup-pre-reapply-<date>-*` refs, idempotent; `--force-with-lease` on both bands) → record (conf rewrite + `reports/reapply-<stamp>.md`). Exit 10 on full success; 0 when already landed.
+- **The follow-Ian rule (Will, 2026-12-02):** "always follow along with Ian, mutable is his project." On any semantic divergence between upstream and the bands — a replay conflict the lockfile rule doesn't cover, a file Ian restructured that the band also edits — **upstream's version and structure win**, and the band is amended at the source to re-express its divergence so it follows his shape, preferring **band-owned files over edits to his files** wherever possible (the pattern that fixed `scripts/build-sqlite-foundation.mjs`: the band stopped editing his list lines and moved its additions into a band-owned loop). The trial still never invents a semantic resolution mid-replay: following Ian is a property of how the band is written — when the process stops on a semantic conflict, a human amends the band to follow upstream, then the process re-runs.
+- **Main lands by merge under the self-supersession rule.** The new stack tip is merged into `main` (`--no-ff`, never force-pushed by this process). If the merge conflicts, a conflicted file may be resolved by taking the incoming (new stack) side **only** when the conflict is provably our own patch superseding itself: conflict type `UU`/`AA`, stage 2 byte-identical to the file at the pre-merge main head, stage 3 byte-identical to the file at the verified trial tip. Any file failing any check aborts the merge and stops the run (exit 42) for a human. Independently, the merged tree is compared to the verified stack tree **before** main is pushed — a mismatch stops the run with main unpushed. The rule therefore cannot land a tree the battery did not verify; it exists because merging a changed band into a main carrying the old band lineage conflicts exactly where the band superseded itself (the 2026-12-01 jam: `scripts/build-sqlite-foundation.mjs`, `src/knowledge-sqlite/foundation-disk.test.mjs`), and the acceptance criterion (main's tree equals the new stack's tree) already determines the correct side.
+- The process is safe to re-run after any stop: a run whose bands already landed detects it in phase 1 and proceeds to finish the landing.
+
 ## Promotion — separate, guarded; first run executed under per-sync direction
 
 `upstream-sync.sh` prepares and proves; it **never pushes**. Publishing a verified trial is a separate step. `promote.sh` in the pipeline directory remains a **draft with a hard exit-64 guard** for a future unattended path — it must not be run, and the guard is removed only in a reviewed change, never edited around ad hoc. The first promotion was instead executed in session on 2026-11-08 (below), under Will's per-task direction, via the SSH route.
@@ -6582,6 +6594,14 @@ scrolls 1.1.1/1.3.1/1.1.1 (Services) and 1.1.1/1.3.1/2.1.1
   tailscale.phext house scroll (1.1.1/1.9.1/1.1.1) the same session,
   dated, with the test that proved it.
 # Monitor and Recover Long-Running Jobs
+
+## Never let a failure go undiagnosed (Will, 2026-12-02 — the Tending rule)
+
+- Never, ever, let work flounder. A failure that sits undiagnosed is the defect, whatever the original failure was.
+- The moment a failure is known: pause the queue it belongs to, report the failure, and work the diagnosis with Alex and Friday until the cause is named. Escalate to Will when the fix needs his hand or his ruling.
+- A queue stays paused while its failure is undiagnosed — no pushing more work through a broken leg to keep up appearances. The failed item's own close-out may finish; the next item waits for the diagnosis.
+- A diagnosis names the mechanism: what broke, where, and why the checks that should have caught it did not. "It works now" without the mechanism is not a diagnosis.
+- First instance (2026-12-02): the fleet spool's NFS share (orchid-flow export) dead since 2026-11-29, silently failing the Crazy Wisdom transcription publish for episodes #560–#585 while the driver reported the catalogue "complete" at 106 done / 26 failed — and the deploy pipeline's identical-skip comparison missing mirrorborn.us after catching cw.wishnode.net and xpt.phext.io. Both sat; neither may sit again.
 
 ## Set the checkpoint contract before launch
 
