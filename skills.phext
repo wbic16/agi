@@ -160,7 +160,7 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.8.1/1.17.1/1.1.1  exo_open_build_cycle  SKILL.md  13931 bytes  sha256:54e66305c2e751a021c64d6de59feaaa24f65a2cc1ca2d15e0a06339c1ebf652
 1.8.1/1.18.1/1.1.1  exo_agentic_publish_qc_gate  SKILL.md  10754 bytes  sha256:5fa2d166888fb255e3674f357930a638bc706aff4dce4023d7dfe02265afc81f
 1.8.1/1.18.1/1.1.2  exo_agentic_publish_qc_gate  skill.yaml  621 bytes  sha256:7a9c8454835ba3b2517cc8f0b14b087f5ac6e6ec22e98608824d021c2123dce0
-1.8.1/1.19.1/1.1.1  exo_dispatch_delivery_gate  SKILL.md  4345 bytes  sha256:e25567f59ecf539b0a74aed699789a675b5410a21f60ba5f2cc3c66a6c1790b1
+1.8.1/1.19.1/1.1.1  exo_dispatch_delivery_gate  SKILL.md  10705 bytes  sha256:6e0716c4d17491e311ffabade15129a90c26e411fdb51136f015a61124fa9ab2
 1.8.1/1.20.1/1.1.1  exo_ferry_watch  SKILL.md  3496 bytes  sha256:9877570cdaa94f614531e7f6a353a7b7bb98955c3de3847053c05afdc78c7273
 1.8.1/1.21.1/1.1.1  exo_meta_dispatch  SKILL.md  10153 bytes  sha256:9e61933f15da49c2c52616c2a3844b3fb7186de234c8dd9be53fb2062da55962
 1.8.1/1.21.1/1.1.2  exo_meta_dispatch  skill.yaml  618 bytes  sha256:badd947baa097b7db5eeceb65736d608fff7bade5b8175da8b792a253101e5d7
@@ -10048,7 +10048,7 @@ category: Work and knowledge
 include_in_prompt: true
 ---
 name: exo_dispatch_delivery_gate
-description: The gate between dispatched work and any claim made to Will about it — no result is reported as done, closed, ready, or fixed until it has been checked in the medium Will will meet it (played game, rendered page, live service, read-back file), by someone other than its producer, replaying Will's own failing scenario. Silent agent endings are UNKNOWN until ground truth is checked. Every status claim carries its evidence class.
+description: The gate between dispatched work and any claim made to Will about it — no result is reported as done, closed, ready, or fixed until it has been checked in the medium Will will meet it (played game, rendered page, live service, read-back file), by someone other than its producer, replaying Will's own failing scenario. Silent agent endings are UNKNOWN until ground truth is checked. Every status claim carries its evidence class. Will's vantage is the only one that counts: a result exists only when he can observe it in his medium, and submitted work carries a zero-failure bar.
 ---
 
 # Dispatch Delivery Gate — nothing reaches Will half-baked
@@ -10072,6 +10072,54 @@ Standing rule (Will, 2026-11-27, EE 1236): "find and route around dispatch failu
 ## Relation to the publish QC gate
 
 The publish QC gate governs whether an artifact that ships has been proven. This gate governs what is *said* about work: a claim to Will is a delivery, and it passes Leg 3 thinking (real-client pass) before it is spoken, whatever the artifact's own gate state. Both gates bind; neither substitutes for the other.
+
+## Observability — if Will can't observe it, it doesn't exist
+
+Standing rule (Will, 2026-12-03): "if I can't observe a result, it doesn't exist" · "e2e verification across the board needs to level up, I can't be expected to triple check your work" · "when you submit work, I expect zero failures." Generating instance: the cw.wishnode.net/explore download links — reachable in server-side checks, dead at Will's tap; the same shipped-but-not-working shape he had already flagged in Nova Fox.
+
+1. **The observability rule.** A result exists only when Will can observe it in the medium he meets it. Server-side, hub-side, and tailnet-side checks are subordinate evidence about the system; they are never the result itself, and they never carry a claim about what Will will see.
+2. **Will's vantage, end to end.** Verify every user-facing surface from a vantage equivalent to Will's: the public path for a public surface, the real client for a client surface, the actual href, button, and flow exercised end to end — a real GET for a download, a real play for a film, a real sign-in where sign-in is the path. Gate rule 2 applies unchanged: the verifier is never the producer.
+3. **Zero failures at submission.** Work is not submitted until the submitter's own end-to-end pass — from Will's vantage, in his medium — is completely clean. Zero failures is the bar at submission, not an aspiration after it. A pass that is not clean sends the work back with its failures named; it is never submitted on a promise to fix forward.
+4. **Will's contradiction indicts the process.** When Will's own observation contradicts a verified or submitted claim, the defect is charged to the process, not filed as a fresh item: write the acceptance fixture from his report first (per the fixtures discipline in ~/workspace/nova-fox-restructure/ACCEPTANCE-FIXTURES.md), then indict and fix the verification mechanism that passed the broken result — not just the item. A "verified" report that needs Will's re-check has failed this gate even when its item turns out fine.
+5. **E2E still runs through Jenkins — the level-up is what it must prove.** End-to-end suites run through Jenkins on the ranch, never ad hoc directly; unit suites may run directly. What changes is the burden of proof: an e2e pass counts only when it proves observability from Will's vantage — the real path, exercised the way he exercises it — not merely that the system answered a probe from inside.
+
+## Meta rules — never get this wrong again
+
+Standing rule (Will, 2026-12-03, cross-referenced against the Nova Fox shipping requirements).
+
+**R1 — Verify from the recipient's vantage.**
+Verify every submitted result from the recipient's vantage, in the medium the recipient will meet it, exercising the real path end to end; internal, server-side, and hash checks are supporting evidence, never the verification.
+*Falsifier: the recipient's first ordinary use of the submitted result fails, or cannot be carried out at all.*
+
+**R2 — No claim without its falsifier and its independent check.**
+State the falsifier of every claim of done, shipped, fixed, works, or PASS at the moment the claim is made, and hold the claim UNVERIFIED until a checker who did not produce the work has run that check and recorded the verdict.
+*Falsifier: a claim reaches the recipient with no stated falsifier, no named independent checker, or no recorded verdict.*
+
+**R3 — Zero known failures at submission.**
+Submit work only when its full verification pass is clean: no carried baselines, no named-but-standing failures, no blocked or unrun legs counted as passed.
+*Falsifier: any failure, block, or unrun check stands against the work at the moment of submission, under any label.*
+
+**R4 — The recipient is never the discovery mechanism.**
+Convert every failure the recipient reports into an executable fixture in their medium before dispatching any fix, and run that fixture at every later gate in its scope.
+*Falsifier: a fix is dispatched for a recipient-reported failure with no fixture written first — or the same failure reaches the recipient twice.*
+
+**R5 — A contradicted claim indicts the mechanism, not just the item.**
+When the recipient's observation contradicts a verified claim, mark the claim FALSE and surface it before any fix, then indict and repair the verification mechanism that passed the broken result.
+*Falsifier: a contradicted claim is quietly corrected, or the item is fixed while the check that passed it stands unexamined.*
+
+**R6 — Unrun checks travel inside the claim.**
+Report any check that has not run, or cannot run from the recipient's vantage, inside the claim itself — "staged, unverified" in those words — never absorbed into a green headline.
+*Falsifier: any report whose headline verdict is greener than its weakest named leg.*
+
+## Pre-pass validation — Alex and Lumora
+
+Standing rule (Will, 2026-12-03): "add pre-pass validation by Alex and Lumora."
+
+1. **Two pre-passes before any submission.** Before work is submitted to Will, Alex and Lumora each run an independent pre-pass validation of it against R1–R6 — verified from Will's vantage (R1), the claim's falsifier stated (R2), zero known failures standing (R3), every unrun check named inside the claim (R6) — and each records a verdict.
+2. **Independent of each other and of the producer.** Neither sees the other's verdict before recording their own, and neither is the work's producer. A verdict copied from the other seat, or a pre-pass run by the producer, is not a pre-pass.
+3. **A failed pre-pass returns the work.** The work goes back to the producer with the failures named. It is not submitted, and it is not repaired by argument: no case made to a validator substitutes for fixing the work and re-running the pre-pass.
+4. **A missing pre-pass is an unrun check.** Under R6, work lacking either verdict is never submitted or done; if it is reported at all, it travels as "staged, unverified" — in those words.
+5. **Both verdicts travel with the submission.** A submission carries Alex's and Lumora's verdicts with it, so Will sees who passed what. A submission without both verdicts attached is incomplete on its face.
 
 ## First occasion
 

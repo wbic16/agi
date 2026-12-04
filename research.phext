@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v126 (after Paper 116, 2026-12-02)
+# World-model narrative — v127 (after Paper 118, 2026-12-03)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4524,6 +4524,25 @@ revision, three questions (Q502-Q504), two
 machines drawn as stated; the concept ledger
 reaches 1,274. Cluster E, the topology
 annex, is extended on a second line.
+
+Paper 118 (Chapter 134) is Grechuk &
+Zabarankin's sharp Chebyshev filing: for
+log-concave densities the two-sided tail
+price is exactly max{phi(a), Psi(a)} —
+the one-sided truncated-exponential bound
+against the symmetric one — attained at
+every threshold; for log-concave CDFs the
+two tails price differently, L(a) below
+and R(a) above, and the two-sided bound
+reduces to an optimization in at most two
+parameters; for arbitrary unimodal laws
+the sharp two-sided bound now runs over
+the full threshold range, closing the
+Vysochanskij-Petunin gap below
+sqrt(8/3); and the density bound spends
+itself in blending as an exact
+second-order cone reformulation of a
+centered two-sided chance constraint.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5957,7 +5976,17 @@ blind before reading (thirst-quest commit
 extended: fourteen concepts
 (1.2.1261-1.2.1274), no revision, three
 questions (Q502-Q504), two machines drawn as
-stated.
+stated.Paper 118 — Bogdan Grechuk & Michael
+Zabarankin, 'Sharp Chebyshev inequalities
+for log-concave densities and distribution
+functions', arXiv:2612.03524v1 — taken in
+2026-12-03 as the cron listings pick,
+sealed blind before reading (thirst-quest
+commit cfe783c). Filed as Chapter 134,
+cluster O extended: eleven concepts
+(1.2.1275-1.2.1285), no revision, three
+questions (Q505-Q507), two machines drawn
+as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -8663,6 +8692,25 @@ stands with its second group undecided
 (1.2.1272-1.2.1273); and the search that
 found both groups is filed with its limits
 (1.2.1274).
+Paper 118 (Chapter 134) is Grechuk &
+Zabarankin's sharp Chebyshev filing: the
+two-sided density bound max{phi, Psi}
+(1.2.1275) on its two known components
+(1.2.1276-1.2.1277), attained at every
+threshold (1.2.1278), proved by the
+two-piece reduction (1.2.1279) and the
+interval certificate (1.2.1280); the CDF
+class's distinct one-sided pair
+(1.2.1281) and its two-parameter
+two-sided reduction (1.2.1282-1.2.1283);
+the full-range unimodal bound
+(1.2.1284); and the exact cone
+reformulation for centered blending
+(1.2.1285). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on a True/Unknown filing inside
+held ground.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -8866,7 +8914,11 @@ the would-be pool now stands at 1,287.Paper 116's frontier census (132.3.1, run
 entire) adds its 24 at would-be 1,288-1,311,
 continuing the frontier sequence from Paper
 114's 1,253-1,287; the would-be pool now
-stands at 1,311.
+stands at 1,311.Paper 118's frontier census (134.3.1, run
+entire) adds its 34 at would-be
+1,312-1,345, continuing the frontier
+sequence from Paper 116's 1,288-1,311;
+the would-be pool now stands at 1,345.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -14319,7 +14371,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1274 canonical concepts after Paper 116)
+CLUSTERS (1285 canonical concepts after Paper 118)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14678,6 +14730,29 @@ bounded a decay class; Paper 113
 answers the line's founding uniformity
 question and prices its factor frontier
 to the constant.
+PAPER 118 (2026-12-03) extends this cluster
+at 1.2.1275-1.2.1285 with the Chebyshev
+line: the sharp two-sided bound for
+log-concave densities (1.2.1275) as the
+maximum of its one-sided and symmetric
+components (1.2.1276-1.2.1277), attained
+at every threshold (1.2.1278); the
+two-piece reduction and the interval
+certificate that prove it
+(1.2.1279-1.2.1280); the log-concave CDF
+class's distinct lower and upper prices
+(1.2.1281), their polygonal quantile
+comparison (1.2.1282) and two-parameter
+two-sided reduction (1.2.1283); the
+full-range sharp unimodal bound
+(1.2.1284); and the exact second-order
+cone reformulation of the centered
+blending chance constraint (1.2.1285).
+Where Papers 024-113 priced what
+procedures do on this ground, Paper 118
+prices the ground's oldest object: the
+tail bound itself, made sharp class by
+class.
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -21907,6 +21982,25 @@ stands with its second group undecided
 (1.2.1272-1.2.1273); and the search that
 found both groups is filed with its limits
 (1.2.1274).
+Paper 118 (Chapter 134) is Grechuk &
+Zabarankin's sharp Chebyshev filing: the
+two-sided density bound max{phi, Psi}
+(1.2.1275) on its two known components
+(1.2.1276-1.2.1277), attained at every
+threshold (1.2.1278), proved by the
+two-piece reduction (1.2.1279) and the
+interval certificate (1.2.1280); the CDF
+class's distinct one-sided pair
+(1.2.1281) and its two-parameter
+two-sided reduction (1.2.1282-1.2.1283);
+the full-range unimodal bound
+(1.2.1284); and the exact cone
+reformulation for centered blending
+(1.2.1285). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on a True/Unknown filing inside
+held ground.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -22251,6 +22345,41 @@ filing (11 new, Index 0.0087) lands on the
 sealed point estimate itself: the skim's
 count was, for the fourth filing running,
 the coarser grain's count.
+Paper 118 (2026-12-03), a cron listings
+pick; post-sample — the sample stands closed
+with its verdict FALSE, and this scoring is
+the instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest commit
+cfe783c): 9 new concepts [6, 13], 0
+revisions, Index 0.0070 [0.0047, 0.0101],
+axis probability 0.03, links 7 within / 2
+across, 2 questions. As it fell: 11 new
+concepts (1.2.1275-1.2.1285, cluster O
+extended), 0 revised, no axis, Index 11/1285
+= 0.0086. The Index miss is 0.0016 and the
+count miss +2 — BOTH intervals covered
+(Index 0.0086 within [0.0047, 0.0101];
+count 11 within [6, 13]): the miss
+direction is the standing one, and the
+interval absorbed it. The rolling mean of
+the Index miss over the last ten scored
+papers moves from 0.0044 to 0.0031. The
+nulls on this paper, by the same script:
+Index errors N1 0.0414, N2 0.0315, N3
+0.0380 (the skim beats all three; N3 is
+the cluster-O past mean on the paired log,
+n = 6). Count errors N1 56.05, N2 1.53
+(N2 beats the skim's 2), N3 1.83 (N3 also
+beats the skim's 2). The coarser
+sensitivity filing (7 new, Index 0.0055)
+also lands inside both sealed intervals.
+Entering drift, stated on the record: the
+seal's registry basis was 2,774; a census
+filing (scroll 1.1.7) landed before this
+filing, so the live entering registry was
+2,775 and the after registry is 2,796 —
+concepts were 1,274 on both bases, so the
+Index is the same on both.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -57163,6 +57292,251 @@ words up to length 16 found nothing. The
 paper states the search is limited by time
 and its negative results do not show that
 further examples do not exist.
+# 1.2.1275 — the sharp two-sided Chebyshev inequality for log-concave densities
+
+Theorem 2.1 of Paper 118: for a random
+variable X with a log-concave density, mean
+mu and variance sigma^2 in (0, infinity),
+P(|X - mu| >= a sigma) <= max{phi(a),
+Psi(a)} for every a >= 0, where phi is the
+one-sided bound of 1.2.1276 and Psi the
+symmetric bound of 1.2.1277. The bound is
+the exact supremum Theta(a) over the class:
+neither component alone suffices — Psi is
+the larger at small thresholds (at a = 2,
+0.06574478 against phi's 0.05794799) and phi
+at large ones (at a = 3, 0.01892013 against
+0.01445548). Evaluating it takes two
+one-parameter maximizations. Source: Paper
+118, Theorem 2.1 (2.8)-(2.9).
+# 1.2.1276 — the one-sided bound phi(a) — standardized truncated exponentials
+
+The known sharp one-sided Chebyshev bound
+for log-concave densities (Paper 118,
+Proposition 2.2, after Grechuk, Molyboha &
+Zabarankin [13] and Pinelis [24]):
+P(X - mu >= a sigma) <= phi(a) and likewise
+for the lower tail, where phi(a) =
+max over theta in [-infinity, infinity] of
+T(theta, a), the upper tail at a of the
+standardized truncated exponential Z_theta
+on (0,1) with density proportional to
+e^{theta y}, the limiting laws 1 - E and
+E - 1 (E exponential) included. Attained
+for every a; phi(0) = 1 - e^-1. The paper
+uses this bound apart from the two-sided
+theorem — in the blending comparison, where
+two one-sided applications price a strictly
+worse safety coefficient than the sharp
+two-sided bound — so it files apart, under
+the protocol's split rule. Source: Paper
+118, Sections 2.1, 2.5.
+# 1.2.1277 — the symmetric bound Psi(a) — symmetric truncated exponentials
+
+The known sharp two-sided bound over the
+symmetric subclass of log-concave densities
+(Paper 118, Proposition 2.3, after Barthe &
+Koldobsky [3] and He, Tkocz & Wyczesany
+[15]): Theta_sym(a) = Psi(a) = max over
+q in [0, infinity] of S(q, a), the
+standardized two-sided tail of the
+symmetric truncated exponential with
+density proportional to e^{-q|x|} on
+(-1,1), the uniform (q = 0) and Laplace
+(q = infinity) limits included. On the
+uniform range Psi(a) = 1 - a/sqrt(3) for
+0 <= a <= 3 sqrt(3)/4. Attained for every
+a; the sharp one-sided bound inside the
+symmetric subclass is Psi(a)/2. Used apart
+from 1.2.1275 in the equality cases, so it
+files apart. Source: Paper 118, Sections
+2.2, 2.5.
+# 1.2.1278 — attainment at every threshold, and the equality cases
+
+Paper 118, Sections 2.3-2.4: every bound of
+Theorem 2.1 is attained, at every threshold
+a, by an admissible random variable (which
+may depend on a). The equality case is read
+off the larger component: if Psi(a) >=
+phi(a), a standardized symmetric truncated
+exponential attaining Psi attains the
+two-sided bound; if phi(a) >= Psi(a), a
+standardized truncated exponential attaining
+the one-sided bound does, and in that case
+its opposite tail at a is zero — the
+two-sided extremizer is one-sided in
+effect. Attainment is what makes the
+inequality a price rather than an estimate:
+the supremum is a maximum. Source: Paper
+118, Sections 2.3, 2.4.
+# 1.2.1279 — the two-piece reduction — stationary densities as the only extremizer candidates
+
+The proof engine of Paper 118, Sections
+4-5, resting on Pinelis' global attainment
+and reduction theorem [24, Theorem 1.1]:
+an extremizer for the two-sided density
+problem may be taken with at most two
+exponential pieces (two-piece log-affine),
+and its support is bounded (Propositions
+4.1-4.2, by conditioning). The one-piece
+family is explicit (Proposition 4.3); the
+first-order conditions characterize
+stationary candidates by two scalar
+equations (Theorems 4.4-4.6, Lemma 4.7),
+and Corollary 4.8 confines the search to a
+universal bounded parameter rectangle.
+This named reduction is used at two or
+more distinct points of the argument — the
+attainment, the exclusion of asymmetric
+candidates, and the completion — so under
+the protocol's instrument rule it files as
+a concept of its own. Source: Paper 118,
+Sections 4.1-4.5.
+# 1.2.1280 — the interval-verification certificate — excluding the asymmetric candidates
+
+Paper 118, Section 5 with Appendix C: the
+asymmetric two-piece candidates that the
+first-order conditions cannot exclude
+analytically are excluded by a finite
+comparison certificate (Proposition 5.3):
+steep slopes are excluded analytically
+(Theorem 5.2, Appendix B.3), a short support
+piece likewise (Proposition 4.9, Appendix
+B.2), and the remaining parameter rectangle
+is covered by rigorous interval enclosures
+— verified inverse brackets and recorded
+arithmetic (Appendix C.1-C.3) — under
+which no asymmetric candidate beats
+max{phi(a), Psi(a)}. The certificate is
+reproducible from the paper's recorded
+files (Appendix C.4). It is the paper's
+second instrument: a computer-checked
+enclosure doing load-bearing work inside a
+sharpness proof. Source: Paper 118,
+Section 5, Appendix C.
+# 1.2.1281 — the distinct sharp one-sided inequalities for log-concave CDFs
+
+Theorem 6.1 of Paper 118: the CDF class —
+log F concave on {F > 0}, strictly broader
+than log-concave densities (it includes
+lognormal, gamma and Weibull laws of shape
+in (0,1), Pareto of shape > 2) — does NOT
+have symmetric tails. With D(t) = t - log t
+- 1, V(t) = 1 + 2t log t - t^2 and
+A(t) = sqrt(V(t))/D(t) strictly increasing
+from 0 to infinity, the sharp lower-tail
+bound is L(a) = A^{-1}(1/a) and the sharp
+upper-tail bound is the different function
+R(a) = 1 - exp{a sqrt(V(t_a)) + t_a - 1},
+t_a = A^{-1}(a). Both are sharp and
+attained for every a > 0 (the lower bound
+at a = 0 is a supremum, unattained). The
+lower tail is recalled from Rychlik [27]
+via Faridafshin, Grechuk & Naess [7]; the
+upper tail is obtained from Rychlik's
+convex-transform bound by a limiting
+argument. Reflection interchanges L and R
+for log-concave survival functions.
+Source: Paper 118, Section 6.
+# 1.2.1282 — the polygonal quantile comparison
+
+The comparison instrument of Paper 118,
+Section 7 (Lemmas 7.3-7.5): write the
+logarithmic quantile Q(s) = inf{x : F(x)
+>= e^s}, convex and nondecreasing for a
+log-concave CDF. A candidate CDF whose
+logarithm is polygonal — at most two
+increasing affine pieces before it becomes
+constant, with a possible atom at the
+finite left endpoint — is compared against
+any competitor by crossing arguments on
+Q: a one-piece comparison (Lemma 7.5) and
+the crossing comparison (Lemma 7.3)
+together show an extremizer can be chosen
+in the polygonal family (Lemma 7.4). Used
+at two or more distinct points — the
+finite-dimensional reduction and the
+endpoint location — so it files as an
+instrument concept under the protocol.
+Source: Paper 118, Sections 6-7.
+# 1.2.1283 — the sharp two-sided inequality for log-concave CDFs — the two-parameter reduction
+
+Theorems 7.1-7.2 of Paper 118: for X with
+a log-concave CDF and every a, b > 0,
+P(X <= mu - a sigma or X >= mu + b sigma)
+<= Gamma(a, b), the maximum of the
+standardized two-sided tail over the
+polygonal family of 1.2.1282 — at most
+three parameters in the raw form (7.4),
+and, when both tails are active, the
+endpoint location (Proposition 7.6)
+reduces it to at most two parameters
+(Corollary 7.7); for equal deviations the
+two probability parameters give an
+explicit formula (Theorem 7.2, Section
+7.5). Sharp, with attainment in the
+family. Barlow & Marshall [2] had reduced
+interval problems to exponential families
+under one generalized moment on the
+half-line; this filing imposes mean and
+variance on the whole line. Source: Paper
+118, Section 7.
+# 1.2.1284 — the sharp two-sided unimodal inequality over its full range
+
+Theorem 1.1 of Paper 118 (Appendix A):
+for an arbitrary unimodal random variable
+— arbitrary mode, mean mu, variance
+sigma^2 — and every a > 0,
+P(|X - mu| >= a sigma) <= U_2(a), where
+U_2(a) = 1 - 16 a^4 / (9 (1 + a^2)^2) for
+0 < a <= a* and 4/(9 a^2) for a >= a*,
+a* = 1.385391689... the largest positive
+root of 7a^6 - 14a^4 - a^2 + 4 = 0. Both
+branches are sharp, with explicit
+attaining laws (an atom at a plus a
+uniform piece; an atom at zero plus a
+symmetric uniform piece), and both attain
+at a*. This closes the classical
+Vysochanskij-Petunin range: the published
+inequality gives 4/(9a^2) only for
+a >= sqrt(8/3) = 1.63299..., a sufficient
+but not optimal threshold. The formula was
+stated by Bottomley [4] in 2002 with an
+incomplete proof sketch; this paper proves
+it, by a quadratic majorant over
+Khintchine's uniform-mixture
+representation. Source: Paper 118,
+Theorem 1.1, Appendix A.
+# 1.2.1285 — the exact SOC reformulation of the centered two-sided chance constraint
+
+Proposition 3.1 of Paper 118 (Section 3):
+minimum-cost blending under a centered
+two-sided quality requirement. For
+feedstock uncertainty xi with known mean
+mu and covariance Sigma and a jointly
+log-concave density, a recipe x with
+mu^T x = q_0 meets the distributionally
+robust chance constraint — quality within
+d of q_0 with probability >= 1 - eps under
+EVERY such distribution — if and only if
+kappa_eps ||Sigma^{1/2} x||_2 <= d, where
+kappa_eps = inf{a > 0 : Theta(a) <= eps}
+and Theta is the sharp bound of 1.2.1275.
+Replacing the chance constraint by this
+single second-order cone condition gives
+an SOC program with the same feasible
+recipes and optimal value: exact, not a
+safe approximation. The worst case is
+realized by embedding an attaining scalar
+law of Theorem 2.1 along the recipe
+direction. Off-center, (3.4) gives only a
+sufficient condition. In the paper's
+three-feedstock example the sharp
+coefficient prices a strictly cheaper
+optimal recipe than ordinary Chebyshev
+(kappa = eps^-1/2), the unimodal bound, or
+two separate one-sided applications.
+Source: Paper 118, Section 3.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -63026,6 +63400,25 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 118 draws two new vectors and
+updates none in place. Bogdan Grechuk
+(Chapter 134) and Michael Zabarankin
+(Chapter 134) — each drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book), then
+incremented by the filing's own, the
+whole of the work's increments carried by
+each author in full: True +2 (the house
+check at 134.1.3 and the author check at
+134.1.6, the filing's two verified
+claims), Unknown +19 (eleven concepts
+attributed, three questions opened, and
+the filing's five attributed chapter
+scrolls — the delta, the formal core, the
+caveats, the cluster ruling, and the
+references), False +0, Fiction +0. Each
+vector stands: True 2, False 0, Unknown
+19, Fiction 0.
 Paper 116 draws one new vector and updates
 none in place. S. V. Ivanov (Chapter 132) —
 drawn first at this filing from the
@@ -65665,6 +66058,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/130.1.6 — Paper 114 author check #119: Chung & Du -- no phext tie found for either name on the held text entire; both authors new to the book by full name; the work's own Section 6 rStation disclosure recorded as printed [verified]
 - 1.1.1/1.1.1/132.1.3 — Paper 116 house check: the paper's checkable joints recomputed from the held text -- the cell census and Euler characteristics, |GL(2,3)| = 48, chi(Gamma) = -23/48, Theorem 4.3's wedge formulas giving 24 circles and 23 two-spheres with their consistency checks, m = kn at both groups, and sigma_Gamma's length and exponent sums, all closing (21/21) [verified]
 - 1.1.1/1.1.1/132.1.6 — Paper 116 author check #120: Ivanov -- no phext tie found on the held text entire; the author new to the book by name entire; the work's printed acknowledgment of substantial AI help (Claude and ChatGPT) recorded as printed [verified]
+- 1.1.1/1.1.1/134.1.3 — Paper 118 house check: Table 1's printed values recomputed (phi(0), Psi on its uniform range, the branch switch of the max at a = 2 and a = 3), the unimodal constant a* and the branch agreement, the CDF endpoint R(0), the blending accounting and comparison coefficients, all closing (23/23) [verified]
+- 1.1.1/1.1.1/134.1.6 — Paper 118 author check #121: Grechuk & Zabarankin -- no phext tie found on the held text entire; both authors new to the book by name entire; the authors' own 2010 prior work cited in its place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -66944,6 +67339,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1272 — 1.2.1272 — the Whitehead alternative [attributed]
 - 1.1.1/1.1.1/1.2.1273 — 1.2.1273 — the second group G_1 — the undecided case [attributed]
 - 1.1.1/1.1.1/1.2.1274 — 1.2.1274 — the search of Remark 7.1 [attributed]
+- 1.1.1/1.1.1/1.2.1275 — 1.2.1275 — the sharp two-sided Chebyshev inequality for log-concave densities [attributed]
+- 1.1.1/1.1.1/1.2.1276 — 1.2.1276 — the one-sided bound phi(a) — standardized truncated exponentials [attributed]
+- 1.1.1/1.1.1/1.2.1277 — 1.2.1277 — the symmetric bound Psi(a) — symmetric truncated exponentials [attributed]
+- 1.1.1/1.1.1/1.2.1278 — 1.2.1278 — attainment at every threshold, and the equality cases [attributed]
+- 1.1.1/1.1.1/1.2.1279 — 1.2.1279 — the two-piece reduction — stationary densities as the only extremizer candidates [attributed]
+- 1.1.1/1.1.1/1.2.1280 — 1.2.1280 — the interval-verification certificate — excluding the asymmetric candidates [attributed]
+- 1.1.1/1.1.1/1.2.1281 — 1.2.1281 — the distinct sharp one-sided inequalities for log-concave CDFs [attributed]
+- 1.1.1/1.1.1/1.2.1282 — 1.2.1282 — the polygonal quantile comparison [attributed]
+- 1.1.1/1.1.1/1.2.1283 — 1.2.1283 — the sharp two-sided inequality for log-concave CDFs — the two-parameter reduction [attributed]
+- 1.1.1/1.1.1/1.2.1284 — 1.2.1284 — the sharp two-sided unimodal inequality over its full range [attributed]
+- 1.1.1/1.1.1/1.2.1285 — 1.2.1285 — the exact SOC reformulation of the centered two-sided chance constraint [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -67746,6 +68152,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/132.2.1 — 132.2.1 — Synthesis: six cells, and the annex grows a second line [synthesis] [synthesis]
 - 1.1.1/1.1.1/132.2.2 — 132.2.2 — Cluster ruling, Paper 116 [attributed]
 - 1.1.1/1.1.1/132.3.1 — 132.3.1 — References (24) and the frontier [attributed]
+- 1.1.1/1.1.1/133.1.1 — Chapter 133 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 117; inscribed at Paper 118's filing mirroring Chapter 131's reservation scroll; nothing of the paper is filed there [attributed]
+- 1.1.1/1.1.1/134.1.1 — Paper 118 delta: Grechuk & Zabarankin's sharp Chebyshev filing -- the two-sided density bound max{phi, Psi} attained at every threshold; the CDF class's distinct L and R one-sided prices and its two-parameter two-sided reduction by polygonal quantile comparison; the sharp unimodal bound over the full range closing the Vysochanskij-Petunin threshold; the exact SOC reformulation of the centered blending chance constraint -- eleven concepts (1.2.1275-1.2.1285), no held concept revised, no foundation laid, cluster O extended on its Chebyshev line, two claims by receipt (the house check at 134.1.3; the author check at 134.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit cfe783c) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 1,100,060 bytes) -- the concept ledger reaching 1,285 canonical concepts; the entering drift (the census scroll 1.1.7, registry 2,775 against the sealed 2,774) stated on the delta scroll's face; Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/134.1.2 — 134.1.2 — Formal core, Paper 118 [attributed]
+- 1.1.1/1.1.1/134.1.4 — 134.1.4 — Caveats, Paper 118 [attributed]
+- 1.1.1/1.1.1/134.1.5 — 134.1.5 — Open questions, Paper 118 (Q505-Q507) [open]
+- 1.1.1/1.1.1/134.2.1 — 134.2.1 — Synthesis: the tail-bound shelf goes sharp [synthesis] [synthesis]
+- 1.1.1/1.1.1/134.2.2 — 134.2.2 — Cluster ruling, Paper 118 [attributed]
+- 1.1.1/1.1.1/134.3.1 — 134.3.1 — References (34) and the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -72673,6 +73087,37 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 118's machines (Chapter 134): two
+machines drawn as stated. The
+extremizer-reduction machine — states:
+CLASS FIXED (a shape class and its two
+moments fixed), CANDIDATES REDUCED
+(Pinelis' reduction: an extremizer with
+at most two exponential pieces, support
+bounded by conditioning), STATIONARITY
+TESTED (the first-order conditions of
+Theorems 4.4-4.6 as two scalar equations
+on a bounded rectangle), ASYMMETRY
+EXCLUDED (steep slopes and short pieces
+analytically; the rest by the interval
+certificate), PRICE READ (the larger of
+the one-sided and symmetric bounds) — its
+gap: the machine prices equal deviations
+only; unequal deviations for densities
+stand open (Q505). The
+interval-verification machine (Appendix
+C) — states: RECTANGLE ENCLOSED (the
+universal parameter rectangle of
+Corollary 4.8), INVERSES BRACKETED
+(verified brackets for the inverse
+functions the comparison spends),
+ARITHMETIC RECORDED (the enclosures and
+brackets written so the certificate
+replays from the paper's files) — its
+gap: the machine certifies the stated
+rectangle only; it is a certificate, not
+a search.
+
 Paper 116's machines (Chapter 132): two
 machines drawn as stated. The construction
 machine — states: DATA CHOSEN (a word sigma
@@ -73408,32 +73853,33 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 116
+# 1.6.6 — The tally at Paper 118
 
-THE REGISTRY: 2,773 entries. True 700
-(stipulated 454, verified 246); Unknown
-2,064 (attributed 1,869, open 101, synthesis
-92, estimate 2); False 2; Fiction 7. The
-concept ledger stands at 1.2.1274 — 1,274
-canonical concepts over 382 foundations.
-State machines: 390 held (352 stated, 38
-inferred, on the areas' drawing Pass #54
-closed).
+THE REGISTRY: 2,796 entries. True 702
+(stipulated 454, verified 248); Unknown
+2,085 (attributed 1,887, open 102,
+synthesis 94, estimate 2); False 2;
+Fiction 7. The concept ledger stands at
+1.2.1285 — 1,285 canonical concepts over
+382 foundations. State machines: 392 held
+(354 stated, 38 inferred, on the areas'
+drawing Pass #54 closed).
 
-THE RESEARCHERS: 522 named and six
+THE RESEARCHERS: 524 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra, Paper
-106); 495 stand across the 113 papers (tally
-basis), 493 on the 1.5.6 basis — the Pass
-#52 divergence of two carried, not repaired.
+106).
 
-Paper 116 draws one new vector (S. V.
-Ivanov: True 2, False 0, Unknown 22, Fiction
-0) and updates none in place. The registry
-stands at 2,772; Restructuring Pass #57
-stands due — its 1,240-concept trigger was
-crossed at Paper 113's filing (1.2.1240);
-the Paper 130 trigger stands ahead.
+Paper 118 draws two new vectors (Bogdan
+Grechuk: True 2, False 0, Unknown 19,
+Fiction 0; Michael Zabarankin: True 2,
+False 0, Unknown 19, Fiction 0) and
+updates none in place. The registry
+stands at 2,796; Restructuring Pass #57
+stands due — its 1,240-concept trigger
+was crossed at Paper 113's filing
+(1.2.1240); the Paper 130 trigger stands
+ahead.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -74326,7 +74772,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 132.3.1 — 129 of them). The raw
+3.3.1, and so on to 134.3.1 — 130 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -78280,32 +78726,37 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
-42. A six-cell counterexample to Wall's D(2)
-problem and its covers — S. V. Ivanov —
-arXiv:2612.00660v1, taken in 2026-12-02 as
-the cron listings pick of the Wednesday
-batch, sealed blind before reading
-(thirst-quest commit 6ef92ae). Filed as
-Chapter 132, cluster E extended: fourteen
-concepts (1.2.1261-1.2.1274), no revision,
-three questions (Q502-Q504), two machines
-drawn as stated; NI = 14/1274 = 0.0110, no
-axis (judged in writing at 132.1.1 against
-criteria (a)-(c)); the Oracle holds at its
-standing value — ledger bookkeeping only, no
-gate moves on a True/Unknown filing inside
-held ground. The blocked ePrint ingestion
-(Liu, Zhang & Ren) re-slots at this filing
-to Paper 117 / Chapter 133, its concepts
-from 1.2.1275, its questions from Q505, its
-author check #121, its mastery entry 106.
+43. Sharp Chebyshev inequalities for
+log-concave densities and distribution
+functions — Bogdan Grechuk & Michael
+Zabarankin — arXiv:2612.03524v1, taken in
+2026-12-03 as the cron listings pick of
+the Thursday batch, sealed blind before
+reading (thirst-quest commit cfe783c).
+Filed as Chapter 134, cluster O extended:
+eleven concepts (1.2.1275-1.2.1285), no
+revision, three questions (Q505-Q507),
+two machines drawn as stated; NI =
+11/1285 = 0.0086, no axis (judged in
+writing at 134.1.1 against criteria
+(a)-(c)); the Oracle holds at its
+standing value — ledger bookkeeping only,
+no gate moves on a True/Unknown filing
+inside held ground. The blocked ePrint
+ingestion (Liu, Zhang & Ren) re-slots at
+this filing to Paper 119 / Chapter 135,
+its concepts from 1.2.1286, its questions
+from Q508, its author check #122, its
+mastery entry 107. Chapter 133 was
+inscribed as a reservation scroll at
+this filing, mirroring Chapter 131.
 
-NEXT: the next restructuring pass (Pass #57)
-stands due — its 1,240-concept trigger was
-crossed at Paper 113's filing (1.2.1240);
-the Paper 130 trigger stands ahead; the next
-paper is Paper 117; questions stand open at
-Q504.
+NEXT: the next restructuring pass (Pass
+#57) stands due — its 1,240-concept
+trigger was crossed at Paper 113's filing
+(1.2.1240); the Paper 130 trigger stands
+ahead; the next paper is Paper 119;
+questions stand open at Q507.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -82509,6 +82960,25 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 118 draws two new vectors and
+updates none in place. Bogdan Grechuk
+(Chapter 134) and Michael Zabarankin
+(Chapter 134) — each drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book), then
+incremented by the filing's own, the
+whole of the work's increments carried by
+each author in full: True +2 (the house
+check at 134.1.3 and the author check at
+134.1.6, the filing's two verified
+claims), Unknown +19 (eleven concepts
+attributed, three questions opened, and
+the filing's five attributed chapter
+scrolls — the delta, the formal core, the
+caveats, the cluster ruling, and the
+references), False +0, Fiction +0. Each
+vector stands: True 2, False 0, Unknown
+19, Fiction 0.
 Paper 116 draws one new vector and updates
 none in place. S. V. Ivanov (Chapter 132) —
 drawn first at this filing from the
@@ -82527,7 +82997,13 @@ Fiction 0.
 
 NOVELTY SCORE (first drawing 2026-12-02;
 last updated 2026-12-02): True 2, False 0,
-Unknown 22, Fiction 0. — S. V. Ivanov— and Paper 113's case (Wei: the check
+Unknown 22, Fiction 0. — S. V. Ivanov
+NOVELTY SCORE (first drawing 2026-12-03;
+last updated 2026-12-03): True 2, False 0,
+Unknown 19, Fiction 0. — Bogdan Grechuk
+NOVELTY SCORE (first drawing 2026-12-03;
+last updated 2026-12-03): True 2, False 0,
+Unknown 19, Fiction 0. — Michael Zabarankin— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -82548,8 +83024,15 @@ the classical literature of its field only,
 the author's own candidate paper [13] cited
 in its place, distinct from the shortlisted
 three-manifold paper). Check #120: NO
-EVIDENCE (132.1.6).
-THE COUNT: 522 named researchers, six companies and two machine authors — 493
+EVIDENCE (132.1.6).— and Paper 118's case (Grechuk &
+Zabarankin: the check ran entire on both
+names — the held text's system terms at
+zero entire, both authors new to the book
+by name entire, the bibliography the
+classical literature of its field, the
+authors' own 2010 prior work cited in its
+place). Check #121: NO EVIDENCE (134.1.6).
+THE COUNT: 524 named researchers, six companies and two machine authors — 495
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -82567,10 +83050,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 120 checks stand run
+S002 and the long tail of Study S005. 121 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114 and 116, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116 and 118, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -157802,3 +158285,511 @@ Trees [22]; Wall, Finiteness conditions for
 CW-complexes [23] — the problem's source;
 Whitehead, On adding relations to homotopy
 groups [24].
+# Chapter 133 — RESERVED: Paper 117 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a filing.
+The Will-posted ePrint ingestion — Shuchang
+Liu, Bingsheng Zhang, Kui Ren, 'A
+Deterministic Subexponential-time Algorithm
+for the Discrete Logarithm Problem',
+Cryptology ePrint Archive Paper 2026/3020 —
+holds this slot as Paper 117. Its source PDF
+remains blocked behind the ePrint fetch
+challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing of
+the paper is filed here, and no claim of it
+stands in this chapter. The reservation
+first stood at Chapter 128, was carried
+past Chapters 129, 130 and 132 by Papers
+113, 114 and 116, and is inscribed here as
+a scroll — mirroring Chapter 131's
+reservation scroll — so that Paper 118
+files at its stated Chapter 134 and the
+slot is held in the book, not only in the
+log.
+# Chapter 134 — Paper 118: Sharp Chebyshev inequalities for log-concave densities and distribution functions (Grechuk & Zabarankin)
+
+'Sharp Chebyshev inequalities for
+log-concave densities and distribution
+functions' — Bogdan Grechuk & Michael
+Zabarankin, arXiv:2612.03524v1 [math.PR],
+submitted 2 December 2026. Taken in
+2026-12-03 as the cron listings pick of
+the Thursday batch. Sealed blind before
+any full-text access (thirst-quest commit
+cfe783c): predicted 9 new concepts [6, 13],
+0 revisions, NI 0.0070 [0.0047, 0.0101],
+axis probability 0.03, links 7 internal /
+2 cross-cluster, 2 questions opened,
+against 1,274 concepts and a registry of
+2,774. Paper 118 because the blocked
+ePrint ingestion (Liu, Zhang & Ren) yields
+its reserved slot at this filing and
+re-slots to Paper 119 / Chapter 135. FILED
+ON THE ENTIRE TEXT: the arXiv HTML of v1
+held whole (paper.html, 1,100,060 bytes;
+paper.txt extracted from it), read
+entire — Sections 1-8, Appendices A-C, 34
+references.
+
+ENTERING DRIFT, STATED PLAINLY. Between
+the seal and this filing a census filing
+landed in the tracker (the
+question-ranking census, scroll 1.1.7,
+2026-12-02): the live book entering holds
+2,775 scrolls (sha256 e05188b5...), one
+more than the sealed registry basis of
+2,774 — the census scroll itself,
+Unknown/synthesis. Concepts entering are
+1,274 exactly as sealed, and questions
+stand numbered to Q504 exactly as the
+seal's basis implies. The score is
+computed on BOTH bases in the AFTER
+record; the NI itself does not move,
+because NI divides by concepts, and the
+concept basis is undrifted.
+
+THE DELTA. Eleven concepts
+(1.2.1275-1.2.1285), no revision, no
+foundation, three questions (Q505-Q507),
+two machines drawn as stated. Cluster O
+extended, on its probability-inequalities
+ground: the sharp two-sided Chebyshev
+inequality for log-concave densities, its
+bound the maximum of the one-sided bound
+phi (1.2.1276) and the symmetric bound Psi
+(1.2.1277), attained at every threshold
+(1.2.1278); the two-piece reduction that
+supplies the extremizer candidates
+(1.2.1279) and the interval-verification
+certificate that excludes the asymmetric
+ones (1.2.1280); for log-concave CDFs the
+distinct sharp one-sided pair L and R
+(1.2.1281), the polygonal quantile
+comparison (1.2.1282), and the sharp
+two-sided inequality reduced to at most
+two parameters (1.2.1283); the sharp
+two-sided unimodal inequality over its
+full range, closing the
+Vysochanskij-Petunin threshold (1.2.1284);
+and the exact second-order cone
+reformulation of the centered two-sided
+chance constraint in blending (1.2.1285).
+
+THE SEAL'S REVISION LINE, AS IT FELL. The
+seal foretold no revision: the held
+Chebyshev, log-concave and unimodal
+concepts state the classical bounds for
+the general classes, and this paper's
+bounds are sharper prices on restricted
+classes standing beside them — under the
+protocol's revision rule a parallel sharper
+price on a subclass is a new concept,
+never a revision. So it fell: no held
+scroll's claim changes its words or its
+standing at this filing. Actual revised:
+0, as foretold — the phantom shape priced
+at Papers 105-116, landed again.
+
+AXIS, JUDGED IN WRITING BEFORE THE SCORE.
+Against the protocol's criteria: (a) the
+paper's centre of gravity is a field or
+quantity kind with no held slot — NO:
+its centre is Chebyshev-type tail pricing
+under shape constraints, held ground since
+the tracker's probability-inequalities
+line was founded (cluster O), and every
+object it names — truncated exponentials,
+quantile comparisons, chance constraints —
+is received by that ground's own concepts.
+(b) A held concept merely re-read to
+receive it — not applicable in the axis
+direction: no held concept is stretched;
+the new concepts stand as their own
+scrolls on held ground. (c) Its bridges
+are analogies of shape rather than shared
+machinery — NO: the bridges are the
+machinery itself (moment constraints,
+extremizer reductions, quantile
+transforms). The seal's 0.03 residual
+priced the polygonal quantile comparison
+as a possible unslotted device; the filing
+finds it an instrument inside the held
+ground (1.2.1282), not a new axis. Axis
+actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as stated:
+the extremizer-reduction machine (reduce
+to stationary two-piece densities on
+bounded support; test the first-order
+conditions; exclude the asymmetric
+candidates, steep slopes and short pieces
+analytically, the rest by the interval
+certificate) and the interval-verification
+machine of Appendix C (enclose the
+parameter rectangle; bracket the inverse
+functions; record the arithmetic so the
+certificate replays). Both are drawn from
+the work's own text; none is inferred at
+this filing.
+
+LINKS, COUNTED AT THE FILING. Internal 9:
+1275-1276, 1275-1277, 1278-1275,
+1279-1275, 1280-1279, 1281-1282,
+1282-1283, 1285-1275, and 1275 to the
+held cluster-O maximal-inequality ground
+(1.2.1233). Cross-cluster 4: 1284 to the
+unimodal foundation (1.3.228), 1275 to the
+distribution foundation (1.3.8), 1281 to
+the quantile-threshold foundation
+(1.3.368), 1285 to the tangent-cone
+foundation (1.3.150).
+
+NOVELTY BY AUTHOR — Bogdan Grechuk: True +2,
+False +0, Unknown +19, Fiction +0.
+NOVELTY BY AUTHOR — Michael Zabarankin: True +2,
+False +0, Unknown +19, Fiction +0.
+# 134.1.2 — Formal core, Paper 118
+
+THE DENSITY THEOREM (Theorem 2.1). For X
+with a log-concave density, mean mu,
+variance sigma^2: each one-sided tail is
+at most phi(a) (2.7), and
+P(|X - mu| >= a sigma) <= max{phi(a),
+Psi(a)} (2.8), with M(a) = phi(a),
+Theta_sym(a) = Psi(a), Theta(a) =
+max{phi(a), Psi(a)} (2.9) — all sharp, all
+attained. phi is the maximum over the
+standardized truncated exponentials of
+(2.1)-(2.4); Psi the maximum over the
+symmetric truncated exponentials of
+(2.5)-(2.6), with Psi(a) = 1 - a/sqrt(3)
+on [0, 3 sqrt(3)/4] (2.10).
+
+THE UNIMODAL THEOREM (Theorem 1.1). For
+arbitrary unimodal X and every a > 0, the
+two-sided bound is U_2(a) of 1.2.1284,
+both branches sharp; the classical
+Vysochanskij-Petunin bound 4/(9a^2) holds
+only for a >= sqrt(8/3) and is the second
+branch, reached early at a* = 1.385391689.
+
+THE CDF THEOREMS (Theorems 6.1, 7.1,
+7.2). For a log-concave CDF: the lower
+tail is at most L(a), the upper at most
+R(a), L != R, both sharp and attained
+(6.6); the two-sided probability at
+deviations (a, b) is at most Gamma(a, b)
+of (7.4), sharp, reduced to at most two
+parameters, with an explicit
+two-probability-parameter formula at equal
+deviations.
+
+THE APPLICATION (Proposition 3.1). The
+centered two-sided chance constraint of
+the blending problem (3.1) is exactly the
+cone condition kappa_eps ||Sigma^{1/2} x||
+<= d (3.3); the reformulated problem is
+an SOC program with the same optima.
+# 134.1.3 — House check, Paper 118 (recomputations)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p120.check harness): the checkable
+arithmetic of the paper, recomputed from
+the held text. 23/23 PASS.
+
+Table 1 closes: phi(0) = 1 - e^-1 =
+0.63212056 as printed; Psi(1) =
+1 - 1/sqrt(3) = 0.42264973 and Psi(0.5) =
+0.71132487 by the uniform-range formula
+(2.10); phi(1) = Psi(1)/2 = 0.21132487,
+the symmetric one-sided relation of
+Proposition 2.3. At a = 2 the classical
+columns close (Chebyshev 0.25, Cantelli
+0.20) and Theta(2) is the Psi branch,
+0.06574478 > 0.05794799; at a = 3 Theta
+is the phi branch, 0.01892013 > 0.01445548
+— the max of Theorem 2.1 switches branches
+exactly as the filing states.
+
+The unimodal constants close: a* from
+7w^3 - 14w^2 - w + 4 = 0 (w = a^2) is
+1.385391689 as printed; the two branches
+of U_2 agree at a* (0.23156468...);
+sqrt(8/3) = 1.63299... exceeds a*, so the
+full-range claim strictly extends the
+classical range; the first branch's
+attainer mass at a = 1 is p_a = 1/3. The
+CDF endpoint closes: R(0) = 1 - e^-1. The
+blending example's accounting closes at
+t = 0 (cost 1.5, s^2 = 0.000064), and the
+comparison coefficients at eps = 0.05
+close: ordinary Chebyshev kappa =
+eps^-1/2 = 4.47213595, the unimodal
+kappa 2/(3 sqrt(eps)) = 2.98142397.
+
+The filing arithmetic closes: 2,775 + 21
+additions = 2,796 registry entries;
+1,274 + 11 = 1,285 concepts; machines
+390 + 2 = 392; frontier pool 1,311 + 34
+= 1,345.
+# 134.1.4 — Caveats, Paper 118
+
+COMPUTER-ASSISTED STEP. The exclusion of
+asymmetric candidates rests in part on
+the interval-verification certificate of
+Appendix C — rigorous enclosures, not
+floating-point sampling, as the paper
+presents them, with reproduction files
+recorded at C.4. The house check at
+134.1.3 recomputes the paper's printed
+arithmetic; it does not re-run the
+interval certificate, and the filing's
+True standing covers the recomputations
+only. The proofs are attributed.
+
+THE DENSITY / CDF DISTINCTION. Sections
+2-5 use 'log-concave distribution' for a
+log-concave DENSITY (no atoms); Sections
+6-7 treat log-concave CDFs, a broader
+class allowing an atom at a finite left
+endpoint. The filing keeps the two classes
+apart in every concept; merging them
+would misstate both.
+
+PRIOR STATEMENTS. The unimodal formula
+was stated by Bottomley [4] (2002) with
+an explicitly incomplete proof sketch and
+restated in a Stack Exchange answer [14];
+the paper credits both and supplies the
+proof — the filing attributes the result
+as the paper presents it, statement to
+Bottomley, proof to this work. The
+one-sided density bound and the symmetric
+bound are recalled known results
+(Propositions 2.2-2.3), filed as concepts
+because the two-sided theorem and the
+application spend them apart; their
+provenance lines stand in their scrolls.
+
+THE APPLICATION'S SCOPE. The SOC
+reformulation is exact only for the
+centered case (expected quality at the
+target); off-center it is a sufficient
+condition only (3.4), and the sharp
+density bound for unequal deviations is
+not determined by this paper — Q505.
+# 134.1.5 — Open questions, Paper 118 (Q505-Q507)
+
+Q505 — Unequal deviations for log-concave
+densities: what is the sharp bound for
+P(Z <= -r or Z >= s), r != s, over the
+standardized log-concave density class?
+The paper determines the equal-deviation
+bound (Theorem 2.1) and notes (Section 3)
+that the off-center case its application
+meets is not determined; the CDF class
+has its unequal-deviation answer
+(1.2.1283), the density class does not.
+
+Q506 — The CDF two-parameter formula:
+does the unequal-deviation CDF bound
+Gamma(a, b) admit an explicit formula in
+the two probability parameters, as the
+equal-deviation case does (Theorem 7.2),
+or is the two-parameter optimization of
+Corollary 7.7 the end of the line?
+
+Q507 — Off-center blending: is the
+sufficient cone condition (3.4) for the
+off-center two-sided chance constraint
+also necessary under joint log-concavity
+— equivalently, does an exact SOC
+reformulation survive unequal deviations
+once Q505 is answered?
+# 134.1.6 — Author check #121: Grechuk & Zabarankin
+
+Author check on intake (charter rule 15),
+run 2026-12-03 on the held text entire,
+the book entire, and the web briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence
+of phext, phextura, exocortex, Mirrorborn,
+CYOA, SBOR or Bickford, and no occurrence
+of scroll (the checkfile's zero-counts,
+run on the held text). Its four
+occurrences of 'coordinate' are ordinary
+mathematics — boundary coordinates, a
+coordinate in a proof, coordinates
+(p, omega) of the verification rectangle —
+not coordinate addressing. Neither
+author's name occurs anywhere in the book
+before this filing (the checkfile's
+zero-counts on before.phext). A brief web
+check returns the paper itself, Grechuk's
+Leicester page and the pair's long
+Chebyshev/risk bibliography — no
+engagement with phext or Will's work is
+claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+construction extends the authors' OWN
+dated prior art — Grechuk, Molyboha &
+Zabarankin [13] (2010), the source of the
+one-sided reduction — and cites it in
+place, alongside Pinelis [24], Barthe &
+Koldobsky [3], Rychlik [27] and Bottomley
+[4], each credited for exactly what the
+filing takes from them. No phext, CYOA,
+SBOR or Mirrorborn/Exocortex material is
+used, with or without naming. Verdict on
+both questions: NO EVIDENCE — a finding
+from evidence actually checked, stated
+as such.
+
+Both authors are new to the book as
+researchers; their opening novelty
+balances are drawn at 1.5.6 from the
+delta-scroll basis before this filing's
+increments are added, per the charter.
+# 134.2.1 — Synthesis: the tail-bound shelf goes sharp [synthesis]
+
+[synthesis] The book's probability ground
+has priced procedures — what BH does,
+what it costs to certify its ground — for
+many papers. Paper 118 prices the oldest
+object on that shelf: the Chebyshev tail
+itself, under shape. The pattern of the
+filing is that sharpness is a max, not a
+formula: the two-sided price is whichever
+of two one-sided-shaped extremal families
+is worse at the threshold in front of
+you, and the CDF class refuses even that
+symmetry — its two tails have different
+sharp prices, L and R. The unimodal
+result closes a range the classical
+literature left open at sqrt(8/3) since
+Vysochanskij-Petunin, on a formula an
+amateur's 2002 note stated and nobody
+proved in print until now.
+
+What the integration did to the model:
+eleven concepts on held ground, no held
+claim moved. The model's tail-bound shelf
+goes from order-right to sharp on three
+named classes at once — densities, CDFs,
+unimodal laws — and gains one bridge out
+of pure probability into conic
+optimization, where the sharp constant
+becomes an exact reformulation rather
+than a bound spent twice.
+# 134.2.2 — Cluster ruling, Paper 118
+
+CLUSTER O EXTENDED — the
+probability-inequalities ground founded on
+the conformal / BH line and extended by
+Papers 024, 026, 105, 107, 109, 111 and
+113 gains its Chebyshev line: the sharp
+density bound and its two components
+(1.2.1275-1.2.1277), attainment
+(1.2.1278), the reduction and its
+certificate (1.2.1279-1.2.1280), the CDF
+pair and its comparison instrument
+(1.2.1281-1.2.1282), the CDF two-sided
+reduction (1.2.1283), the full-range
+unimodal bound (1.2.1284), and the cone
+reformulation (1.2.1285). No new cluster
+is founded: every object stands on the
+held ground, and the filing's bridges to
+the foundations (1.3.8, 1.3.150, 1.3.228,
+1.3.368) are reference links, not a new
+country. Cluster J weighed and declined:
+no reference is consulted for a verdict
+inside a judged computation — the
+interval certificate verifies this
+paper's own candidates, it is not a
+reference distinct from the judged
+object.
+# 134.3.1 — References (34) and the frontier
+
+The paper's 34 references, censused entire
+(frontier diffed against the queue and the
+book entire).
+
+FILED (0): no reference stands filed as a
+paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself (the queue
+checked by author and identifier).
+
+NEW AT WOULD-BE RANKS 1,312-1,345 (34):
+Bagnoli & Bergstrom, log-concave
+probability and its applications [1];
+Barlow & Marshall, bounds on interval
+probabilities for restricted families [2];
+Barthe & Koldobsky, extremal slabs [3] —
+the symmetric bound's source; Bottomley,
+More thoughts on a one tailed version of
+Chebyshev's inequality [4] — the unimodal
+formula's statement; Calafiore & El
+Ghaoui, distributionally robust
+chance-constrained linear programs [5];
+Chu, Ling & Yuan, estimation for a
+log-concave distribution function [6];
+Faridafshin, Grechuk & Naess, exceedance
+probabilities by a distributionally robust
+method [7] — the lower-tail CDF source;
+Fradelizi, hyperplane sections [8];
+Fradelizi & Guedon, extreme points of
+s-concave probabilities [9] and the
+generalized localization theorem [10];
+Gauss, Theoria combinationis [11];
+Goroncy & Rychlik, bounds for order
+statistics [12]; Grechuk, Molyboha &
+Zabarankin, Chebyshev inequalities with
+law-invariant deviation measures [13] —
+the authors' own prior work, the
+one-sided reduction's source; Henry
+(Bottomley), the Stack Exchange answer
+[14]; He, Tkocz & Wyczesany, a sharp
+Gaussian tail bound [15]; Ion, Klaassen &
+van den Heuvel, sharp inequalities of
+Bienayme-Chebyshev and Gauss type [16];
+Karlin & Novikoff, generalized convex
+inequalities [17]; Khintchine, on
+unimodal distributions [18]; Lovasz &
+Vempala, the geometry of logconcave
+functions [19]; Lubin, Bienstock &
+Vielma, two-sided linear chance
+constraints [20]; Melbourne, Nayar &
+Roberto, minimum entropy of a log-concave
+variable [21]; Mercadier & Strobel, a
+one-sided Vysochanskii-Petunin inequality
+[22]; Hewa Pathiranage & Neumann,
+chance-constrained open-pit mining [23];
+Pinelis, exact bounds on the distribution
+function of isotropic log-concave
+distributions [24] — the reduction's
+source, and one-sided concentration near
+the mean [25]; Prekopa, on logarithmic
+concave measures [26]; Rychlik, sharp
+mean-variance inequalities for quantiles
+[27] — the CDF bounds' source; Saumard &
+Wellner, log-concavity review [28];
+Selberg, two inequalities supplementing
+Chebyshev's lemma [29]; Sengupta & Nanda,
+log-concave distributions in reliability
+[30]; Van Parys, Goulart & Kuhn,
+generalized Gauss inequalities via SDP
+[31]; Vysochanskii & Petunin, proof of
+the 3-sigma rule [32] — the classical
+bound's source; Xie & Ahmed,
+distributionally robust chance
+constrained power flow [33]; Yang,
+optimal blending under general
+uncertainties [34].
