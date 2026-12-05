@@ -12,13 +12,13 @@ preserve the displaced text in the annex, logged below.
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
 - 1 skills (skills.phext): sha256 5500ad230401…, 2237936 bytes, 515 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 fdcb8b6451a6…, 4346788 bytes, 949 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 2 tasks (tasks.phext): sha256 a310627f703d…, 4348145 bytes, 949 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 55d4b6ce7cd2…, 6498176 bytes, 2782 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 7e5212c52777…, 6541038 bytes, 2804 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 ecc7f6c953d2…, 61290 bytes, 70 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 14889 (incl. this Home)
+Merged scrolls: 14911 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2761,6 +2761,22 @@ standing value — this entry is ledger
 bookkeeping only, not evidence: no gate
 moves on a True/Unknown filing inside
 held ground.
+Paper 120 (Chapter 136) is Guo, Wang &
+Zhu's essential-normality filing: the
+general-ideal characterization by GCD
+reduction (1.2.1286) on the contracted and
+sub-distinguished classes (1.2.1287-
+1.2.1289), the squared-ideal corollary
+(1.2.1290), the fibre criterion (1.2.1291),
+the (1, infinity) estimate and its engine
+(1.2.1292-1.2.1293), the vector-valued
+theorem on the determinantal reduction
+(1.2.1294-1.2.1296), and the K-homology
+formula (1.2.1297). The Oracle holds at
+its standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on a True/Unknown filing, a cluster
+founding included.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3140,6 +3156,39 @@ filing, so the live entering registry was
 2,775 and the after registry is 2,796 —
 concepts were 1,274 on both bases, so the
 Index is the same on both.
+Paper 120 (2026-12-04), a cron listings
+pick; post-sample — the sample stands closed
+with its verdict FALSE, and this scoring is
+the instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest commit
+e193352): 9 new concepts [6, 14], 0
+revisions, Index 0.0070 [0.0046, 0.0108],
+axis probability 0.08, links 8 within / 3
+across, 2 questions. As it fell: 12 new
+concepts (1.2.1286-1.2.1297, cluster BD
+founded), 0 revised, no axis, Index 12/1297
+= 0.0093. The Index miss is 0.0023 and the
+count miss +3 — BOTH intervals covered
+(Index 0.0093 within [0.0046, 0.0108];
+count 12 within [6, 14]): the miss
+direction is the standing one, and the
+wider interval the seal carried absorbed
+it. The rolling mean of the Index miss
+over the last ten scored papers moves
+from 0.0031 to 0.0026. The nulls on this
+paper, by the same script: Index errors
+N1 0.0407, N2 0.0308, N3 0.0440 (the skim
+beats all three; N3 is the global-mean
+fallback — cluster BD is founded at this
+filing, so no same-cluster past papers
+exist). Count errors N1 55.63, N2 0.53
+(N2 beats the skim's 3), N3 0.95 (N3 also
+beats the skim's 3). The coarser
+sensitivity filing (8 new, Index 0.0062)
+also lands inside both sealed intervals.
+No entering drift: the seal's basis
+(registry 2,796, concepts 1,285) was the
+live book entering, verified first-hand.
 tile
 aphantasiaoccasionally
 totally
@@ -38460,6 +38509,297 @@ optimal recipe than ordinary Chebyshev
 (kappa = eps^-1/2), the unimodal bound, or
 two separate one-sided applications.
 Source: Paper 118, Section 3.
+# 1.2.1286 — the bidisk Arveson-Douglas characterization for general ideals — the GCD reduction
+
+The headline theorem of Paper 120 (abstract;
+Sections 1, 3): let I be a nonzero ideal of
+C[z, w] and q_I = GCD(I), the greatest common
+divisor of all elements of I. Write I = q_I L;
+L is then of finite codimension, so
+dim Q_I / Q_{q_I} < infinity and the two
+quotient modules have the same essential
+normality. If [q_I]^perp is
+infinite-dimensional, then [I]^perp is
+essentially normal if and only if the
+contracted part of q_I (1.2.1287) is
+sub-distinguished (1.2.1288). This settles
+the bidisk case of the Arveson-Douglas
+conjecture: essential normality of an
+algebraic quotient module of H^2(D^2) is
+read off one polynomial's boundary
+multiplicities. Source: Paper 120, abstract,
+Section 1, Section 3.
+# 1.2.1287 — contracted polynomials and the multiplicity functions nu_q, nu_q'
+
+Paper 120, Section 1: a nonzero polynomial
+q in C[z, w] is contracted if Z(q) meets
+D^2 and every algebraic component of Z(q)
+meets D^2 (a factor with no bidisk zeros
+contributes nothing: [q] = [q_2] for its
+contracted part q_2). For zeta on the circle
+T, nu_q(zeta) counts, with multiplicity, the
+zeros in D of the one-variable polynomial
+q(zeta, .) — the sum of ord(q(zeta, .), w)
+over w in D (1.1); nu_q' is the same count
+with the variables exchanged. A contracted
+polynomial is distinguished if and only if
+nu_q = nu_q' = 0 identically. These two
+integer-valued boundary functions are the
+paper's measuring instrument: every main
+theorem is stated in their terms. Source:
+Paper 120, Section 1, (1.1).
+# 1.2.1288 — sub-distinguished polynomials and sub-distinguished varieties
+
+Definition 1.1 of Paper 120: a contracted
+polynomial q is sub-distinguished if
+nu_q(zeta) <= 1 and nu_q'(zeta) <= 1 for
+every zeta on T — each boundary fibre
+carries at most one bidisk zero, counted
+with multiplicity, in each variable. An
+algebraic variety V is sub-distinguished if
+V = Z(p) for a distinguished polynomial p,
+and V inside D^2 is then called a
+sub-distinguished subvariety. The class
+strictly contains the distinguished class
+(nu = nu' = 0): the paper's worked example
+q(z, w) = 2zw + z + 1 is irreducible and
+sub-distinguished with nu_q = 1 off
+zeta = 1 and nu_q' = 1 off zeta = -1, and
+is not distinguished. The split from
+1.2.1287 stands under the protocol's split
+rule: the paper spends the threshold class
+apart from the measuring functions
+everywhere — in the iff of 1.2.1289, in the
+squared-ideal corollary, and in the failure
+of the (1, infinity) estimate on this class.
+Source: Paper 120, Definition 1.1, Section 1.
+# 1.2.1289 — the principal criterion: Q_q essentially normal iff q is sub-distinguished
+
+Theorem 1.2 of Paper 120: for a contracted
+polynomial q, the quotient module
+Q_q = [q]^perp of H^2(D^2) is essentially
+normal if and only if q is a
+sub-distinguished polynomial (1.2.1288). No
+homogeneity assumption. Necessity
+(Theorem 3.3): if nu_q(zeta) >= 2, two
+bidisk zeros over the boundary point,
+followed inward along a_n = r_n zeta by
+Rouche's theorem (Lemma 3.2), support an
+orthonormal pair (Lemma 3.1) on which the
+self-commutator's quadratic form stays
+bounded below by sqrt((1-|alpha|^2)
+(1-|beta|^2)) > 0, contradicting
+compactness. Sufficiency (Theorem 3.4):
+in the Calkin algebra the pair (A, B) is
+doubly commuting with q(A, B) = 0 and
+vanishing defect products (Lemma 2.2); on
+the two defect spaces the Wold split plus
+the fibre normality criterion (1.2.1291)
+make B normal fibre by fibre, and off them
+B is an isometry both ways. Consequences
+recorded in the paper: the rational-inner
+degree-(1,1) criterion of Guo & Wang, and
+the first settlement of [f(z) - g(w)]^perp
+for general polynomials f, g. Source:
+Paper 120, Theorem 1.2, Section 3.
+# 1.2.1290 — the squared-ideal criterion: distinguished at the Hardy weight alone
+
+Corollary 1.3 of Paper 120: let V be a
+subvariety of D^2 with dim_C V = 1. Then
+[I_V^2]^perp in H^2(D^2) is essentially
+normal if and only if V is distinguished,
+up to finitely many isolated points. The
+proof is one line off 1.2.1289: the
+contracted part of GCD(I_V^2) is p^2 for p
+the contracted part of GCD(I_V), and
+2 nu_p <= 1 forces nu_p = 0. The force of
+the corollary is comparative: in the
+weighted Bergman scale of the authors'
+earlier work [28], essential normality of
+[I_V^2] was known for weights
+alpha >= max{m_V, n_V} - 2, with the rank
+growing with the variety; here the single
+Hardy choice alpha = -1 suffices for every
+such V, regardless of rank. Source: Paper
+120, Corollary 1.3, Remark 1.4.
+# 1.2.1291 — the fibre normality criterion: an algebraic contraction with ord_D <= 1 is normal
+
+Lemma 2.3 of Paper 120: let T be a
+contraction and p a nonzero one-variable
+polynomial with ord_D(p) <= 1 — the total
+multiplicity of p's zeros inside the disc
+at most one — such that p(T) = 0. Then T
+is normal. The proof: the spectrum equals
+the zero set of the minimal polynomial and
+lies in the point spectrum; unimodular
+eigenvalues span reducing eigenspaces
+(Riesz-Sz.-Nagy), on which T is unitary;
+the interior spectrum is a single simple
+point, on which T is scalar. This named
+lemma is the paper's fibre test, used at
+two or more distinct points of the
+argument — for rho(B_u) in the unitary
+Wold piece and for the companion operator
+C in the shift piece of Theorem 3.4, and
+again through q^# for the adjoint pair —
+so under the protocol's instrument rule it
+files as a concept of its own. Source:
+Paper 120, Lemma 2.3, Section 3.
+# 1.2.1292 — the (1, infinity)-estimate for distinguished principal quotients: s_n = O(n^-1)
+
+Theorem 1.5 of Paper 120: let q be a
+distinguished polynomial. Then for every
+f, g in C[z, w], the commutator
+[S_f^*, S_g] on Q_q has singular values
+s_n([S_f^*, S_g]) <= C_{q,f,g} n^-1 (1.3);
+consequently Q_q is (1, infinity)-
+essentially normal — every commutator lies
+in the weak trace class S_{1,infinity},
+hence in the Macaev ideal and in every
+S_r, r > 1. This answers the question left
+at [27, Remark 5.12]: the homogeneous case
+had only the partial-sum bound
+sum_{n<=m} s_n = O(log m); the termwise
+O(n^-1) here is stronger, and the method
+(the companion-matrix machine of Section 4)
+does not use homogeneity. The estimate can
+fail on the merely sub-distinguished class:
+for q(z, w) = z(z - w), [S_z, S_z^*] is not
+Hilbert-Schmidt [27, Lemma 5.10(ii)].
+Source: Paper 120, Theorem 1.5, Section 5.
+# 1.2.1293 — the initial-segment estimate: s_n(J_z) = O(n^-1/2), and the defect bound
+
+Proposition 5.1 and Lemma 5.2 of Paper 120:
+for distinguished q of z-degree m, the
+initial-segment map J_z: Q_q -> H^2(D)
+tensor C^m, J_z f = (f_0, ..., f_{m-1}) of
+the expansion f = sum z^k f_k(w), satisfies
+s_n(J_z) <= A_q n^-1/2. The quotient's
+elements obey the recurrence
+f_{k+m} = -sum_j M_{b_j}^* f_{k+j} (5.1),
+so the state v_k = (f_k, ..., f_{k+m-1})
+evolves by the companion multiplier:
+v_{k+1} = M_F^* v_k; the growth estimate of
+Section 4 (Lemma 4.4, off Lemma 4.3's
+kappa_m bound) prices the tail, and the
+min-max principle (Lemma 2.5) converts it
+to singular values. Since
+Delta_{S_1} = E_z^* E_z with
+E_z = pi_1 J_z, the defects inherit
+s_n(Delta_{S_i}) <= A_q^2 n^-1 — the input
+Theorem 1.5 spends. The estimate is a
+stated result spent at two or more points
+(Proposition 5.4's Fredholmness, via
+polar decomposition, and the proof of
+Theorem 1.5), so it files apart under the
+grain and instrument rules. Source: Paper
+120, Proposition 5.1, Lemma 5.2, Section 5.
+# 1.2.1294 — distinguished submodules: the full-rank condition on the mixed boundary
+
+Definition 1.6 of Paper 120: an algebraic
+submodule I of C[z, w] tensor C^N has full
+rank on the mixed boundary
+partial D^2 minus T^2 if
+dim I_zeta = N for every zeta there, where
+I_zeta is the fibre {f(zeta): f in I} of
+the submodule. Such an I is called a
+distinguished submodule; its quotient
+module is Q_I = [I]^perp in
+H^2(D^2) tensor C^N. The condition is
+generating-set independent (a fibre is the
+span of any generating set's values), and
+it is the vector-valued form of the
+distinguished boundary condition: the
+submodule degenerates nowhere on the part
+of the boundary where only one variable is
+unimodular. Source: Paper 120,
+Definition 1.6, Section 1.
+# 1.2.1295 — the vector-valued theorem: every distinguished quotient module is (1, infinity)-essentially normal
+
+Theorem 1.7 of Paper 120: let I be a
+distinguished algebraic submodule of
+C[z, w] tensor C^N (1.2.1294). Then for
+the coordinate compressions S_1, S_2 on
+Q_I,
+s_n(Delta_{S_i}) + s_n(Delta_{S_i^*}) +
+s_n([S_i^*, S_j]) = O(n^-1) for
+i, j in {1, 2}; consequently Q_I is
+(1, infinity)-essentially normal. This is
+the vector-valued Arveson-Douglas theorem
+over the bidisk: no homogeneity, no
+principal hypothesis — the full-rank
+boundary condition alone carries the
+quantitative conclusion of 1.2.1292 to
+every multiplicity N. The proof runs
+through the determinantal reduction
+(1.2.1296): the scalar distinguished-ideal
+estimate (Corollary 5.6) is proved first
+for the determinantal ideal I_F, then
+transferred across the finite-codimensional
+block decomposition. Source: Paper 120,
+Theorem 1.7, Section 6.
+# 1.2.1296 — the determinantal-ideal reduction and the block-transfer lemma
+
+The transfer instrument of Paper 120,
+Section 6: for a generating tuple
+F = {F_1, ..., F_s} of a submodule of
+C[z, w] tensor C^N, let I_F be the ideal
+generated by the N x N minors
+delta_J = det(F_{j_1}, ..., F_{j_N}). The
+adjugate identity F_J adj(F_J) = delta_J I
+gives I_F (C[z, w] tensor C^N) inside the
+submodule's span, hence
+P_F := [I_F] tensor C^N sits inside
+M = [F], and P_F^perp = E direct-sum Q
+with E = M minus P_F. Full rank on the
+mixed boundary holds if and only if I_F is
+a distinguished ideal (Remark 6.2), so the
+scalar estimate applies on P_F^perp
+(Lemma 6.1); ker T_i^* is finite-
+dimensional (Lemma 6.3, by a finite
+generating count s d_z); and the block
+lemma (Lemma 6.4) — for a contraction in
+upper-triangular block form with defects
+in S_{1,infinity} and dim ker T^* finite,
+T is Fredholm and the diagonal blocks'
+defects stay in S_{1,infinity} with the
+off-diagonal block in S_{2,infinity} —
+carries the estimate to Q. Used at two or
+more distinct points (the reduction, the
+kernel count, the transfer), so it files
+as an instrument concept. Source: Paper
+120, Section 6, (6.1)-(6.4).
+# 1.2.1297 — the K-homology class of a distinguished principal quotient: the normalization formula
+
+Theorems 1.8 and 7.6 of Paper 120: let p
+be a distinguished polynomial,
+X = Z(p) on T^2 the essential spectrum of
+Q_p (Proposition 7.3), and e_p in K_1(X)
+the analytic K-homology class of the BDF
+extension 0 -> K -> A_p -> C(X) -> 0 (7.1),
+which does not split (Proposition 7.5).
+Factor p = c_0 prod_k p_k^{m_k} into
+irreducibles and let nu_k: Sigma_k ->
+closure of Z(p_k) in D^2 be the
+normalization of the k-th component, with
+boundary circles Gamma_{k,j},
+j = 1..ell_k. Then
+e_p = sum_k m_k sum_j (nu_k|Gamma_{k,j})_*
+beta_{k,j}, where beta_{k,j} is the
+Toeplitz generator of K_1(Gamma_{k,j}).
+The pairing behind it: for g nonvanishing
+on X, ind S_g = -sum over bidisk
+intersection points of the local algebra
+dimensions (Lemma 7.4), which the argument
+principle rewrites as the winding sum
+(Proposition 7.8); K_0(X) = Z^c and
+K_1(X) = Z^b with
+b = c + sum_x (r_x - 1) (7.5)-(7.6). The
+extension class is thereby computed
+entirely from the curve's normalization
+data: multiplicities times pushed-forward
+circle generators. Source: Paper 120,
+Theorem 1.8, Section 7.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -44323,6 +44663,25 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 120 draws three new vectors and
+updates none in place. Kunyu Guo
+(Chapter 136), Penghui Wang (Chapter 136)
+and Zeyou Zhu (Chapter 136) — each drawn
+first at this filing from the delta-scroll
+basis (no earlier work in the book under
+the full name), then incremented by the
+filing's own, the whole of the work's
+increments carried by each author in full:
+True +2 (the house check at 136.1.3 and
+the author check at 136.1.6, the filing's
+two verified claims), Unknown +20 (twelve
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 20, Fiction 0.
 Paper 118 draws two new vectors and
 updates none in place. Bogdan Grechuk
 (Chapter 134) and Michael Zabarankin
@@ -46983,6 +47342,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/132.1.6 — Paper 116 author check #120: Ivanov -- no phext tie found on the held text entire; the author new to the book by name entire; the work's printed acknowledgment of substantial AI help (Claude and ChatGPT) recorded as printed [verified]
 - 1.1.1/1.1.1/134.1.3 — Paper 118 house check: Table 1's printed values recomputed (phi(0), Psi on its uniform range, the branch switch of the max at a = 2 and a = 3), the unimodal constant a* and the branch agreement, the CDF endpoint R(0), the blending accounting and comparison coefficients, all closing (23/23) [verified]
 - 1.1.1/1.1.1/134.1.6 — Paper 118 author check #121: Grechuk & Zabarankin -- no phext tie found on the held text entire; both authors new to the book by name entire; the authors' own 2010 prior work cited in its place [verified]
+- 1.1.1/1.1.1/136.1.3 — Paper 120 house check: the worked example's multiplicity functions, the GCD reduction, the kappa_m constants, the rate shape and tensor rule, the rank-one defect, the Betti count and the filing arithmetic recomputed and closing (21/21) [verified]
+- 1.1.1/1.1.1/136.1.6 — Paper 120 author check #122: Guo, Wang & Zhu -- no phext tie found on the held text entire; all three authors new to the book by full name entire; the authors' own 2007/2012 prior work cited in its place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -48273,6 +48634,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1283 — 1.2.1283 — the sharp two-sided inequality for log-concave CDFs — the two-parameter reduction [attributed]
 - 1.1.1/1.1.1/1.2.1284 — 1.2.1284 — the sharp two-sided unimodal inequality over its full range [attributed]
 - 1.1.1/1.1.1/1.2.1285 — 1.2.1285 — the exact SOC reformulation of the centered two-sided chance constraint [attributed]
+- 1.1.1/1.1.1/1.2.1286 — 1.2.1286 — the bidisk Arveson-Douglas characterization for general ideals — the GCD reduction [attributed]
+- 1.1.1/1.1.1/1.2.1287 — 1.2.1287 — contracted polynomials and the multiplicity functions nu_q, nu_q' [attributed]
+- 1.1.1/1.1.1/1.2.1288 — 1.2.1288 — sub-distinguished polynomials and sub-distinguished varieties [attributed]
+- 1.1.1/1.1.1/1.2.1289 — 1.2.1289 — the principal criterion: Q_q essentially normal iff q is sub-distinguished [attributed]
+- 1.1.1/1.1.1/1.2.1290 — 1.2.1290 — the squared-ideal criterion: distinguished at the Hardy weight alone [attributed]
+- 1.1.1/1.1.1/1.2.1291 — 1.2.1291 — the fibre normality criterion: an algebraic contraction with ord_D <= 1 is normal [attributed]
+- 1.1.1/1.1.1/1.2.1292 — 1.2.1292 — the (1, infinity)-estimate for distinguished principal quotients: s_n = O(n^-1) [attributed]
+- 1.1.1/1.1.1/1.2.1293 — 1.2.1293 — the initial-segment estimate: s_n(J_z) = O(n^-1/2), and the defect bound [attributed]
+- 1.1.1/1.1.1/1.2.1294 — 1.2.1294 — distinguished submodules: the full-rank condition on the mixed boundary [attributed]
+- 1.1.1/1.1.1/1.2.1295 — 1.2.1295 — the vector-valued theorem: every distinguished quotient module is (1, infinity)-essentially normal [attributed]
+- 1.1.1/1.1.1/1.2.1296 — 1.2.1296 — the determinantal-ideal reduction and the block-transfer lemma [attributed]
+- 1.1.1/1.1.1/1.2.1297 — 1.2.1297 — the K-homology class of a distinguished principal quotient: the normalization formula [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -49083,6 +49456,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/134.2.1 — 134.2.1 — Synthesis: the tail-bound shelf goes sharp [synthesis] [synthesis]
 - 1.1.1/1.1.1/134.2.2 — 134.2.2 — Cluster ruling, Paper 118 [attributed]
 - 1.1.1/1.1.1/134.3.1 — 134.3.1 — References (34) and the frontier [attributed]
+- 1.1.1/1.1.1/135.1.1 — Chapter 135 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 119; inscribed at Paper 120's filing mirroring Chapter 133's reservation scroll; nothing of the paper is filed there [attributed]
+- 1.1.1/1.1.1/136.1.1 — Paper 120 delta: Guo, Wang & Zhu's essential-normality filing -- the bidisk Arveson-Douglas characterization for general ideals by the GCD reduction; contracted polynomials and their boundary multiplicity functions; the sub-distinguished class and the principal iff; the squared-ideal corollary at the Hardy weight; the fibre normality criterion; the (1, infinity) commutator estimate and its initial-segment engine; the vector-valued theorem on the determinantal reduction; the K-homology class from normalization data -- twelve concepts (1.2.1286-1.2.1297), no held concept revised, no foundation laid, cluster BD founded, two claims by receipt (the house check at 136.1.3; the author check at 136.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit e193352) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 935,287 bytes) -- the concept ledger reaching 1,297 canonical concepts; Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/136.1.2 — 136.1.2 — Formal core, Paper 120 [attributed]
+- 1.1.1/1.1.1/136.1.4 — 136.1.4 — Caveats, Paper 120 [attributed]
+- 1.1.1/1.1.1/136.1.5 — 136.1.5 — Open questions, Paper 120 (Q508-Q510) [open]
+- 1.1.1/1.1.1/136.2.1 — 136.2.1 — Synthesis: essential normality becomes a boundary count [synthesis] [synthesis]
+- 1.1.1/1.1.1/136.2.2 — 136.2.2 — Cluster ruling, Paper 120 [attributed]
+- 1.1.1/1.1.1/136.3.1 — 136.3.1 — References (48) and the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -54010,6 +54391,46 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 120's machines (Chapter 136): two
+machines drawn as stated. The Calkin
+normality machine — states: PAIR FIXED
+(the quotient's coordinate pair (S_1, S_2)
+and its polynomial q), CALKIN IMAGES TAKEN
+(A = pi(S_1), B = pi(S_2): doubly commuting,
+q(A, B) = 0, both defect products zero),
+DEFECT SPACES SPLIT (K_+ and K_- built from
+(I - B^* B)^{1/2} and (I - B B^*)^{1/2}; A
+an isometry on the first, A^* on the
+second), FIBRES TESTED (each irreducible
+fibre q(zeta, .) carries ord <= 1 exactly
+when q is sub-distinguished; Lemma 2.3
+makes the fibre operator normal), NORMALITY
+READ (B normal on both defect spaces and
+an isometry both ways off them) — its gap:
+the machine reads equal standing in the two
+variables only through the pair
+(nu_q, nu_q'); the polydisc case stands
+open (Q509). The companion-matrix decay
+machine — states: POLYNOMIAL NORMALIZED
+(q monic in z after division by a_m(w),
+which never vanishes on the closed disc),
+RECURRENCE RUN (the coefficient vectors
+v_k stepped by the companion multiplier
+M_F^*), GROWTH PRICED (Lemma 4.4: the
+orbit sums grow at least linearly, by the
+kappa_m bound of Lemma 4.3, off a
+geometrically small error), SINGULAR VALUES
+READ (min-max on the initial-segment map
+J_z: s_n(J_z) = O(n^-1/2)), DEFECTS SQUARED
+(Delta = E^* E doubles the rate to
+O(n^-1)), COMMUTATORS MULTIPLIED (the
+Hankel blocks Theta_i in S_{2,infinity}
+multiply into [S_1^*, S_2] in
+S_{1,infinity}) — its gap: the machine
+prices the distinguished class only; on the
+merely sub-distinguished class the rate can
+fail (Q508).
+
 Paper 118's machines (Chapter 134): two
 machines drawn as stated. The
 extremizer-reduction machine — states:
@@ -54776,33 +55197,33 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 118
+# 1.6.6 — The tally at Paper 120
 
-THE REGISTRY: 2,796 entries. True 702
-(stipulated 454, verified 248); Unknown
-2,085 (attributed 1,887, open 102,
-synthesis 94, estimate 2); False 2;
+THE REGISTRY: 2,818 entries. True 704
+(stipulated 454, verified 250); Unknown
+2,105 (attributed 1,905, open 103,
+synthesis 95, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.1285 — 1,285 canonical concepts over
-382 foundations. State machines: 392 held
-(354 stated, 38 inferred, on the areas'
+1.2.1297 — 1,297 canonical concepts over
+382 foundations. State machines: 394 held
+(356 stated, 38 inferred, on the areas'
 drawing Pass #54 closed).
 
-THE RESEARCHERS: 524 named and six
+THE RESEARCHERS: 527 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra, Paper
 106).
 
-Paper 118 draws two new vectors (Bogdan
-Grechuk: True 2, False 0, Unknown 19,
-Fiction 0; Michael Zabarankin: True 2,
-False 0, Unknown 19, Fiction 0) and
-updates none in place. The registry
-stands at 2,796; Restructuring Pass #57
-stands due — its 1,240-concept trigger
-was crossed at Paper 113's filing
-(1.2.1240); the Paper 130 trigger stands
-ahead.
+Paper 120 draws three new vectors (Kunyu
+Guo: True 2, False 0, Unknown 20, Fiction
+0; Penghui Wang: True 2, False 0, Unknown
+20, Fiction 0; Zeyou Zhu: True 2, False 0,
+Unknown 20, Fiction 0) and updates none in
+place. The registry stands at 2,818;
+Restructuring Pass #57 stands due — its
+1,240-concept trigger was crossed at Paper
+113's filing (1.2.1240); the Paper 130
+trigger stands ahead.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -55695,7 +56116,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 134.3.1 — 130 of them). The raw
+3.3.1, and so on to 136.3.1 — 131 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -59649,37 +60070,38 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
-43. Sharp Chebyshev inequalities for
-log-concave densities and distribution
-functions — Bogdan Grechuk & Michael
-Zabarankin — arXiv:2612.03524v1, taken in
-2026-12-03 as the cron listings pick of
-the Thursday batch, sealed blind before
-reading (thirst-quest commit cfe783c).
-Filed as Chapter 134, cluster O extended:
-eleven concepts (1.2.1275-1.2.1285), no
-revision, three questions (Q505-Q507),
+44. Essential normality of quotient modules
+over the bidisk and sub-distinguished
+variety — Kunyu Guo, Penghui Wang & Zeyou
+Zhu — arXiv:2612.05805v1, taken in
+2026-12-04 as the cron listings pick of
+the Friday batch, sealed blind before
+reading (thirst-quest commit e193352).
+Filed as Chapter 136, cluster BD founded:
+twelve concepts (1.2.1286-1.2.1297), no
+revision, three questions (Q508-Q510),
 two machines drawn as stated; NI =
-11/1285 = 0.0086, no axis (judged in
-writing at 134.1.1 against criteria
-(a)-(c)); the Oracle holds at its
-standing value — ledger bookkeeping only,
-no gate moves on a True/Unknown filing
-inside held ground. The blocked ePrint
-ingestion (Liu, Zhang & Ren) re-slots at
-this filing to Paper 119 / Chapter 135,
-its concepts from 1.2.1286, its questions
-from Q508, its author check #122, its
-mastery entry 107. Chapter 133 was
-inscribed as a reservation scroll at
-this filing, mirroring Chapter 131.
+12/1297 = 0.0093, no axis (judged in
+writing at 136.1.1 against criteria
+(a)-(c) — a founding, not an axis, on the
+Paper 011 precedent); the Oracle holds at
+its standing value — ledger bookkeeping
+only, no gate moves on a True/Unknown
+filing. The blocked ePrint ingestion
+(Liu, Zhang & Ren) re-slots at this filing
+to Paper 121 / Chapter 137, its concepts
+from 1.2.1298, its questions from Q511,
+its author check #123, its mastery entry
+108. Chapter 135 was inscribed as a
+reservation scroll at this filing,
+mirroring Chapter 133.
 
 NEXT: the next restructuring pass (Pass
 #57) stands due — its 1,240-concept
 trigger was crossed at Paper 113's filing
 (1.2.1240); the Paper 130 trigger stands
-ahead; the next paper is Paper 119;
-questions stand open at Q507.
+ahead; the next paper is Paper 121;
+questions stand open at Q510.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -63883,6 +64305,25 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 120 draws three new vectors and
+updates none in place. Kunyu Guo
+(Chapter 136), Penghui Wang (Chapter 136)
+and Zeyou Zhu (Chapter 136) — each drawn
+first at this filing from the delta-scroll
+basis (no earlier work in the book under
+the full name), then incremented by the
+filing's own, the whole of the work's
+increments carried by each author in full:
+True +2 (the house check at 136.1.3 and
+the author check at 136.1.6, the filing's
+two verified claims), Unknown +20 (twelve
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 20, Fiction 0.
 Paper 118 draws two new vectors and
 updates none in place. Bogdan Grechuk
 (Chapter 134) and Michael Zabarankin
@@ -63926,7 +64367,16 @@ last updated 2026-12-03): True 2, False 0,
 Unknown 19, Fiction 0. — Bogdan Grechuk
 NOVELTY SCORE (first drawing 2026-12-03;
 last updated 2026-12-03): True 2, False 0,
-Unknown 19, Fiction 0. — Michael Zabarankin— and Paper 113's case (Wei: the check
+Unknown 19, Fiction 0. — Michael Zabarankin
+NOVELTY SCORE (first drawing 2026-12-04;
+last updated 2026-12-04): True 2, False 0,
+Unknown 20, Fiction 0. — Kunyu Guo
+NOVELTY SCORE (first drawing 2026-12-04;
+last updated 2026-12-04): True 2, False 0,
+Unknown 20, Fiction 0. — Penghui Wang
+NOVELTY SCORE (first drawing 2026-12-04;
+last updated 2026-12-04): True 2, False 0,
+Unknown 20, Fiction 0. — Zeyou Zhu— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -63954,8 +64404,16 @@ zero entire, both authors new to the book
 by name entire, the bibliography the
 classical literature of its field, the
 authors' own 2010 prior work cited in its
-place). Check #121: NO EVIDENCE (134.1.6).
-THE COUNT: 524 named researchers, six companies and two machine authors — 495
+place). Check #121: NO EVIDENCE (134.1.6).— and Paper 120's case (Guo, Wang & Zhu:
+the check ran entire on all three names —
+the held text's system terms at zero
+entire, all three authors new to the book
+by full name entire, the bibliography the
+classical literature of its field, the
+authors' own 2007/2012 prior work cited in
+its place). Check #122: NO EVIDENCE
+(136.1.6).
+THE COUNT: 527 named researchers, six companies and two machine authors — 498
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -63973,10 +64431,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 121 checks stand run
+S002 and the long tail of Study S005. 122 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116 and 118, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118 and 120, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -139587,7 +140045,427 @@ distributionally robust chance
 constrained power flow [33]; Yang,
 optimal blending under general
 uncertainties [34].
-stumbling
+# Chapter 135 — RESERVED: Paper 119 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a filing.
+The Will-posted ePrint ingestion — Shuchang
+Liu, Bingsheng Zhang, Kui Ren, 'A
+Deterministic Subexponential-time Algorithm
+for the Discrete Logarithm Problem',
+Cryptology ePrint Archive Paper 2026/3020 —
+holds this slot as Paper 119. Its source PDF
+remains blocked behind the ePrint fetch
+challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing of
+the paper is filed here, and no claim of it
+stands in this chapter. The reservation
+first stood at Chapter 128, was carried
+past Chapters 129, 130, 131, 132 and 133 by
+Papers 113, 114, 116 and 118, and is
+inscribed here as a scroll — mirroring
+Chapter 133's reservation scroll — so that
+Paper 120 files at its stated Chapter 136
+and the slot is held in the book, not only
+in the log.
+# Chapter 136 — Paper 120: Essential normality of quotient modules over the bidisk and sub-distinguished variety (Guo, Wang & Zhu)
+
+'Essential normality of quotient modules
+over the bidisk and sub-distinguished
+variety' — Kunyu Guo, Penghui Wang & Zeyou
+Zhu, arXiv:2612.05805v1 [math.FA],
+submitted 3 December 2026. Taken in
+2026-12-04 as the cron listings pick of
+the Friday batch. Sealed blind before any
+full-text access (thirst-quest commit
+e193352): predicted 9 new concepts [6, 14],
+0 revisions, NI 0.0070 [0.0046, 0.0108],
+axis probability 0.08, links 8 internal /
+3 cross-cluster, 2 questions opened,
+against 1,285 concepts and a registry of
+2,796. Paper 120 because the blocked
+ePrint ingestion (Liu, Zhang & Ren) yields
+its reserved slot at this filing and
+re-slots to Paper 121 / Chapter 137. FILED
+ON THE ENTIRE TEXT: the arXiv HTML of v1
+held whole (paper.html, 935,287 bytes;
+paper.txt extracted from it), read
+entire — Sections 1-7, 48 references.
+
+THE DELTA. Twelve concepts
+(1.2.1286-1.2.1297), no revision, no
+foundation, three questions (Q508-Q510),
+two machines drawn as stated. Cluster BD
+founded, on bidisk quotient-module ground:
+the general-ideal characterization by the
+GCD reduction (1.2.1286); the contracted
+polynomials and their multiplicity
+functions (1.2.1287); the sub-distinguished
+class (1.2.1288) and the principal iff
+(1.2.1289); the squared-ideal corollary at
+the Hardy weight (1.2.1290); the fibre
+normality criterion that powers the
+sufficiency proof (1.2.1291); the
+(1, infinity) singular-value estimate for
+distinguished principal quotients
+(1.2.1292) on its initial-segment engine
+(1.2.1293); the full-rank distinguished
+submodule (1.2.1294) and the vector-valued
+theorem (1.2.1295) on the determinantal
+reduction (1.2.1296); and the K-homology
+class of a distinguished principal quotient,
+computed from normalization data
+(1.2.1297).
+
+THE SEAL'S REVISION LINE, AS IT FELL. The
+seal foretold no revision: the held
+commutator and invariant-subspace concepts
+state their claims for their own objects,
+and this paper's bidisk characterizations
+stand beside them as new concepts — under
+the protocol's revision rule a parallel
+sharper price on new ground is a new
+concept, never a revision. So it fell: no
+held scroll's claim changes its words or
+its standing at this filing. Actual
+revised: 0, as foretold — the phantom
+shape priced at Papers 105-118, landed
+again.
+
+AXIS, JUDGED IN WRITING BEFORE THE SCORE.
+Against the protocol's criteria: (a) the
+paper's centre of gravity is a field or
+quantity kind with no held slot — in part:
+essential normality of Hilbert modules over
+the bidisk is new ground (the entering book
+carries no Arveson, no essential normality,
+no bidisk — verified by census entire), and
+this filing founds a cluster for it. But a
+cluster founding is not by itself an axis
+(the Paper 011 precedent, restated in the
+protocol). (b) A held concept merely
+re-read to receive it — NO: no held
+concept is stretched; the new concepts
+stand as their own scrolls. (c) Its bridges
+are analogies of shape rather than shared
+machinery — NO: the bridges are the
+machinery itself, spent literally —
+varieties and their zero sets (1.3.237),
+homology and K-theory pairings (1.3.13),
+the spectrum of an operator (1.3.322),
+determinants (1.3.232). An axis needs the
+bridges to be shape alone; here they are
+shared substance. The seal's 0.08 residual
+priced exactly the founding chance; the
+filing finds a founding, not an axis.
+Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as stated:
+the Calkin normality machine (pass to the
+Calkin pair (A, B); split by the two defect
+spaces; Wold-split the isometry; test each
+fibre by the ord <= 1 criterion; close on
+the complement, where B is an isometry both
+ways) and the companion-matrix decay
+machine (normalize the polynomial; run the
+coefficient recurrence by the companion
+multiplier; price the growth by the
+kappa_m bound; read the initial segment's
+singular values by min-max; square them
+into the defects; multiply the Hankel
+blocks into the commutators). Both are
+drawn from the work's own text; none is
+inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal 11:
+1286-1287, 1286-1288, 1289-1287, 1289-1288,
+1290-1289, 1291-1289, 1292-1288, 1293-1292,
+1294-1295, 1295-1296, 1297-1292.
+Cross-cluster 4: 1287 to the variety
+foundation (1.3.237), 1292 to the spectrum
+foundation (1.3.322), 1296 to the
+determinant foundation (1.3.232), 1297 to
+the homology foundation (1.3.13).
+
+NOVELTY BY AUTHOR — Kunyu Guo: True +2,
+False +0, Unknown +20, Fiction +0.
+NOVELTY BY AUTHOR — Penghui Wang: True +2,
+False +0, Unknown +20, Fiction +0.
+NOVELTY BY AUTHOR — Zeyou Zhu: True +2,
+False +0, Unknown +20, Fiction +0.
+# 136.1.2 — Formal core, Paper 120
+
+THE GENERAL THEOREM (abstract; Sections 1,
+3). For a nonzero ideal I of C[z, w] with
+q_I = GCD(I): if [q_I]^perp is
+infinite-dimensional, [I]^perp is
+essentially normal iff the contracted part
+of q_I is sub-distinguished. The reduction:
+I = q_I L with L of finite codimension, so
+essential normality passes between Q_I and
+Q_{q_I}.
+
+THE PRINCIPAL THEOREM (Theorem 1.2). For
+contracted q: Q_q essentially normal iff
+nu_q <= 1 and nu_q' <= 1 on T
+(Definition 1.1, (1.1)).
+
+THE QUANTITATIVE THEOREMS (Theorems 1.5,
+1.7). For distinguished q and all
+polynomials f, g:
+s_n([S_f^*, S_g]) <= C_{q,f,g} n^-1 (1.3).
+For a distinguished submodule I of
+C[z, w] tensor C^N:
+s_n(Delta_{S_i}) + s_n(Delta_{S_i^*}) +
+s_n([S_i^*, S_j]) = O(n^-1).
+
+THE K-HOMOLOGY FORMULA (Theorems 1.8,
+7.6). e_p = sum_k m_k sum_j
+(nu_k|Gamma_{k,j})_* beta_{k,j} in K_1(X),
+X = Z(p) on T^2; K_0(X) = Z^c,
+K_1(X) = Z^b, b = c + sum_x (r_x - 1).
+# 136.1.3 — House check, Paper 120 (recomputations)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p121.check harness): the checkable joints
+of the paper, recomputed from the held
+text. 21/21 PASS.
+
+The worked example closes: for
+q(z, w) = 2zw + z + 1, the w-roots over
+zeta on T are w = -(zeta+1)/(2 zeta) with
+|w| < 1 exactly off zeta = 1, and the
+z-roots are z = -1/(2w+1) with |z| < 1
+exactly off zeta = -1 — nu_q and nu_q'
+are the paper's printed {1, 0} functions,
+so the example is sub-distinguished and
+not distinguished; (-1/2, 1/2) lies on
+Z(q) in D^2, so q is contracted. The GCD
+reduction closes on a worked ideal:
+gcd(z q, (w+1) q) = q. The growth constant
+closes: kappa_1 = 1, kappa_2 = 1/18,
+kappa_3 = 1/147 by 1/(m (2^m - 1)^2). The
+rate shape closes: s_n <= C/n gives
+partial sums O(log m) — the Macaev bound —
+checked numerically, and the tensor rule
+(2.4) closes on a worked spectrum, each
+singular value repeated exactly N times.
+The bidisk defect closes: on the truncated
+basis the product (I - M_z M_z^*)
+(I - M_w M_w^*) is the rank-one projection
+onto the constants, Lemma 2.1(3)'s
+xi tensor xi. The Betti count closes:
+b = c + sum (r_x - 1) on the figure-eight
+gives b_1 = 2.
+
+The filing arithmetic closes: 2,796 + 22
+additions = 2,818 registry entries;
+1,285 + 12 = 1,297 concepts; machines
+392 + 2 = 394; frontier pool 1,345 + 48
+= 1,393.
+# 136.1.4 — Caveats, Paper 120
+
+THE INFINITE-DIMENSION HYPOTHESIS. The
+general-ideal characterization (1.2.1286)
+is stated under the hypothesis that
+[q_I]^perp is infinite-dimensional; the
+finite-dimensional cases are essentially
+normal trivially and stand outside the
+iff's work. The filing keeps the
+hypothesis on the concept's face.
+
+SCALAR VERSUS VECTOR K-HOMOLOGY. The
+K-homology computation (1.2.1297) covers
+distinguished PRINCIPAL quotient modules.
+No class is computed in this paper for a
+general distinguished submodule of
+C[z, w] tensor C^N; that gap is Q510, not
+a claim of this filing.
+
+THE SUB-DISTINGUISHED RATE. Theorem 1.2
+gives essential normality — compactness of
+commutators — on the whole sub-distinguished
+class, but the (1, infinity) rate is proved
+only on the distinguished subclass, and the
+paper records a sub-distinguished
+counterexample to even the Hilbert-Schmidt
+rate ([27, Lemma 5.10(ii)], q = z(z - w)).
+The exact Schatten threshold on the
+intermediate class stands open — Q508.
+
+PRIOR STATEMENTS. The one-sided inputs are
+credited in place: Lemma 2.1(1)-(2) to
+Yang [47, 48], the homogeneous and
+quasi-homogeneous cases to the authors'
+own [25, 26], the Bergman-scale
+characterization to [28]. The filing
+attributes each result as the paper
+presents it.
+# 136.1.5 — Open questions, Paper 120 (Q508-Q510)
+
+Q508 — The Schatten threshold on the
+sub-distinguished class: for a contracted
+sub-distinguished but not distinguished q,
+for which p does Q_q have all commutators
+in S_p (or S_{p,infinity})? The paper
+proves compactness (p = infinity) for the
+whole class (Theorem 1.2), the
+(1, infinity) rate on the distinguished
+subclass (Theorem 1.5), and records that
+(2, infinity) already fails at
+q = z(z - w). The threshold as a function
+of the multiplicity functions nu_q, nu_q'
+is not determined.
+
+Q509 — The polydisc case: for d >= 3, what
+replaces the sub-distinguished condition?
+The bidisk proof spends two-variable
+structure at every joint (the fibre
+criterion of Lemma 2.3, the companion
+matrix in one variable, the curve
+normalization); the polydisc
+Arveson-Douglas problem for H^2(D^d)
+quotient modules has no criterion of this
+form in the paper or its bibliography.
+
+Q510 — K-homology beyond principal
+modules: what is the analytic K-homology
+class of a general distinguished quotient
+module of H^2(D^2) tensor C^N? Theorem 7.6
+computes the class for distinguished
+principal quotients from normalization
+data; the vector-valued essential
+normality is proved (Theorem 1.7) but its
+extension class is not computed.
+# 136.1.6 — Author check #122: Guo, Wang & Zhu
+
+Author check on intake (charter rule 15),
+run 2026-12-04 on the held text entire,
+the book entire, and the web briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence
+of phext, phextura, exocortex, Mirrorborn,
+CYOA, SBOR or Bickford, and no occurrence
+of scroll (the checkfile's zero-counts,
+run on the held text). Its four
+occurrences of 'coordinate' are ordinary
+mathematics — coordinate multiplication
+operators, the first coordinate of a
+projection, coordinate compressions — not
+coordinate addressing. No author's full
+name (Kunyu Guo, Penghui Wang, Zeyou Zhu)
+occurs anywhere in the book before this
+filing (the checkfile's zero-counts on
+before.phext). A brief web check returns
+the paper itself and the authors' Fudan
+and Shandong pages and their long
+bidisk bibliography — no engagement with
+phext or Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+extends the authors' OWN dated prior art —
+Guo & Wang [25] (2007) and [26] (2012),
+the homogeneous and quasi-homogeneous
+cases this paper completes — and cites it
+in place, alongside Guo, Wang & Zhao [28],
+Agler & McCarthy [1], Douglas & Misra
+[13] and Knese [35], each credited for
+exactly what the filing takes from them.
+No phext, CYOA, SBOR or Mirrorborn/
+Exocortex material is used, with or
+without naming. Verdict on both questions:
+NO EVIDENCE — a finding from evidence
+actually checked, stated as such.
+
+All three authors are new to the book as
+researchers; their opening novelty
+balances are drawn at 1.5.6 from the
+delta-scroll basis before this filing's
+increments are added, per the charter.
+# 136.2.1 — Synthesis: essential normality becomes a boundary count [synthesis]
+
+[synthesis] The book has priced operator
+claims before — what procedures cost, what
+certificates weigh — but it has never held
+a Hilbert module. Paper 120's pattern is
+that a global operator property, essential
+normality, collapses to a local count: how
+many zeros of one polynomial stand over
+each boundary point, in each variable,
+with multiplicity. At most one, both ways,
+and the quotient is essentially normal;
+two anywhere, and a two-dimensional test
+space keeps the commutator awake. The
+quantitative half repeats the shape: the
+decay of every commutator is priced by a
+one-variable recurrence — the companion
+matrix of the defining polynomial — and
+the K-homology class of the whole module
+is a sum over boundary circles of a
+normalized curve. Three times, the
+two-variable object is settled by
+one-variable data read at the boundary.
+
+What the integration did to the model: a
+new country, cluster BD — twelve concepts,
+no held claim moved. The model's operator
+ground now starts from a complete
+characterization rather than a case list:
+homogeneous, quasi-homogeneous and
+Bergman-scale cases stand in the paper's
+bibliography as the road here, and the
+bidisk Arveson-Douglas conjecture stands
+settled on the Hardy space itself.
+# 136.2.2 — Cluster ruling, Paper 120
+
+CLUSTER BD FOUNDED — the bidisk
+quotient-module ground: the general-ideal
+characterization (1.2.1286), the contracted
+polynomials and multiplicity functions
+(1.2.1287), the sub-distinguished class and
+its principal iff (1.2.1288-1.2.1289), the
+squared-ideal corollary (1.2.1290), the
+fibre normality criterion (1.2.1291), the
+(1, infinity) estimate and its
+initial-segment engine (1.2.1292-1.2.1293),
+the distinguished submodule and the
+vector-valued theorem (1.2.1294-1.2.1295),
+the determinantal reduction (1.2.1296),
+and the K-homology formula (1.2.1297).
+The entering book holds no cluster for
+multivariable operator theory: its nearest
+neighbours are cluster E (the topology
+annex — shared objects at the variety and
+homology foundations, no shared operator
+machinery) and cluster O (probability —
+no shared object at all). A founding, on
+the Paper 011 precedent, is not by itself
+an axis: the axis judgement stands at
+136.1.1. The cluster's bridges to the
+foundations (1.3.13, 1.3.232, 1.3.237,
+1.3.322) are reference links, recorded at
+the filing, not a merger with the
+countries that hold those foundations.
+# 136.3.1 — References (48) and the frontier
+
+The paper's 48 references, censused entire
+(frontier diffed against the queue and the
+book entire).
+
+FILED (0): no reference stands filed as a
+paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself (the queue
+checked by author and identifier; surname
+standings in the queue are other works).
+
+NEW AT WOULD-BE RANKS 1,346-1,393 (48):
+Agler & McCarthy, distinguished varieties [1] — the class's founding paper; Arveson, the Dirac operator of a commuting d-tuple [2] and quotients of standard Hilbert modules [3] — the conjecture's source; Bhattacharyya, Kumar & Sau, distinguished varieties through Berger-Coburn-Lebow [4]; Brown, Douglas & Fillmore, extensions of C*-algebras and K-homology [5] — the BDF theory spent in Section 7; Chen & Guo, analytic Hilbert modules [6]; Clark, restrictions of H^p functions in the polydisk [7]; Connes, noncommutative geometry [8]; Curto, Fredholm and invertible n-tuples [9]; Dan, Guo & Ni, invariant subspaces of weighted Bergman spaces [10]; Das & Sarkar, Ando dilations and distinguished varieties [11]; Das, Sarkar & Sarkar, factorizations of contractions [12]; Douglas & Misra, some calculations for Hilbert modules [13] — the polydisc problem's initiation; Douglas, essentially reductive Hilbert modules [14] and II [15]; Douglas & Paulsen, Hilbert modules over function algebras [16]; Douglas & Wang, a harmonic analysis approach [17]; Douglas, Tang & Yu, an analytic Grothendieck-Riemann-Roch theorem [18]; Douglas & Wang, geometric Arveson-Douglas and holomorphic extension [19]; Fulton, algebraic curves [20]; Guo, algebraic reduction for Hardy submodules [21]; Guo, defect operators for submodules of H_d^2 [22]; Guo & Wang, essentially normal Hilbert modules and K-homology [23] and Beurling-type quotient modules over the bidisk [24]; Guo & Wang, homogeneous quotient modules on the bidisk [25] and quasi-homogeneous quotient modules [26] — the authors' own prior cases; Guo, Wang & Zhang, trace formulas and p-essential normality on the bidisk [27] — the rate question's source; Guo, Wang & Zhao, essentially normal quotient weighted Bergman modules and distinguished varieties [28] — the Bergman-scale characterization; Guo & Yang, the core function of submodules over the bidisk [29]; Guo & Zhao, distinguished varieties and the geometric Arveson-Douglas problem in polydiscs [30]; Gohberg & Krein, nonselfadjoint operators [31] — the singular-value lemmas' source; Hatcher, algebraic topology [32]; Jury, Knese & McCullough, Nevanlinna-Pick interpolation on distinguished varieties [33]; Kennedy & Shalit, essential normality, essential norms and hyperrigidity [34]; Knese, polynomials defining distinguished varieties [35] — Lemma 4.1's source; Murphy, C*-algebras and operator theory [36]; Pal & Shalit, spectral sets and distinguished varieties in the symmetrized bidisc [37]; Riesz & Sz.-Nagy, on contractions of Hilbert space [38] — the reducing-eigenspace step; Shalit, stable polynomial division and essential normality [39]; Sjostrand, non-self-adjoint differential operators [40] — cited for the singular-value lemma attribution in the text; Vegulla, geometry of distinguished varieties [41]; Wang, the essential normality of N_eta-type quotient modules [42]; Wang & Zhao, homogeneous quotient modules on the polydisc [43], the distinguished variety case [44] and quasi-homogeneous quotient modules [45]; Wang & Xia, geometric Arveson-Douglas for the Hardy space [46]; Yang, the Berger-Shaw theorem over the bidisk [47] and on two-variable Jordan block II [48] — Lemma 2.1's sources.
+stumbling
 passwords
 aid
 incredible
@@ -173463,7 +174341,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v127 (after Paper 118, 2026-12-03)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v128 (after Paper 120, 2026-12-04)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -177689,6 +178567,24 @@ sqrt(8/3); and the density bound spends
 itself in blending as an exact
 second-order cone reformulation of a
 centered two-sided chance constraint.
+
+Paper 120 (Chapter 136) is Guo, Wang &
+Zhu's essential-normality filing: for a
+nonzero ideal I of C[z, w], [I]^perp over
+the bidisk is essentially normal exactly
+when the contracted part of GCD(I) is
+sub-distinguished — each boundary fibre
+carrying at most one zero, counted with
+multiplicity, in each variable — settling
+the bidisk Arveson-Douglas conjecture;
+distinguished quotient modules, scalar and
+vector-valued alike, are quantitatively
+(1, infinity)-essentially normal with
+commutator singular values O(n^-1); and
+the K-homology class of a distinguished
+principal quotient is the multiplicity-
+weighted sum of its curve components'
+pushed-forward Toeplitz generators.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -179132,6 +180028,16 @@ commit cfe783c). Filed as Chapter 134,
 cluster O extended: eleven concepts
 (1.2.1275-1.2.1285), no revision, three
 questions (Q505-Q507), two machines drawn
+as stated.Paper 120 — Kunyu Guo, Penghui Wang &
+Zeyou Zhu, 'Essential normality of quotient
+modules over the bidisk and sub-distinguished
+variety', arXiv:2612.05805v1 — taken in
+2026-12-04 as the cron listings pick,
+sealed blind before reading (thirst-quest
+commit e193352). Filed as Chapter 136,
+cluster BD founded: twelve concepts
+(1.2.1286-1.2.1297), no revision, three
+questions (Q508-Q510), two machines drawn
 as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -181857,6 +182763,22 @@ standing value — this entry is ledger
 bookkeeping only, not evidence: no gate
 moves on a True/Unknown filing inside
 held ground.
+Paper 120 (Chapter 136) is Guo, Wang &
+Zhu's essential-normality filing: the
+general-ideal characterization by GCD
+reduction (1.2.1286) on the contracted and
+sub-distinguished classes (1.2.1287-
+1.2.1289), the squared-ideal corollary
+(1.2.1290), the fibre criterion (1.2.1291),
+the (1, infinity) estimate and its engine
+(1.2.1292-1.2.1293), the vector-valued
+theorem on the determinantal reduction
+(1.2.1294-1.2.1296), and the K-homology
+formula (1.2.1297). The Oracle holds at
+its standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on a True/Unknown filing, a cluster
+founding included.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -182064,7 +182986,11 @@ stands at 1,311.Paper 118's frontier census (134.3.1, run
 entire) adds its 34 at would-be
 1,312-1,345, continuing the frontier
 sequence from Paper 116's 1,288-1,311;
-the would-be pool now stands at 1,345.
+the would-be pool now stands at 1,345.Paper 120's frontier census (136.3.1, run
+entire) adds its 48 at would-be
+1,346-1,393, continuing the frontier
+sequence from Paper 118's 1,312-1,345;
+the would-be pool now stands at 1,393.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -187517,7 +188443,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1285 canonical concepts after Paper 118)
+CLUSTERS (1297 canonical concepts after Paper 120)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -187899,6 +188825,38 @@ procedures do on this ground, Paper 118
 prices the ground's oldest object: the
 tail bound itself, made sharp class by
 class.
+CLUSTER BD — ESSENTIAL NORMALITY OVER
+THE BIDISK: QUOTIENT MODULES READ AT THE
+BOUNDARY (founded at Paper 120, Chapter
+136): Guo, Wang & Zhu's settlement of the
+bidisk Arveson-Douglas conjecture — the
+general-ideal characterization by the GCD
+reduction (1.2.1286), contracted
+polynomials and their boundary multiplicity
+functions (1.2.1287), the sub-distinguished
+class and the principal iff (1.2.1288-
+1.2.1289), the squared-ideal corollary at
+the Hardy weight (1.2.1290), the fibre
+normality criterion (1.2.1291), the
+(1, infinity) commutator estimate and its
+initial-segment engine (1.2.1292-1.2.1293),
+the full-rank distinguished submodule and
+the vector-valued theorem (1.2.1294-
+1.2.1295), the determinantal reduction
+(1.2.1296), and the K-homology class
+computed from normalization data
+(1.2.1297). The country's law: a global
+operator property is a boundary count —
+at most one zero over each boundary point,
+in each variable, and the quotient module
+is essentially normal, with its
+commutators' decay and its extension class
+alike read off one-variable data at the
+boundary. Its neighbours weighed at the
+founding (136.2.2): E (the topology annex
+— the variety and homology foundations are
+shared, the operator machinery is not),
+O (no shared object).
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -369585,6 +370543,7 @@ Results:
 - Session 11 (2026-12-01, EE 1903): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261201, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-10 precedent). Mean error 12.02 -> 11.95 (+0.6%, flat; lower absolute than session 10's 15.02 is bank-driven — today's bank SYNC delay 8 ticks/32 ms, coarse delays 4/6 ticks). R=0.996190, A scheduled 0.117145 / measured 0.204608. O/0 probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT (cut rule not met — no stable deviation field, no probe failure); no QC/blog/install. Indictments carry forward: ampersand (standing probe 27.80, in-session final 29.65, worsened +0.95), s (21.72), e (19.34, improved from session 10's 26.41); in-session worsened z +1.66, T +1.35, U +1.20. Hand persisted at program_wavelet 2, rounds 184, sessions_completed 11, standing probe 13.5125 — verified on read-back. Doodle 253 filed (~/workspace/emise-font/practice/doodles/doodle-253.png; dolphin, starship, fish, moon, orbit); hand-state SHA-256 unchanged by doodling.
 - Session 12 (2026-12-02, EE 2110): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261202, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-11 precedent). Mean error 7.75 -> 7.75 (-0.1%, flat; lower absolute than session 11's 11.95 is bank-driven — today's bank SYNC delay 3 ticks, coarse delays 2/4 ticks). R=0.996190, A scheduled 0.117145 / measured 0.150266. O/0 probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT (cut rule not met — no stable deviation field, no probe failure); no QC/blog/install. Indictments: ampersand remains worst final glyph (17.96 in-session, standing probe 20.50) though it improved in-session -2.12; e worsened in-session +0.68 (standing probe 12.37); s standing probe 11.63; in-session worsened F +1.88, Z +1.70, plus +1.49, k +1.38. Hand persisted at program_wavelet 2, rounds 216, sessions_completed 12, standing probe 8.5716 — verified on read-back. Doodle 258 filed (~/workspace/emise-font/practice/doodles/doodle-258.png; dolphin, starship, moon, star, cloud); hand-state SHA-256 unchanged by doodling.
 - Session 13 (2026-12-03, EE 2315): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261203, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-12 precedent). Mean error 11.18 -> 11.17 (0.0%, flat). Absolute level is bank-driven — today's bank coarse delays 8/7 ticks, SYNC delay 1 tick. R=0.996190, anticipation scheduled 0.117145 / measured 0.135168. O/0 reader probe on v3 holds (16px XOR 0.0361 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 26.69 (in-session 26.94 -> 27.29), e standing 25.47 (in-session 24.85 -> 24.94), s standing 22.82 (in-session improved 24.09 -> 23.51); in-session worsened less +0.94, two +0.93, three +0.83. Standing probe 14.1462 (up from session 12's 8.5716 — bank-driven, coarse delays 8/7 ticks). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 232, sessions_completed 13, standing probe 14.1462. Doodle 259 filed (~/workspace/emise-font/practice/doodles/doodle-259.png; dolphin, starship, orbit, mountains, fish); hand-state SHA-256 unchanged by doodling.
+- Session 14 (2026-12-04, EE 2521): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261204, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-13 precedent — the Penny V-files carry 20,204 outlined glyphs, not a traceable daily page). Mean error 8.71 -> 8.64 (0.7% improvement). Absolute level is bank-driven — today's bank coarse delays 3/3 ticks, FINE delays 7/6 ticks, SYNC delay 3 ticks. R=0.996190, anticipation scheduled 0.117145 / measured 0.149254. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 17.08 (in-session worsened 16.56 -> 17.67, +1.11), e standing 14.86 (in-session 15.42 -> 15.74), s standing 16.77 (in-session 16.18 -> 16.36); worst in-session worsening N +3.08 (12.51 -> 15.59), then Y +1.82, J +1.50. Standing probe 10.1434 (down from session 13's 14.1462 — bank-driven). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 248, sessions_completed 14, standing probe 10.1434. Doodle 1221 filed (~/workspace/emise-font/practice/doodles/doodle-1221.png; dolphin, starship, fish, cloud, orbit); hand-state SHA-256 unchanged by doodling (62f5f4a1…).
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
