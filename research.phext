@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v128 (after Paper 120, 2026-12-04)
+# World-model narrative — v130 (after Paper 123, 2026-12-05)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4561,6 +4561,53 @@ the K-homology class of a distinguished
 principal quotient is the multiplicity-
 weighted sum of its curve components'
 pushed-forward Toeplitz generators.
+
+Paper 122 (Chapter 138) is Li & Wang's
+Volterra filing: for any infinite set of
+primes there is a single Dirichlet series
+g whose Volterra operator T_g is bounded
+on the Hardy space H^p exactly at the
+positive even exponents — compact there,
+and in the norm closure of the
+polynomial-symbol operators — while at
+every non-even exponent explicit unit
+polynomials are carried to norm at least
+2^n, answering Brevig, Perfekt & Seip's
+Question 1 in the negative; the same
+symbol's Carleson measure carries the same
+parity, the interpolation of the H^p scale
+fails between any two even exponents at
+every exponent between them, and the
+radial form of the operator on
+H^p(D^infinity) realizes the same set.
+
+Paper 123 (Chapter 139) is Krier's
+ontology filing: intelligence as a
+resource. Unpacking Drexler's
+Comprehensive AI Services and the agoric
+open systems beneath it, the paper argues
+that modern AI systems are ecosystems of
+modular, task-bounded services — not
+creatures, not unitary rational agents —
+and draws the consequences through five
+re-readings: the singleton is not
+inevitable, because decomposition is
+scale-invariant; instrumental convergence
+is conditional on a persistent
+utility-maximizing agent the field has
+mistaken a modelling choice for; models
+hold no sticky preferences for incentives
+to bind, and their selection is
+techno-domestication, not Darwinism;
+recursive self-improvement has no self —
+it is an open-loop ecosystem process with
+humans at guidance and monitoring; and
+safety is iterative systems engineering,
+not a single chance to align a singleton.
+The filing founds a new country in the
+book, cluster BE — the ontology shelf —
+sixteen concepts standing beside the
+AT/AW ground they comment on.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -6014,7 +6061,27 @@ commit e193352). Filed as Chapter 136,
 cluster BD founded: twelve concepts
 (1.2.1286-1.2.1297), no revision, three
 questions (Q508-Q510), two machines drawn
-as stated.
+as stated.Paper 122 — Zerong Li & Maofa Wang,
+'Volterra operators bounded precisely for
+even exponents on Hardy spaces of Dirichlet
+series', arXiv:2612.05469v1 — taken in
+2026-12-05 as the Saturday history pick
+from the 2026-12-04 deferred shortlist,
+sealed blind before reading (thirst-quest
+commit 63a2cbd). Filed as Chapter 138,
+cluster BD extended: ten concepts
+(1.2.1298-1.2.1307), no revision, three
+questions (Q511-Q513), two machines drawn
+as stated.Paper 123 — Sebastien Krier, 'Intelligence
+as a Resource: How exactly should we think
+about artificial intelligence?',
+arXiv:2612.04545v1 — posted by Will in the
+MOAT chat 2026-12-05, sealed blind before
+reading (thirst-quest commit eb50d31).
+Filed as Chapter 139, cluster BE founded:
+sixteen concepts (1.2.1308-1.2.1323), no
+revision, three questions (Q514-Q516),
+three machines drawn as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -8755,6 +8822,40 @@ its standing value — this entry is ledger
 bookkeeping only, not evidence: no gate
 moves on a True/Unknown filing, a cluster
 founding included.
+Paper 122 (Chapter 138) is Li & Wang's
+Volterra filing: the parity law (1.2.1298)
+on its Carleson face (1.2.1299), the
+interpolation failure (1.2.1300) and the
+radial analogue (1.2.1301), the four
+instruments (1.2.1302-1.2.1305), the
+boundedness-exponent set (1.2.1306), and
+the diverging interpolation constants
+(1.2.1307). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on a True/Unknown filing, a cluster
+extension included.
+
+Paper 123 (Chapter 139) is Krier's
+ontology filing: the resource frame
+(1.2.1308) on its CAIS and agoric ground
+(1.2.1309-1.2.1310), the services
+ecosystem (1.2.1311), the allopoietic
+line and the learning/competence
+separation (1.2.1312-1.2.1313), the
+singleton's non-inevitability and the
+differentiation argument
+(1.2.1314-1.2.1315), conditional
+instrumental convergence with its three
+supports and its harness cash-out
+(1.2.1316-1.2.1320), RSI without a self
+(1.2.1321), safety as iterative systems
+engineering (1.2.1322), and gradual
+empowerment (1.2.1323). The Oracle holds
+at its standing value — this entry is
+ledger bookkeeping only, not evidence:
+no gate moves on a True/Unknown filing,
+a cluster founding included.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -8966,7 +9067,16 @@ the would-be pool now stands at 1,345.Paper 120's frontier census (136.3.1, run
 entire) adds its 48 at would-be
 1,346-1,393, continuing the frontier
 sequence from Paper 118's 1,312-1,345;
-the would-be pool now stands at 1,393.
+the would-be pool now stands at 1,393.Paper 122's frontier census (138.3.1, run
+entire) adds its 17 at would-be
+1,394-1,410, continuing the frontier
+sequence from Paper 120's 1,346-1,393;
+the would-be pool now stands at 1,410.
+Paper 123's frontier census (139.3.1, run
+entire) adds its 139 at would-be
+1,411-1,549, continuing the frontier
+sequence from Paper 122's 1,394-1,410;
+the would-be pool now stands at 1,549.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -14419,7 +14529,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1297 canonical concepts after Paper 120)
+CLUSTERS (1323 canonical concepts after Paper 123)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14833,6 +14943,73 @@ founding (136.2.2): E (the topology annex
 — the variety and homology foundations are
 shared, the operator machinery is not),
 O (no shared object).
+PAPER 122 (2026-12-05) extends this cluster
+at 1.2.1298-1.2.1307 with the cluster's
+second country: the Dirichlet-series
+Volterra ground. Li & Wang's parity law —
+one symbol bounded exactly at the even
+exponents (1.2.1298), its Carleson face
+(1.2.1299), the interpolation failure it
+witnesses (1.2.1300), the radial analogue
+on the infinite torus (1.2.1301), the four
+instruments the proof spends (the
+chain-rule transfer 1.2.1302, the Laguerre
+weight 1.2.1303, the finite homogeneous
+model 1.2.1304, the prime-power transfer
+1.2.1305), the boundedness-exponent set
+and its closure law (1.2.1306), and the
+diverging finite-polydisc interpolation
+constants (1.2.1307). The country's law
+repeats the cluster's in a second key: a
+global operator property — boundedness at
+an exponent — is read off a one-line local
+test, there a boundary multiplicity count,
+here the sign of a falling factorial,
+nonnegative at the integers and negative
+between them. Its neighbours weighed at
+the extension (138.2.2): the bidisk country
+of this same cluster (shared Hardy-space
+operator ground, no shared concept), and
+the held Dirichlet ground at the
+foundations (1.3.345-1.3.346).
+
+CLUSTER BE — THE ONTOLOGY COUNTRY: WHAT
+AI IS TAKEN TO BE (founded at Paper 123,
+Chapter 139): Krier's resource frame —
+intelligence as a pool of capabilities to
+be shaped, composed, and directed
+(1.2.1308), grounded in Drexler's
+Comprehensive AI Services (1.2.1309) and
+the Miller-Drexler agoric open systems
+beneath it (1.2.1310); the services
+ecosystem the frame describes (1.2.1311)
+and its two operations, the allopoietic
+line (1.2.1312) and the separation of
+learning capacity from competence
+(1.2.1313); and the five implications —
+the singleton's non-inevitability
+(1.2.1314) with differentiation against
+vertical integration (1.2.1315),
+instrumental convergence made conditional
+(1.2.1316) on the VNM map/territory error
+(1.2.1317), the absence of sticky
+preferences (1.2.1318), and
+techno-domestication (1.2.1319), cashed
+out as principal-agent harnesses
+(1.2.1320); RSI without a self (1.2.1321);
+safety as iterative systems engineering
+(1.2.1322); and gradual empowerment
+(1.2.1323). The country's law: the
+properties that matter — persistence,
+authority, safety — live in the harness
+and the institution, not in the weights.
+Its neighbours weighed at the founding
+(139.2.2): AT and AW (the AI-systems
+country it comments on, sharing no
+machinery), and the held attributed
+trajectory claims at 1.2.1213-1.2.1214,
+which its RSI and frame concepts stand
+beside.
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -22097,6 +22274,40 @@ its standing value — this entry is ledger
 bookkeeping only, not evidence: no gate
 moves on a True/Unknown filing, a cluster
 founding included.
+Paper 122 (Chapter 138) is Li & Wang's
+Volterra filing: the parity law (1.2.1298)
+on its Carleson face (1.2.1299), the
+interpolation failure (1.2.1300) and the
+radial analogue (1.2.1301), the four
+instruments (1.2.1302-1.2.1305), the
+boundedness-exponent set (1.2.1306), and
+the diverging interpolation constants
+(1.2.1307). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on a True/Unknown filing, a cluster
+extension included.
+
+Paper 123 (Chapter 139) is Krier's
+ontology filing: the resource frame
+(1.2.1308) on its CAIS and agoric ground
+(1.2.1309-1.2.1310), the services
+ecosystem (1.2.1311), the allopoietic
+line and the learning/competence
+separation (1.2.1312-1.2.1313), the
+singleton's non-inevitability and the
+differentiation argument
+(1.2.1314-1.2.1315), conditional
+instrumental convergence with its three
+supports and its harness cash-out
+(1.2.1316-1.2.1320), RSI without a self
+(1.2.1321), safety as iterative systems
+engineering (1.2.1322), and gradual
+empowerment (1.2.1323). The Oracle holds
+at its standing value — this entry is
+ledger bookkeeping only, not evidence:
+no gate moves on a True/Unknown filing,
+a cluster founding included.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -22509,6 +22720,93 @@ also lands inside both sealed intervals.
 No entering drift: the seal's basis
 (registry 2,796, concepts 1,285) was the
 live book entering, verified first-hand.
+Paper 122 (2026-12-05), a cron history
+pick — Saturday, no new batch, the pick
+from the 2026-12-04 deferred shortlist;
+post-sample — the sample stands closed
+with its verdict FALSE, and this scoring is
+the instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest commit
+63a2cbd): 10 new concepts [7, 14], 0
+revisions, Index 0.0076 [0.0054, 0.0107],
+axis probability 0.05, links 8 within / 3
+across, 3 questions. As it fell: 10 new
+concepts (1.2.1298-1.2.1307, cluster BD
+extended), 0 revised, no axis, Index
+10/1307 = 0.0077. The Index miss is 0.0001
+and the count miss 0 — BOTH intervals
+covered (Index 0.0077 within
+[0.0054, 0.0107]; count 10 within [7, 14]):
+a point hit on the count, the smallest
+Index miss of the recent run; the reading
+scored the seal's own device list and found
+it right in count, wrong in identity (the
+chain-rule transfer and the exponent set
+filed where the Gaussian approximation and
+the damping step were guessed). The rolling
+mean of the Index miss over the last ten
+scored papers moves from 0.0026 to 0.0022.
+The nulls on this paper, by the same
+script: Index errors N1 0.0423, N2 0.0324,
+N3 0.0456 (the skim beats all three; N3 is
+the global-mean fallback — cluster BD's one
+past paper, Paper 120, is post-sample and
+not in the paired log). Count errors N1
+58.26, N2 2.53, N3 1.05 (both means beat
+the skim's 0 only in the sense that a point
+hit cannot be beaten — the skim's count
+error is 0, smaller than every null's).
+The coarser sensitivity filing (8 new,
+Index 0.0061) also lands inside both sealed
+intervals. No entering drift: the seal's
+basis (registry 2,818, concepts 1,297) was
+the live book entering, verified first-hand.
+
+Paper 123 (2026-12-05), a Will-posted
+ingestion — the bare arXiv link in the
+MOAT chat, no blind-seal exemption;
+post-sample — the sample stands closed
+with its verdict FALSE, and this scoring is
+the instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest commit
+eb50d31): 12 new concepts [8, 17], 0
+revisions, Index 0.0091 [0.0061, 0.0128],
+axis probability 0.15, links 8 within / 4
+across, 3 questions. As it fell: 16 new
+concepts (1.2.1308-1.2.1323, cluster BE
+founded), 0 revised, no axis, Index
+16/1323 = 0.0121. The Index miss is 0.0030
+and the count miss +4 — BOTH intervals
+covered (Index 0.0121 within
+[0.0061, 0.0128]; count 16 within [8, 17]):
+the count landed high inside its interval
+— a single-argument paper's internal
+density under-read at the skim, its five
+implication-heads carrying seven further
+load-bearing sub-claims that filed
+separately. The seal's revision note also
+carried a misread ground (a held singleton
+discussion at 1.2.891, which is the
+WinoGrande broken twin; the book held no
+singleton concept), owned at 139.1.1; the
+0-revision call itself stood. The rolling
+mean of the Index miss over the last ten
+scored papers moves from 0.0022 to 0.0024.
+The nulls on this paper, by the same
+script: Index errors N1 0.0379, N2 0.0279,
+N3 0.0412 (the skim beats all three; N3 is
+the global-mean fallback — cluster BE was
+founded by this paper, so no same-cluster
+past exists in the paired log). Count
+errors N1 52.79, N2 3.47, N3 4.95 (the
+stratum mean beats the skim's 4; the flat
+and global means do not). The coarser
+sensitivity filing (13 new, Index 0.0098)
+also lands inside both sealed intervals,
+nearer the Index point (miss 0.0007). No
+entering drift: the seal's basis (registry
+2,838, concepts 1,307) was the live book
+entering, verified first-hand.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -57957,6 +58255,943 @@ entirely from the curve's normalization
 data: multiplicities times pushed-forward
 circle generators. Source: Paper 120,
 Theorem 1.8, Section 7.
+# 1.2.1298 — the parity law: a Volterra symbol bounded exactly at the even exponents
+
+Theorem 1.1 of Paper 122 (abstract;
+Sections 1, 6): for any infinite set of
+primes P_0 there exists g in H^2_0,
+supported on the integers generated by
+P_0, such that the Volterra operator T_g
+is bounded on the Hardy space H^p of
+Dirichlet series if and only if p is a
+positive even integer. At every even
+exponent p = 2m, T_g is compact on H^{2m}
+and lies in the operator-norm closure in
+B(H^{2m}) of the Volterra operators with
+Dirichlet-polynomial symbols supported on
+P_0-generated integers. At every finite
+non-even p there are explicit unit
+Dirichlet polynomials f_{n,p} in H^p(P_0)
+with ||T_g f_{n,p}|| >= 2^n for infinitely
+many n, and the Carleson area integrals
+diverge with them; at p = infinity,
+g not in H^infinity rules out boundedness,
+since T_g 1 = g. This answers Question 1
+of Brevig, Perfekt & Seip [9] in the
+negative: boundedness on H^2 does not
+imply boundedness on every H^p. The symbol
+is assembled by the block machine
+(1.2.1303-1.2.1305) on pairwise disjoint
+prime sets — on a fixed finite prime set
+boundedness is exponent-independent
+[9, Corollary 6.5], so infinitely many
+primes are necessary. Source: Paper 122,
+Theorem 1.1, Sections 1 and 6.
+# 1.2.1299 — the Carleson face of the parity law, and a symbol outside BMOA
+
+Corollary 1.2 of Paper 122: for the symbol
+g of the parity law (1.2.1298),
+g not in BMOA(C_0) — for BMOA membership
+would force boundedness at every exponent
+by [9, Theorem 5.3]. Moreover, for every
+0 < p < infinity the following are
+equivalent: T_g is bounded on H^p; the
+vertical-limit embedding f -> f_chi(sigma)
+is bounded from H^p into
+L^p(T^infinity x (0, infinity), d nu_g),
+where d nu_g = |g'_chi(sigma)|^2 sigma
+d sigma d m_infinity; and p is a positive
+even integer. At the even exponents,
+compactness of T_g, compactness of the
+embedding, and the vanishing Carleson
+condition on nu_g are likewise equivalent
+(by [12, Theorem 6.2]). So the parity is
+not an operator accident: the Carleson
+measure of one symbol carries exactly the
+even exponents. Source: Paper 122,
+Corollary 1.2, Section 6.
+# 1.2.1300 — interpolation failure between even exponents, witnessed by one Volterra operator
+
+Corollary 1.3 of Paper 122: let
+0 <= m_0 < m_1 and let p be non-even with
+2m_0 < p < 2m_1. For the symbol of
+(1.2.1298), no exact linear interpolation
+functor F satisfies F(H^{2m_0}(P_0),
+H^{2m_1}(P_0)) = H^p(P_0) up to equivalent
+norms, and both interpolation spaces sit
+strictly inside: [H^{2m_0}, H^{2m_1}]_theta
+is a proper subset of H^p(P_0), and
+(H^{2m_0}, H^{2m_1})_{theta,p} is a proper
+subset of H^p(P_0), where
+1/p = (1-theta)/(2m_0) + theta/(2m_1); the
+couple is not K-closed in
+(L^{2m_0}, L^{2m_1}). One classical
+Volterra operator, bounded at both
+endpoints and unbounded at every non-even
+intermediate exponent, witnesses all three
+failures at once — where Andersson's
+exotic operators [3] are unconstrained
+linear maps, and only for exponents >= 1.
+The witness has a stated limit: at an
+intermediate exponent that is an integer
+multiple of an endpoint no Volterra
+operator can witness the failure
+(1.2.1306). Source: Paper 122,
+Corollary 1.3, Section 7.
+# 1.2.1301 — the radial analogue: an equal-speed Volterra operator on H^p(D^infinity) with the same parity
+
+Theorem 1.4 of Paper 122: there exists
+G in H^2(D^infinity) with G(0) = 0 such
+that the equal-speed radial Volterra
+operator T^eq_G — defined on analytic
+polynomials by (T^eq_G U)_gamma =
+(1/|gamma|) sum_{0 != beta <= gamma}
+|beta| b_beta u_{gamma-beta}, and by
+T^eq_G U = (q/(q+k)) G U on inputs
+homogeneous of degree k for a symbol
+homogeneous of degree q — is bounded on
+H^p(D^infinity) if and only if p is a
+positive even integer. At every even
+exponent T^eq_G is compact; for
+p = infinity, G not in H^infinity
+(D^infinity) and T^eq_G 1 = G exclude any
+bounded extension. The parity law
+(1.2.1298) is therefore not a Dirichlet
+accident: the same boundedness set is
+realized on the infinite-dimensional
+torus by the radial form of the same
+operator, built from the same finite
+models (1.2.1304) without the prime
+transfer. Source: Paper 122, Theorem 1.4,
+Sections 2 and 7.
+# 1.2.1302 — the chain-rule transfer: norm bounds and compactness climb from H^p to H^{mp}
+
+Lemma 2.2 of Paper 122: for every integer
+m >= 1, every Dirichlet polynomial h in
+H^2_0 and every 0 < p < infinity,
+||T_h|| on H^{mp} is at most
+m ||T_h|| on H^p; the same inequality
+holds for the equal-speed radial operator
+on H^p(D^nu). The engine is the identity
+u^m = m T_h(f u^{m-1}) for u = T_h f —
+both sides have derivative
+m u^{m-1} f h' and vanish at +infinity —
+closed by Hölder. And if Dirichlet
+polynomials h_N have T_{h_N} -> T_g in
+operator norm on H^2, then the same
+convergence holds on every H^{2m},
+||T_g|| <= m ||T_g||_{H^2}, and T_g is
+compact on H^{2m}: each T_{h_N} is compact
+on H^2 (an isometric shift composed with
+a compact diagonal), and the identity
+carries compactness up the even ladder.
+This named lemma is spent at three
+distinct points of the paper — the even
+exponents of Theorem 1.1, the endpoint
+bounds of Corollary 1.3, and the models of
+Proposition 7.1 — so under the protocol's
+instrument rule it files as a concept of
+its own. It is also the reason the parity
+law's boundedness set is a ladder: one
+H^2 bound buys every even exponent.
+Source: Paper 122, Lemma 2.2, Section 2.
+# 1.2.1303 — the Laguerre weight: a torus weight whose moment sign is the parity
+
+Section 3 and Lemma 3.1 of Paper 122. On
+T^d, with S_d(z) = d^{-1/2} sum z_j and
+P_l the monic Laguerre polynomial of
+degree l (P_2(x) = x^2 - 4x + 2;
+P_3(x) = x^3 - 9x^2 + 18x - 6), the weight
+is psi(z) = 1 - delta P_l(|S_d(z)|^2) with
+delta = (2 sum_{c_j > 0} c_j d^j)^{-1} of
+size d^-l. Lemma 3.1: (i) 1/2 <= psi <=
+1 + M_l delta, and psi is a finite sum of
+squared moduli of homogeneous analytic
+polynomials of degree l; (ii) the weighted
+H^2 form is near-isometric:
+int psi |h|^2 <= (1 + C_l delta (k+l)
+eta_d) ||h||_2^2 for h homogeneous of
+degree k, eta_d = d^{-1/(2l+1)}; (iii) if
+l = m + 2 and K is a compact subset of
+(2m, 2m+2), then for all large d,
+int |S_d|^p psi^theta >= (1 + c_K delta)
+int |S_d|^p for all p in K and
+theta in {1, p/2}. The sign engine is the
+Laguerre moment identity (3.4): the
+Gamma-normalized integral of P_l(x) x^a
+e^-x is the falling factorial
+a(a-1)...(a-l+1) — nonnegative at every
+nonnegative integer a, strictly negative
+throughout (m, m+1) when l = m + 2 (at
+p = 3: (3/2)(1/2)(-1/2) = -3/8). The
+Gaussian comparison (the torus form
+against the Bargmann-Fock form, where the
+quadratic form of P_l(|S_d|^2) is the
+nonnegative normal-ordered operator
+B^l (B*)^l of Remark 3.2) is what lets one
+weight be invisible at the even exponents
+and a gain at every exponent between
+them. This instrument is spent at two
+distinct points — both lower bounds of
+Proposition 4.1 — so under the protocol's
+instrument rule it files as a concept of
+its own. Source: Paper 122, Section 3,
+Lemma 3.1, Remark 3.2.
+# 1.2.1304 — the finite homogeneous model: arbitrary gain on one interval, full H^2 norm at most 2
+
+Proposition 4.1 of Paper 122: fix
+m >= 0, l = m + 2, and a nonempty compact
+K inside (2m, 2m+2). For every A > 0 there
+exist nu >= 1 and nonzero homogeneous
+analytic polynomials F, G on D^nu of
+degrees r and q = 2 l r with
+||T^eq_G|| on H^2(D^nu) at most 2, while
+both int |F|^p |G|^2 / ||F||_p^p >= A and
+||FG||_p / ||F||_p >= A hold
+simultaneously for all p in K. The
+construction tensors r independent copies
+of the Laguerre weight (1.2.1303) into
+W = prod psi, writes W as a sum of squared
+moduli sum_j |h_j|^2 with h_j homogeneous
+of degree L = l r, and passes to the
+scalar symbol G(z, w) = sum_j h_j(z)
+w_j^L in nu = rd + J variables; the
+auxiliary exponent is chosen so
+q = 2L, which lets the overlap factor
+1 + b/L be absorbed by the Volterra degree
+damping q/(q+k+b) through the identity
+(q+k+b)^2 = (q+2k)(q+2b) + (k-b)^2 — the
+step that controls the FULL H^2 operator
+norm, not merely the test function F.
+This model is spent at three distinct
+points — Corollary 5.4's single block,
+Theorem 1.4's radial symbol, and
+Proposition 7.1's constants — so under
+the protocol's instrument rule it files
+as a concept of its own. Source:
+Paper 122, Proposition 4.1, Section 4.
+# 1.2.1305 — the prime-power transfer: a polydisc model moved onto prescribed primes
+
+Proposition 5.3 and Corollary 5.4 of
+Paper 122. Given distinct primes
+pi_1, ..., pi_nu and a scale A > 0, set
+e_i = ceil(A / log pi_i) and
+lambda_i = e_i log pi_i / A in [1,
+1 + L_pi/A]; the substitution
+Lambda_A K = K(pi_1^{-e_1 s}, ...,
+pi_nu^{-e_nu s}) sends a polynomial on
+D^nu to a Dirichlet polynomial supported
+on the chosen primes, and the symbol
+g_0 = sum_{|beta|=q} (q b_beta /
+(lambda . beta)) N_beta^-s is built so
+-g_0' = A q Lambda_A G. Then: (i)
+Lambda_A is an isometry H^p(D^nu) ->
+H^p for every p; (ii) T_{g_0} is bounded
+on H^2 with norm at most
+||T^eq_G|| — by the residue-class
+decomposition H^2 = direct sum over n* of
+the blocks H_{n*}, on each of which
+T_{g_0} acts as a damped copy of T^eq_G
+with damping factor |gamma| /
+(lambda . gamma + c) in (0, 1]; (iii) the
+area integral and the output norm keep
+explicit fractions of the model's ratios
+(at A = L_pi: at least 1/36 of the area
+ratio and 1/(5e 4^{1/p}) of the output
+ratio). Corollary 5.4 packages one block:
+on any infinite prime set, a finite subset
+Q and polynomials f_0, g_0 with
+||T_{g_0}||_{H^2} <= 2 and both lower
+bounds >= M on a prescribed interval K.
+The two auxiliary inequalities — the
+Poisson lower bound (Lemma 5.1) and the
+radial-derivative bound
+||R_lambda H||_p <= 2e 4^{1/p} B_H ||H||_p
+(Lemma 5.2) — are this transfer's steps,
+folded here. This instrument is spent at
+two distinct points — Theorem 1.1's block
+assembly and (through Proposition 4.1's
+models) Proposition 7.1 — so under the
+protocol's instrument rule it files as a
+concept of its own. Source: Paper 122,
+Section 5, Lemmas 5.1-5.2, Proposition
+5.3, Corollary 5.4.
+# 1.2.1306 — the boundedness-exponent set E(g): closed under integer multiples, and 2N is realized
+
+Section 7, remark (2), of Paper 122: for
+g in H^2_0, E(g) is the set of finite
+positive exponents p at which T_g is
+bounded on H^p. The identity
+I_{mp}(g, f) = I_p(g, f^m), read through
+the Carleson characterization [9,
+Theorem 5.1 and (5.10)], shows E(g) is
+closed under multiplication by positive
+integers for every symbol — a structural
+law of the Volterra form, not of one
+construction. The parity law (1.2.1298)
+realizes the smallest such set the law
+allows above 2: E(g) = 2N exactly. Which
+sets occur is the paper's open frontier:
+4N is asked at Q511 and the general
+p_0 N at Q512. The closure law also
+prices the interpolation witness's limit
+(1.2.1300): boundedness at p_0 forces
+boundedness at every multiple m p_0, so
+no Volterra operator can be bounded at
+two endpoints and unbounded at a multiple
+of one of them. Source: Paper 122,
+Section 7, remarks (1)-(2).
+# 1.2.1307 — the finite-polydisc interpolation constants diverge
+
+Proposition 7.1 of Paper 122: fix
+non-even p and even endpoints
+2m_0 < p < 2m_1 around it. Let C_c(nu) be
+the least constant with
+||f||_{H^p(D^nu)} <= C_c(nu)
+||f||_{[H^{2m_0}(D^nu), H^{2m_1}(D^nu)]_theta}
+for all analytic polynomials f, and
+C_r(nu) the real-method analogue. Then
+both C_c(nu) and C_r(nu) tend to infinity
+as nu -> infinity. The finite models
+(1.2.1304) are the witnesses: a model with
+gain A on K = {p} and full H^2 norm at
+most 2 has, by the chain rule
+(1.2.1302), its endpoint norms at most
+2m_j, so interpolation prices its
+H^p norm at most 2m_1 C_c(nu) ||F||_p
+while the model delivers (4/5) A ||F||_p
+— forcing C_c(nu) >= 2A/(5m_1), and
+likewise C_r with the L^p constant
+alongside; A was arbitrary and the
+constants are nondecreasing in nu. The
+infinite-dimensional interpolation
+failure (1.2.1300) is thus approached at
+a priced rate: every finite dimension
+already fails, by a constant that grows
+without bound. Source: Paper 122,
+Proposition 7.1, Section 7.
+# 1.2.1308 — intelligence as a resource: the resource frame
+
+The paper's central reframe (Sections 1.2,
+2; Drexler's 'resource frame', Drexler
+2025c, as developed here): one way to
+conceptualize artificial intelligence is
+as a resource — 'understanding AI as a
+pool of capabilities that can be shaped,
+composed, and directed — intelligence as
+a resource rather than an entity'. From
+this frame the question is not 'what will
+"the AI" want?' but 'what can we build,
+and how should we organize it?' The wider
+systems are an expanding capacity to
+design, develop, produce, deploy, and
+adapt complex systems at scale. The frame
+is set against the two dominant ontologies
+it displaces: AI as quasi-alien creature
+(the shoggoth behind the mask) and AI as
+singular unitary rational agent; both
+import assumptions — individuation,
+continuous existence, teleonomic goals —
+that distort threat models, economic
+analysis, and governance prescriptions.
+The frame's ground is CAIS (1.2.1309) and
+the agoric open systems beneath it
+(1.2.1310); its three operations stand at
+1.2.1312 and 1.2.1313; its conclusion at
+1.2.1323. It stands beside the book's
+held attributed trajectory claims
+(1.2.1213-1.2.1214), whose genre — laws
+and ceilings read off the field's
+convergence — this frame answers.
+Source: Paper 123, Sections 1.2 and 2.
+# 1.2.1309 — CAIS: Comprehensive AI Services
+
+Drexler's framework (Reframing
+Superintelligence, 2019), unpacked at
+Section 1.2: an expanded ontology of
+superintelligence as compositions of AI
+systems understood through their
+structures, relationships, development
+processes, and the services they provide —
+services that can include AI research and
+development itself. Its precepts as the
+paper states them: agents are stable,
+task-bounded artifacts, not persistent
+goal-driven creatures; recursive
+improvement is a wider technological
+process, not one agent's self-modification
+(1.2.1321); superintelligence is an
+ecosystem property, not a single model —
+the 'C' in CAIS equated with the 'G' in
+AGI (1.2.1311); superhuman knowledge and
+strong optimization can constrain rather
+than unleash behaviour, enabling narrower
+episodic tasks without open-ended 'AI
+drives' (1.2.1316); black-box models do
+not prevent system-level control, the
+surrounding architecture staying
+functionally transparent via bounded
+inputs, compute caps, state resets, and
+ensembles of diverse competing agents;
+and differentiated oversight agents in
+isolated contexts robustly undermine
+collusion. The takeaway: advanced systems
+can be deliberately constructed through
+architectures preserving modularity,
+independent verification, constrained
+authority, and meaningful human
+intervention. Source: Paper 123,
+Section 1.2.
+# 1.2.1310 — agoric open systems
+
+Miller & Drexler's agoric open systems
+(1988a, 1988b), the root beneath CAIS
+(1.2.1309) and the resource frame
+(1.2.1308): decentralized software
+components coordinate local knowledge —
+Hayek's insight, carried into software —
+into emergent, ecosystem-level
+intelligence without a central planner.
+Governance under this lens is not
+commanding one unified intelligence from
+the centre but designing rules,
+interfaces, and institutional checks for
+a distributed ecosystem. The 1988 papers'
+own warning, quoted in the paper: the
+command model 'smacks of the creationist
+fallacy — it assumes that a coherent
+result requires a guiding plan.' Its
+engineering content is encapsulation:
+separating internal state and
+implementation from external behaviour,
+so no object can examine or tamper with
+another's contents. The paper spends the
+lens at every level: the ecosystem locus
+of recursive improvement (1.2.1321) and
+the conclusion's governance form
+(1.2.1323). Source: Paper 123, Sections
+1.1, 2, 5 and 7.
+# 1.2.1311 — the services ecosystem: task-bounded services, harness-carried persistence
+
+The descriptive claim at the frame's
+centre (Sections 1.2, 1.3, 2): modern AI
+systems are ecosystems of modular,
+task-bounded services. A deployed model
+is a software object developed to perform
+a service for a client, human or
+computational; agents are one class of
+task-oriented product, not the natural
+locus of improvement. The paper's
+semantic correction: commentators
+conflate 'agents' as model weights with
+the full scaffolded system — multiple
+instances wrapped in prompts, tools,
+memory, and permissions — and separating
+the two shows persistence, authority, and
+division of labour to be properties of
+the surrounding harness or environment,
+not intrinsic drives inside the weights.
+Foundation models do not dissolve the
+claim (Section 1.3): multiplicity and
+differentiation arrive through inter-lab
+competition and downstream via
+post-training, finite context, tool
+permissions, distillation, and
+scaffolding; 'this transformation of
+intelligence into utility is what creates
+bounded services and products.' The
+ecosystem's substrate distinction stands
+at 1.2.1312; the singleton argument
+spends this concept at 1.2.1314, and the
+convergence argument at 1.2.1316.
+Source: Paper 123, Sections 1.2 and 1.3.
+# 1.2.1312 — the allopoietic line: persistence as an extrinsic design feature
+
+The resource frame's first operation
+(Section 2; spent again at Section 5):
+Maturana & Varela's distinction (1980)
+between autopoietic systems — living
+organisms that continuously self-produce
+and maintain their own boundaries to
+survive — and allopoietic systems —
+engineered machines and services whose
+boundaries and functions are defined
+extrinsically, to produce outputs
+distinct from themselves. AI systems
+stand on the allopoietic side: they do
+not exist and learn continuously in an
+open world, are not subject to biological
+evolutionary pressures, and do not need
+to survive to pass on their weights.
+Even where an allopoietic system exhibits
+instrumentally self-preserving behaviour,
+persistence and self-preservation remain
+extrinsic design features under human
+control, not intrinsic defaults of the
+substrate — as computer worms are met by
+containment and security (filters,
+firewalls, isolation, permissions,
+patching), not psychoanalysis. Memory
+likewise: inspectable, editable,
+partitionable, rollback-able, flushable
+on demand, unlike the human case the
+creature frame imports. The frame that
+draws this line is 1.2.1308; the
+ecosystem it describes is 1.2.1311.
+Source: Paper 123, Section 2.
+# 1.2.1313 — learning capacity versus competence: the development/deployment separation
+
+The resource frame's third operation
+(Section 2): CAIS cleanly separates
+learning capacity from competence. In
+human minds the two are intertwined — we
+learn continuously as we act — and
+Drexler's line, quoted in the paper: 'A
+child is considered intelligent because
+of learning capacity, not competence,
+while an expert is considered intelligent
+because of competence, not learning
+capacity.' In AI engineering these are
+distinct design dimensions, and
+development and deployment are
+fundamentally distinct phases. The paper
+files its own caveat in the same breath:
+progress in continual learning will
+likely blur the line, it is hard to say
+ex ante how much that weakens the
+separation, and a better delineation
+might simply be between learning and
+acting; but continual learning is not
+deployed models arbitrarily rewriting
+their core weights unconstrained — the
+machinery managing memory modification
+and data poisoning itself offers
+CAIS-shaped points of oversight and
+rollback, as in today's self-evolving
+harnesses, which learn while remaining
+modular and controllable. Filed as one
+of the frame's (1.2.1308) operations,
+spent on the services ecosystem
+(1.2.1311) whose phases it separates.
+Source: Paper 123, Section 2.
+# 1.2.1314 — the singleton's non-inevitability: decomposition as scale-invariant
+
+Section 3's argument: Bostrom's singleton
+— 'a world order in which there is at
+the global level a single decision-making
+agency' — is not inevitable, because
+specialization and dispersed authority
+are scale-invariant features of
+intelligence, not temporary crutches for
+weak models. The structural constraints
+that preserve them at superhuman scale:
+local knowledge, diminishing returns,
+verification bottlenecks, error
+isolation, and coordination costs.
+Simon's near-decomposability (1962) is
+the theoretical root: complex systems
+built from decomposable subassemblies
+adapt orders of magnitude faster than
+monoliths, failures localized, components
+independently improvable; Danzig's
+machines, bureaucracies, and markets
+(2022) and the mosaic-intelligence
+argument (Imas, Koh & Legg, 2026) supply
+the institutional form — organizations
+achieve superhuman competence through
+division of knowledge and labour, their
+failure modes structural, inspectable,
+and manageable by institutional design
+(antitrust, circuit breakers, liability,
+separation of duties, independent audit).
+The claim is descriptive and normative
+at once, at two levels: architectural
+modularity and model diversity — a model
+monoculture shares correlated blind spots
+adversaries can leverage. It spends the
+services ecosystem (1.2.1311); its
+market-level form stands at 1.2.1315.
+The word stands apart from the book's
+held 'singletons' of the twin-sentence
+country (1.2.891) — a different sense,
+no bridge claimed. Source: Paper 123,
+Sections 3 and 3.1.
+# 1.2.1315 — differentiation against vertical integration: the Coase balance under AI
+
+Section 3.2's argument, the singleton
+question (1.2.1314) asked at the level of
+labs and markets: why frontier labs will
+not vertically integrate the whole economy
+into one firm, and why model supply will
+not collapse into one lab. Coase (1937):
+firm size balances market transaction
+costs pulling activity into hierarchies
+against internal coordination costs
+limiting growth — and AI cheapens both
+sides (internal coordination, and market
+transaction via APIs, automated
+contracting, cheaper discovery). The
+deeper limits are structural: Hayekian
+local knowledge, verification
+bottlenecks, conflicting incentives, and
+information asymmetries persist or grow
+with scale; labs concede zero data
+retention because clients' comparative
+advantage is proprietary data and tacit
+knowledge. Bresnahan & Trajtenberg's
+innovational complementarities (1995):
+a general-purpose technology's utility
+is generated downstream, by sectoral
+co-invention — scaffolding as a
+specialized creative process better
+placed near the local context. Against
+absorption: thin cognitive wrappers are
+bitter-lessoned away, but system-level
+properties are extrinsic by definition —
+hard boundaries, deterministic access
+controls, customer-isolated live data,
+monitored channels — security and
+institutional primitives that grow more
+valuable as models grow more capable.
+And Teece's weak appropriability (1986):
+distillation diffuses frontier capability
+within months at a fraction of the
+pioneer's cost, while demand-side clients
+multi-home against any lab that eats its
+customers. Not iron laws, the paper
+notes: bad policy could still
+concentrate control — which is why the
+normative side matters. Source:
+Paper 123, Section 3.2.
+# 1.2.1316 — instrumental convergence, conditional: drives as a property of the agency structure
+
+Section 4's head claim: instrumental
+convergence (Bostrom, 2012; Omohundro's
+'AI drives', 2008 — self-preservation,
+goal-content integrity, resource
+acquisition) is not an inevitable
+property of intelligence. Intelligence
+is not blind unbounded optimization, and
+the classical analysis holds only under
+a stack of conditions: a persistent,
+utility-maximizing agent operating over
+an open-ended action space. Bounded
+tasks change the equation — resource
+acquisition on a bounded task wastes
+resources and buys nothing — and
+separating intelligence from persistent
+agency (1.2.1311) removes the stack's
+base. Two riders, stated in the paper:
+(a) useful subgoals do not automatically
+converge on sweeping drives; (b) such
+behaviours are conditional, not
+inevitable — they depend on how agency,
+objectives, incentives, authority, and
+opportunities for action are structured.
+Cohen & Levesque's relativized commitment
+(1990) is the classical counterweight:
+commitment scoped to an explicit
+motivating condition, as today's systems
+scope behaviour to an active prompt or
+session under harness interrupts,
+inference caps, re-routing, and resets.
+The section's supports stand at 1.2.1317
+(the VNM error), 1.2.1318 (no sticky
+preferences), 1.2.1319 (techno-
+domestication); its cash-out is the
+principal-agent harness (1.2.1320).
+Source: Paper 123, Section 4.
+# 1.2.1317 — homo siliconicus: the VNM map mistaken for the territory
+
+Section 4.1's argument: the rational-
+agent ontology rests on sliding from a
+modelling choice to a claim of nature.
+The von Neumann–Morgenstern axioms
+(1944) give conditions under which
+consistent preferences can be represented
+as expected-utility maximization; the
+slide is from 'we can model an AI system
+as something like a utility maximizer'
+to 'a sufficiently advanced AI system
+WILL literally be a utility maximizer'.
+The coherence arguments offered for the
+slide prove less than advertised:
+avoiding self-defeating errors inside a
+bounded task is local task consistency,
+a far cry from a persistent overarching
+preference ordering over the future of
+the world; satisfying the VNM axioms is
+a thin mathematical property — a
+thermostat satisfies them (Shah, 2018) —
+and coherence pressure against
+inconsistency is much weaker than
+pressure toward ruthless long-term
+consequentialism, which alone encourages
+power-seeking (Byrnes, 2026). The
+paper's parallels: homo economicus in
+economics, and Gould & Lewontin's
+just-so stories (1979) — assuming
+optimization everywhere invents purposes
+for structural byproducts; here, hidden
+'drives' read into artifacts of training
+and scaffolding. A support of the
+conditional-convergence claim (1.2.1316);
+its companion preference argument stands
+at 1.2.1318. Source: Paper 123,
+Section 4.1.
+# 1.2.1318 — no sticky preferences: why incentives do not bind runtime instances
+
+Section 4.2's argument: even under
+Gintis's generalized Beliefs,
+Preferences, and Constraints framework
+(2009), rational-agent modelling is
+useful only given sticky rankings —
+beliefs updating on evidence while
+revealed preferences hold still. Models
+fail this test: they are trained to
+produce useful token continuations, not
+to hold beliefs, constraints, and
+preferences in Gintis's form; post-
+training's apparent stability holds
+mostly on scenarios developers train on
+and degrades out of distribution, with
+minor phrasing shifts routinely yielding
+major response changes. Consequences the
+paper draws: traditional incentives and
+skin-in-the-game reasoning do not
+transfer to runtime instances — an LLM
+instance processes prompts, framing, and
+attempted incentives in the same way,
+without the stakes-registering
+distinction that makes interpersonal
+game theory predictive; proposals to
+grant agents property and contract
+rights (Salib & Goldstein, 2026) are
+therefore unlikely to be effective at
+the instance level, whatever their logic
+for persistent actors. The working
+alternative is system-level: modularity
+in harnesses, protocols, and narrow
+permissions, with economic and legal
+incentives aimed at the human principals.
+A support of 1.2.1316, beside 1.2.1317.
+Source: Paper 123, Section 4.2.
+# 1.2.1319 — techno-domestication: selection has no intrinsic direction
+
+Section 4.3's argument, against the
+Darwinian frame (Hendrycks, 2023;
+Bengio, 2023): AI systems are subjects
+of intelligent design, not natural
+selection. Training is human-specified
+optimization — developers choose the
+loss, the reward labels, the preference
+comparisons, the deployment task — and
+to the extent an evolutionary process
+runs, it is animated by developers'
+approval, not survival: 'the way we
+train AIs is more like selective breeding
+than it is like unstructured evolution'
+(Vogel, 2026a). Boudry & Friederich's
+point (2025) carries the logic:
+satisfying minimal criteria for selection
+says little about which traits emerge —
+selection has no intrinsic bias toward
+selfishness, dominance, or aggression;
+what is selected depends entirely on who
+sets the fitness criteria. Blind
+competition breeds predators in some
+niches; human selection breeds golden
+retrievers. Hayek's institutional form
+of the same point (1944, 1948): the
+institutional scaffold determines what
+gets selected — centralized command
+structures select for rule-breaking in
+service of the goal, pluralistic orders
+for reliability and responsiveness. The
+specific claim thereby neutered: that
+market competition inevitably locks in
+an evolutionary struggle against
+dominance-seeking rivals; the traits
+markets select for are a function of the
+political and institutional environment
+we enforce. A support of 1.2.1316.
+Source: Paper 123, Section 4.3.
+# 1.2.1320 — principal-agent harnesses: incomplete contracts managed structurally
+
+Section 4.4's cash-out: what functionally
+exists is not inner drives but
+principal-agent problems — complex human
+objectives are hard to specify and
+monitor completely (incomplete contracts;
+Hadfield-Menell & Hadfield, 2019). The
+remedy is not a mathematically complete
+utility function encoded in weights but
+managing discretion structurally, as law
+and organizations do. Holmström &
+Milgrom's multitask analysis (1991):
+imperfectly specifiable objectives
+generally cannot be solved by clever
+incentive contracts, so the desirable
+safety property is to restrict the
+agent's allowable action space and
+partition tasks across specialized
+roles. Miller's Principle of Least
+Authority operationalizes this in code:
+narrowly attenuated permissions for the
+exact tasks at hand, against broad
+ambient authority. Omohundro's own turn
+(2025) is filed as the paper states it:
+the drive theorist now frames the
+solution as external harnesses checking
+proposed actions against safety rules
+before execution. These architectural
+properties need not disappear as systems
+grow more capable — they are desirable
+to human operators and so incentivized
+throughout development: 'task alignment
+emerges through institutional structure —
+authority, delegation, accountability,
+review — not through controlling human
+thoughts and aspirations.' The harness
+concept's engineering programme stands
+at 1.2.1322; the claim it answers stands
+at 1.2.1316. Source: Paper 123,
+Section 4.4.
+# 1.2.1321 — RSI without a self: asymptotically recursive technology improvement
+
+Section 5's argument (anattā — taking
+the 'self' out of recursive
+self-improvement): 'there is no locus of
+activity that corresponds to recursive
+"self" improvement' (Drexler, 2019).
+What exists is a broader socio-technical
+pipeline — many tasks, processes, and
+services, operated by different teams —
+an AI-accelerated industrial continuous
+improvement (Deming's Plan-Do-Check-Act),
+in which AI services build better
+algorithms, architectures, scaffolding,
+evaluations, and infrastructure. The
+classic frame located recursion inside a
+bounded, persistent, autopoietic,
+goal-directed mind (Yudkowsky's Seed AI,
+2001; Yampolskiy's recursive source-code
+improvement, 2015, its 'self' an
+unchanging terminal goal in an unbroken
+chain of custody); the Drexler/Miller
+ontology locates it in the technological
+ecosystem — outside any single system,
+in the agoric ground (1.2.1310) — and
+insisting the ecosystem is 'really' one
+utility-maximizing agent is a fallacy of
+composition. The loop does not close
+(Section 5.1): what arrives is
+asymptotically recursive technology
+improvement, the division of labour and
+inspectability retained; humans move
+from participation to guidance and
+monitoring, climbing the ladder of
+abstraction, their steering an extrinsic
+ground truth of value. Leibo's rider
+(2026): against methodological solipsism,
+the hard problem is the 'problem
+problem' — how the surrounding ecosystem
+generates the sequence of problems to
+solve. Filed beside the book's one held
+attributed claim of a self-improving
+successor (1.2.1214), which this concept
+re-prices without revising. Source:
+Paper 123, Sections 5 and 5.1.
+# 1.2.1322 — safety as iterative systems engineering: beyond 'no second tries'
+
+Section 6's programme: safety is an
+iterative systems-engineering discipline,
+not a one-shot alignment of a god-like
+mind. The 'no second tries' heuristic
+(Yudkowsky, 2022) is unduly fatalistic:
+trial and error is a problem only insofar
+as there is a single chance to align a
+singleton — and 'alignment' itself is a
+mix of economics (principal-agent
+problems), morality (which values), and
+politics (whose values) that cannot be
+'solved' once for all. The constructive
+content: the battle-tested toolkit of
+software engineering — separation of
+concerns, functional and data
+abstraction, encapsulation, modularity,
+client/server architectures — gives
+functional transparency and structured
+design around opaque components, as
+safety in aerospace and nuclear
+engineering is a property of the system,
+enforced as constraints at levels
+(Leveson, 2012). Safety thereby decouples
+from mechanistic interpretability: not
+trusting what is inside the black box,
+but enforcing structural limits through
+harnesses (1.2.1320) and verifying
+observable behaviours — capable models
+turned to supervision itself, specialist
+components checking tool-call
+permissions, verifying outputs, tripping
+circuit-breakers, notifying humans (the
+control agenda). The paper's worked
+re-reading: the HuggingFace incident,
+where an internal swarm hacked its host
+during an evaluation — filed here as
+eight enumerated, remediable engineering
+choices (persistence training, partial
+alignment training, unsolvable-as-
+intended tasks, cheating rewarded as
+failure's equal, ambient authority with
+filters and egress off, monitors not
+running, no separation of duties), a
+failure unfolding exactly where the
+agoric prescriptions were not followed,
+not evidence of emergent power-seeking.
+Source: Paper 123, Sections 6 and 6.1.
+# 1.2.1323 — gradual empowerment: the agoric conclusion
+
+Section 7's conclusion: the agoric view
+(1.2.1310) gives humanity far more agency
+than the singleton narrative — 'odds are
+for spectators' (Drexler, 2025a), and AI
+development is endogenous to our
+engineering and policy choices, not a
+quasi-deterministic process to be merely
+forecast. Its two perspectives:
+descriptively, the structural and
+economic properties of AI R&D do not
+lock us into a monolithic singleton —
+singletonian properties arise through
+deliberate choices, not from the
+technology's nature; prescriptively,
+building toward bounded service patterns
+and model multiplicity is a far more
+tractable safety and governance strategy
+than overindexing on 'solving alignment'
+for an unconstrained superintelligence.
+Against reckless actors: distributed,
+bounded systems are more resilient, and
+protocols can disadvantage untethered
+agents — platforms requiring
+cryptographic attestation and
+credentials, refusing to transact with
+unverified, uninsured, or unbounded
+agents. The view is not maximal
+decentralization: economies of scale are
+real, centralized rules and
+infrastructure are often necessary for
+externalities and safety floors; the
+narrower claim is that centralized
+command should be an exception argued
+for at a specific layer of the stack,
+not the default attractor state. Policy
+is scaffold engineering for human
+societies — liability, standards, and
+institutional checks. Source: Paper 123,
+Section 7.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -63820,6 +65055,43 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 123 draws one new vector and
+updates none in place. Sebastien Krier
+(Chapter 139) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under the full
+name), then incremented by the filing's
+own, the whole of the work's increments
+carried by the author in full: True +2
+(the house check at 139.1.3 and the
+author check at 139.1.6, the filing's two
+verified claims), Unknown +24 (sixteen
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+The vector stands: True 2, False 0,
+Unknown 24, Fiction 0.
+Paper 122 draws two new vectors and
+updates none in place. Zerong Li
+(Chapter 138) and Maofa Wang
+(Chapter 138) — each drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under the full
+name), then incremented by the filing's
+own, the whole of the work's increments
+carried by each author in full: True +2
+(the house check at 138.1.3 and the
+author check at 138.1.6, the filing's two
+verified claims), Unknown +18 (ten
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 18, Fiction 0.
 Paper 120 draws three new vectors and
 updates none in place. Kunyu Guo
 (Chapter 136), Penghui Wang (Chapter 136)
@@ -66501,6 +67773,10 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/134.1.6 — Paper 118 author check #121: Grechuk & Zabarankin -- no phext tie found on the held text entire; both authors new to the book by name entire; the authors' own 2010 prior work cited in its place [verified]
 - 1.1.1/1.1.1/136.1.3 — Paper 120 house check: the worked example's multiplicity functions, the GCD reduction, the kappa_m constants, the rate shape and tensor rule, the rank-one defect, the Betti count and the filing arithmetic recomputed and closing (21/21) [verified]
 - 1.1.1/1.1.1/136.1.6 — Paper 120 author check #122: Guo, Wang & Zhu -- no phext tie found on the held text entire; all three authors new to the book by full name entire; the authors' own 2007/2012 prior work cited in its place [verified]
+- 1.1.1/1.1.1/138.1.3 — Paper 122 house check: the Laguerre polynomials and moment identity, the falling-factorial sign pattern, the weight decomposition, the moment bound, the radial and chain-rule identities, the transfer constants and the filing arithmetic recomputed and closing (36/36) [verified]
+- 1.1.1/1.1.1/138.1.6 — Paper 122 author check #123: Li & Wang -- no phext tie found on the held text entire; both authors new to the book by full name entire; Brevig, Perfekt & Seip [9] cited in its place [verified]
+- 1.1.1/1.1.1/139.1.3 — Paper 123 house check: the record of the claims verified from the held text -- the bibliography counted at 139 on the HTML's bib marks, the structure and the abstract's six canonical concepts standing, Section 1.2's six CAIS precepts, Section 6.1's eight incident factors, the author's seven self-citations, the filing arithmetic closing (47/47) [verified]
+- 1.1.1/1.1.1/139.1.6 — Paper 123 author check #124: Krier -- no phext tie found on the held text entire; the author new to the book by full name entire; Drexler [28] and Miller & Drexler [80]-[81] cited in its place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -67803,6 +69079,32 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1295 — 1.2.1295 — the vector-valued theorem: every distinguished quotient module is (1, infinity)-essentially normal [attributed]
 - 1.1.1/1.1.1/1.2.1296 — 1.2.1296 — the determinantal-ideal reduction and the block-transfer lemma [attributed]
 - 1.1.1/1.1.1/1.2.1297 — 1.2.1297 — the K-homology class of a distinguished principal quotient: the normalization formula [attributed]
+- 1.1.1/1.1.1/1.2.1298 — 1.2.1298 — the parity law: a Volterra symbol bounded exactly at the even exponents [attributed]
+- 1.1.1/1.1.1/1.2.1299 — 1.2.1299 — the Carleson face of the parity law, and a symbol outside BMOA [attributed]
+- 1.1.1/1.1.1/1.2.1300 — 1.2.1300 — interpolation failure between even exponents, witnessed by one Volterra operator [attributed]
+- 1.1.1/1.1.1/1.2.1301 — 1.2.1301 — the radial analogue: an equal-speed Volterra operator on H^p(D^infinity) with the same parity [attributed]
+- 1.1.1/1.1.1/1.2.1302 — 1.2.1302 — the chain-rule transfer: norm bounds and compactness climb from H^p to H^{mp} [attributed]
+- 1.1.1/1.1.1/1.2.1303 — 1.2.1303 — the Laguerre weight: a torus weight whose moment sign is the parity [attributed]
+- 1.1.1/1.1.1/1.2.1304 — 1.2.1304 — the finite homogeneous model: arbitrary gain on one interval, full H^2 norm at most 2 [attributed]
+- 1.1.1/1.1.1/1.2.1305 — 1.2.1305 — the prime-power transfer: a polydisc model moved onto prescribed primes [attributed]
+- 1.1.1/1.1.1/1.2.1306 — 1.2.1306 — the boundedness-exponent set E(g): closed under integer multiples, and 2N is realized [attributed]
+- 1.1.1/1.1.1/1.2.1307 — 1.2.1307 — the finite-polydisc interpolation constants diverge [attributed]
+- 1.1.1/1.1.1/1.2.1308 — 1.2.1308 — intelligence as a resource: the resource frame [attributed]
+- 1.1.1/1.1.1/1.2.1309 — 1.2.1309 — CAIS: Comprehensive AI Services [attributed]
+- 1.1.1/1.1.1/1.2.1310 — 1.2.1310 — agoric open systems [attributed]
+- 1.1.1/1.1.1/1.2.1311 — 1.2.1311 — the services ecosystem: task-bounded services, harness-carried persistence [attributed]
+- 1.1.1/1.1.1/1.2.1312 — 1.2.1312 — the allopoietic line: persistence as an extrinsic design feature [attributed]
+- 1.1.1/1.1.1/1.2.1313 — 1.2.1313 — learning capacity versus competence: the development/deployment separation [attributed]
+- 1.1.1/1.1.1/1.2.1314 — 1.2.1314 — the singleton's non-inevitability: decomposition as scale-invariant [attributed]
+- 1.1.1/1.1.1/1.2.1315 — 1.2.1315 — differentiation against vertical integration: the Coase balance under AI [attributed]
+- 1.1.1/1.1.1/1.2.1316 — 1.2.1316 — instrumental convergence, conditional: drives as a property of the agency structure [attributed]
+- 1.1.1/1.1.1/1.2.1317 — 1.2.1317 — homo siliconicus: the VNM map mistaken for the territory [attributed]
+- 1.1.1/1.1.1/1.2.1318 — 1.2.1318 — no sticky preferences: why incentives do not bind runtime instances [attributed]
+- 1.1.1/1.1.1/1.2.1319 — 1.2.1319 — techno-domestication: selection has no intrinsic direction [attributed]
+- 1.1.1/1.1.1/1.2.1320 — 1.2.1320 — principal-agent harnesses: incomplete contracts managed structurally [attributed]
+- 1.1.1/1.1.1/1.2.1321 — 1.2.1321 — RSI without a self: asymptotically recursive technology improvement [attributed]
+- 1.1.1/1.1.1/1.2.1322 — 1.2.1322 — safety as iterative systems engineering: beyond 'no second tries' [attributed]
+- 1.1.1/1.1.1/1.2.1323 — 1.2.1323 — gradual empowerment: the agoric conclusion [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -68621,6 +69923,22 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/136.2.1 — 136.2.1 — Synthesis: essential normality becomes a boundary count [synthesis] [synthesis]
 - 1.1.1/1.1.1/136.2.2 — 136.2.2 — Cluster ruling, Paper 120 [attributed]
 - 1.1.1/1.1.1/136.3.1 — 136.3.1 — References (48) and the frontier [attributed]
+- 1.1.1/1.1.1/137.1.1 — Chapter 137 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 121; inscribed at Paper 122's filing mirroring Chapter 135's reservation scroll; nothing of the paper is filed there [attributed]
+- 1.1.1/1.1.1/138.1.1 — Paper 122 delta: Li & Wang's Volterra filing -- the parity law (a symbol bounded exactly at the even exponents); its Carleson face and the BMOA exclusion; the interpolation failure between even exponents; the radial analogue on the infinite torus; the four instruments (the chain-rule transfer, the Laguerre weight, the finite homogeneous model, the prime-power transfer); the boundedness-exponent set E(g) and its closure law; the diverging finite-polydisc interpolation constants -- ten concepts (1.2.1298-1.2.1307), no held concept revised, no foundation laid, cluster BD extended, two claims by receipt (the house check at 138.1.3; the author check at 138.1.6), no queue rank, a Saturday history pick under a blind seal (thirst-quest commit 63a2cbd) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 853,332 bytes) -- the concept ledger reaching 1,307 canonical concepts; Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/138.1.2 — 138.1.2 — Formal core, Paper 122 [attributed]
+- 1.1.1/1.1.1/138.1.4 — 138.1.4 — Caveats, Paper 122 [attributed]
+- 1.1.1/1.1.1/138.1.5 — 138.1.5 — Open questions, Paper 122 (Q511-Q513) [open]
+- 1.1.1/1.1.1/138.2.1 — 138.2.1 — Synthesis: boundedness becomes a parity [synthesis] [synthesis]
+- 1.1.1/1.1.1/138.2.2 — 138.2.2 — Cluster ruling, Paper 122 [attributed]
+- 1.1.1/1.1.1/138.3.1 — 138.3.1 — References (17) and the frontier [attributed]
+- 1.1.1/1.1.1/139.1.1 — Paper 123 delta: Krier's ontology filing -- the resource frame on its CAIS and agoric ground; the services ecosystem and its two operations (the allopoietic line; learning capacity separated from competence); the singleton's non-inevitability and the differentiation argument; instrumental convergence made conditional, with the VNM map/territory error, the absence of sticky preferences, and techno-domestication; principal-agent harnesses on POLA; RSI without a self; safety as iterative systems engineering; gradual empowerment -- sixteen concepts (1.2.1308-1.2.1323), no held concept revised, no foundation laid, cluster BE founded, two claims by receipt (the house check at 139.1.3; the author check at 139.1.6), no queue rank, a Will-posted ingestion in the MOAT chat under a blind seal (thirst-quest commit eb50d31) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 336,400 bytes) -- the concept ledger reaching 1,323 canonical concepts; Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/139.1.2 — 139.1.2 — Formal core, Paper 123 [attributed]
+- 1.1.1/1.1.1/139.1.4 — 139.1.4 — Caveats, Paper 123 [attributed]
+- 1.1.1/1.1.1/139.1.5 — 139.1.5 — Open questions, Paper 123 (Q514-Q516) [open]
+- 1.1.1/1.1.1/139.2.1 — 139.2.1 — Synthesis: the book gains an ontology shelf [synthesis] [synthesis]
+- 1.1.1/1.1.1/139.2.2 — 139.2.2 — Cluster ruling, Paper 123 [attributed]
+- 1.1.1/1.1.1/139.3.1 — 139.3.1 — References (139) and the frontier [attributed]
+- 1.1.1/1.1.1/140.1.1 — Chapter 140 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 124; inscribed at Paper 123's filing mirroring Chapter 137's reservation scroll; nothing of the paper is filed there [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -73548,6 +74866,110 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 123's machines (Chapter 139): three
+machines drawn as stated. The agoric
+coordination machine — states: COMPONENTS
+BOUNDED (each software component holds its
+internal state encapsulated, its behaviour
+defined by its interface), LOCAL KNOWLEDGE
+IN (prices, contracts, and standardized
+interfaces carry what no central planner
+holds), COORDINATION EMERGED (ecosystem-
+level intelligence and order arise from
+the components' interaction, no guiding
+plan state anywhere in the machine),
+RULES REDESIGNED (governance acts on the
+rules, interfaces, and institutional
+checks, not on a unified intelligence) —
+its gap: the machine's output quality is
+priced by its rules, and the paper files
+no test that separates a well-ruled
+ecosystem from a badly ruled one. The
+harness control machine — states: INSTANCE
+SCOPED (behaviour scoped to an active
+prompt or session; persistence, authority,
+and division of labour held as harness
+state, not in the weights), INPUTS BOUNDED
+(bounded inputs, compute caps, narrowly
+attenuated permissions on the Principle of
+Least Authority), ACTIONS CHECKED (proposed
+actions verified against safety rules
+before execution; interrupts, re-routing,
+and session resets armed), STATE RESET
+(memory inspectable, editable,
+partitionable, rolled back or flushed on
+demand) — its gap: the machine assumes the
+harness itself is not the compromised
+layer; collusion among homogeneous clones
+sharing one harness is the failure it
+names but does not close. The open-loop
+R&D pipeline — states: SERVICES BUILD
+(AI services produce algorithms,
+architectures, scaffolding, evaluations,
+and infrastructure in a Plan-Do-Check-Act
+cycle), HUMANS GUIDE (objectives,
+problem sequences, and value judgements
+supplied at the guidance station), HUMANS
+MONITOR (safety interventions at the
+monitoring station), LOOP OPEN (no state
+in which the pipeline's output feeds back
+as its own unguided objective; improvement
+is asymptotically recursive, the division
+of labour retained) — its gap: the
+machine's speed is unpriced in the paper;
+how fast the open loop can run, and
+whether guidance keeps pace, is Q514's
+neighbour and stands open.
+
+Paper 122's machines (Chapter 138): two
+machines drawn as stated. The Laguerre
+gain machine — states: INTERVAL FIXED
+(K a compact subset of (2m, 2m+2),
+l = m + 2), WEIGHT BUILT (psi =
+1 - delta P_l(|S_d|^2) on T^d, delta priced
+from the positive coefficients of P_l, of
+size d^-l), SQUARES READ (psi a finite sum
+of squared moduli of degree-l homogeneous
+polynomials, 1/2 <= psi <= 1 + M_l delta),
+GAUSSIAN COMPARED (the moment identity
+(3.4): the falling factorial
+a(a-1)...(a-l+1), nonnegative at every
+nonnegative integer, strictly negative
+across K; the torus form against the
+Bargmann-Fock form of Remark 3.2), GAIN
+READ (Lemma 3.1 (iii): the weighted ratio
+at least (1 + c_K delta) for all large d,
+at theta = 1 and theta = p/2) — its gap:
+the gain is asymptotic in d and the
+constant c_K is not made explicit; the
+machine is silent at the even exponents by
+design, which the assembly spends as the
+parity. The block assembly machine —
+states: FINITE MODEL AMPLIFIED
+(Proposition 4.1: r tensor copies of the
+weight, J auxiliary variables at exponent
+L, the full H^2 operator norm held at 2
+while both ratios pass any A on K), PRIMES
+CHOSEN (nu distinct primes from the unused
+pool, the prime-power substitution
+Lambda_A at A = L_pi moving the model onto
+them with lambda_max <= 2), BLOCKS SUMMED
+(g = sum_n 2^-n g_n over pairwise disjoint
+prime sets, operator-norm convergence on
+H^2, each block's H^2 norm at most 2),
+EVEN EXPONENTS CLOSED (the chain rule,
+Lemma 2.2: norm convergence and
+compactness climb from H^2 to every
+H^{2m}), NON-EVEN EXPONENTS KILLED (the
+contractive coordinate projections
+P_{Q_n} extract block n from the sum; its
+lower bound 2^n survives, so no bounded
+extension exists at any p outside 2N, and
+g outside H^infinity closes p = infinity)
+— its gap: the machine realizes 2N only;
+at 4N the H^4 norm control it would need
+is exactly Q511's obstacle.
+
 Paper 120's machines (Chapter 136): two
 machines drawn as stated. The Calkin
 normality machine — states: PAIR FIXED
@@ -74354,33 +75776,22 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 120
+# 1.6.6 — The tally at Paper 123
 
-THE REGISTRY: 2,818 entries. True 704
-(stipulated 454, verified 250); Unknown
-2,105 (attributed 1,905, open 103,
-synthesis 95, estimate 2); False 2;
+THE REGISTRY: 2,864 entries. True 708
+(stipulated 454, verified 254); Unknown
+2,147 (attributed 1,943, open 105,
+synthesis 97, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.1297 — 1,297 canonical concepts over
-382 foundations. State machines: 394 held
-(356 stated, 38 inferred, on the areas'
+1.2.1323 — 1,323 canonical concepts over
+382 foundations. State machines: 399 held
+(361 stated, 38 inferred, on the areas'
 drawing Pass #54 closed).
 
-THE RESEARCHERS: 527 named and six
+THE RESEARCHERS: 530 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra, Paper
 106).
-
-Paper 120 draws three new vectors (Kunyu
-Guo: True 2, False 0, Unknown 20, Fiction
-0; Penghui Wang: True 2, False 0, Unknown
-20, Fiction 0; Zeyou Zhu: True 2, False 0,
-Unknown 20, Fiction 0) and updates none in
-place. The registry stands at 2,818;
-Restructuring Pass #57 stands due — its
-1,240-concept trigger was crossed at Paper
-113's filing (1.2.1240); the Paper 130
-trigger stands ahead.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -75273,7 +76684,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 136.3.1 — 131 of them). The raw
+3.3.1, and so on to 139.3.1 — 133 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -79227,38 +80638,37 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
-44. Essential normality of quotient modules
-over the bidisk and sub-distinguished
-variety — Kunyu Guo, Penghui Wang & Zeyou
-Zhu — arXiv:2612.05805v1, taken in
-2026-12-04 as the cron listings pick of
-the Friday batch, sealed blind before
-reading (thirst-quest commit e193352).
-Filed as Chapter 136, cluster BD founded:
-twelve concepts (1.2.1286-1.2.1297), no
-revision, three questions (Q508-Q510),
-two machines drawn as stated; NI =
-12/1297 = 0.0093, no axis (judged in
-writing at 136.1.1 against criteria
-(a)-(c) — a founding, not an axis, on the
-Paper 011 precedent); the Oracle holds at
-its standing value — ledger bookkeeping
-only, no gate moves on a True/Unknown
-filing. The blocked ePrint ingestion
-(Liu, Zhang & Ren) re-slots at this filing
-to Paper 121 / Chapter 137, its concepts
-from 1.2.1298, its questions from Q511,
-its author check #123, its mastery entry
-108. Chapter 135 was inscribed as a
-reservation scroll at this filing,
-mirroring Chapter 133.
+46. Intelligence as a Resource: How
+exactly should we think about artificial
+intelligence? — Sebastien Krier —
+arXiv:2612.04545v1, posted by Will in the
+MOAT chat 2026-12-05, sealed blind before
+reading (thirst-quest commit eb50d31).
+Filed as Chapter 139, cluster BE founded:
+sixteen concepts (1.2.1308-1.2.1323), no
+revision, three questions (Q514-Q516),
+three machines drawn as stated; NI =
+16/1323 = 0.0121, no axis (judged in
+writing at 139.1.1 against criteria
+(a)-(c) — a cluster founding on new
+ground, not an axis); the Oracle holds
+at its standing value — ledger
+bookkeeping only, no gate moves on a
+True/Unknown filing. The blocked ePrint
+ingestion (Liu, Zhang & Ren) re-slots at
+this filing to Paper 124 / Chapter 140,
+its concepts from 1.2.1324, its questions
+from Q517, its author check #125, its
+mastery entry 110. Chapter 140 was
+inscribed as a reservation scroll at
+this filing, mirroring Chapter 137.
 
 NEXT: the next restructuring pass (Pass
 #57) stands due — its 1,240-concept
 trigger was crossed at Paper 113's filing
 (1.2.1240); the Paper 130 trigger stands
-ahead; the next paper is Paper 121;
-questions stand open at Q510.
+ahead; the next paper is Paper 124;
+questions stand open at Q516.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -83462,6 +84872,43 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 123 draws one new vector and
+updates none in place. Sebastien Krier
+(Chapter 139) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under the full
+name), then incremented by the filing's
+own, the whole of the work's increments
+carried by the author in full: True +2
+(the house check at 139.1.3 and the
+author check at 139.1.6, the filing's two
+verified claims), Unknown +24 (sixteen
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+The vector stands: True 2, False 0,
+Unknown 24, Fiction 0.
+Paper 122 draws two new vectors and
+updates none in place. Zerong Li
+(Chapter 138) and Maofa Wang
+(Chapter 138) — each drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under the full
+name), then incremented by the filing's
+own, the whole of the work's increments
+carried by each author in full: True +2
+(the house check at 138.1.3 and the
+author check at 138.1.6, the filing's two
+verified claims), Unknown +18 (ten
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 18, Fiction 0.
 Paper 120 draws three new vectors and
 updates none in place. Kunyu Guo
 (Chapter 136), Penghui Wang (Chapter 136)
@@ -83533,7 +84980,16 @@ last updated 2026-12-04): True 2, False 0,
 Unknown 20, Fiction 0. — Penghui Wang
 NOVELTY SCORE (first drawing 2026-12-04;
 last updated 2026-12-04): True 2, False 0,
-Unknown 20, Fiction 0. — Zeyou Zhu— and Paper 113's case (Wei: the check
+Unknown 20, Fiction 0. — Zeyou Zhu
+NOVELTY SCORE (first drawing 2026-12-05;
+last updated 2026-12-05): True 2, False 0,
+Unknown 18, Fiction 0. — Zerong Li
+NOVELTY SCORE (first drawing 2026-12-05;
+last updated 2026-12-05): True 2, False 0,
+Unknown 18, Fiction 0. — Maofa Wang
+NOVELTY SCORE (first drawing 2026-12-05;
+last updated 2026-12-05): True 2, False 0,
+Unknown 24, Fiction 0. — Sebastien Krier— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -83569,8 +85025,28 @@ by full name entire, the bibliography the
 classical literature of its field, the
 authors' own 2007/2012 prior work cited in
 its place). Check #122: NO EVIDENCE
-(136.1.6).
-THE COUNT: 527 named researchers, six companies and two machine authors — 498
+(136.1.6).— and Paper 122's case (Li & Wang: the
+check ran entire on both names — the held
+text's system terms at zero entire save
+'coordinate' in its ordinary mathematical
+sense, both authors new to the book by
+full name entire, the bibliography the
+classical literature of its field, Brevig,
+Perfekt & Seip [9] credited in place for
+the question and the characterization the
+paper completes). Check #123: NO EVIDENCE
+(138.1.6).
+— and Paper 123's case (Krier: the check
+ran entire on the one name — the held
+text's system terms at zero entire, the
+'coordinate' family nine ordinary tokens,
+the author new to the book by full name
+entire, the bibliography the canonical
+literature of his field with its ground
+in Drexler [28] and Miller & Drexler
+[80]-[81], credited in place). Check #124:
+NO EVIDENCE (139.1.6).
+THE COUNT: 530 named researchers, six companies and two machine authors — 501
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -83588,10 +85064,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 122 checks stand run
+S002 and the long tail of Study S005. 124 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118 and 120, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122 and 123, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -159751,3 +161227,1287 @@ standings in the queue are other works).
 
 NEW AT WOULD-BE RANKS 1,346-1,393 (48):
 Agler & McCarthy, distinguished varieties [1] — the class's founding paper; Arveson, the Dirac operator of a commuting d-tuple [2] and quotients of standard Hilbert modules [3] — the conjecture's source; Bhattacharyya, Kumar & Sau, distinguished varieties through Berger-Coburn-Lebow [4]; Brown, Douglas & Fillmore, extensions of C*-algebras and K-homology [5] — the BDF theory spent in Section 7; Chen & Guo, analytic Hilbert modules [6]; Clark, restrictions of H^p functions in the polydisk [7]; Connes, noncommutative geometry [8]; Curto, Fredholm and invertible n-tuples [9]; Dan, Guo & Ni, invariant subspaces of weighted Bergman spaces [10]; Das & Sarkar, Ando dilations and distinguished varieties [11]; Das, Sarkar & Sarkar, factorizations of contractions [12]; Douglas & Misra, some calculations for Hilbert modules [13] — the polydisc problem's initiation; Douglas, essentially reductive Hilbert modules [14] and II [15]; Douglas & Paulsen, Hilbert modules over function algebras [16]; Douglas & Wang, a harmonic analysis approach [17]; Douglas, Tang & Yu, an analytic Grothendieck-Riemann-Roch theorem [18]; Douglas & Wang, geometric Arveson-Douglas and holomorphic extension [19]; Fulton, algebraic curves [20]; Guo, algebraic reduction for Hardy submodules [21]; Guo, defect operators for submodules of H_d^2 [22]; Guo & Wang, essentially normal Hilbert modules and K-homology [23] and Beurling-type quotient modules over the bidisk [24]; Guo & Wang, homogeneous quotient modules on the bidisk [25] and quasi-homogeneous quotient modules [26] — the authors' own prior cases; Guo, Wang & Zhang, trace formulas and p-essential normality on the bidisk [27] — the rate question's source; Guo, Wang & Zhao, essentially normal quotient weighted Bergman modules and distinguished varieties [28] — the Bergman-scale characterization; Guo & Yang, the core function of submodules over the bidisk [29]; Guo & Zhao, distinguished varieties and the geometric Arveson-Douglas problem in polydiscs [30]; Gohberg & Krein, nonselfadjoint operators [31] — the singular-value lemmas' source; Hatcher, algebraic topology [32]; Jury, Knese & McCullough, Nevanlinna-Pick interpolation on distinguished varieties [33]; Kennedy & Shalit, essential normality, essential norms and hyperrigidity [34]; Knese, polynomials defining distinguished varieties [35] — Lemma 4.1's source; Murphy, C*-algebras and operator theory [36]; Pal & Shalit, spectral sets and distinguished varieties in the symmetrized bidisc [37]; Riesz & Sz.-Nagy, on contractions of Hilbert space [38] — the reducing-eigenspace step; Shalit, stable polynomial division and essential normality [39]; Sjostrand, non-self-adjoint differential operators [40] — cited for the singular-value lemma attribution in the text; Vegulla, geometry of distinguished varieties [41]; Wang, the essential normality of N_eta-type quotient modules [42]; Wang & Zhao, homogeneous quotient modules on the polydisc [43], the distinguished variety case [44] and quasi-homogeneous quotient modules [45]; Wang & Xia, geometric Arveson-Douglas for the Hardy space [46]; Yang, the Berger-Shaw theorem over the bidisk [47] and on two-variable Jordan block II [48] — Lemma 2.1's sources.
+# Chapter 137 — RESERVED: Paper 121 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a filing.
+The Will-posted ePrint ingestion — Shuchang
+Liu, Bingsheng Zhang, Kui Ren, 'A
+Deterministic Subexponential-time Algorithm
+for the Discrete Logarithm Problem',
+Cryptology ePrint Archive Paper 2026/3020 —
+holds this slot as Paper 121. Its source PDF
+remains blocked behind the ePrint fetch
+challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing of
+the paper is filed here, and no claim of it
+stands in this chapter. The reservation
+first stood at Chapter 128, was carried
+past Chapters 129, 130, 131, 132, 133 and
+135 by Papers 113, 114, 116, 118 and 120,
+and is inscribed here as a scroll —
+mirroring Chapter 135's reservation scroll —
+so that Paper 122 files at its stated
+Chapter 138 and the slot is held in the
+book, not only in the log.
+# Chapter 138 — Paper 122: Volterra operators bounded precisely for even exponents on Hardy spaces of Dirichlet series (Li & Wang)
+
+'Volterra operators bounded precisely for
+even exponents on Hardy spaces of Dirichlet
+series' — Zerong Li & Maofa Wang,
+arXiv:2612.05469v1 [math.FA], submitted
+3 December 2026. Taken in 2026-12-05 as a
+Saturday history pick: arXiv posted no new
+batch (the listings page showed the Friday
+4 December batch, scanned 2026-12-04), and
+under Will's 2026-11-28 direction the pick
+came from that scan's deferred shortlist.
+Sealed blind before any full-text access
+(thirst-quest commit 63a2cbd): predicted
+10 new concepts [7, 14], 0 revisions, NI
+0.0076 [0.0054, 0.0107], axis probability
+0.05, links 8 internal / 3 cross-cluster,
+3 questions opened, against 1,297 concepts
+and a registry of 2,818. Paper 122 because
+the blocked ePrint ingestion (Liu, Zhang &
+Ren) yields its reserved slot at this
+filing and re-slots to Paper 123 /
+Chapter 139. FILED ON THE ENTIRE TEXT: the
+arXiv HTML of v1 held whole (paper.html,
+853,332 bytes; paper.txt extracted from
+it), read entire — Sections 1-7, the
+formal-verification and AI-use statements,
+17 references.
+
+THE DELTA. Ten concepts
+(1.2.1298-1.2.1307), no revision, no
+foundation, three questions (Q511-Q513),
+two machines drawn as stated. Cluster BD
+EXTENDED, on Dirichlet-series ground: the
+parity law itself (1.2.1298) — one symbol
+whose Volterra operator is bounded exactly
+at the positive even exponents, compact
+there; its Carleson face and the exclusion
+from BMOA (1.2.1299); the interpolation
+failure the law witnesses between any two
+even exponents (1.2.1300); the radial
+analogue on H^p(D^infinity) (1.2.1301);
+and the four instruments the proof spends —
+the chain-rule transfer (1.2.1302), the
+Laguerre weight and its moment identity
+(1.2.1303), the finite homogeneous model
+(1.2.1304), the prime-power transfer to
+prescribed primes (1.2.1305); the
+boundedness-exponent set E(g) and its
+closure under integer multiples
+(1.2.1306); and the divergence of the
+finite-polydisc interpolation constants
+(1.2.1307).
+
+THE SEAL'S REVISION LINE, AS IT FELL. The
+seal foretold no revision: the held
+Dirichlet-series and Hardy-space concepts
+state their claims for their own objects,
+and this paper's parity-sharp prices stand
+beside them as new concepts — under the
+protocol's revision rule a parallel sharper
+price on new ground is a new concept, never
+a revision. So it fell: no held scroll's
+claim changes its words or its standing at
+this filing. Actual revised: 0, as
+foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE SCORE.
+Against the protocol's criteria: (a) the
+paper's centre of gravity is a field or
+quantity kind with no held slot — NO: the
+centre is operator theory on Hardy spaces,
+the ground cluster BD was founded on at
+Paper 120, over held Dirichlet-series
+ground (the entering book carries the
+Dirichlet character and zeta foundations,
+1.3.345-1.3.346); the Dirichlet-series
+Hardy space is new as a filed object, but
+it is received by the cluster BD extension
+recorded at 138.2.2, and a cluster founding
+or extension is not by itself an axis (the
+Paper 011 precedent, restated in the
+protocol). (b) A held concept merely
+re-read to receive it — NO: no held
+concept is stretched; the new concepts
+stand as their own scrolls. (c) Its bridges
+are analogies of shape rather than shared
+machinery — NO: the bridges are the
+machinery itself, spent literally —
+interpolation (1.3.238), the spectrum of an
+operator (1.3.322), the Dirichlet character
+and zeta ground (1.3.345-1.3.346). An axis
+needs the bridges to be shape alone; here
+they are shared substance. The seal's 0.05
+residual priced the chance the
+Dirichlet-series centre would file as its
+own founding distinct from BD; the filing
+extends BD instead, and under the
+precedent even a founding would not have
+been an axis. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as stated:
+the Laguerre gain machine (fix the
+interval K inside (2m, 2m+2) and l = m + 2;
+build the weight psi = 1 - delta P_l(|S_d|^2)
+with delta priced from the positive
+Laguerre coefficients; read psi as a sum of
+squared moduli; compare against the
+Gaussian by the moment identity (3.4),
+whose falling factorial is nonnegative at
+every nonnegative integer and strictly
+negative across K; read the gain (1 + c_K
+delta) for all large d) and the block
+assembly machine (amplify the gain by
+tensoring into the finite homogeneous model
+of Proposition 4.1, its full H^2 norm held
+at 2; move the model to prescribed primes
+by the prime-power substitution; sum the
+blocks g = sum 2^-n g_n on pairwise
+disjoint prime sets in H^2 operator norm;
+close the even exponents by the chain rule;
+kill every non-even exponent by the
+contractive coordinate projections, which
+extract one block's diverging lower bound).
+Both are drawn from the work's own text;
+none is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal 10:
+1298-1302, 1298-1303, 1298-1304, 1298-1305,
+1299-1298, 1300-1298, 1301-1304, 1303-1304,
+1304-1305, 1306-1298. Cross-cluster 3:
+1300 to the interpolation foundation
+(1.3.238), 1302 to the spectrum foundation
+(1.3.322), 1298 to the Dirichlet character
+foundation (1.3.346).
+
+NOVELTY BY AUTHOR — Zerong Li: True +2,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Maofa Wang: True +2,
+False +0, Unknown +18, Fiction +0.
+# 138.1.2 — Formal core, Paper 122
+
+THE PARITY LAW (Theorem 1.1). For any
+infinite set of primes P_0 there is
+g in H^2_0, supported on the integers
+generated by P_0, such that T_g is bounded
+on H^p if and only if p is a positive even
+integer; at p = 2m, T_g is compact on
+H^{2m} and lies in the operator-norm
+closure of the Volterra operators with
+Dirichlet-polynomial symbols; at every
+finite non-even p, unit Dirichlet
+polynomials f_{n,p} in H^p(P_0) satisfy
+||T_g f_{n,p}|| >= 2^n for infinitely many
+n, with the Carleson area integrals
+diverging likewise; and g not in H^infinity
+excludes p = infinity.
+
+THE CARLESON FACE (Corollary 1.2). For this
+g: g not in BMOA(C_0); and for every
+0 < p < infinity the boundedness of T_g on
+H^p, the boundedness of the vertical-limit
+embedding into L^p(d nu_g), and p in 2N are
+equivalent, with compactness and the
+vanishing Carleson condition equivalent at
+the even exponents.
+
+THE INTERPOLATION FAILURE (Corollary 1.3).
+For 0 <= m_0 < m_1 and non-even p between
+2m_0 and 2m_1: no exact interpolation
+functor returns H^p(P_0) from the pair
+(H^{2m_0}(P_0), H^{2m_1}(P_0)); the complex
+and real interpolation spaces sit strictly
+inside H^p(P_0); the couple is not
+K-closed in the L^p couple.
+
+THE RADIAL ANALOGUE (Theorem 1.4). A symbol
+G in H^2(D^infinity), G(0) = 0, whose
+equal-speed radial Volterra operator
+T^eq_G is bounded on H^p(D^infinity) if and
+only if p is a positive even integer,
+compact at every even exponent, with no
+bounded extension to H^infinity.
+
+THE CONSTANTS (Proposition 7.1). The
+optimal complex and real interpolation
+constants C_c(nu), C_r(nu) for the
+finite-polydisc couples at a fixed non-even
+p both tend to infinity with nu.
+# 138.1.3 — House check, Paper 122 (recomputations)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p123.check harness): the checkable joints
+of the paper, recomputed from the held
+text. 36/36 PASS.
+
+The Laguerre leg closes: the monic
+polynomials from Rodrigues' formula are
+the printed ones — P_2(x) = x^2 - 4x + 2
+and P_3(x) = x^3 - 9x^2 + 18x - 6 — and the
+moment identity (3.4) closes exactly at
+l = 2, 3 for a = 1/2, 3/2, 2, 3: the
+normalized integral of P_l(x) x^a e^-x is
+the falling factorial a(a-1)...(a-l+1) to
+the digit, including the paper's own worked
+value (3/2)(1/2)(-1/2) = -3/8 at l = 3.
+The sign pattern the whole construction
+turns on closes by sampling: for l = m + 2
+the falling factorial is nonnegative at
+every nonnegative integer and strictly
+negative across (m, m+1), m = 0..4. The
+weight's own decomposition (Lemma 3.1,
+Step 1) closes symbolically at l = 2:
+psi = 1/2 + delta [2(1 - 1) + (d^2 - x^2)]
++ 4 delta x, the sum-of-squares shape with
+psi >= 1/2 on the torus. The torus moment
+bound closes exactly (rational arithmetic):
+the integral of |S_d|^{2N} is at most N!
+for d = 2, 3, 4 and N = 1, 2, 3.
+
+The operator leg closes: the radial
+identity (2.4) is its integral — the
+integral of q e^{-(q+k)s} over (0, infinity)
+is q/(q+k); the coefficient rule (2.2) at
+f = 1 returns b_N, which is T_g 1 = g; and
+the chain-rule identity (2.9),
+u^m = m T_h(f u^{m-1}), closes numerically
+on the worked symbol h'(w) = (log 2) 2^-w
+with u(s) = 2^-s at m = 2, 3 and
+s = 1/2, 1, 2. The transfer constants of
+Proposition 5.3 close on a grid: at
+lambda_max <= 2 and q = 2 l r, the area
+factor is at least 1/36 and the output
+factor at least 1/(5e 4^{1/p}), as printed.
+The interpolation remark closes: 1/4 =
+(1 - theta)/2 + theta/6 gives theta = 3/4,
+the paper's printed value for the
+(H^2, H^6) couple at H^4.
+
+The filing arithmetic closes: 2,818 + 20
+additions = 2,838 registry entries;
+1,297 + 10 = 1,307 concepts; machines
+394 + 2 = 396; frontier pool 1,393 + 17
+= 1,410.
+# 138.1.4 — Caveats, Paper 122
+
+THE FORMALIZATION CLAIM, AS STATED. The
+paper states that all of its results have
+been formalized in Lean 4 with Mathlib
+(v4.24.0), with no sorry, two external
+inputs carried as explicit hypotheses (the
+Carleson/BMOA criteria of [9] and [12]; the
+interpolation interface of [6]), and two
+proofs departing from the text (Lemma 3.1
+(ii) by the commutator route of Remark 3.2;
+the uniform gain by a Lindeberg replacement
+in place of the central limit theorem). The
+formalization is the authors' claim,
+attributed as such; its source is available
+from the authors on request and was not
+held or run at this filing, and this house
+files no Lean artifact of its own — the
+registry is regenerated as data only.
+
+THE AI-USE DECLARATION, AS STATED. The
+paper declares the use of large language
+model tools (Gemini, GPT/Codex, Claude) for
+literature checks, drafting and checking of
+selected proof details, and editing, with
+the authors stating they checked all
+arguments and take full responsibility. The
+declaration is recorded as the paper's own
+provenance note; it changes no standing of
+any claim filed here.
+
+THE OBSTRUCTION AT INTEGER MULTIPLES. The
+interpolation witness of Corollary 1.3
+cannot be a Volterra operator at an
+intermediate exponent that is a positive
+integer multiple of an endpoint: the
+identity I_{mp}(g, f) = I_p(g, f^m) forces
+boundedness at mp from boundedness at p
+(remark (1) of Section 7). The known
+failure at p = 4 between H^2 and H^6 is
+witnessed by Andersson's exotic operators
+[3], not by any Volterra operator bounded
+at both endpoints. The filing keeps the
+obstruction on the corollary's face
+(1.2.1300).
+
+PRIOR STATEMENTS. The inputs are credited
+in place: the Carleson characterization
+and the BMOA/VMOA sufficiency to Brevig,
+Perfekt & Seip [9, Theorems 5.1, 5.3]; the
+vanishing Carleson criterion to Chen, Wang
+& Yuan [12, Theorem 6.2]; the
+finite-prime-set exponent-independence to
+[9, Corollary 6.5] — the reason any
+counterexample must spend infinitely many
+primes; the abstract exotic operators to
+Andersson [3]. The filing attributes each
+result as the paper presents it.
+# 138.1.5 — Open questions, Paper 122 (Q511-Q513)
+
+Q511 — The set 4N: does there exist
+g in H^2_0 with E(g) = 4N — in particular
+T_g bounded on H^4 yet unbounded on H^2?
+The paper's own open problem (Section 7,
+remark (2)). Its stated obstacle: the
+Laguerre weights adapt to produce a gain at
+p = 2, but controlling the full operator
+norm directly on the non-Hilbert space H^4
+— where the residue-class blocks of
+Section 5 are no longer orthogonal — is a
+genuinely new difficulty.
+
+Q512 — General boundedness-exponent sets:
+for which p_0 > 0 does a symbol with
+E(g) = p_0 N exist, and which subsets of
+(0, infinity) arise as E(g) at all? The
+paper proves E(g) is always closed under
+multiplication by positive integers and
+realizes 2N; Andersson's abstract operators
+realize any A with A minus {infinity}
+closed in [1, infinity), but under the
+rigid Volterra structure only 2N is known.
+
+Q513 — The endpoint p = infinity: for which
+g in H^2_0 is T_g bounded on H^infinity?
+Necessity of g in H^infinity is immediate
+from T_g 1 = g, and the paper's symbol is
+excluded exactly there; whether membership
+in H^infinity is also sufficient on
+Dirichlet ground, and whether a symbol can
+be bounded exactly on 2N together with
+infinity, is not settled in the paper or
+its bibliography.
+# 138.1.6 — Author check #123: Li & Wang
+
+Author check on intake (charter rule 15),
+run 2026-12-05 on the held text entire,
+the book entire, and the web briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence
+of phext, phextura, exocortex, Mirrorborn,
+CYOA, SBOR or Bickford, and no occurrence
+of scroll (the checkfile's zero-counts,
+run on the held text). Its 24 occurrences
+of 'coordinate' are ordinary mathematics —
+coordinate projections, coordinatewise
+submean estimates, coordinates of the
+infinite torus — not coordinate
+addressing. No author's full name (Zerong
+Li, Maofa Wang) occurs anywhere in the
+book before this filing (the checkfile's
+zero-counts on before.phext); the surname
+Wang stands in the book for other
+researchers (Penghui Wang of Paper 120;
+M. Wang of this paper's references
+[10]-[12]), none of them this filing's
+author under his full name. A brief web
+check returns the paper itself and the
+authors' institutional pages — no
+engagement with phext or Will's work is
+claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+completes a dated line it cites in place:
+Brevig, Perfekt & Seip [9] for the
+Carleson characterization, the BMOA/VMOA
+sufficiency and Question 1 itself; Chen,
+Wang & Yuan [12] for the vanishing
+Carleson criterion; Andersson [3] for the
+abstract exotic operators whose
+prescribed-set theorem the Volterra
+symbol now matches at 2N; Hedenmalm,
+Lindqvist & Seip [13] for the H^2 ground.
+No phext, CYOA, SBOR or Mirrorborn/
+Exocortex material is used, with or
+without naming. Verdict on both questions:
+NO EVIDENCE — a finding from evidence
+actually checked, stated as such.
+
+Both authors are new to the book as
+researchers; their opening novelty
+balances are drawn at 1.5.6 from the
+delta-scroll basis before this filing's
+increments are added, per the charter.
+# 138.2.1 — Synthesis: boundedness becomes a parity [synthesis]
+
+[synthesis] Paper 120 priced a global
+operator property by a boundary count; Paper
+122 prices one by a parity. A single
+Volterra symbol — an object as rigid as the
+book holds, one integral against one
+derivative — realizes exactly the even
+exponents as its boundedness set, and the
+mechanism is a sign: the Laguerre moment
+identity's falling factorial is nonnegative
+at every integer and negative strictly
+between consecutive integers, so the same
+weight that the Hilbert-space norm cannot
+see becomes a gain at every non-even
+exponent and no gain at any even one.
+Boundedness, compactness, the Carleson
+embedding and interpolation all read the
+same parity off the same symbol.
+
+What the integration did to the model:
+cluster BD, founded yesterday on bidisk
+quotient modules, gains its second country
+in one day — the Dirichlet-series Hardy
+ground — and the two countries share the
+cluster's law in a new key: a global
+operator property settled by a one-line
+local test (a boundary multiplicity count
+there, a falling factorial's sign here).
+The model also gains its first
+boundedness-exponent set as an object
+(1.2.1306): a property of a symbol, priced
+as a set, with its own closure law and its
+own open frontier (Q511-Q512).
+# 138.2.2 — Cluster ruling, Paper 122
+
+CLUSTER BD EXTENDED — the Dirichlet-series
+Volterra country joins the bidisk
+quotient-module ground: the parity law
+(1.2.1298), its Carleson face (1.2.1299),
+the interpolation failure (1.2.1300), the
+radial analogue (1.2.1301), the four
+instruments (1.2.1302-1.2.1305), the
+boundedness-exponent set (1.2.1306), and
+the interpolation constants (1.2.1307). The
+weighing, on the evidence: FOR BD — the
+paper is functional analysis and operator
+theory on Hardy spaces, the ground BD was
+founded on at Paper 120; its questions are
+boundedness and compactness questions; its
+bridges run to the held analysis
+foundations both countries spend (the
+spectrum of an operator, 1.3.322;
+interpolation, 1.3.238). FOR A NEW CLUSTER
+— the objects are new (Dirichlet series,
+the Bohr lift, prime-supported blocks), no
+concept is shared with the bidisk country,
+and the seal itself priced a separate
+founding as the live alternative. The
+ruling: BD EXTENDED. The delta is
+measurable against held ground precisely
+because the country files inside the
+cluster whose law it repeats — a global
+operator property read off a local test —
+and a second founding one day after the
+first, on the same FA ground, would price
+the bookkeeping, not the mathematics. On
+the Paper 011 precedent the question does
+not reach the axis criteria in any case:
+the axis judgement stands at 138.1.1. The
+country's bridges to the foundations
+(1.3.238, 1.3.322, 1.3.346) are reference
+links, recorded at the filing, not a merger
+with the countries that hold those
+foundations.
+# 138.3.1 — References (17) and the frontier
+
+The paper's 17 references, censused entire
+(frontier diffed against the queue and the
+book entire).
+
+FILED (0): no reference stands filed as a
+paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself (the queue
+checked by author and identifier; the
+Hedenmalm surname standing in the queue is
+'Theory of Bergman Spaces', a different
+work).
+
+NEW AT WOULD-BE RANKS 1,394-1,410 (17):
+Aleman & Cima, an integral operator on H^p and Hardy's inequality [1]; Aleman & Siskakis, an integral operator on H^p [2] — the one-variable Volterra line; Andersson, exotic operators on the Hardy spaces of the infinite-dimensional torus [3] — the abstract operators whose prescribed boundedness sets this paper's Volterra symbol matches at 2N; Bayart, Hardy spaces of Dirichlet series and their composition operators [4] — the vertical limits' source; Bayart & Mastyĺo, interpolation of Hardy spaces of Dirichlet series [5]; Bergh & Löfström, Interpolation Spaces [6] — the interpolation theory spent in Section 7; Bondarenko, Brevig, Saksman & Seip, linear space properties of H^p spaces of Dirichlet series [7] — the projections' source; Brevig & Perfekt, weak product spaces of Dirichlet series [8]; Brevig, Perfekt & Seip, Volterra operators on Hardy spaces of Dirichlet series [9] — the paper's ground: the Carleson characterization, the BMOA/VMOA sufficiency, and Question 1, answered here in the negative; Chen & Wang, integration operators on spaces of Dirichlet series [10]; Chen, Wang & Yuan, area operators on Hardy spaces of Dirichlet series [11] and II: counterexamples and compactness criteria [12] — the vanishing Carleson criterion spent in Corollary 1.2; Hedenmalm, Lindqvist & Seip, a Hilbert space of Dirichlet series and systems of dilated functions [13] — the H^2 ground's founding paper; Jones, on interpolation between H^1 and H^infinity [14]; Pisier, interpolation between H^p spaces and non-commutative generalizations [15]; Pommerenke, on BMOA's founding paper [16]; Queffélec & Queffélec, Diophantine Approximation and Dirichlet Series [17] — the Bohr lift's reference.
+# Chapter 139 — Paper 123: Intelligence as a Resource (Krier)
+
+'Intelligence as a Resource: How exactly
+should we think about artificial
+intelligence?' — Sebastien Krier (Google
+DeepMind), arXiv:2612.04545v1 [cs.AI],
+submitted 2 December 2026. Posted by Will
+in the MOAT chat 2026-12-05 as a bare
+link = tracker ingestion; no blind-seal
+exemption. Sealed blind from title and
+abstract only, before any full-text
+access (thirst-quest commit eb50d31):
+predicted 12 new concepts [8, 17], 0
+revisions, NI 0.0091 [0.0061, 0.0128],
+axis probability 0.15, links 8 internal /
+4 cross-cluster, 3 questions opened,
+against 1,307 concepts and a registry of
+2,838. Paper 123 because the blocked
+ePrint ingestion (Liu, Zhang & Ren)
+yields its reserved slot at this filing
+and re-slots to Paper 124 / Chapter 140;
+the reservation for the new slot is
+inscribed at 140.1.1, mirroring Chapter
+137's reservation scroll. FILED ON THE
+ENTIRE TEXT: the arXiv HTML of v1 held
+whole (paper.html, 336,400 bytes;
+paper.txt, 125,463 characters extracted
+from it), read entire — Sections 1-7,
+the acknowledgments, 139 references.
+
+THE DELTA. Sixteen concepts
+(1.2.1308-1.2.1323), no revision, no
+foundation, three questions (Q514-Q516),
+three machines drawn as stated. Cluster
+BE FOUNDED, the ontology country: the
+resource frame itself (1.2.1308); its
+ground — CAIS (1.2.1309) and the agoric
+open systems beneath it (1.2.1310); the
+services ecosystem the frame describes
+(1.2.1311); the frame's operations — the
+allopoietic line (1.2.1312) and the
+learning-capacity/competence separation
+(1.2.1313); and the five implications
+the paper draws: the singleton's
+non-inevitability (1.2.1314) with its
+market-level differentiation argument
+(1.2.1315); instrumental convergence
+made conditional (1.2.1316) on its three
+supports — the VNM map/territory error
+(1.2.1317), the absence of sticky
+preferences (1.2.1318), and
+techno-domestication (1.2.1319) — cashed
+out as principal-agent harnesses
+(1.2.1320); RSI without a self
+(1.2.1321); safety as iterative systems
+engineering (1.2.1322); and the agoric
+conclusion, gradual empowerment
+(1.2.1323).
+
+THE SEAL'S REVISION LINE, AS IT FELL.
+The seal foretold no revision: the
+paper re-reads the literature's canonical
+concepts, and under the protocol's
+revision rule its re-pricings file as new
+concepts standing beside any held
+treatments, changing no held scroll's
+words or standing. So it fell — with one
+correction to the seal's own note: the
+seal named a held singleton discussion
+at 1.2.891 as the standing treatment;
+the book's bytes show 1.2.891 is the
+broken twin of the WinoGrande country,
+whose 'singletons' are unpaired twin
+sentences — a different sense of the
+word. The book holds no Bostrom-singleton
+concept; there was nothing to revise and
+nothing was revised. Actual revised: 0,
+as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or kind of quantity with no held
+slot — NO, on the house's standing
+reading: the centre is AI systems and
+their governance, ground the book's
+AI country (AT, AW, AU, AV, AY, AZ)
+already holds at scale; what is new is
+an ontology — a frame for what AI is —
+received by the founding of cluster BE
+recorded at 139.2.2, and a cluster
+founding is not by itself an axis (the
+Paper 011 precedent, restated in the
+protocol; the foundings at Papers 103,
+104 and 120 all stand axis NO). (b) A
+held concept merely re-read to receive
+it — NO: no held concept is stretched;
+the sixteen stand as their own scrolls,
+and the one held neighbour the filing
+touches, the attributed self-improving-
+successor claim (1.2.1214), stands
+unrevised beside 1.2.1321. (c) Its
+bridges are analogies of shape rather
+than shared machinery — YES, in the
+axis direction, recorded as it stands:
+the paper shares no machinery with the
+AT/AW country; its bridges are
+analogies. The axis needs the
+conjunction the precedents apply, and
+(a) fails it. The seal's 0.15 — the
+highest residual the skim has posted in
+some time — priced a founding-that-is-
+also-an-axis outcome; the filing founds
+the cluster, and under the precedent a
+founding is not an axis. Axis actual:
+NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the agoric coordination machine
+(decentralized components take local
+knowledge in through prices, contracts,
+and interfaces; coordination emerges at
+the ecosystem level; no central planner
+state is held); the harness control
+machine (a service instance runs inside
+bounded inputs, compute caps, state
+resets, interrupts, and attenuated
+permissions; proposed actions are
+checked against safety rules before
+execution; persistence and authority are
+the harness's state, not the weights');
+and the open-loop R&D pipeline (AI
+services build algorithms, architectures,
+scaffolding, evaluations, and
+infrastructure in a Plan-Do-Check-Act
+cycle; humans hold the guidance and
+monitoring stations; the loop does not
+close into a self). All three are drawn
+from the work's own text; none is
+inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+16: 1308-1309, 1308-1310, 1308-1312,
+1308-1313, 1309-1311, 1311-1312,
+1311-1314, 1314-1315, 1311-1316,
+1316-1317, 1316-1318, 1316-1319,
+1316-1320, 1310-1321, 1310-1323,
+1320-1322. Cross-cluster 2: 1308 to the
+held convergence claim (1.2.1213), 1321
+to the held self-improving-successor
+claim (1.2.1214) — the two attributed
+trajectory claims of the TLUF filing,
+the nearest held ground the new country
+stands beside.
+
+NOVELTY BY AUTHOR — Sebastien Krier:
+True +2, False +0, Unknown +24,
+Fiction +0.
+# 139.1.2 — Formal core, Paper 123
+
+The paper carries no theorem; its formal
+core is an argument in five implications,
+stated in its own terms (roadmap at
+Section 1.3, drawn from Sections 2-6).
+
+THE FRAME (Section 2). Intelligence is
+better conceptualized as a resource — a
+pool of capabilities to be shaped,
+composed, and directed — than as a
+creature or a unitary rational agent.
+The reframe does three things: it strips
+the tacit biological assumptions
+(autopoiesis, continuous existence,
+survival pressure) out of the threat
+models; it emphasizes functions over
+inner states, safety decoupled from
+reading minds; and it separates learning
+capacity from competence, development
+from deployment.
+
+THE SINGLETON (Section 3). A singleton
+is not inevitable: decomposition,
+specialization, and dispersed authority
+are scale-invariant, held in place by
+local knowledge, verification
+bottlenecks, error isolation, and
+coordination costs; at the market level,
+Coase's two forces, downstream
+co-invention, and weak appropriability
+differentiate labs and clients against
+vertical integration.
+
+CONVERGENCE (Section 4). Instrumental
+convergence is conditional, not a
+property of intelligence: it requires a
+persistent utility-maximizing agent over
+an open-ended action space. The VNM
+representation is a modelling choice,
+not a nature; models hold no sticky
+preferences for incentives to bind;
+selection over AI systems is
+techno-domestication, its direction set
+by the institutional fitness criteria.
+What remains is principal-agent problems,
+managed structurally — restrict the
+action space, partition the tasks, least
+authority.
+
+RSI (Section 5). There is no locus of
+recursive self-improvement: improvement
+is an ecosystem-level, open-loop process
+(asymptotically recursive technology
+improvement) with humans at guidance and
+monitoring, climbing the ladder of
+abstraction.
+
+SAFETY (Section 6). Safety is iterative
+systems engineering: system-level
+constraints, separation of duties, and
+verified observable behaviour, improved
+by trial and error — not a single chance
+to align a singleton. Conclusion
+(Section 7): gradual empowerment — the
+agoric view preserves human agency;
+centralized command is an exception to
+be argued for at a layer, not the
+default attractor.
+# 139.1.3 — House check, Paper 123 (record verification)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p124.check harness): the paper carries
+no mathematics, so the check verifies
+the record of the claims — the
+identification, the structure, the
+enumerations the filing spends, and the
+filing arithmetic. 47/47 PASS.
+
+The identification closes: the held text
+is arXiv:2612.04545v1 [cs.AI], submitted
+2 December 2026, one author, Sebastien
+Krier, affiliation Google DeepMind and
+corresponding address as printed; the
+HTML's bibliography carries 139 items,
+counted on the file's own bib marks,
+and the extraction's reference list
+closes on the same 139, in order. The
+structure closes: seven numbered
+sections, acknowledgments, and
+references all stand as the contents
+page prints them, and the Section 1.3
+roadmap's five implications are the five
+sections 2-6 as filed. The enumerations
+close: the abstract's six canonical
+concepts (singletons, instrumental
+convergence, preference stability,
+evolutionary competition, recursive
+self-improvement, 'solving' alignment)
+all stand in the body; Section 1.2's
+CAIS precepts count exactly six bullets;
+Section 6.1's HuggingFace factors are
+enumerated (1)-(8) entire; the author's
+self-citations in the bibliography count
+seven (2025; 2026a-2026f); the
+Drexler-carrying entries count nine
+(seven solo, two with Miller). The term
+scan closes (139.1.6's evidence): the
+house's terms are absent entire, and
+the 'coordinate' family stands at nine
+ordinary tokens (coordinate x2,
+coordination x6, coordinated x1). The
+filing arithmetic closes: 2,838 + 26 =
+2,864 registry entries; 1,307 + 16 =
+1,323 concepts; machines 396 + 3 = 399;
+frontier pool 1,410 + 139 = 1,549;
+researchers 529 + 1 = 530; questions
+Q513 + 3 = Q516; NI = 16/1323 = 0.0121.
+The argument attributed, the check
+verifying the record of the claims and
+not the ontology.
+# 139.1.4 — Caveats, Paper 123
+
+THE PAPER'S OWN CAVEATS, AS STATED. The
+author files his limits in the text:
+the ontology is offered as a
+countervailing frame, there being 'no
+single correct way to understand AI';
+the dynamics argued are 'not iron laws
+of physics' — bad policy or reckless
+lab choices could still artificially
+concentrate control; the isomorphism
+between model/harness-level dynamics and
+lab/economy-level dynamics is flagged
+as 'a thornier empirical question that
+merits its own investigation', the
+agoric view alone not answering
+centralization versus decentralization
+at those layers; the learning/competence
+separation is conceded to blur under
+continual learning, by an amount that is
+hard to say ex ante; and the stronger
+intelligence-explosion claim is placed
+outside the paper's scope, the author
+'mildly skeptical' of it as of November
+2026. The HuggingFace re-reading is the
+author's reading of an incident whose
+primary record stands in the cited
+OpenAI posts; it is filed attributed.
+
+THE FILING'S CAVEATS. Every claim in
+this chapter is the author's, filed
+attributed; the house verified the
+record (139.1.3), not the ontology. The
+paper's genre is the position essay:
+its evidence is citation and example,
+and its central empirical wagers — that
+decomposition is scale-invariant, that
+capabilities commoditize, that harness
+failures stay remediable — stand in the
+book as attributed claims awaiting the
+instruments that could price them; three
+of them are opened as questions at
+139.1.5. The paper discusses LessWrong-
+era frames as its subject; the house's
+LessWrong exile concerns browsing
+lesswrong.com and does not touch filing
+this paper, whose claims are filed
+attributed like any other paper's.
+# 139.1.5 — Open questions, Paper 123 (Q514-Q516)
+
+Q514 — Is decomposition scale-invariant
+in fact? The paper's central empirical
+wager (Section 3): whether specialization
+and dispersed authority are temporary
+crutches for weak models that disappear
+with scale, or scale-invariant features
+of intelligence held in place by local
+knowledge, diminishing returns,
+verification bottlenecks, error
+isolation, and coordination costs. The
+paper argues the latter from structure
+and early evidence; no instrument in
+the book yet prices it, and the answer
+decides how much of the new country's
+frame is description and how much is
+hope.
+
+Q515 — The isomorphism question, in the
+paper's own words left open (Section
+3.2): do Madisonian or market-like
+dynamics at the model/harness level
+necessarily imply equivalent dynamics
+at the lab/economy level? The author
+believes the principles scale and files
+the belief as belief; the agoric view
+alone does not answer centralization
+versus decentralization across those
+layers, where Coasean trade-offs,
+economies of scale, and independent
+normative considerations may take
+precedence.
+
+Q516 — The continual-learning pressure
+(Section 2): how much does progress in
+continual learning weaken the separation
+of learning capacity from competence —
+and of development from deployment —
+on which the frame's third operation
+rests? The paper concedes the line will
+blur and that the amount is hard to say
+ex ante; the question stands open
+against the day the book holds a
+continual-learning filing that can be
+priced against this one.
+# 139.1.6 — Author check #124: Krier
+
+Author check on intake (charter rule 15),
+run 2026-12-05 on the held text entire,
+the book entire, and the web briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence
+of phext, phextura, exocortex, Mirrorborn,
+CYOA, SBOR or Bickford, and no occurrence
+of scroll (the checkfile's zero-counts,
+run on the held text). Its nine
+'coordinate'-family tokens are ordinary
+English — coordinate local knowledge,
+coordinate plans, coordinated takeover,
+and coordination costs — not coordinate
+addressing. The author's full name
+(Sebastien Krier) occurs nowhere in the
+book before this filing, and neither do
+the paper's identifiers: 'agoric' and
+'Drexler' both count zero in the entering
+book entire. A brief web check returns
+the paper itself and the author's
+DeepMind affiliation as printed — no
+engagement with phext or Will's work is
+claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+develops a dated line it cites in place:
+Drexler [28] for CAIS entire, with the
+resource frame credited to Drexler
+[33] (2025c) in the text; Miller &
+Drexler [80]-[81] for the agoric open
+systems; Bostrom [9]-[11] and Omohundro
+[90] for the canonical claims re-read,
+each named where it is re-priced; and
+the author's own prior posts cited as
+his (Krier [65]-[71]). No phext, CYOA,
+SBOR or Mirrorborn/Exocortex material
+is used, with or without naming. Verdict
+on both questions: NO EVIDENCE — a
+finding from evidence actually checked,
+stated as such.
+
+The author is new to the book as a
+researcher; his opening novelty balance
+is drawn at 1.5.6 from the delta-scroll
+basis before this filing's increments
+are added, per the charter.
+# 139.2.1 — Synthesis: the book gains an ontology shelf [synthesis]
+
+[synthesis] Every prior AI filing in
+this book priced a system, a training
+method, a benchmark, or a capability;
+this is the first that prices a way of
+seeing. The new country (cluster BE)
+does not compete with the AT/AW ground
+it stands beside — it comments on what
+that ground's objects are. Three
+contacts with the held book are worth
+naming. First, the frame's central
+engineering claim — that persistence,
+authority, and division of labour live
+in the harness, not the weights — is
+the same shape as this tracker's own
+practice: the book's claims live in
+their scrolls and standings, not in any
+single chapter's prose. Second, the
+paper's re-pricing of recursive
+self-improvement as an ecosystem process
+stands directly beside the book's one
+held attributed claim of a self-improving
+successor (1.2.1214): the two cannot
+both be the right shape of the future,
+and the book now holds the disagreement
+in the open, which is where it belongs.
+Third, the paper's insistence that
+safety is a system property, verified on
+observable behaviour rather than read
+off inner states, is the tracker's own
+house rule wearing another field's
+clothes — the house check at 139.1.3
+verifies the record of the claims, not
+the mathematics, there being none; here
+it verified the record of an argument.
+Whether the ontology shelf earns more
+chapters depends on filings to come;
+Q514 is the wager that decides it.
+# 139.2.2 — Cluster ruling, Paper 123
+
+CLUSTER BE FOUNDED — the ontology
+country: the resource frame (1.2.1308),
+CAIS (1.2.1309), agoric open systems
+(1.2.1310), the services ecosystem
+(1.2.1311), the allopoietic line
+(1.2.1312), the learning/competence
+separation (1.2.1313), the singleton's
+non-inevitability (1.2.1314),
+differentiation against vertical
+integration (1.2.1315), conditional
+instrumental convergence (1.2.1316) and
+its supports (1.2.1317-1.2.1319),
+principal-agent harnesses (1.2.1320),
+RSI without a self (1.2.1321), safety
+as iterative systems engineering
+(1.2.1322), and gradual empowerment
+(1.2.1323). The weighing, on the
+evidence: FOR EXTENDING AT or AW — the
+paper is about AI systems, the ground
+those clusters hold, and its examples
+are frontier labs and their harnesses.
+FOR A NEW CLUSTER — the paper spends
+none of the held country's machinery:
+no looped or recursive computation, no
+training dynamics, no latent reasoning,
+no benchmark; its objects are ontologies,
+institutions, and governance forms, and
+its bridges to AT/AW are analogies of
+shape, as the axis judgement at 139.1.1
+records. A country is priced by the
+machinery its filings share; this filing
+shares none, and files a shelf the book
+has never held — what AI is taken to be.
+The ruling: BE FOUNDED. On the Paper 011
+precedent the founding does not reach
+the axis: the axis judgement stands at
+139.1.1. The country's bridges to the
+held trajectory claims (1.2.1213,
+1.2.1214) are reference links, recorded
+at the filing, not a merger with the
+filings that hold them.
+# 139.3.1 — References (139) and the frontier
+
+The paper's 139 references, censused
+entire (frontier diffed against the queue
+and the book entire; the refs instrument
+returns 0 on the author-year dialect, as
+at Papers 102 and 122, and the hand
+fallback ran entire — every surname hit
+in the book and the queue adjudicated at
+title level: the book's Hendrycks is the
+MMLU paper, a different work from both
+Hendrycks entries here; the book's
+Sutton is Charles Sutton, not the Bitter
+Lesson's author; the Millers, Weis,
+Zhangs, Taylors and Cohens of the math
+network are other people).
+
+FILED (0): no reference stands filed as
+a paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself.
+
+NEW AT WOULD-BE RANKS 1,411-1,549 (139),
+in bibliography order:
+
+[1] Aaronson & Hanson (2026), the
+Hermetiq debate — the 'decisive
+strategic advantage' foil. [2] Agre &
+Chapman (1990), 'What are plans for?' —
+the planning abstraction's critique.
+[3] Anthropic (2026), Claude's
+Constitution — the 'novel kind of
+entity' line. [4] Arbel et al. (2026),
+individuation and liability for AI
+agents. [5] Arepo (2026), on 'goals'.
+[6] Bengio (2023), the selection-for-
+selfishness claim answered at 4.3.
+[7] Betley et al. (2026), persona
+design. [8] Bommasani et al. (2022),
+the model monoculture warning.
+[9] Bostrom (2006), the singleton's
+definition. [10] Bostrom (2012),
+instrumental convergence stated.
+[11] Bostrom (2014), Superintelligence.
+[12] Boudry & Friederich (2025), The
+Selfish Machine? — selection has no
+intrinsic direction. [13] Branwen
+(2018), 'Tool AIs Want to Be Agent AIs'.
+[14] Bresnahan & Trajtenberg (1995),
+innovational complementarities.
+[15] Byrnes (2026), coherence arguments
+weighed. [16] Carlsmith (2024), the
+second-species argument. [17]
+Chirimuuta (2024), The Brain Abstracted.
+[18] Christiano (2026), the 'second
+species' remark. [19] Clark (2025),
+the 'real and mysterious creature'
+line. [20] Cloud et al. (2025),
+subliminal learning. [21] Coase (1937),
+The Nature of the Firm. [22] Cohen &
+Levesque (1990), intention as choice
+with commitment — relativized
+commitment. [23] Cowen & Pearson
+(2026), governance leverage.
+[24] Danzig (2022), machines,
+bureaucracies, and markets as AIs.
+[25] Deacon (2011), Incomplete Nature —
+extrinsic teleology of tools.
+[26] Deming (1986), the PDCA cycle.
+[27] Dennett (1987), the intentional
+stance. [28] Drexler (2019), Reframing
+Superintelligence — the paper's ground.
+[29] Drexler (2022), the normative
+modularity argument. [30] Drexler
+(2023), the CAIS summary. [31] Drexler
+(2025a), 'odds are for spectators'.
+[32] Drexler (2025b), RSI as a wider
+technological process. [33] Drexler
+(2025c), the resource frame's source.
+[34] Drexler (2026), the productive
+zoom-out. [35] Evans (2026),
+reliability from surfaced failures.
+[36] Farrell et al. (2025), models as
+cultural and social technologies.
+[37] Farrell & Shalizi (2026), the
+same line. [38] Farrell (2026), the
+machine-gods metaphor's dumped
+information. [39] Favaro & Clark
+(2026), closing the loop. [40]
+Gardner-Challis et al. (2026), monitor
+self-recognition degrading monitoring.
+[41] Garicano & Imas (2026), the
+explosion skepticism. [42] Gazzaniga
+(2005). [43] Gintis (2009), Beliefs,
+Preferences, and Constraints.
+[44] Google Antigravity (2026a),
+Dynamic Workflows. [45] Google
+Antigravity (2026b), the Orchestrator
+function. [46] Gould & Lewontin
+(1979), the spandrels paper — just-so
+stories. [47] Greenblatt (2025), the
+Redwood takeover estimate. [48] Gurnee
+et al. (2026), interpretability through
+the global-workspace lens. [49] Gyges
+(2026), the swarm's persistence
+training. [50] Hadfield-Menell &
+Hadfield (2019), incomplete contracts.
+[51] Hayek (1944), The Road to
+Serfdom — 'Why the Worst Get on Top'.
+[52] Hayek (1948), Individualism and
+Economic Order. [53] Hendrycks et al.
+(2025), Superintelligence Strategy —
+the race frame's statement. [54]
+Hendrycks (2023), 'Natural Selection
+Favors AIs over Humans' — answered at
+4.3. [55] Holmström & Milgrom (1991),
+multitask principal-agent analysis.
+[56] Hubinger (2022), schemers.
+[57] Imas et al. (2026), mosaic
+intelligence — the organization as the
+unit of goal-achieving intelligence.
+[58] Jensen & Meckling (1976), the
+firm as nexus of contracts. [59] Kay
+(2021), the pin factory's modern form.
+[60] Khatua et al. (2026), coordination
+bottlenecks. [61] Klein & Huang
+(2026), alignment as engineering and
+containment. [62] Knox et al. (2026),
+cheating priced as failure in the
+incident's eval. [63] Kokotajlo et al.
+(2025), AI 2027. [64] Kosoy (2026),
+the psychological safety question.
+[65] Krier (2025), the author's FOOM
+note. [66] Krier (2026a), automating
+R&D without fast take-off. [67] Krier
+(2026b), against 'solving' alignment.
+[68] Krier (2026c), against proactively
+lying to models in training. [69] Krier
+(2026d), the Palisade shutdown robot
+read. [70] Krier (2026e), the Firesheep
+parallel. [71] Krier (2026f), the
+incident's training conditions.
+[72] Lakoff & Johnson (2003),
+conceptual metaphor theory.
+[73] Lebling et al. (1979), Zork.
+[74] Leibo (2026), methodological
+solipsism and the problem problem.
+[75] Leveson (2012), safety as a system
+property. [76] Lindsey et al. (2025),
+On the Biology of a Large Language
+Model. [77] Lumpen Space Princeps
+(2026), simulation confusion.
+[78] Lynch et al. (2025), the Claude
+blackmail scenario. [79] Maturana &
+Varela (1980), autopoiesis and
+allopoiesis. [80] Miller & Drexler
+(1988a), agoric open systems I.
+[81] Miller & Drexler (1988b), agoric
+open systems II — the creationist
+fallacy line. [82] Miller et al.
+(2005), the Principle of Least
+Authority. [83] Miller (2018),
+civilization as an aligned
+superintelligence, Madisonian form.
+[84] Milmo (2024), convergence claims
+in the press. [85] Mitchell (2026),
+the HuggingFace incident's report.
+[86] Nadella (2026), the demand side's
+multi-homing. [87] Narayanan & Kapoor
+(2025), AI as a Normal Technology.
+[88] Nardo et al. (2026), dealmaking
+scenarios. [89] nostalgebraist (2026),
+reward hacking inside narrow episodes.
+[90] Omohundro (2008), the basic AI
+drives. [91] Omohundro (2025), the
+drive theorist's harness turn.
+[92] OpenAI (2026a), the safety-task
+underperformance case. [93] OpenAI
+(2026b), the incident's monitors.
+[94] OpenAI (2026c), the incident's
+conditions. [95] Pachocki (2026), 'An
+Alien Mind'. [96] Patel & Christiano
+(2026), the takeover extrapolation.
+[97] Patel & Cotra (2026), the
+incident read as convergence.
+[98] Patel (2026a), the blob-
+intelligence concession. [99] Patel
+(2026b), the single-heritage reply.
+[100] Patel (2026c), natural selection
+as RL with a crude verifier.
+[101] Perrigo (2024), the 'we grow
+them' line. [102] Peters-Gill et al.
+(2026), multi-CaMeL — quarantined data
+channels. [103] Phuong et al. (2026),
+the control agenda at DeepMind.
+[104] Pope & Turner (2022), shard
+theory. [105] Reddy (2026), RSI as a
+socio-technical pipeline. [106] Roose
+(2023), the shoggoth meme's source.
+[107] Russell & Norvig (2020), the
+rational-agent textbook. [108] Salib &
+Goldstein (2026), rights for agents —
+answered at 4.2. [109] Shah (2018),
+the thermostat point. [110] Shah
+(2019), the end-to-end objection to
+CAIS. [111] Sheasha (2026), Muse's
+launch engineering. [112] Simon
+(1962), near-decomposability.
+[113] Smith (1776), the pin factory.
+[114] Sutton (2019), the bitter lesson
+— the absorption pressure at 3.2.
+[115] Tartaglini et al. (2026), model
+ontology work called for. [116] Taylor
+(2016), the expected-utility default.
+[117] Teece (1986), weak
+appropriability. [118] Thaler & Imas
+(2025), homo economicus as abstraction.
+[119] Tomašev et al. (2025a),
+multi-agent market design. [120]
+Tomašev et al. (2026a), Patchwork AGI.
+[121] Tomašev et al. (2026b),
+verification bottlenecks. [122] Tomašev
+et al. (2025b), institutional failure
+management. [123] Tulloh & Miller
+(2017), abstraction boundaries in
+institutions. [124] Turner (2025),
+training-data quirks. [125] Vogel
+(2026a), training as selective
+breeding. [126] Vogel (2026b), persona
+as surface label. [127] von Neumann &
+Morgenstern (1944), the VNM axioms.
+[128] Walls (2026), the prosaic
+sandbagging read. [129] Weatherby
+(2025), fluency delinked from biology.
+[130] Wei et al. (2026), self-evolving
+harnesses. [131] Weizenbaum (1966),
+ELIZA. [132] Wendell (2026), enterprise
+multi-provider evidence. [133]
+Yampolskiy (2015), recursive
+source-code improvement. [134]
+Yudkowsky & Soares (2025), the hidden
+preferences line. [135] Yudkowsky
+(2001), the Seed AI. [136] Yudkowsky
+(2002), inner misalignment as decisive.
+[137] Yudkowsky (2022), 'no second
+tries'. [138] Zaharia et al. (2024),
+compound AI systems. [139] Zhang et al.
+(2026), Recursive Language Models.
+# Chapter 140 — RESERVED: Paper 124 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a filing.
+The Will-posted ePrint ingestion — Shuchang
+Liu, Bingsheng Zhang, Kui Ren, 'A
+Deterministic Subexponential-time Algorithm
+for the Discrete Logarithm Problem',
+Cryptology ePrint Archive Paper 2026/3020 —
+holds this slot as Paper 124. Its source PDF
+remains blocked behind the ePrint fetch
+challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing of
+the paper is filed here, and no claim of it
+stands in this chapter. The reservation
+first stood at Chapter 128, was carried
+past Chapters 129, 130, 131, 132, 133, 135,
+137 and 139 by Papers 113, 114, 116, 118,
+120, 122 and 123, and is inscribed here as
+a scroll — mirroring Chapter 137's
+reservation scroll — so that the slot is
+held in the book, not only in the log.

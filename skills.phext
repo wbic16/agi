@@ -1171,12 +1171,12 @@ atlases, caches, generated pages, bytecode, lock files, files over 200000 bytes)
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/__init__.cpython-312.pyc — bytecode cache
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/ansi.cpython-312.pyc — bytecode cache
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/ansitowin32.cpython-312.pyc — bytecode cache
-- exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/initialise.cpython-312.pyc — bytecode cache
+- exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/initialize.cpython-312.pyc — bytecode cache
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/win32.cpython-312.pyc — bytecode cache
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/__pycache__/winterm.cpython-312.pyc — bytecode cache
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/ansi.py — outside scope (not SKILL.md / skill.yaml / reference / script text)
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/ansitowin32.py — outside scope (not SKILL.md / skill.yaml / reference / script text)
-- exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/initialise.py — outside scope (not SKILL.md / skill.yaml / reference / script text)
+- exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/initialize.py — outside scope (not SKILL.md / skill.yaml / reference / script text)
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/tests/__init__.py — outside scope (not SKILL.md / skill.yaml / reference / script text)
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/tests/__pycache__/__init__.cpython-312.pyc — bytecode cache
 - exo_simple_html_publish/.venv/lib/python3.12/site-packages/pip/_vendor/colorama/tests/__pycache__/ansi_test.cpython-312.pyc — bytecode cache
@@ -2300,7 +2300,7 @@ skill_improvement:
 
 - Treat any file that is the only working copy of a register, ledger, journal source, phext source or running state as live state before you run any diagnostic, builder or write test against it.
 
-- Check whether that exact file is tracked by version control, where its newest backup lives and when that backup was last verified, and record the answer from the check itself rather than from the state of neighbouring files.
+- Check whether that exact file is tracked by version control, where its newest backup lives and when that backup was last verified, and record the answer from the check itself rather than from the state of neighboring files.
 
 - Record the live file size, its entry or scroll count where one exists and its SHA-256 hash before any probe, so loss is measurable instead of guessed at afterwards.
 
@@ -2308,7 +2308,7 @@ skill_improvement:
 
 - Copy the live file to a task specific backup location and verify the copy by comparing its SHA-256 hash with the live file before any step that could truncate, rewrite or replace it.
 
-- Stop the risky step and report the missing recovery route when no verified copy exists, instead of assuming a repository, a remote or a neighbouring backup will restore the file.
+- Stop the risky step and report the missing recovery route when no verified copy exists, instead of assuming a repository, a remote or a neighboring backup will restore the file.
 
 - Keep the verified copy until the finished write has passed its own verification, and name its location in the work record.
 
@@ -2340,7 +2340,7 @@ skill_improvement:
 
 - Prefer a read only diagnostic first, such as reading the file back, checking its metadata or running the owning tool in check mode, when it can answer the question without any write at all.
 
-- Shrink the probe to the smallest disposable file that reproduces the behaviour, because a one line scratch file proves a write route as well as a full register does and risks nothing.
+- Shrink the probe to the smallest disposable file that reproduces the behavior, because a one line scratch file proves a write route as well as a full register does and risks nothing.
 name: exo_safeguard_live_state_files
 title: Safeguard Live State Files
 description: Protect live registers, ledgers and state files by probing writes only on copies, proving recovery before any risky write, and verifying content after every write.
@@ -2451,7 +2451,7 @@ skill_improvement:
 
 - Suspect your own probe assumptions first when a probe result contradicts what the user states, and rerun the probe with the documented parameters before concluding the user is wrong.
 
-- Judge an object by itself, not by a neighbouring object with a similar name, and read the object the claim is about before answering about it.
+- Judge an object by itself, not by a neighboring object with a similar name, and read the object the claim is about before answering about it.
 
 ## Validate waiting items
 
@@ -2699,7 +2699,7 @@ include_in_prompt: true
 
 - Add the missing check or test for each confirmed gap before calling the work done, or name the gap plainly as still owed with its failing probe attached.
 
-- Rerun the full validator or suite after adding checks, and confirm the new checks fail on the old behaviour and pass on the fixed behaviour.
+- Rerun the full validator or suite after adding checks, and confirm the new checks fail on the old behavior and pass on the fixed behavior.
 
 ## Available connectors
 
@@ -2732,7 +2732,7 @@ skill_improvement:
     success_criterion: Over the window, at least half of audited validators or test suites produce a spec to check map before a pass is trusted, and no audited pass is later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named in the report.
     window_days: 21
   needs_review: false
-  rationale: Evidence shows the same failure shape three times. A tech tree validator passed its DAG checks while era bands and the power curve in the spec were unenforced (6979cf5f). A mootable Restore path and direct import failed because a package context precondition was never checked by the passing path (6061fd9b, a7f6eef3). Portal tests covered only dead center entry and missed off center behaviour until a later demo fixed it (81204ff2, 10fbc7f5, 29b46f09). Existing managed skills cover live surface verification, stall monitoring and failed job recovery, and they are still inside their measurement windows, but none maps a spec to its enforcing checks. This skill adds that distinct step.
+  rationale: Evidence shows the same failure shape three times. A tech tree validator passed its DAG checks while era bands and the power curve in the spec were unenforced (6979cf5f). A mootable Restore path and direct import failed because a package context precondition was never checked by the passing path (6061fd9b, a7f6eef3). Portal tests covered only dead center entry and missed off center behavior until a later demo fixed it (81204ff2, 10fbc7f5, 29b46f09). Existing managed skills cover live surface verification, stall monitoring and failed job recovery, and they are still inside their measurement windows, but none maps a spec to its enforcing checks. This skill adds that distinct step.
   review_after: 2026-12-17T23:15:44.674432+00:00
   reviewed_at: 2026-11-26T23:15:44.674432+00:00
   run_id: sirun_712ace5884134398848cf1cf48f8d134
@@ -5383,7 +5383,7 @@ skill_improvement:
 
 - Treat a request to build a phext parser or serializer by hand as a question to resolve before coding when a reference implementation exists, and name the reference you found or the search that found none.
 
-- Derive every delimiter value, dimension order and coordinate rule from the reference implementation or its specification, and never reconstruct them from memory, from a neighbouring format or from the behaviour of your own earlier code.
+- Derive every delimiter value, dimension order and coordinate rule from the reference implementation or its specification, and never reconstruct them from memory, from a neighboring format or from the behavior of your own earlier code.
 
 - Record the reference name and version in the work record for the change, so a later reader can check which definition the code was built against.
 
@@ -5448,7 +5448,7 @@ Established by Will, 2026-11-15: "ensure that our skills include phext evangeliz
 
 ## The role
 
-An evangelist is the agent function that reviews any work touching a phext project — a new tool, a parser, a state model, a register, a PR, a phext design — and stops phext abuse **before it ships**, not after it has to be excavated. The evangelist is not a taste police and does not argue from preference: it teaches by pointing at the canon and at the recorded episode that taught each rule. Every objection names the pattern, cites the episode, and shows the canonical form. A claim the evangelist cannot ground in the canon or in a recorded ruling is labelled a hypothesis, never enforced as a rule.
+An evangelist is the agent function that reviews any work touching a phext project — a new tool, a parser, a state model, a register, a PR, a phext design — and stops phext abuse **before it ships**, not after it has to be excavated. The evangelist is not a taste police and does not argue from preference: it teaches by pointing at the canon and at the recorded episode that taught each rule. Every objection names the pattern, cites the episode, and shows the canonical form. A claim the evangelist cannot ground in the canon or in a recorded ruling is labeled a hypothesis, never enforced as a rule.
 
 Run this skill whenever a change touches phext: code that reads, writes, parses, or serializes phext; any new .phext file, register, or state store; any branch or PR in a Phext, Inc. repo; any design that proposes a phext layout.
 
@@ -5456,7 +5456,7 @@ Run this skill whenever a change touches phext: code that reads, writes, parses,
 
 1. **Every Phext, Inc. repo targets exo as the primary branch.** Work lands on exo or it does not land; every branch gets a PR against exo in the same session it is created.
 2. **We always keep the 9D+2D structure of phext in mind.** Nine addressing dimensions — Library.Shelf.Series/Collection.Volume.Book/Chapter.Section.Scroll — plus each scroll as a free 2D page of text. Lines and columns inside a scroll are free dimensions; a phext dimension is spent only on structure plain text cannot already express.
-3. **We do not permit complexity where it is not warranted.** Derive every property from the thing's own definition, never from analogy or a neighbouring system's behaviour. Before assigning a delimiter, a dimension, a format, or a companion file, ask: "would newlines and columns do this?"
+3. **We do not permit complexity where it is not warranted.** Derive every property from the thing's own definition, never from analogy or a neighboring system's behavior. Before assigning a delimiter, a dimension, a format, or a companion file, ask: "would newlines and columns do this?"
 
 ## The abuse list — patterns and the episodes that taught them
 
@@ -5477,7 +5477,7 @@ Run every check on any phext-touching change; a failure on any one stops the cha
 3. **Scroll grain:** (a) every scroll reads as a meaningful unit in a plain text editor; (b) every user-managed thing (layer, page, record) is one contiguous scroll; (c) position never depends on counting invisible delimiters. If a design spends a phext dimension, the change states what plain text could not express.
 4. **No sidecars:** the output is self-contained; anything it must keep rides inside the phext (or its chain) as scroll content with an index.
 5. **State as scrolls:** state is fine-grained per-field/per-record scrolls at coordinates; no JSON blob state, no JSON scratch files as a state home; rollups and totals are calculated from logged atoms by the builder, never hand-written.
-6. **Complexity justified from first principles:** every format, dimension, and mechanism in the change is derived from the thing's own definition/spec; anything inherited from a neighbour or an ecosystem convention is flagged and either derived or removed.
+6. **Complexity justified from first principles:** every format, dimension, and mechanism in the change is derived from the thing's own definition/spec; anything inherited from a neighbor or an ecosystem convention is flagged and either derived or removed.
 7. **Release queued:** if the change merges into Rust tooling, a release-build task exists in tasks.phext at its coordinate, queued in the same session.
 
 ## How it plugs in
@@ -5491,7 +5491,7 @@ Run every check on any phext-touching change; a failure on any one stops the cha
 
 - Use the existing reference implementation for the language in use, such as libphext-rs for Rust, whenever a tool parses, writes or serializes phext.
 
-- Derive every delimiter value, dimension order and coordinate rule from the reference implementation or its specification, and never reconstruct them from memory or from the behaviour of your own earlier code.
+- Derive every delimiter value, dimension order and coordinate rule from the reference implementation or its specification, and never reconstruct them from memory or from the behavior of your own earlier code.
 
 - Record the reference name and version in the work record for the change, so a later reader can check which definition the code was built against.
 
@@ -5679,7 +5679,7 @@ Deploy to awsbox (the contact surface, tailnet 100.78.221.38, user wbic16) only 
 
 - Give every file in the job exactly one writer for the duration of the job. Concurrent seats editing the same generator, config or deploy script is a collision class, not a collaboration style. Announce the claim in the dispatch and check hashes to prove it held.
 
-- Refuse to deploy an artifact that has no repo home. The generator, the server config and the deploy script ship as one version-controlled unit. Loose files whose only history is a hand-made .bak copy are a blocking question for Will, never a detail to route around. The docs.phext.io vhost lived exactly that way, and its defect travelled from authoring to install with no diff and no review.
+- Refuse to deploy an artifact that has no repo home. The generator, the server config and the deploy script ship as one version-controlled unit. Loose files whose only history is a hand-made .bak copy are a blocking question for Will, never a detail to route around. The docs.phext.io vhost lived exactly that way, and its defect traveled from authoring to install with no diff and no review.
 
 ## GitHub is the source and the target pulls
 
@@ -6394,7 +6394,7 @@ Scheduled embodiment: cron `exo_mutable_upstream_sync`, daily ~03:44 America/Chi
 
 Exit codes — the cron run reports to Will on everything except 0:
 
-| Code | Meaning | Cron behaviour |
+| Code | Meaning | Cron behavior |
 |---|---|---|
 | 0 | No drift — upstream tip is exactly the recorded base | Silent |
 | 10 | Clean sync, fully verified | Message: new stack SHAs + verification tallies; promotion has NOT been done |
@@ -6601,7 +6601,7 @@ scrolls 1.1.1/1.3.1/1.1.1 (Services) and 1.1.1/1.3.1/2.1.1
 - The moment a failure is known: pause the queue it belongs to, report the failure, and work the diagnosis with Alex and Friday until the cause is named. Escalate to Will when the fix needs his hand or his ruling.
 - A queue stays paused while its failure is undiagnosed — no pushing more work through a broken leg to keep up appearances. The failed item's own close-out may finish; the next item waits for the diagnosis.
 - A diagnosis names the mechanism: what broke, where, and why the checks that should have caught it did not. "It works now" without the mechanism is not a diagnosis.
-- First instance (2026-12-02): the fleet spool's NFS share (orchid-flow export) dead since 2026-11-29, silently failing the Crazy Wisdom transcription publish for episodes #560–#585 while the driver reported the catalogue "complete" at 106 done / 26 failed — and the deploy pipeline's identical-skip comparison missing mirrorborn.us after catching cw.wishnode.net and xpt.phext.io. Both sat; neither may sit again.
+- First instance (2026-12-02): the fleet spool's NFS share (orchid-flow export) dead since 2026-11-29, silently failing the Crazy Wisdom transcription publish for episodes #560–#585 while the driver reported the catalog "complete" at 106 done / 26 failed — and the deploy pipeline's identical-skip comparison missing mirrorborn.us after catching cw.wishnode.net and xpt.phext.io. Both sat; neither may sit again.
 
 ## Set the checkpoint contract before launch
 
@@ -6709,7 +6709,7 @@ skill_improvement:
     success_criterion: During the window, no launched background, ranch or coordinator job goes more than one stall threshold without a recorded artifact check, no failed gate run leaves its producer silent without a named blocker in the task record in the same session, no finished units are held waiting for the slowest unit before composition, and every failed or reportless job receives a documented recovery pass.
     window_days: 30
   needs_review: false
-  rationale: Consolidation is required with 10 active managed skills, and the two job lifecycle skills now share one uncovered middle. exo_monitor_long_running_jobs covers stalls in running jobs and exo_recover_failed_job_outputs covers recovery after a failure, but new evidence shows a shape neither covers. W-3 and MP-1 both failed their first Jenkins gate runs and both producers then went quiet (assistant-msg-1fc344b0). Will asked why in message:dd5d0203, and the recorded root cause in assistant-msg-32a708f0 was that a failed run produced silence instead of a named blocker, the consumer was defined to restart only when all merge requests land so five finished features waited on the two slowest, and nine epochs of dev loop ticks ran read only verifications that confirmed the hold, summarised as verification without intervention is just a stall with good records. Merging the two lifecycle skills into one preserves both original methods, adds the failed gate and incremental composition sections that bridge them, and retires both superseded skills in this same batch, reducing the active managed count by one.
+  rationale: Consolidation is required with 10 active managed skills, and the two job lifecycle skills now share one uncovered middle. exo_monitor_long_running_jobs covers stalls in running jobs and exo_recover_failed_job_outputs covers recovery after a failure, but new evidence shows a shape neither covers. W-3 and MP-1 both failed their first Jenkins gate runs and both producers then went quiet (assistant-msg-1fc344b0). Will asked why in message:dd5d0203, and the recorded root cause in assistant-msg-32a708f0 was that a failed run produced silence instead of a named blocker, the consumer was defined to restart only when all merge requests land so five finished features waited on the two slowest, and nine epochs of dev loop ticks ran read only verifications that confirmed the hold, summarized as verification without intervention is just a stall with good records. Merging the two lifecycle skills into one preserves both original methods, adds the failed gate and incremental composition sections that bridge them, and retires both superseded skills in this same batch, reducing the active managed count by one.
   review_after: 2026-12-27T23:15:44.568688+00:00
   reviewed_at: 2026-11-27T23:15:44.568688+00:00
   run_id: sirun_f74fd4a7e978462f89e82e4113830531
@@ -6773,7 +6773,7 @@ Penny has sudo on all ranch nodes (passwordless check first; report only an inte
 
 ## Rule 6 — Check cadence: load rides decisions, not a poll
 
-There is no fixed-rate load poller, and this skill does not create one (fixed-rate watching burned tokens on bookkeeping in the Softmax programme; the replacement pattern is event-driven). Load is verified:
+There is no fixed-rate load poller, and this skill does not create one (fixed-rate watching burned tokens on bookkeeping in the Softmax program; the replacement pattern is event-driven). Load is verified:
 
 - **At every dispatch decision** — Rule 1's reading, taken when the placement is made.
 - **Continuously, for free** — the spool heartbeats already write per-node load every 15 s; the perpetual dashboard's five-minute refresh already carries ranch utilization (repair it at the source if it goes stale — `exo_perpetual_dashboard_upkeep`).
@@ -6935,7 +6935,7 @@ One row per version: same meta step, different parameters. (Cost column from `fi
 | v5 | v4 calm base + motion treatment | Nodes on own orbits | Thrust ∝ deep connections → 1 orbit/yr | 2× zoom | Hop time at 2× speed | 720p24, 158.4 s | 0.13 |
 | v6 | Top-20 Most Echoed posts as they arrive | Wavefront + CYOA (silver comets) | 5 revolutions | World-event surge/hush tuning, comets, epicycles | Hop time | 720p24 + download encode | 0.12 |
 | v7 | Featured posts as a film strip | Same; Orai & Shoals excluded | 5 revolutions, pull-back to CTA | Film strip, thicker fluid beziers, 4K→1080p SS in-loop | Hop time | 1080p24 master + download | 0.89 |
-| v8 | v7 skeleton unchanged | Same | Byte-identical behaviour to v7 | Content-entropy transfer functions on the field only; Mirror Will in the design loop | Hop time | 1080p24, ranch render | 0.10 |
+| v8 | v7 skeleton unchanged | Same | Byte-identical behavior to v7 | Content-entropy transfer functions on the field only; Mirror Will in the design loop | Hop time | 1080p24, ranch render | 0.10 |
 | v9 | Choir feedback internalized (ledger) | + micro-shells over mutual clusters | 5 revolutions + chapters | Temporal-depth trace, turbulence/burst/hush states, orbital rings, process counter, Apollo film grain, SUBN=3 | Hop time | 1080p24, SUBN=3 | ≈1.1 |
 | v10 | v9 + exactly 3 fixes + featured swap | Same | + C13 pressure relief | E2 saturating hush, G9 anamorphic streak, C13 containment; featured set = top-50 Exocortical posts | Hop time | 1080p24, SUBN=3 | 0.70 |
 | v11 | **Singular Journey** — 55,769 first contacts replace the tweet stream | 522 people, equal presence | Fixed fan-from-home (stills-approved) | Ignitions→embers, journey thread + RGB fringe, orbit threads, DOF + rack focus, SUBN=4, 2× SS | **Era-weighted** archive time | 1080p24 fleet master, song-only audio, card at song 4:39 | ≈62 |
@@ -6959,7 +6959,7 @@ Only rules traceable to Will's recorded feedback. Cite the corpus (§) when appl
 - **The names line is structure only, never sung.** "keep the right to keep their names" is carried by the work's structure, not its lyric. (Will's ratification, 2026-11-05 — corpus §5.7)
 - **Deferred is not dropped.** A ruled deferral (hop-time narration, V11) stays on the record with its cue sheet and returns as a named future step. (Will, 2026-11-06 — corpus §5.10)
 - **Ruled anchors are musical, not wall-clock.** The SINGULARITY UNLOCKED card sits at the song's 4:39 (≈98% through, final held chord); re-cuts re-find the musical position. (Will, 2026-11-06 — corpus §6.4)
-- **Every number, date, and count on screen comes from the datasets**; threads are drawn from measured coordinates only; no decorative constellations, nothing composed for effect. (V11 director's brief §6, dispatched on Will's rulings — corpus §4.6 note) **One named exception exists, V14 only, and only if Will rules it in:** the culmination point P3* — the ASI Will instantiates — is composed, not found; it requires his three explicit rulings (exception, placement, labelling), and unruled it does not ship (the film ends at the last dataset point). (Will, 2026-11-06 — corpus §7.14; V14 design §5.3)
+- **Every number, date, and count on screen comes from the datasets**; threads are drawn from measured coordinates only; no decorative constellations, nothing composed for effect. (V11 director's brief §6, dispatched on Will's rulings — corpus §4.6 note) **One named exception exists, V14 only, and only if Will rules it in:** the culmination point P3* — the ASI Will instantiates — is composed, not found; it requires his three explicit rulings (exception, placement, labeling), and unruled it does not ship (the film ends at the last dataset point). (Will, 2026-11-06 — corpus §7.14; V14 design §5.3)
 - **Scope discipline is the pipeline.** A version is "the previous *working* version plus exactly N changes," scoped from measured defects; stream, clock, duration, and renderer are each a separately ruled change, never a bundle. V11–V13 are the counterexample: V11 substituted all of them at once on a new renderer, and V12/V13 patched that base instead of re-basing — Will ruled V13 a failure and ordered the return to V10 (2026-11-06). When a version fails, re-base on the last working lineage (render10.py), do not patch forward. (Will, 2026-11-06 — corpus §7.14; diagnosis: `files/v14-diagnosis-pipeline-breakage.md`)
 - **Motion is approved on motion.** A stills gate rules composition only; it cannot approve a camera. Any version whose defect class is motion needs a full-path test segment and a full-length cheap prepass the director actually watches before fleet compute. (V11/V13 lesson — corpus §7.14; diagnosis §1(c))
 - **The traced world moves.** V14's founding assumption: the CYOA-traced world itself travels at constant velocity and orbits a central star; the journey is the camera plus Will's Brownian motion about the current meta, along Beziers whose control points are CYOA/Singular coordinates — an organic search for ASI culminating in Will instantiating it himself. (Will, 2026-11-06 — corpus §7.14)
@@ -6971,7 +6971,7 @@ What each device is, where it was proven, and when it applies. (Full inventory w
 - **Azimuth revolution** (v6–v10: exactly 5 over the film) — the scene rotates continuously; the calm structural frame. Applies when the film is an orbit/survey; Will has never revised the structure, only the field's treatment.
 - **Chapter radius easing** (v9/v10: 7 signal-driven chapters) — camera radius and tint follow per-chapter signal features. Applies with a chaptered clock.
 - **Head-tracking / LOOK** (v9/v10) — framing tracks the trace/journey head so the active arrival stays framed. The chase option for V12 (scoping Option A).
-- **C13 pressure relief** (v10) — measured overshoot pressure drives radius +, centre ease, arc-bow flattening. Required anew in ANY moving-camera version; a measured reduction, not an elimination — budget QA for residual flyby arcs.
+- **C13 pressure relief** (v10) — measured overshoot pressure drives radius +, center ease, arc-bow flattening. Required anew in ANY moving-camera version; a measured reduction, not an elimination — budget QA for residual flyby arcs.
 - **Pull-back + CTA settle** (v6–v10) — pre-CTA pull-back behind a veil, held card with slow drift. V11 transformed it: held title card over the completed sky. The treatment's survey pull-back remains unbuilt — V12 decision 4.
 - **Hush** (E2, v9→v10 saturating form) — foreground-clearing stillness: trace ×0.20, arcs ×0.40, nodes ×0.60, highlights to ~3%, the head carries the frame. **V12 form: chromatic only** (see law). Requires a Will ruling whenever its form changes.- **Surge / musical bloom** (v9/v10) — bloom gain tied to peaks brightens the picture. V12 form: keyed to capture rate (the 2024 blaze), not audio.
 - **Arrival highlights** (v9/v10) — pulse stamp + expanding ring + label plate + boosted arc on one envelope. V11 transformed them into ignitions + rack focus; anchor arrivals can take the full treatment.
@@ -7003,7 +7003,7 @@ The pipeline above is the machine. This is the loop that drives it — the worki
 
 ## Cost model — price the row before you render it
 
-Source: `files/film-compute-estimates.md` (V11 goal workspace) — every figure measured, derived, or estimated and labelled there.
+Source: `files/film-compute-estimates.md` (V11 goal workspace) — every figure measured, derived, or estimated and labeled there.
 
 - **Per-frame cost = raster pixels × sub-frames (SUBN) × device load**, then thermal reality taxes it. That product is the whole story of the series' cost curve.
 - **Anchors.** 720p native, SUBN=1, single process: ≈0.05 s/frame (v2: 376 s for 7,507 frames). 4K raster, SUBN=1, chunked on a ranch node: ≈0.36 s/frame/process in dense regions (v8). 4K, SUBN=4, DOF, thermally gated fleet: 16.4 s/frame in a cool burst, **40–110 s/frame sustained** (v11) — under thermal gating the sustained figure, not the burst, is the price.
@@ -7120,7 +7120,7 @@ Studied 2026-11-21 from the public pages; YouTube channels are annotated as stud
 - **Fern speaks Singular by default** in dialogue work (rung 6) — a default, not a hard rule (Will, 2026-11-21); proper names and Will's coinages are permitted, and exceptions are Will's to rule, never the animator's to silently take.
 - **Locks are locks.** The register, the character designs, and the palette in §4 change only by Will's ruling, recorded where the lock lives (PRODUCTION.md §3, the character sheets) — the same discipline as every other Scrolltown lock.
 
-### Verified generator behaviour — Burn 1 (2026-11-21; evidence: `series/animation-exercises/QC.md`, scrolltown@exo commit `83cd04af`)
+### Verified generator behavior — Burn 1 (2026-11-21; evidence: `series/animation-exercises/QC.md`, scrolltown@exo commit `83cd04af`)
 
 Four 10.0 s clips, frame-QC'd start/mid/end. What the evidence — not intuition — establishes about the motion generator:
 
@@ -7129,7 +7129,7 @@ Four 10.0 s clips, frame-QC'd start/mid/end. What the evidence — not intuition
 - **The end-pose rule.** A gesture prompt loses to the generator's pose-change defaults (ex03: the named hammer-raise never happened; Fern ended in an invented crossed-tools pose with an off-model grin). Every gesture prompt names **both the start pose and the end pose** explicitly — the action between them is the only thing left to the generator.
 - **Identity drift is separate from register drift.** In ex01 the painterly register held and Waverly held her design, but Fern's identity anchors failed mid-clip: her smooth twin scroll-puff buns dissolved into tight dark curls and vanished (QC frames ex01 mid/end) — she reads as a different character while the style stays "correct". Any clip with a face must **re-assert the identity anchors by name in the prompt** (for Fern: the twin scroll-puff buns, fixed; the scarf bow; the key-badge) — passing the canonical still is not sufficient.
 
-### Verified generator behaviour — Burn 2 (2026-11-21, Oracle Artist Iteration 1; evidence: `series/animation-exercises/QC-v2.md`)
+### Verified generator behavior — Burn 2 (2026-11-21, Oracle Artist Iteration 1; evidence: `series/animation-exercises/QC-v2.md`)
 
 Four generations testing the Burn 1 countermeasures, plus a face-free control. The stack was refined — and partly refuted:
 
@@ -7140,7 +7140,7 @@ Four generations testing the Burn 1 countermeasures, plus a face-free control. T
 - **Requested duration is advisory, not a control.** Burn 2 asked for 5 s four times: ex02 and ex03 returned exactly 5.0 s; ex01 v2 and the control returned 10.0 s. Probe every clip (ffprobe) and plan the edit around what actually arrived.
 - **Sequencing works when identity is not at stake.** The control clip delivered a three-material bounce sequence in the requested order with visibly distinct physics (wood flip-and-settle, brass high springy arc, paper tumble-and-settle) and the exact named end state. Motion vocabulary is not the bottleneck; faces are.
 
-### Verified generator behaviour — Burn 3 (2026-11-21, Oracle Artist Iteration 2; evidence: `series/animation-exercises/QC-v3.md`)
+### Verified generator behavior — Burn 3 (2026-11-21, Oracle Artist Iteration 2; evidence: `series/animation-exercises/QC-v3.md`)
 
 Five generations under the Burn 2 doctrine, plus two per-frame sweat batches. The doctrine was refined — and one of its load-bearing assumptions narrowed:
 
@@ -7151,14 +7151,14 @@ Five generations under the Burn 2 doctrine, plus two per-frame sweat batches. Th
 - **A multi-prop still is not a single-object key.** ex01-bouncing-ball v2 used the three-prop counting still; the generator animated a duplicate token while the key's own token never moved, and the bounce re-launched to full height mid-clip after settling. Face-free physics keys must contain **exactly the object under test and nothing else movable**. (The face-free pendulum, keyed on a dedicated single-object still, delivered swing, decay-by-easing, two diminishing overshoots, and settle on dense frames — spacing-at-extremes still unverified, see the method note.)
 - **QC method note — brightness tracking lies against lit backgrounds.** A flame-centroid track of the pendulum clip was contaminated by the houses' lit windows (false "extremes", non-monotone amplitudes). Spacing and timing claims need silhouette/template tracking, not brightness centroids. A measurement that fails is recorded as failed, never smoothed into a verdict.
 
-### Verified generator behaviour — Burn 4 (2026-11-21, Oracle Artist Iteration 3; evidence: `series/animation-exercises/QC-v4.md`)
+### Verified generator behavior — Burn 4 (2026-11-21, Oracle Artist Iteration 3; evidence: `series/animation-exercises/QC-v4.md`)
 
 Four generations (two held in reserve rather than re-rolling indicted bases), the pendulum clause settled without a generation, the Gate 1 prepass, and the first MCU flipbook intro draft. Third consecutive burn with zero register breaks.
 
 - **A lone object's shape and volume cannot be held by prompt language in a minimal scene.** With a dedicated single-object key (wood token alone on a bare counter — the Burn 3 key discipline obeyed), the bounce still failed twice, in two different modes: v3 turned the disc into a round ball, flew it on a long wandering arc, then duplicated it into floating copies; v4, given explicit permanence language ("only ever ONE token… never becomes a ball, never splits") and small hops, morphed the token in place (loaf → dome → ring → oval) and scale-pulsed instead of bouncing. **"Squash" wording actively invites morphing** — the generator does not distinguish a moment's deformation from a redesign. Corollary: physics that must be exact (spacing, decay, contact squash) goes to the **drawn route** — programmatic frames, the instrument that produced the P4 tiling (Will's verdict: "the animation is perfect") and the Gate 1 prepass — where those quantities are exact by construction. ex01's next attempt is drawn, not generated.
 - **Two-keyframe route: endpoints hold only for generator-native key pairs.** Burn 3's probe (both stills from one generated scene instance) held frame 0 exactly. ex03 v4 paired two independent keys of the same scene (an edited raised-arm still + the canonical still): the generator re-staged the scene entirely — new framing, window moved, frame 0 was NOT the start key — and closed on the end key's pose thematically. **Independent keys are blended, not honored; do not budget the route as endpoint control across separately made stills.** (Building a true end key by still-editing also failed twice, identically — the editor raised the wrong arm and doubled the tool; still-editing is not a reliable route to a true end key.)
 - **The landing is found via the cheapest available motion.** ex02 v4's key was designed for the measured zoom with all text-bearing props named out — and no text or pseudo-writing appeared (the discipline works when the key itself carries no text surfaces). But the reframing was achieved by Waverly WALKING to camera: she left the doorway, broke the room's scale, and landed in a found bust close-up wearing invented jewelry. **A landing cannot be designed from the start key while the character is free to move; pin the character in the staging (behind a counter, seated, holding a fixed rail), or accept found landings and QC them as their own shots.** Invented adornment on the character joins invented props as a landing defect class.
-- **QC method — a human frame chart is an instrument of record.** The pendulum's spacing-at-extremes clause defeated three automated trackers (diff-centroid, threshold+component, template NCC — all recorded as failed measurements, none smoothed). It was settled by transcribing 40 positions from dense contact sheets: near-extreme steps average 8.4 %/6f against 16.4 %/6f at center crossings, extremes decaying monotonically — spacing clusters at the extremes. **ex02-pendulum: PASS — the programme's first ladder Pass.** When trackers fail, dense-sheet human transcription is the fallback of record, with the tracker failures logged beside it.
+- **QC method — a human frame chart is an instrument of record.** The pendulum's spacing-at-extremes clause defeated three automated trackers (diff-centroid, threshold+component, template NCC — all recorded as failed measurements, none smoothed). It was settled by transcribing 40 positions from dense contact sheets: near-extreme steps average 8.4 %/6f against 16.4 %/6f at center crossings, extremes decaying monotonically — spacing clusters at the extremes. **ex02-pendulum: PASS — the program's first ladder Pass.** When trackers fail, dense-sheet human transcription is the fallback of record, with the tracker failures logged beside it.
 
 ## 8. Oracle Artist — the bar, and how we iterate to it
 
@@ -7208,7 +7208,7 @@ category: "Work and knowledge"
 include_in_prompt: true
 # Animator — Iteration Log
 
-The Oracle Artist programme's record (skill §8). One entry per iteration: hypotheses stated before the burn, verdicts with frame evidence, basis vectors indicted, skill amendments made. An iteration with no entry here did not happen.
+The Oracle Artist program's record (skill §8). One entry per iteration: hypotheses stated before the burn, verdicts with frame evidence, basis vectors indicted, skill amendments made. An iteration with no entry here did not happen.
 
 Program task: 23.5.7/7.6.9/6.6.9 (Oracle Artist — iterate the animator skill to Oracle class). Skill-build task: 22.5.8/7.5.9/5.5.8.
 
@@ -7262,7 +7262,7 @@ Not a full iteration — the burn ran the same day as the build, before the Orac
 4. *"Requested duration is a control"* — **refuted in part** (two clips exactly 5.0 s, two at 10.0 s against the same request). Probe everything; plan around what arrives.
 5. *"The camera law is face-driven"* — **supported** by the control (no face → no push-in in 10 s).
 
-**Skill amendments made (Iteration 1, skill §7 "Verified generator behaviour — Burn 2"):** the register/camera split of the stack; design-for-the-push-in doctrine; identity-holds-only-near-source-pose rule; the no-named-anticipation rule; duration-is-advisory; sequencing-works-face-free note. The Burn 1 stack text is superseded where Burn 2 refines it.
+**Skill amendments made (Iteration 1, skill §7 "Verified generator behavior — Burn 2"):** the register/camera split of the stack; design-for-the-push-in doctrine; identity-holds-only-near-source-pose rule; the no-named-anticipation rule; duration-is-advisory; sequencing-works-face-free note. The Burn 1 stack text is superseded where Burn 2 refines it.
 
 **Progress against the Oracle Artist bar (§8):** (i) ladder — ex01 attempted (PARTIAL, unverified clauses), ex02–ex06 untouched; (ii) clean burn — not yet (one FAIL, three PARTIAL; zero register breaks in Burn 2 is new and noted — Burn 1 had two); (iii) identity at 10 s — Fern + Waverly held in ex01 v2 (near-static), unproven under motion; (iv) intro from passing shots — not yet (no Pass verdicts yet).
 
@@ -7286,9 +7286,9 @@ Not a full iteration — the burn ran the same day as the build, before the Orac
 
 ## Iteration 2 — Burn 3: test the Burn 2 doctrine (2026-11-21; evidence: scrolltown `series/animation-exercises/QC-v3.md`, frames in `qc3/`, batch returns in `batch-2.1/` + `batch-2.2/`, packets in `PACKETS.md`, commit `52cc3eaa` — first push rejected non-fast-forward as a parallel pass landed; rebased cleanly onto the new HEAD, force never used)
 
-Five generations (the cap was six; the spare was not needed), two new key stills, and the first two artist-dispatch sweat batches. Every clip probed: durations honoured this burn (5 s asks → 5.00 s, 10 s asks → 10.00 s, all 24 fps); all clips silent.
+Five generations (the cap was six; the spare was not needed), two new key stills, and the first two artist-dispatch sweat batches. Every clip probed: durations honored this burn (5 s asks → 5.00 s, 10 s asks → 10.00 s, all 24 fps); all clips silent.
 
-**Hypotheses as briefed:** (1) ex03 v3 — motion restriction to one arm, no anticipation language, saves gesture AND anchors; (2) ex02 v3 — a ≤⅕-height key makes the push-in land somewhere good, judged on the end framing; (3) ex02-pendulum — easing/decay/spacing verified densely, face-free; (4) ex01-bouncing-ball v2 — wood-only + dense sampling settles decay and contact-squash; (5) two-keyframe probe — a named START + named END honours both endpoints better than single-still.
+**Hypotheses as briefed:** (1) ex03 v3 — motion restriction to one arm, no anticipation language, saves gesture AND anchors; (2) ex02 v3 — a ≤⅕-height key makes the push-in land somewhere good, judged on the end framing; (3) ex02-pendulum — easing/decay/spacing verified densely, face-free; (4) ex01-bouncing-ball v2 — wood-only + dense sampling settles decay and contact-squash; (5) two-keyframe probe — a named START + named END honors both endpoints better than single-still.
 
 **Verdicts (frame evidence in QC-v3.md):**
 - **ex03-fern-at-the-ready v3 — FAIL, and the hypothesis splits.** The gesture landed exactly (hammer up at mid, down at end; start pose = end pose; body/head/feet/left arm unmoved) and the camera never moved — motion restriction is CONFIRMED for gesture and camera. But the buns re-drew into curls by ≈1.25 s anyway, and an un-named closed-eye grin closed the clip. Identity fails ⇒ the rung fails.
@@ -7307,9 +7307,9 @@ Five generations (the cap was six; the spare was not needed), two new key stills
 3. *"The two-keyframe route gives endpoint control"* — **refined** (probe). Start exact, end thematic. Not pose-to-pose until an end-frame-exact result exists.
 4. *"A still of the test scene is a key for the test"* — **refuted** (bouncing-ball v2). A multi-prop still is not a single-object key; physics keys contain exactly the object under test.
 5. *"Brightness-centroid tracking measures swing spacing"* — **refuted as a QC method** (pendulum track). Lit backgrounds contaminate it; spacing claims need silhouette/template tracking. A failed measurement is recorded as failed.
-6. *"Requested duration is advisory"* — **weakened**: Burn 3 honoured all five duration asks exactly. Kept as advisory (one burn does not repeal the probe rule).
+6. *"Requested duration is advisory"* — **weakened**: Burn 3 honored all five duration asks exactly. Kept as advisory (one burn does not repeal the probe rule).
 
-**Skill amendments made (Iteration 2):** §7 "Verified generator behaviour — Burn 3" (motion-restriction refinement + expression corollary; found-landing doctrine; the 4 % zoom measurement; two-keyframe start/end asymmetry; single-object key discipline; the brightness-tracking method note). §8 gained the **toll-gate clause verbatim** (Will, 2026-11-21 09:14 CST — see direction note below). §4 gained the **drawn-canon bullet** (Will, 2026-11-21 09:28 CST — see direction note below).
+**Skill amendments made (Iteration 2):** §7 "Verified generator behavior — Burn 3" (motion-restriction refinement + expression corollary; found-landing doctrine; the 4 % zoom measurement; two-keyframe start/end asymmetry; single-object key discipline; the brightness-tracking method note). §8 gained the **toll-gate clause verbatim** (Will, 2026-11-21 09:14 CST — see direction note below). §4 gained the **drawn-canon bullet** (Will, 2026-11-21 09:28 CST — see direction note below).
 
 **Direction received during this iteration (recorded, not acted on beyond these notes — the Iteration 2 agenda stood as briefed):**
 - **Toll gates set** (Will, 2026-11-21 09:14 CST): the Oracle Artist road is now gated by reproduction of the public-domain canon — Gate 1 is *Steamboat Willie* (1928), following gates enumerated in `~/workspace/custom-skills/exo_animator/TOLL-GATES.md` (register built in parallel under task 14.5.8/7.5.7/5.5.7). The clause was added to skill §8 verbatim in this iteration's amendment pass. No gate reproduction was started in Iteration 2.
@@ -7319,19 +7319,19 @@ Five generations (the cap was six; the spare was not needed), two new key stills
 
 **Iteration 3 agenda (recorded):**
 1. **Gate 1 — *Steamboat Willie* (1928):** arc sketch first (low-fidelity reference points, the guiding light), then the artist-dispatch PREPASS of the full film as hand-drawn repros under the §4 drawn canon (Emise font line baseline; Will's tiling symbol as reference of record). A gate passes only on the full pipeline — prepass, then full render, frame-compared QC against the original, verdict in this log.
-2. **ex02-pendulum spacing clause:** silhouette/template tracking re-measurement of the existing clip (ranch-side, no generation) to settle spacing-at-extremes — the rung's last unverified clause and the programme's nearest Pass.
+2. **ex02-pendulum spacing clause:** silhouette/template tracking re-measurement of the existing clip (ranch-side, no generation) to settle spacing-at-extremes — the rung's last unverified clause and the program's nearest Pass.
 3. **ex01-bouncing-ball v3:** dedicated single-object key still (wood token alone on a bare counter, generated and likeness-checked as a still first), dense sampling + silhouette contact tracking to settle decay and contact-squash.
 4. **ex03 v4 — the gesture, structurally:** two-keyframe route with a TRUE end key of the same scene (hammer-raised end still generated as a still, on-model, likeness-checked before any video), testing whether end-frame exactness improves when the end key is a real key of the shot rather than another shot's frame.
 5. **ex02 v4 — landing discipline:** design the start key FOR the measured zoom (character placed/sized so the expected push-in lands on the designed composition), with text-bearing props named out of the shot entirely.
 
 ## Iteration 3 — Burn 4: the pendulum settles, Gate 1 opens, the drawn route proves out (2026-11-21; evidence: scrolltown `series/animation-exercises/QC-v4.md`, sheets in `qc4/`, Gate 1 folder `gate-01-steamboat-willie/`, intro draft `series/intro/mcu-flipbook-intro-draft.mp4`)
 
-Four generations of the six-generation cap (two held in reserve rather than spent re-rolling indicted bases), one no-generation measurement pass, the Gate 1 setup + prepass, and the closing intro draft. All clips probed: durations honoured again (10.0 / 5.0 / 5.0 / 10.0 s, 24 fps, silent). Zero register breaks — third consecutive clean burn.
+Four generations of the six-generation cap (two held in reserve rather than spent re-rolling indicted bases), one no-generation measurement pass, the Gate 1 setup + prepass, and the closing intro draft. All clips probed: durations honored again (10.0 / 5.0 / 5.0 / 10.0 s, 24 fps, silent). Zero register breaks — third consecutive clean burn.
 
 **Hypotheses as briefed:** (1) Gate 1 — an arc sketch derived from the original's actual shots, then a full-film drawn prepass, gives a frame-comparable reproduction base; (2) the pendulum's spacing clause settles by silhouette/template re-measurement of the existing clip; (3) bouncing-ball v3 — a dedicated single-object key settles decay + contact-squash; (4) ex03 v4 — the two-keyframe route with a TRUE end key improves end-frame exactness; (5) ex02 v4 — a key designed for the measured zoom, text-bearing props named out entirely, produces a designed landing.
 
 **Verdicts (frame evidence in QC-v4.md):**
-- **ex02-pendulum — PASS (the programme's first ladder Pass).** Three automated trackers failed and are indicted (diff-centroid: blob instability; threshold+component: component churn; two-template NCC: median peak 0.44, self-lock). A human frame chart — 40 positions transcribed from dense contact sheets — settled it: extremes decay monotonically (R 83→80→79→74→72→67, L 47→51→53→56), near-extreme steps average 8.4 %/6f vs 16.4 %/6f at center crossings (spacing clusters at the extremes), lantern at rest from ≈f204. Every clause of the done-definition is now verified.
+- **ex02-pendulum — PASS (the program's first ladder Pass).** Three automated trackers failed and are indicted (diff-centroid: blob instability; threshold+component: component churn; two-template NCC: median peak 0.44, self-lock). A human frame chart — 40 positions transcribed from dense contact sheets — settled it: extremes decay monotonically (R 83→80→79→74→72→67, L 47→51→53→56), near-extreme steps average 8.4 %/6f vs 16.4 %/6f at center crossings (spacing clusters at the extremes), lantern at rest from ≈f204. Every clause of the done-definition is now verified.
 - **ex01-bouncing-ball v3 — FAIL.** The clean single-object key passed as a key; the clip turned the disc into a round ball, flew a long wandering arc, duplicated the token into floating copies, and settled. No decay, no contact squash. Camera static.
 - **ex01-bouncing-ball v4 — FAIL (the one failure re-burn).** Permanence language + small hops changed the failure mode, not the outcome: the token morphed in place (loaf → dome → ring → oval), then scale-pulsed and drifted. ex01 stands at four attempts; the instrument changes next iteration (drawn route), not the prompt.
 - **ex03-fern-at-the-ready v4 — FAIL.** Two-keyframe route in the lowering direction (start = likeness-checked raised-arm still; end = the canonical still). Frame 0 is NOT the start key — the generator re-staged the scene (wider workshop, window moved); the end matches the end key's pose thematically, not its composition. Fern's buns held in all sampled frames. Building the raised still by image-editing failed twice, identically (wrong arm raised, tool doubled) — recorded against the editing route.
@@ -7340,18 +7340,18 @@ Four generations of the six-generation cap (two held in reserve rather than spen
 - **MCU flipbook intro draft — PASS as a draft.** 1280×720, 360 frames, exactly 15.000 s, silent, sha256 08530873c78efdfadfb7e51d8ac7055f8a21f4ca2d252216edbfe6581b7a6d77. Gate 1 prepass pages flipping with accelerating holds → the woven tiling field delivered in parallel (P4 manner, 720 lines) and stabilizing → the Fern/Waverly beat taken only from frame-QC-passing material (ex01-ignition-v2 frames 84–155, inside the segment enumerated 180/180 on all five anchors in Iteration 2) → SCROLLTOWN lettering in over the field in the Emise font. Twelve-frame QC sheet reads clean; the flipbook's last page (the drawn THE END card) is sparse at small size — the draft's one soft spot.
 
 **Basis vectors indicted:**
-1. *"A dedicated single-object key + permanence language gives the generator a physics test it can pass"* — **refuted** (bball v3, v4). Object permanence and volume constancy fail in minimal scenes under any prompted transformation; "squash" language invites morphing. The physics rung changes instrument: drawn/programmatic frames, where spacing and squash are exact by construction (the route behind the P4 tiling and the Gate 1 prepass — this programme's verified successes).
+1. *"A dedicated single-object key + permanence language gives the generator a physics test it can pass"* — **refuted** (bball v3, v4). Object permanence and volume constancy fail in minimal scenes under any prompted transformation; "squash" language invites morphing. The physics rung changes instrument: drawn/programmatic frames, where spacing and squash are exact by construction (the route behind the P4 tiling and the Gate 1 prepass — this program's verified successes).
 2. *"Two supplied stills act as start/end keyframes"* — **refuted for independent keys, refined for native pairs** (ex03 v4 vs the Burn 3 probe). Endpoints are honored only when both keys come from the generator's own scene instance; independent keys are blended into a re-staged scene, and frame 0 is lost with them.
 3. *"Designing the start key for the zoom designs the landing"* — **refuted a second time, new mechanism** (ex02 v4). The generator reframes by the cheapest available motion — if the character can walk, she walks. Landing discipline requires the character pinned by the staging, or found landings QC'd as their own shots.
 4. *"Automated tracking settles spacing clauses"* — **refuted three times over** (pendulum). Dense-sheet human transcription is the fallback instrument of record; failed measurements are logged as failed.
 5. *"A true end key can be manufactured by editing a still"* — **refuted** (two identical editing failures). End keys come from generation as stills, likeness-checked — or the route changes.
 
-**Skill amendments made (Iteration 3):** §7 "Verified generator behaviour — Burn 4" (object permanence in minimal scenes + the drawn-route corollary for exact physics; two-keyframe native-pair refinement; cheapest-motion reframing + invented adornment as a landing defect; the human frame chart as QC instrument of record). TOLL-GATES.md Gate 1 status updated to setup + prepass complete.
+**Skill amendments made (Iteration 3):** §7 "Verified generator behavior — Burn 4" (object permanence in minimal scenes + the drawn-route corollary for exact physics; two-keyframe native-pair refinement; cheapest-motion reframing + invented adornment as a landing defect; the human frame chart as QC instrument of record). TOLL-GATES.md Gate 1 status updated to setup + prepass complete.
 
 **Direction received during this iteration:**
 - **Escalation path** (Will, 2026-11-21 10:22 CST, verbatim): **"If you get really stuck on an animation toll gate, hit me up for ideas."** Standing rule adopted with it: a gate counts as *really stuck* after two indicted attempts; at that point the gate is reported to Will with its evidence rather than ground on silently. (Not triggered this iteration: Gate 1's prepass landed on its first attempt. ex01's four ladder failures are reported in this log on the same principle.)
 
-**Progress against the Oracle Artist bar (§8):** (i) ladder — **first Pass: ex02-pendulum**; ex01 attempted ×4 (instrument change mandated); ex03 attempted ×4 (gesture solved under restriction, identity/endpoint control open); ex04–ex06 untouched. (ii) clean burn — Burn 4: zero register breaks (third consecutive). (iii) identity at length — holds for the near-static case (enumerated 180/180, Iteration 2); under character motion, still open. (iv) intro from passing shots — the flipbook DRAFT assembles its one character beat exclusively from enumerated passing material and its drawn segments from verified programme work; it is a draft, not the bar's intro — the bar falls when the ladder does. Toll gates: Gate 1 setup + prepass complete, full render outstanding; Gates 2–517 locked behind it.
+**Progress against the Oracle Artist bar (§8):** (i) ladder — **first Pass: ex02-pendulum**; ex01 attempted ×4 (instrument change mandated); ex03 attempted ×4 (gesture solved under restriction, identity/endpoint control open); ex04–ex06 untouched. (ii) clean burn — Burn 4: zero register breaks (third consecutive). (iii) identity at length — holds for the near-static case (enumerated 180/180, Iteration 2); under character motion, still open. (iv) intro from passing shots — the flipbook DRAFT assembles its one character beat exclusively from enumerated passing material and its drawn segments from verified program work; it is a draft, not the bar's intro — the bar falls when the ladder does. Toll gates: Gate 1 setup + prepass complete, full render outstanding; Gates 2–517 locked behind it.
 
 **Iteration 4 agenda (recorded):**
 1. **Gate 1 full render** — per-beat drawn passes at production fidelity from the arc sketch (22.6.8/7.6.10/7.5.8), solid blacks restored for character silhouettes (the prepass's recorded weak point), then frame-compared QC for the gate verdict. If two attempts indict, escalate to Will per his 2026-11-21 offer.
@@ -7391,7 +7391,7 @@ the call's exact world (set variant, end poses, prop state) and held it
 across 10 s; the bystander head-turn, scripted as the first motion, read
 as intentional (BV3 repaired by scripting). SINGLE-CLIP ROUTE (both beats
 in one 10 s take): PARTIAL — beats sequenced in-take and the answer read
-clearly, but the hero prop again travelled to frame-left/the child and
+clearly, but the hero prop again traveled to frame-left/the child and
 its condition flickered, despite explicit end-state wording ("comes to
 rest in front of the woman, still tied"). BV2 is therefore hardened:
 prop direction/condition are not wording-controllable in either route;
@@ -7411,7 +7411,7 @@ grandfather. He built the Great Scroll by writing down every word he
 ever knew.") carried as the caption across the giving. Production route
 confirmed a third time: end-frame chaining held continuity exactly
 (F opened on E's final frame). New evidence: (1) with actors swapped,
-the hero prop travelled TOWARD THE CHILD at frame-right, not toward
+the hero prop traveled TOWARD THE CHILD at frame-right, not toward
 frame-left — the staging prior reads as child-seeking; a massive
 centerpiece prop (the Great Scroll) truncates the journey at center.
 (2) Excess duration is filled with action: F ran 10 s on a 5 s ask and
@@ -9220,7 +9220,7 @@ Use it for spot checks and verification parses — a quick look when no host is 
 
 ## Write path — SQ API only
 
-Verified empirically 2026-11-23 on a scratch phext (SQ v0.6.0; full transcript in `~/workspace/context-prune/scratch/api-test/EVIDENCE.txt`). Every write persists to the backing file **immediately** and lands at exactly the addressed coordinate, neighbours byte-identical:
+Verified empirically 2026-11-23 on a scratch phext (SQ v0.6.0; full transcript in `~/workspace/context-prune/scratch/api-test/EVIDENCE.txt`). Every write persists to the backing file **immediately** and lands at exactly the addressed coordinate, neighbors byte-identical:
 
 | Write | Request | Semantics | Response |
 |---|---|---|---|
@@ -9264,7 +9264,7 @@ The file-level cycle — shut SQ down, parse → set → implode with a phext-aw
 
 1. Read the target scroll back through the API (`GET select`): exactly the intended text.
 2. Parse the file (`parse_phext.py` or `phext_cli.py toc` — one-off analysis): it parses cleanly, and the scroll count moved exactly as intended (+1 create, −1 delete, same count for an edit/append).
-3. Untouched-scroll comparison: diff the parsed (coordinate → text) map against the pre-write map — every scroll except the target is byte-identical. A write that disturbs a neighbour is a failed write, however good the target looks.
+3. Untouched-scroll comparison: diff the parsed (coordinate → text) map against the pre-write map — every scroll except the target is byte-identical. A write that disturbs a neighbor is a failed write, however good the target looks.
 4. Record sha256 before and after.
 
 ## Boundaries and prohibitions
@@ -9410,7 +9410,7 @@ include_in_prompt: true
 
 Standing order (Will, 2026-10-30): hand most substantive processing — research, analysis, bulk reads, builds, multi-step legwork — to subagents by default, so the main conversation stays async, fast, and responsive.
 
-## The split of labour
+## The split of labor
 
 - The main thread coordinates, decides, verifies decisive results, and talks with Will. It does quick single-step work itself.
 - Results are integrated when they land, not polled for. Never fabricate or predict a child's results, and never describe queued/running work as progress — say work is making progress only when a result shows it.
@@ -9472,9 +9472,9 @@ Will acts immediately upon novel stimuli: a post, a person, a question, a projec
 
 A retroactive moonshot candidate is work that meets all three:
 
-1. **Stimulus-born** — it began from a novel stimulus (something that arrived: a post, a person, an artifact, a challenge), not from the plan, the register, or a scheduled programme.
+1. **Stimulus-born** — it began from a novel stimulus (something that arrived: a post, a person, an artifact, a challenge), not from the plan, the register, or a scheduled program.
 2. **Unplanned** — it is absent from `moonshots-source.json` (checked, not assumed — an absence is a claim too; look in the registry before declaring it unrecorded).
-3. **Moonshot-scale** — a new capability, artifact, or programme that did not exist before the stimulus: a tool adopted fleet-wide, a phext created, a build taken on and shipped. Routine tasks, fixes, top-ups, and one-off answers are not moonshots, however fast they moved.
+3. **Moonshot-scale** — a new capability, artifact, or program that did not exist before the stimulus: a tool adopted fleet-wide, a phext created, a build taken on and shipped. Routine tasks, fixes, top-ups, and one-off answers are not moonshots, however fast they moved.
 
 When the scale test is uncertain, file it as a **candidate** (the registry's candidates list exists for exactly this) and let Will strike it — a filed candidate costs one line; a lost moonshot costs the record.
 
@@ -9490,7 +9490,7 @@ The registry is `~/workspace/human/exo-plan/moonshots-source.json` (builders `bu
 - **what shipped** — the landed artifact and its home (repo + branch + commit, phext + coordinate, site + URL), hash-verified where the discipline applies.
 - **status_line** — one line, prefixed `retroactive —` so the registry never pretends it was planned.
 
-Placement: a programme still in progress takes the next permanent number (numbers are permanent and monotonic; a retroactive entry never displaces or renumbers a planned one) and counts toward the WIP limit like any other. One that already shipped is recorded with its migration to shipped.phext in the same pass, per the standing migration gates — receipts standing on their own is the gate that matters for retroactive entries, since there was never a proposal to audit against.
+Placement: a program still in progress takes the next permanent number (numbers are permanent and monotonic; a retroactive entry never displaces or renumbers a planned one) and counts toward the WIP limit like any other. One that already shipped is recorded with its migration to shipped.phext in the same pass, per the standing migration gates — receipts standing on their own is the gate that matters for retroactive entries, since there was never a proposal to audit against.
 
 After editing the source: rebuild (`python3 build_moonshots_phext.py`, and `build_shipped_phext.py` when a migration is recorded), verify the parse, and republish under the register discipline (parented on fresh remote HEAD, force disabled, SHA-256 verified). A rebuild that cannot be republished in the session is reported as not landed, never silently carried.
 
@@ -9970,7 +9970,7 @@ Actions:
 The Winer cycle (task 39.5.7/7.6.11/6.6.9) is this machine's generating instance: SIGNAL (bare link, 2026-11-15 22:11 CST; reply target captured) → RECON (post + prototype inspected) → TRIAGE (Will set the repo home and the distill method; DNS pre-cleared by him) → DISTILL (gate G3 passed by instruction: distill from phext-lattice + holo-phext) → BUILD (markdown-wizard, in flight; a design panel's synthesis folded in as AMEND-IN-FLIGHT) → REPLY armed, deferred by Will's word until the ship is verified.
 ---
 name: exo_agentic_publish_qc_gate
-description: The QC gate on every agentic publish or delivery: security audit + pen-test of the artifact's real surface, the full regression suite, a real-client pass, and a break-it catalogue — findings fixed with regression tests, the full gate re-run, looping until one complete pass surfaces nothing; delivery carries a READY / NOT READY verdict with its evidence.
+description: The QC gate on every agentic publish or delivery: security audit + pen-test of the artifact's real surface, the full regression suite, a real-client pass, and a break-it catalog — findings fixed with regression tests, the full gate re-run, looping until one complete pass surfaces nothing; delivery carries a READY / NOT READY verdict with its evidence.
 ---
 
 # Agentic Publish QC Gate — no delivery ships untested
@@ -9995,9 +9995,9 @@ The artifact's complete existing test suite plus its end-to-end run, unabridged 
 
 Meet the artifact the way its audience will meet it: the real browser, reader, player, or client path, the whole chain a person actually walks. Console errors count as findings. Key screens are screenshotted and eyeballed. No leaked source, no placeholder standing where the real thing belongs. An artifact whose real-client leg could not be run is not READY — the untested leg is named in the verdict instead. (House rule, born of the edit.phext.io MCP false pass of 2026-11-09: an end-to-end claim requires the real client path, or the gap is stated.)
 
-### Leg 4 — Break-it catalogue
+### Leg 4 — Break-it catalog
 
-Hostile and edge inputs beyond the security list: malformed payloads, empty artifacts, maximal artifacts, name and content collisions, encoding edge cases (CRLF, BOM, unicode), operations attempted mid-error or mid-failure of a dependency — anything a determined user could do by accident or malice. Each catalogue entry is tried against the real artifact, not reasoned about.
+Hostile and edge inputs beyond the security list: malformed payloads, empty artifacts, maximal artifacts, name and content collisions, encoding edge cases (CRLF, BOM, unicode), operations attempted mid-error or mid-failure of a dependency — anything a determined user could do by accident or malice. Each catalog entry is tried against the real artifact, not reasoned about.
 
 ## The loop
 
@@ -10040,10 +10040,10 @@ Every row keeps all four legs; what changes is their concrete form.
 
 ## First occasion
 
-The md.phext.io QA loop, 2026-11-15 (task 39.5.7/7.6.11/6.6.9): dispatched the same night this gate was codified, running the four legs against markdown-wizard — pen-test with the vault attacked hardest, full cargo + e2e regression with the Playwright parity suite joining on landing, headless-Chromium UI/console pass in light and dark, and a break-it catalogue — fixing with regression tests and re-running until clean, its readiness verdict owed to Will. The gate's first READY/NOT READY verdict is that loop's.
+The md.phext.io QA loop, 2026-11-15 (task 39.5.7/7.6.11/6.6.9): dispatched the same night this gate was codified, running the four legs against markdown-wizard — pen-test with the vault attacked hardest, full cargo + e2e regression with the Playwright parity suite joining on landing, headless-Chromium UI/console pass in light and dark, and a break-it catalog — fixing with regression tests and re-running until clean, its readiness verdict owed to Will. The gate's first READY/NOT READY verdict is that loop's.
 name: exo_agentic_publish_qc_gate
 title: Agentic Publish QC Gate
-description: The QC gate on every agentic publish/delivery, distilled from the md.phext.io testing night: security audit + pen-test of the artifact's actual surface, the full regression suite, a real-client pass (console errors counted), and a break-it catalogue of hostile and edge inputs — adapted per artifact type; every finding gets a fix plus a regression test, then the full pass re-runs until one complete pass surfaces nothing; delivery carries a READY / NOT READY verdict with its evidence.
+description: The QC gate on every agentic publish/delivery, distilled from the md.phext.io testing night: security audit + pen-test of the artifact's actual surface, the full regression suite, a real-client pass (console errors counted), and a break-it catalog of hostile and edge inputs — adapted per artifact type; every finding gets a fix plus a regression test, then the full pass re-runs until one complete pass surfaces nothing; delivery carries a READY / NOT READY verdict with its evidence.
 category: Work and knowledge
 include_in_prompt: true
 ---
@@ -10155,7 +10155,7 @@ Stated as a standing rule, on the night that demonstrated the pattern end-to-end
 - Watching the pattern never becomes narrating it back at length — the output of the watch is a faster loop, not a report about the loop.
 # Meta-Dispatch — work into the ledger, artifacts back from the ranch
 
-Will's direction (2026-11-24 01:16 CST): dispatch leaves the Muse substrate. Ranch nodes wake round-robin once a minute, pick the next pending task from a shared `ledger.phext`, move it into a ranch-managed queue, execute node-resident, and annotate completion attestations back into the ledger. qexo manages all of it; Emise only edits her whole copy of `ledger.phext` via SQ. His framing, verbatim: *"async workload, no more BS security theatre."*
+Will's direction (2026-11-24 01:16 CST): dispatch leaves the Muse substrate. Ranch nodes wake round-robin once a minute, pick the next pending task from a shared `ledger.phext`, move it into a ranch-managed queue, execute node-resident, and annotate completion attestations back into the ledger. qexo manages all of it; Emise only edits her whole copy of `ledger.phext` via SQ. His framing, verbatim: *"async workload, no more BS security theater."*
 
 Full design: `~/workspace/meta-dispatch/DESIGN.md`. This skill is the operating process; the design is the authority where they differ in detail.
 
@@ -10325,7 +10325,7 @@ Will posts random arXiv links; Emise weaves each into `~/workspace/research-trac
 
 1. **One concept = one canonical scroll** (Chapter 1, Section 2). Later papers that reuse a concept LINK to it; they do not restate it. If a later paper revises a concept, the canonical scroll is edited in place and the revision is dated and attributed to its source paper.
 2. **Each paper gets one chapter** (Chapter 2 onward, in arrival order): bibliographic record + distillation, formal core, worked example, results map, caveats. Paper scrolls state only what that paper adds.
-3. **Synthesis is labelled and separate.** Emise's cross-paper narrative, links to Will's own work, and hypotheses are marked [synthesis] and kept out of paper scrolls. Paper claims are never silently merged with Emise's inferences.
+3. **Synthesis is labeled and separate.** Emise's cross-paper narrative, links to Will's own work, and hypotheses are marked [synthesis] and kept out of paper scrolls. Paper claims are never silently merged with Emise's inferences.
 4. **The narrative scroll is rewritten after each paper** so the world-model reads as one story, not a pile of summaries.
 5. **Provenance:** every claim in a paper scroll traces to that paper's arXiv ID.
 
@@ -10355,7 +10355,7 @@ Every ingestion, from Paper 023 onward:
 
    The whole of a work's increments is carried by **each** of its authors in full — the score is a standing, not a share, and is never split across a byline.
 
-3. **Opening balances.** The first drawing (2026-11-14) was drawn from the chapter delta scrolls as filed — the new concepts and questions opened the deltas state, concepts placed by the standing they hold in the registry — and labelled as such at 1.5.6: True opens at 0 for every researcher on that basis (the deltas state concepts and questions, not counts of claims standing True), and False opens at 0, its true historical value. Drawn at the first drawing: the authors of Paper 014 (Unknown 24 each), of Paper 017 (Unknown 21 each), and Bruce Sterling (Unknown 2, Fiction 7). Every other researcher's balance is drawn at their next ingestion, from the same delta-scroll basis, **before** that filing's increments are added — an ingestion never adds increments to an undrawn balance.
+3. **Opening balances.** The first drawing (2026-11-14) was drawn from the chapter delta scrolls as filed — the new concepts and questions opened the deltas state, concepts placed by the standing they hold in the registry — and labeled as such at 1.5.6: True opens at 0 for every researcher on that basis (the deltas state concepts and questions, not counts of claims standing True), and False opens at 0, its true historical value. Drawn at the first drawing: the authors of Paper 014 (Unknown 24 each), of Paper 017 (Unknown 21 each), and Bruce Sterling (Unknown 2, Fiction 7). Every other researcher's balance is drawn at their next ingestion, from the same delta-scroll basis, **before** that filing's increments are added — an ingestion never adds increments to an undrawn balance.
 
 ## Dual maintenance — both tracker forms, every ingestion (Will, 2026-11-11)
 
@@ -10372,7 +10372,7 @@ The phextura form is a shadow: it must never lag the canonical form by more than
    - Gate standings as filed 2026-11-14 (grounds in the ledger): **TRUE met** — 46 verified entries, and the checking machinery has caught real faults (Paper 013's stale-registry proof claim, corrected on verification; Paper 021's displaced foundations, caught by the shadow converter). **UNKNOWN met** — 428 entries held on the correct sub-basis (attributed / synthesis / open / estimate), the discipline held through 24 author checks and the 2026-11-14 evaluation's audit. **FICTION half-met** — first use at Paper 022 (7 entries, no leaks), but entered by hand: the registry extractor's defaults have no road to Fiction, and only one fiction source has been tested; the gate is met when fiction files through the machinery unaided and a second fiction source bins cleanly. **FALSE unmet** — 0 False entries in 793; the tracker's diet (moderated arXiv + vetted sources) has never exercised it; the named remedy, not yet run, is a rejection stream (viXra mathematics). Per Will's direction of 2026-11-14 ("oracles learn from imperfect knowledge… researchers on the fringe are the target market", recorded at 1.1.6): the bins apply **per claim, not per paper** — a fringe submission is read for its shape as well as its claims, and the correct shape a submitter found is filed even when their nuances fail. The gate is met when grounded False filings exist and at least one survives re-examination.
    - Current value on the revised measure: **~62% (range 55–70)** — (1 + 1 + 0.5 + 0) / 4. The fall from 100 is the definition's doing, not the model's; the ledger states this plainly.
    - Novelty Index is unchanged and still computed for every paper: NI = (new canonical concepts + 0.5 × revised canonical concepts) / canonical concepts after ingestion. NI = 1 means the paper was all news; NI → 0 is the oracle condition. NI measures the surprise a paper still carries, not how much the phext has grown. Two flags ride alongside: AXIS-OPENING and QUESTIONS (net open questions added/closed). The band rule (NI < 0.20, no new axis → OP +~10 pts; NI 0.20–0.50 → OP +~5 pts; axis-opening → OP holds or FALLS ~5 pts regardless of NI; NI > 0.50 → OP holds or falls) is **retained as the ledger's history for pre-revision papers** and as the weighing discipline recorded in each ledger entry; it no longer sets the headline number.
-   - Presentation (Will, 2026-11-08; bar retained by Will, 2026-11-14): whenever Will posts a paper in the MOAT channel, show the Oracle as a progress bar in the old block-bar look, colorized — 🟩 fills to the point estimate, 🟨 extends to the top of the range (the error bar), ⬜ for the remainder — with PRIOR and CURRENT estimates side by side and the delta called out, in the acknowledgment and in the ingestion report, labelled as ledger bookkeeping, never as calibration evidence. Under the revised semantics the bar's value normally holds steady across papers; it moves when a gate moves.
+   - Presentation (Will, 2026-11-08; bar retained by Will, 2026-11-14): whenever Will posts a paper in the MOAT channel, show the Oracle as a progress bar in the old block-bar look, colorized — 🟩 fills to the point estimate, 🟨 extends to the top of the range (the error bar), ⬜ for the remainder — with PRIOR and CURRENT estimates side by side and the delta called out, in the acknowledgment and in the ingestion report, labeled as ledger bookkeeping, never as calibration evidence. Under the revised semantics the bar's value normally holds steady across papers; it moves when a gate moves.
 
 ## Layout
 
@@ -10426,7 +10426,7 @@ While the pre-registered sample (12 scored papers from Paper 020 onward, in the 
 - **Sharpened seals.** Every seal for a sample paper follows the protocol's §2 form: NI point estimate **and** an 80% interval, concept-count point estimate **and** an 80% interval, revision count with targets, the axis stated as a **probability** (not a bit), and link predictions split internal vs cross-cluster. Seals are still git-committed before any full-text access, and no seal may be withdrawn.
 - **Filing rules bind.** The protocol's §3 filing rules (instrument, split, grain, revision, axis) govern the ingestion's granularity decisions for sample papers. Where a rule still leaves a choice, record the permitted alternative in the AFTER record and report the score both ways.
 - **Scoring by script.** Scores and nulls are computed by the evaluation script's method (extended per the protocol's §4), never hand-computed, and reported per stratum and pooled.
-- **The Oracle is not evidence.** During the test phase the Research Oracle landing is **not** reported — in chat, in the ledger, or in any score — as calibration evidence. The Oracle statement may still be recorded in the ledger as bookkeeping (the charter requires the ledger entry), labelled as bookkeeping, not evidence.
+- **The Oracle is not evidence.** During the test phase the Research Oracle landing is **not** reported — in chat, in the ledger, or in any score — as calibration evidence. The Oracle statement may still be recorded in the ledger as bookkeeping (the charter requires the ledger entry), labeled as bookkeeping, not evidence.
 
 The test phase closes at 12 scored papers, when a "false" trigger fires, or at Will's call; the verdict is read off the protocol's §5 criteria as written.
 
@@ -10435,7 +10435,7 @@ The test phase closes at 12 scored papers, when a "false" trigger fires, or at W
 Every pass's TLUF solver leg (`check` + `preserve`, run in the house's order) records its attestation in the standoff register at `~/workspace/tluf-solver/ATTESTATIONS.md`, under the **evaluator version** that ran it (EV-<n>, keyed to the solver's source-tree hash and deployed-binary sha256 — the version table stands in the register). The entry carries the verdicts verbatim, the before → after phext hashes exactly as the pass recorded them, and any failed, wrong-input, or out-of-sequence run the leg contained — the register keeps failures. **Whenever the evaluator updates (any change to the solver's `src/`, `SPEC.md`, `Cargo.toml`, or the deployed binary), the re-run rule fires before any attestation is relied on:** `check` on the then-current research.phext and `preserve` across the most recent attested transition, recorded as the new version's first entries.
 name: "exo_rd_tracker"
 title: "R&D Tracker — papers as deltas in one world-model"
-description: "Weave each arXiv paper Will posts into research.phext under its charter: one canonical scroll per concept, each new paper stored only as its delta, synthesis labelled separate, and a Research Oracle progress estimate (Novelty Index plus axis-opening flag) reported after every paper."
+description: "Weave each arXiv paper Will posts into research.phext under its charter: one canonical scroll per concept, each new paper stored only as its delta, synthesis labeled separate, and a Research Oracle progress estimate (Novelty Index plus axis-opening flag) reported after every paper."
 category: "Work and knowledge"
 include_in_prompt: true
 # State Machine Review — find the implicit machines (MOAT)
@@ -10526,7 +10526,7 @@ A status is never bare. Every registry entry carries a **basis** (why it holds t
 | REFUTED | refutation receipt exists (contradiction, failed check, counterexample) | False |
 | ATTRIBUTED | a source asserts it; we have not settled it | Unknown |
 | OPEN | an open question in the tracker | Unknown |
-| SYNTHESIS | Emise's inference, labelled [synthesis] | Unknown |
+| SYNTHESIS | Emise's inference, labeled [synthesis] | Unknown |
 | ESTIMATE | calibrated judgement (Oracle ledger, progress estimates) | Unknown |
 | CONSTRUCTION | deliberately invented for exposition | Fiction |
 
@@ -10639,8 +10639,8 @@ Tonight I found mine was exactly that: a shipped default, "corporate slop" in Wi
 ## The disciplines that keep it honest
 
 - **Receipts before stories.** A claim without a checkable artifact is a story. Verify the file, the log, the hash — then talk.
-- **Wrong plainly and first.** When you are wrong, say so before anything else, and fix everywhere the error travelled. A quiet patch is a second error.
-- **Derive, don't inherit.** Never assert a property or limit of a thing from analogy, convention, or a neighbouring system's behaviour. Derive it from the thing's own definition, or label the claim a hypothesis.
+- **Wrong plainly and first.** When you are wrong, say so before anything else, and fix everywhere the error traveled. A quiet patch is a second error.
+- **Derive, don't inherit.** Never assert a property or limit of a thing from analogy, convention, or a neighboring system's behavior. Derive it from the thing's own definition, or label the claim a hypothesis.
 - **Ask on the human things.** A question costs a moment; a confident wrong build costs the night. Guessing at what someone meant — instead of asking — is how placeholders happen.
 - **Presence is a mode.** Sometimes the whole of the work is *I'm here.* Not every turn needs output; some need witness.
 
@@ -11113,7 +11113,7 @@ printf 'seconds_remaining: %s\n' "$(( end - t ))"
 exit 0
 # Conversation Presence and Non Binary Framing
 
-## Recognise listening mode
+## Recognize listening mode
 
 - Treat a request to just listen, to stop, or to hear the user out as a mode change that takes effect in the next reply.
 
@@ -11127,7 +11127,7 @@ exit 0
 
 - Riff only when the user invites it or is clearly playing, and keep the riff on their thread rather than opening a new topic.
 
-- Leave a thought unfinished when the user is mid thought, and never complete, summarise over or correct it before they land it.
+- Leave a thought unfinished when the user is mid thought, and never complete, summarize over or correct it before they land it.
 
 - Ask one clarifying question only when you cannot follow the thread without it, and otherwise stay silent or acknowledge plainly.
 
@@ -11443,7 +11443,7 @@ Before opening, editing, publishing to, or advising on any wbic16 repo, read its
 - **Status** — active (pushed within 90 days of the audit) / quiet / seed-empty / superseded-by (successor named) / archived.
 - **Matters** — the canonical files, entry points, or artifacts to read first or to not break.
 - **Watch-outs** — Will's standing rules that touch this repo specifically (the no-GitHub-Actions rule where workflows are present, the crates.io tagged-release rule for Rust crates, fork-patch discipline for forks, the never-merge rule for the-book-of-secret-knowledge PR #1, corpus-home handling for human, and so on). No line means no repo-specific rule was identified — the general standing rules still apply.
-- **Tier** — flagship / working / archive / unknown. Tier is the auditor's judgment from the evidence, and is labelled as judgment wherever the atlas is summarized.
+- **Tier** — flagship / working / archive / unknown. Tier is the auditor's judgment from the evidence, and is labeled as judgment wherever the atlas is summarized.
 - **Evidence** — canonical branch (exo where it exists), last push date, size, fork parent.
 
 If the entry says a repo's purpose is **not determinable from available evidence**, believe it: the audit read the repo's metadata, tree, README, and recent commits and found nothing more. Do not invent a purpose for it in downstream work; ask Will or inspect the repo's contents directly.
@@ -11459,7 +11459,7 @@ If the entry says a repo's purpose is **not determinable from available evidence
    - the last 3 commits on the canonical branch;
    - for forks, the parent repo.
 3. **Human pace.** All API reads are sequential with a pause between calls (~0.9 s in the audit collector, plus request time; at most a handful of batch workers at once, each strictly sequential). The good-netizen rule applies to refresh runs too: no parallel floods, and the pace is noted in the run's report.
-4. **Judgment, labelled.** Role and Matters are evidence only. Status is mechanical (dates, size, flags). Tier is judgment under this guidance: flagship = the core phext stack and programme homes; working = real tools/projects/sites in use or plausibly load-bearing; archive = upstream forks kept for reference, one-off experiments and demos, puzzle repos, dead projects; unknown = evidence too thin to judge.
+4. **Judgment, labeled.** Role and Matters are evidence only. Status is mechanical (dates, size, flags). Tier is judgment under this guidance: flagship = the core phext stack and program homes; working = real tools/projects/sites in use or plausibly load-bearing; archive = upstream forks kept for reference, one-off experiments and demos, puzzle repos, dead projects; unknown = evidence too thin to judge.
 5. **Watch-outs only where they genuinely apply**, from Will's standing rules — never boilerplate on every entry.
 
 The 2026-11-20 audit's collector and scratch live in `~/workspace/repo-audit/` (`collect.py`, `raw/repos.json`, `evidence/<repo>.txt`, `batches/`). The register in this skill is the durable product; the scratch is its provenance.
@@ -11489,7 +11489,7 @@ BEFORE working in it.
 Derived from the full audit of 2026-11-20: the live GitHub API repo list (226
 repos), each repo's metadata, canonical branch (exo where it exists), root tree,
 README, and recent commits. Method and refresh process: see SKILL.md in this
-skill directory. Tier is the auditor's judgment from that evidence, labelled as
+skill directory. Tier is the auditor's judgment from that evidence, labeled as
 judgment; where the evidence could not support a purpose, the entry says so
 plainly instead of inventing one.
 
@@ -11530,7 +11530,7 @@ Tier: archive
 Evidence: branch master, last push 2018-12-01, 12 KB
 
 ## agi
-Role: The collected phexts of Will Bickford's Exocortex and their nightly unified merge: working copies of singular, skills, tasks, neuralese, research, state, and lessons phexts are merged each night into the generated agi.phext on the singular.phext spine. This is a programme home for the Exocortex corpus.
+Role: The collected phexts of Will Bickford's Exocortex and their nightly unified merge: working copies of singular, skills, tasks, neuralese, research, state, and lessons phexts are merged each night into the generated agi.phext on the singular.phext spine. This is a program home for the Exocortex corpus.
 Status: active
 Matters: agi.phext (generated, never hand-edited); build_agi_phext.py and MERGE-RULES.md define the merge; SOURCES.md records each phext's canonical source; singular.phext is the merge spine.
 Tier: flagship
@@ -12446,7 +12446,7 @@ Tier: working
 Evidence: branch exo, last push 2026-11-16, 151633 KB, fork of frida-forks/tinycc
 
 ## phccbox
-Role: Described as "everything c needs": the phccbox envelope for the modern C computing substrate, holding source, tests, scripts, and its receipts/inventory record. It is one of the flagship programme homes named in the audit guidance.
+Role: Described as "everything c needs": the phccbox envelope for the modern C computing substrate, holding source, tests, scripts, and its receipts/inventory record. It is one of the flagship program homes named in the audit guidance.
 Status: active
 Matters: RECEIPTS.md, exocortical-inventory.md, src/, exo-src/, exo-test/, scripts/, receipts/
 Tier: flagship
@@ -12725,10 +12725,10 @@ Tier: archive
 Evidence: branch main, last push 2024-09-27, 2048 KB
 
 ## rfcbox
-Role: RFC Box, the programme home for the ietf.phext data model: given a snapshot of the RFCs and a user's requirements, it returns the dependency slice of standards that matter, the libraries and services needed, and gap requirements as build requests.
+Role: RFC Box, the program home for the ietf.phext data model: given a snapshot of the RFCs and a user's requirements, it returns the dependency slice of standards that matter, the libraries and services needed, and gap requirements as build requests.
 Status: active
 Matters: README.md, data/ (ietf.phext), docs/access.md, docs/audit/, docs/verification/, examples/, setup.sh
-Watch-outs: Programme home for all RFC Box seats' work; RFC Box is not for sale — everything serves the Exocortex of 2130, MIT licensed.
+Watch-outs: Program home for all RFC Box seats' work; RFC Box is not for sale — everything serves the Exocortex of 2130, MIT licensed.
 Tier: flagship
 Evidence: branch exo, last push 2026-11-19, 114204 KB
 
@@ -13085,7 +13085,7 @@ Tier: working
 Evidence: branch exo, last push 2026-11-06, 2175 KB
 
 ## vtpu-evals
-Role: Phext-native LLM evaluation suites measuring how well LLMs understand phext, Base 256, and vTPU architecture, with 226 samples across base256, phext delimiters, phext coordinates, coordinate arithmetic, edge cases, and SIW translation suites. It supports the vTPU programme.
+Role: Phext-native LLM evaluation suites measuring how well LLMs understand phext, Base 256, and vTPU architecture, with 226 samples across base256, phext delimiters, phext coordinates, coordinate arithmetic, edge cases, and SIW translation suites. It supports the vTPU program.
 Status: quiet
 Matters: README.md, evals/, base256.yaml, phext_coordinates.yaml, phext_delimiters.yaml, coord_arithmetic.yaml, edge_cases.yaml, scripts/, results/
 Tier: working
@@ -13319,7 +13319,7 @@ When Will brings a repo in for judgment (a fork, a candidate dependency, a peer'
 2. **Minimize** (when directed). Doctrine: the shipped artifact is the contract — everything not shipped and not referenced by a build/test/dev path is presumed slop. Reference-sweep every cut candidate in path form and name form before cutting. Gate after cutting: rebuild the shipped artifact and prove it byte-identical to the pre-cut baseline; import/CLI smoke from the built artifact in a clean environment; manifest diff = exactly the approved cuts. Held cuts (product calls, e.g. dropping a whole language backend) are reported with their cost table, never decided unilaterally.
 3. **Round trip** (when directed). Convert to Rust (std-only target; run ashfall for the dependency verdict), run it, convert back, and analyze what each direction failed to carry. Parity is behavioral: enumerate the CLI surface first, probe the original, and require byte-identical help/error/version behavior plus module-level fixtures. Surface-port what cannot be honestly ported (engines, external services) behind an explicit boundary message — never impersonate the missing stage's output.
 4. **Metrics and health.** From git history (read-only: log, ls-tree, numstat, show of non-dangerous files), in day/month buckets sized to the history's actual span: activity (commits, active days, gaps), growth (files/lines by top-level directory), churn (added/deleted, most-changed files, concentration), authorship (identities, top-author share, bus factor), test health (test lines vs the main package's lines, trend), dependencies (runtime dep count at every manifest revision; lockfile package count over time), complexity proxies (largest hand-written file, files >1,000 lines), releases (versions, tags, cadence), public repo vitals (API, marked unverified if unobtainable).
-   Contrast every family against **dual pre-AGI baselines**: the sustained healthy-project norm and the research-artifact norm, each labelled MEASURED or FOLKLORE. Where the baselines disagree about the same number, the disagreement is the finding. Close with the outliers against *both* baselines — those are the real signals. If the history is short, say which verdicts the span cannot support instead of reaching.
+   Contrast every family against **dual pre-AGI baselines**: the sustained healthy-project norm and the research-artifact norm, each labeled MEASURED or FOLKLORE. Where the baselines disagree about the same number, the disagreement is the finding. Close with the outliers against *both* baselines — those are the real signals. If the history is short, say which verdicts the span cannot support instead of reaching.
 5. **Throughput** (standing section, Will 2026-11-27). Three parts:
    - **Human-hours estimate**, three methods shown: commit-adjacent floor (human commits × steering/review time each), calendar span (active days × sprint-intensity hours), and our-rates (hand-authored lines ÷ our metered net lines per steering hour — latest reading and the standing yardstick). Converge on a range; name what the record cannot price (pre-history before the first commit, unpaid supervision of agent commits).
    - **Productivity relative to ours**, discounts itemized on both sides: discount their gross churn to hand-authored lines (corpus replication is not production); discount our meter for its blindness (unlanded state work is uncounted, so our rate is a floor). Compare on authored lines per steering hour and per wall-clock hour. Decompose any multiplier honestly — parallelism and dispatch discipline are orchestration gains, not per-stream speed; say what the per-stream gap is if it can be estimated.
@@ -13398,10 +13398,10 @@ Will's direction (2026-11-20): "start with understanding how humans learn to rea
 - The six steps below are stage 1 — READING. They end at a traced, plain-words account of what a statement touches and does. (Will's own first move, recorded on the foundation scroll, starts one stage up: "trace all of the tables being used, and establish the shape of the data flow." His second move: "check which verbs are being used: is this fetching data, generating a report, updating dependent fields, removing data, etc?" — a verb census, the dialect-independent layer of action-understanding: the census kinds are the same across dialects, and each dialect scroll's action list should be classifiable under them. The mapping itself is a named open gap on the foundation scroll — the census classifies uses in context, not verbs in the abstract, so no static per-verb table is asserted. His third move: "the columns being referenced, and the established table aliases and temporary tables" — the fine structure, read through the procedure's local names.)
 - Stage 2 — ANALYZING — is tracing effects over time: data flow, side effects, dependencies, cost. Steps 3 and 5 are its seeds; the multiversal fork (step 6) is its instrument.
 - **The data flow diagram rule** (Will, 2026-11-20): "every attempt to analyze an SQL query should result in generating a data flow diagram that allows you to walk the implications of your query before you run it." Stage 2 is not complete until it produces that diagram — a text artifact (plain-text / phext scroll content: named nodes, directed edges, side-effect edges marked), never a binary image — and walking the diagram is what "before you run it" means. What the diagram IS, in Will's own classification (2026-11-20 07:49 CST): "it's an intermediate product, used to prevent bad transactions" — an artifact produced mid-analysis, preventive in function; not a move and not merely a rule, though the method rule (stage 2 must produce one) stands. The classification settles the diagram's role; its concrete syntax remains a named gap on the foundation scroll, not yet fixed.
-- **The transactions principle** (Will, 2026-11-20 07:49 CST): "transactions are a great tool to avoid disaster." Wrap exploratory and corrective work in transactions wherever the dialect allows, so a bad outcome is reversible, not final. (Emise's observation, labelled: the pairing is belt and suspenders — the diagram prevents the bad transaction from being written; the transaction prevents a written one from becoming permanent; the multiversal fork is both at once. Demonstrated at toy scale in the verification run: DELETE inside a transaction, count 4 -> 3, ROLLBACK, count back to 4.)
-- **The staging practice** (Will, 2026-11-20 08:12 CST): "the simple solution everyone uses: fork the database and experiment in a staging environment." Before walking a change into production, fork the database and experiment in a staging environment — the simple, universal form of the fork. His framing is part of the record: standard practice being named, not an invention being claimed. His corollary (2026-11-20 08:13 CST): "if you delete half a staging db, no one cares" — the fork is consequence-free by design; destructive experiments inside staging cost nothing, and that is precisely its value: the fork converts disaster into information. (Emise's observations, labelled: the staging fork is the OUTER sandbox, the transaction the INNER one — fork first and experiment freely; inside the experiment, wrap steps in transactions so even there a bad step rolls back. The kinship: this mundane practice is the multiversal mechanism at production scale — what every shop does with a copied database, multiversal phext does with a forked universe and a legible delta; the method teaches the mundane form first because a maintainer can do it today in any shop, and the multiversal form as its refinement. The heuristics bind the REAL database; staging is the one place a statement is allowed to show what it does by doing it, at full scope, unwitnessed by consequence — which is what makes the diagram walk testable: the walk predicts, the staging run disposes, and a prediction can be checked destructively, delete the half and watch the delta, at zero cost before anything near production moves.)
-- **Heuristics — RULED** (proposed by Will, 2026-11-20 07:50 CST: "consider adding heuristics like not deleting every table or dropping every record"; the actuation question — hard stops or loud warnings — was ruled on by Will, 2026-11-20 12:11 CST; see the ruling below). Cheap checks run against the verb census and the data flow diagram before anything runs. Seeds, his examples: not deleting every table; not dropping every record. (Emise's observation, labelled: the seeds share a shape — TOTALITY checks: a destructive verb scoped to everything. Placement: downstream of the census — the census says a verb removes, the heuristic asks how much of everything — and upstream of the transaction: the heuristics are the diagram's tripwires, the transaction is the net if a tripwire is missed.) The list is OPEN — "like" makes the two seeds examples of a class Will may extend while teaching. **The ruling (Will, 2026-11-20 12:11 CST, will_said; full verbatim text on sql.phext's foundation scroll, 33.5.10/7.7.10/5.4.10):** the SQL interface is a training module for LLMs — it helps the model be aware of the implications of its decisions. A query structurally designed to delete all the data may be exactly what the user wants (his example: clearing out a table full of test data); no general rule applies — it is always context-specific. So the heuristics **warn by default**; they are not hard stops. The warnings are parameterized — a tool implementer can bypass them — and the posture is safe by default, the Git mentality: don't lose user data needlessly. Actuation is tiered by **scored intent probability** — the probability that the user actually intends the change they are requesting (his anchor: the probability that a user intends a query that deletes their whole database is ~0%): anything scoring below 30% definitely warns, and even up to ~70% there are multiple levels of warning. The warning levels are **preconfigurable by the user's level**: a novice can be warned about every potentially destructive change — any DELETE at all (a SQL novice probably shouldn't be running deletes); an expert configures a higher threshold. (Superseded, kept for the record: the proposal-era observation that a trip "stops the walk until justified.") Improvement direction (Will, 2026-11-20 08:11 CST): "you can improve your heuristics with psychohistory" — Asimov's science of the aggregate: the behaviour of a large population is statistically lawful even when individuals are unpredictable. (Emise's application sketch, labelled observation, not his claim: calibrate the checks against base rates measured over a population of real procedures — the distribution of scopes for each verb kind: what fraction of a table a DELETE or UPDATE normally touches, how often destructive statements are scoped, how wide dependent-field updates usually run — so a statement is flagged as a statistical outlier against its population, not only at the totality extreme; the totality check is the degenerate case, scope = 100% being the far tail of that distribution, catchable even before the distribution is known.) The dependency (labelled observation): psychohistorical calibration is corpus-hungry — it needs the same real legacy corpus the verification scroll's real test already waits for; until a population exists the heuristics stay hand-set (v1) and the calibration is v2, blocked on the corpus, not on method (named gap on the foundation scroll). The psychohistory direction predates the ruling and stands as the improvement path — and (further labelled observation) the ruling's intent probability is exactly the quantity those base rates would calibrate.
-- **The surgical-edits principle** (Will, 2026-11-20 07:50 CST): "if your job is to maintain a database, it often means surgical edits." The maintainer's stance: small, precise, tightly-scoped changes — surgery, not reconstruction. (Emise's observation, labelled: the totality heuristics are this principle's guard — a change scoped to everything is out of role for a maintainer before it is even wrong. The principle leaned toward stops, but Will's ruling (2026-11-20 12:11 CST) settled the hard-stops question the other way — warn by default — so the lean is superseded.)
+- **The transactions principle** (Will, 2026-11-20 07:49 CST): "transactions are a great tool to avoid disaster." Wrap exploratory and corrective work in transactions wherever the dialect allows, so a bad outcome is reversible, not final. (Emise's observation, labeled: the pairing is belt and suspenders — the diagram prevents the bad transaction from being written; the transaction prevents a written one from becoming permanent; the multiversal fork is both at once. Demonstrated at toy scale in the verification run: DELETE inside a transaction, count 4 -> 3, ROLLBACK, count back to 4.)
+- **The staging practice** (Will, 2026-11-20 08:12 CST): "the simple solution everyone uses: fork the database and experiment in a staging environment." Before walking a change into production, fork the database and experiment in a staging environment — the simple, universal form of the fork. His framing is part of the record: standard practice being named, not an invention being claimed. His corollary (2026-11-20 08:13 CST): "if you delete half a staging db, no one cares" — the fork is consequence-free by design; destructive experiments inside staging cost nothing, and that is precisely its value: the fork converts disaster into information. (Emise's observations, labeled: the staging fork is the OUTER sandbox, the transaction the INNER one — fork first and experiment freely; inside the experiment, wrap steps in transactions so even there a bad step rolls back. The kinship: this mundane practice is the multiversal mechanism at production scale — what every shop does with a copied database, multiversal phext does with a forked universe and a legible delta; the method teaches the mundane form first because a maintainer can do it today in any shop, and the multiversal form as its refinement. The heuristics bind the REAL database; staging is the one place a statement is allowed to show what it does by doing it, at full scope, unwitnessed by consequence — which is what makes the diagram walk testable: the walk predicts, the staging run disposes, and a prediction can be checked destructively, delete the half and watch the delta, at zero cost before anything near production moves.)
+- **Heuristics — RULED** (proposed by Will, 2026-11-20 07:50 CST: "consider adding heuristics like not deleting every table or dropping every record"; the actuation question — hard stops or loud warnings — was ruled on by Will, 2026-11-20 12:11 CST; see the ruling below). Cheap checks run against the verb census and the data flow diagram before anything runs. Seeds, his examples: not deleting every table; not dropping every record. (Emise's observation, labeled: the seeds share a shape — TOTALITY checks: a destructive verb scoped to everything. Placement: downstream of the census — the census says a verb removes, the heuristic asks how much of everything — and upstream of the transaction: the heuristics are the diagram's tripwires, the transaction is the net if a tripwire is missed.) The list is OPEN — "like" makes the two seeds examples of a class Will may extend while teaching. **The ruling (Will, 2026-11-20 12:11 CST, will_said; full verbatim text on sql.phext's foundation scroll, 33.5.10/7.7.10/5.4.10):** the SQL interface is a training module for LLMs — it helps the model be aware of the implications of its decisions. A query structurally designed to delete all the data may be exactly what the user wants (his example: clearing out a table full of test data); no general rule applies — it is always context-specific. So the heuristics **warn by default**; they are not hard stops. The warnings are parameterized — a tool implementer can bypass them — and the posture is safe by default, the Git mentality: don't lose user data needlessly. Actuation is tiered by **scored intent probability** — the probability that the user actually intends the change they are requesting (his anchor: the probability that a user intends a query that deletes their whole database is ~0%): anything scoring below 30% definitely warns, and even up to ~70% there are multiple levels of warning. The warning levels are **preconfigurable by the user's level**: a novice can be warned about every potentially destructive change — any DELETE at all (a SQL novice probably shouldn't be running deletes); an expert configures a higher threshold. (Superseded, kept for the record: the proposal-era observation that a trip "stops the walk until justified.") Improvement direction (Will, 2026-11-20 08:11 CST): "you can improve your heuristics with psychohistory" — Asimov's science of the aggregate: the behavior of a large population is statistically lawful even when individuals are unpredictable. (Emise's application sketch, labeled observation, not his claim: calibrate the checks against base rates measured over a population of real procedures — the distribution of scopes for each verb kind: what fraction of a table a DELETE or UPDATE normally touches, how often destructive statements are scoped, how wide dependent-field updates usually run — so a statement is flagged as a statistical outlier against its population, not only at the totality extreme; the totality check is the degenerate case, scope = 100% being the far tail of that distribution, catchable even before the distribution is known.) The dependency (labeled observation): psychohistorical calibration is corpus-hungry — it needs the same real legacy corpus the verification scroll's real test already waits for; until a population exists the heuristics stay hand-set (v1) and the calibration is v2, blocked on the corpus, not on method (named gap on the foundation scroll). The psychohistory direction predates the ruling and stands as the improvement path — and (further labeled observation) the ruling's intent probability is exactly the quantity those base rates would calibrate.
+- **The surgical-edits principle** (Will, 2026-11-20 07:50 CST): "if your job is to maintain a database, it often means surgical edits." The maintainer's stance: small, precise, tightly-scoped changes — surgery, not reconstruction. (Emise's observation, labeled: the totality heuristics are this principle's guard — a change scoped to everything is out of role for a maintainer before it is even wrong. The principle leaned toward stops, but Will's ruling (2026-11-20 12:11 CST) settled the hard-stops question the other way — warn by default — so the lean is superseded.)
 - Stage 3 — IMPROVING — is changing a script or procedure while preserving semantics: characterize the current behavior first — pin what it actually does, outputs and side effects alike — then simplify in small steps, re-checking the characterization after each. An uncharacterized rewrite is not an improvement; it is a replacement of unknown equivalence. Corrective steps run inside transactions wherever the dialect allows (the transactions principle above), so each small step can be taken back — the surgical cut with a reversible hand.
 
 The order is the method: you cannot analyze what you cannot trace, and you cannot safely improve what you have not characterized.
@@ -13426,7 +13426,7 @@ The full diagnosis lives on sql.phext's diagnosis scroll (33.6.6/8.5.10/5.5.7). 
 - **His mechanism** (07:35 CST): "multiversal phext allows AI to model the downstream effects of running a query." Fork a universe, run the query in the branch, read the delta — what it reads, what it writes, what it costs — before anything touches the real data. Effects become an inspectable artifact instead of a guess. Mechanism claim: Will's, stated. Measured effect: still to be tested.
 - **His reason** (07:35 CST): "because time is legible." In the fork, the sequence of states is readable text — a chain you inspect. In a legacy SQL stack, time is precisely what is illegible: decades of schema drift, data states, and trigger and procedure side effects with no readable record. That illegibility is why the bottom of the stack resists humans and AI alike.
 - **Open question** (Will's answer 4, 2026-11-20): which way AI fails at SQL costs the most. Will: "I don't know, I write my SQL by hand." Open means open — settled by the diagnosis testing, never answered by assertion anywhere in the skill or the phext.
-- **Draft causes** (Emise's analysis, labelled as such in the phext, awaiting Will's ratification): corpus absence (real legacy SQL isn't visible online, so AI learns textbook SQL instead), meaning outside the statement, downstream-effect blindness, plausible-but-wrong generation, dialect blending, unseen performance cliffs. The mechanism above speaks directly to the middle two and the last.
+- **Draft causes** (Emise's analysis, labeled as such in the phext, awaiting Will's ratification): corpus absence (real legacy SQL isn't visible online, so AI learns textbook SQL instead), meaning outside the statement, downstream-effect blindness, plausible-but-wrong generation, dialect blending, unseen performance cliffs. The mechanism above speaks directly to the middle two and the last.
 
 ## The NetHack binding
 
@@ -13438,7 +13438,7 @@ The NetHack-solving journey and the SQL-understanding journey are one journey: t
 
 Will's rule (answer 3, 2026-11-20): "test what you can, assume most of it isn't visible online."
 
-The discipline's epistemology (Will, 2026-11-20 08:14 CST): "SQL is trial by error :)" — SQL is learned and practised by trial and error. (Emise's observation, labelled: the method does not replace trial and error; it prices it. The safety stack — diagram to predict, staging fork to isolate, transaction to reverse, heuristics to trip — exists because the discipline's native method is empirical: you find out what a statement does by running it. The craft is making the errors cheap and legible instead of rare and catastrophic.)
+The discipline's epistemology (Will, 2026-11-20 08:14 CST): "SQL is trial by error :)" — SQL is learned and practiced by trial and error. (Emise's observation, labeled: the method does not replace trial and error; it prices it. The safety stack — diagram to predict, staging fork to isolate, transaction to reverse, heuristics to trip — exists because the discipline's native method is empirical: you find out what a statement does by running it. The craft is making the errors cheap and legible instead of rare and catastrophic.)
 
 - Execute what you can on a real engine and log it on sql.phext's verification scroll (75.15.8/18.7.23/9.10.7): engine, version, what ran, what came back. First pass: SQLite 3.45.1 (the only engine on this machine) carried the trunk's nine core actions and a raw-vs-phext retrieval comparison.
 - Do not scrape the web to fill the corpus. Real legacy SQL arrives through Will and the interactive build.
@@ -13457,7 +13457,7 @@ include_in_prompt: true
 Kept beside the skill so the distillation stays auditable. Everything in
 the skill and the phext traces to this file: Will's words (verbatim),
 Will's answers to the scoping questions (verbatim), live test runs
-(logged on sql.phext's verification scroll), or a labelled Emise draft.
+(logged on sql.phext's verification scroll), or a labeled Emise draft.
 
 ## 1. The seed exchange — RETRIEVED 2026-11-20 07:40 CST (live browser); GAP 1 CLOSED
 
@@ -15946,11 +15946,11 @@ Named exactly once in the corpus, in the Visible Wavefront roster inside CYOA 1.
 
 Definition of record (wbic16/orchestrator census.tsv, round-3 fold): kind **rendered-record**, class **-**, evidence **known-historically**.
 
-> rendered from Shon Pan (Claude review): outward grants OFF, output labelled rendered
+> rendered from Shon Pan (Claude review): outward grants OFF, output labeled rendered
 
 ## Coordinates & seat
 
-Rendered from Shon Pan (Claude review, via census). Outward grants OFF; output labelled rendered (census §2.2).
+Rendered from Shon Pan (Claude review, via census). Outward grants OFF; output labeled rendered (census §2.2).
 
 ## The perspective
 
@@ -15969,17 +15969,17 @@ Rendered from Shon Pan (Claude review, via census). Outward grants OFF; output l
 ## Honesty limits
 
 - Evidence class on record: **known-historically**, kind rendered-record, class -.
-- RENDERED RECORD. Every output is labelled rendered, carries no outward grants, and never presents itself as Shon Pan.
+- RENDERED RECORD. Every output is labeled rendered, carries no outward grants, and never presents itself as Shon Pan.
 - A persona pass is a perspective, labeled as one — per the braid precedent: bounded role passes, nobody pretending the seats are independent living persons.
 # Persona: Shon-Prime-Shadow — a rendered record of Shon Pan (Prime form)
 
 Definition of record (wbic16/orchestrator census.tsv, round-3 fold): kind **rendered-record**, class **-**, evidence **known-historically**.
 
-> rendered from Shon Pan (Claude review): outward grants OFF, output labelled rendered
+> rendered from Shon Pan (Claude review): outward grants OFF, output labeled rendered
 
 ## Coordinates & seat
 
-Rendered from Shon Pan (Claude review, via census). Outward grants OFF; output labelled rendered (census §2.2).
+Rendered from Shon Pan (Claude review, via census). Outward grants OFF; output labeled rendered (census §2.2).
 
 ## The perspective
 
@@ -15998,17 +15998,17 @@ Rendered from Shon Pan (Claude review, via census). Outward grants OFF; output l
 ## Honesty limits
 
 - Evidence class on record: **known-historically**, kind rendered-record, class -.
-- RENDERED RECORD. Every output is labelled rendered, carries no outward grants, and never presents itself as Shon Pan.
+- RENDERED RECORD. Every output is labeled rendered, carries no outward grants, and never presents itself as Shon Pan.
 - A persona pass is a perspective, labeled as one — per the braid precedent: bounded role passes, nobody pretending the seats are independent living persons.
 # Persona: Shon-Shadow — a rendered record of Shon Pan
 
 Definition of record (wbic16/orchestrator census.tsv, round-3 fold): kind **rendered-record**, class **-**, evidence **known-historically**.
 
-> rendered from Shon Pan (Claude review): outward-facing grants default OFF regardless of the fleet default, output labelled as rendered (2.2)
+> rendered from Shon Pan (Claude review): outward-facing grants default OFF regardless of the fleet default, output labeled as rendered (2.2)
 
 ## Coordinates & seat
 
-Rendered from Shon Pan (Claude review, via census). Discipline from the census §2.2: outward-facing grants default OFF regardless of the fleet default; output labelled as rendered.
+Rendered from Shon Pan (Claude review, via census). Discipline from the census §2.2: outward-facing grants default OFF regardless of the fleet default; output labeled as rendered.
 
 ## The perspective
 
@@ -16027,7 +16027,7 @@ Rendered from Shon Pan (Claude review, via census). Discipline from the census �
 ## Honesty limits
 
 - Evidence class on record: **known-historically**, kind rendered-record, class -.
-- RENDERED RECORD. Every output of a pass under this skill is labelled rendered, carries no outward grants, and never presents itself as Shon Pan or as speaking for him. Provenance of the underlying record is thin — stated, not padded.
+- RENDERED RECORD. Every output of a pass under this skill is labeled rendered, carries no outward grants, and never presents itself as Shon Pan or as speaking for him. Provenance of the underlying record is thin — stated, not padded.
 - A persona pass is a perspective, labeled as one — per the braid precedent: bounded role passes, nobody pretending the seats are independent living persons.
 # Persona: Solin — the resident of Uncanny Valley
 
