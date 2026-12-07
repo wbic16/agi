@@ -12,13 +12,13 @@ preserve the displaced text in the annex, logged below.
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
 - 1 skills (skills.phext): sha256 a26cf276105f…, 2237824 bytes, 515 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 3ba97adc9c82…, 4353791 bytes, 950 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 2 tasks (tasks.phext): sha256 91d01d2725b0…, 4370717 bytes, 954 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 5b632512ccf7…, 6651681 bytes, 2850 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 134418a3a0cf…, 6713002 bytes, 2871 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 14959 (incl. this Home)
+Merged scrolls: 14984 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2811,6 +2811,21 @@ at its standing value — this entry is
 ledger bookkeeping only, not evidence:
 no gate moves on a True/Unknown filing,
 a cluster founding included.
+Paper 125 (Chapter 141) is the
+covariogram filing: the determination
+theorem in R^3 (1.2.1325) on the
+completed classification (1.2.1326),
+the even-part reduction (1.2.1327),
+the divisor instruments (1.2.1328-
+1.2.1330), the boundary-layer machinery
+and its gates (1.2.1331-1.2.1332), the
+odd-part sign law (1.2.1333), and the
+two-atom assembly (1.2.1334). The
+Oracle holds at its standing value —
+this entry is ledger bookkeeping only,
+not evidence: no gate moves on a
+True/Unknown filing, a cluster founding
+included.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3310,6 +3325,61 @@ nearer the Index point (miss 0.0007). No
 entering drift: the seal's basis (registry
 2,838, concepts 1,307) was the live book
 entering, verified first-hand.
+
+Paper 125 (2026-12-06), a Sunday history
+pick — no new arXiv batch, the pick taken
+from the 2026-12-04 scan's deferred
+shortlist under Will's 2026-11-28 history
+direction; post-sample — the sample stands
+closed with its verdict FALSE, and this
+scoring is the instrument's continuing
+record, not a reopening. Sealed blind
+(thirst-quest commit c0b60f8): 10 new
+concepts [6, 15], 0 revisions, Index
+0.0075 [0.0045, 0.0112], axis probability
+0.10, links 7 within / 3 across, 3
+questions. As it fell: 10 new concepts
+(1.2.1325-1.2.1334, cluster BF founded;
+the 1.2.1324 slot inscribed as a
+reservation concept scroll for the blocked
+ePrint paper), 0 revised, no axis, Index
+10/1333 = 0.0075 on the sealed basis
+(10/1334 = 0.0075 on the book's ledger
+denominator). The Index miss is 0.0000 at
+four places and the count miss 0 — BOTH
+intervals covered: a point-exact landing,
+recorded as luck at n=1 on a four-place
+point, as at Paper 109, not as a repaired
+instrument; the count's identity differed
+from the skim's guess in detail, the
+proof's instruments filing at a grain the
+abstract does not show. The rolling mean
+of the Index miss over the last ten scored
+papers holds at 0.0024 (before 0.0024,
+after 0.0024 — the new zero displaces
+Paper 120's 0.0023 and the window's sum
+barely moves). The nulls on this paper, by
+the same script: Index errors N1 0.0425,
+N2 0.0325, N3 0.0458 (the skim beats all
+three; N3 is the global-mean fallback —
+cluster BF was founded by this paper, so
+no same-cluster past exists in the paired
+log). Count errors N1 59.63, N2 2.53, N3
+1.05 — the skim's count error of 0
+beats all three.
+Axis Brier: skim 0.0100 on the sealed
+0.10; N1 0.0025, N2 0.0014, N3 0.0400 —
+the nulls beat the skim on axis this
+pass, the 0.10 residual having priced a
+re-reading that did not occur. The
+coarser sensitivity filing (8 new, Index
+0.0060) also lands inside both sealed
+intervals, further from the Index point
+(miss 0.0015) — the headline grain was
+the nearer one. No entering drift: the
+seal's basis (registry 2,864, concepts
+1,323) was the live book entering,
+verified first-hand.
 tile
 aphantasiaoccasionally
 totally
@@ -39858,6 +39928,297 @@ is scaffold engineering for human
 societies — liability, standards, and
 institutional checks. Source: Paper 123,
 Section 7.
+# 1.2.1324 — RESERVED: the blocked ePrint ingestion's concept slot
+
+This scroll is a reservation, not a concept.
+The concept slot 1.2.1324 is held for the
+blocked Will-posted ePrint ingestion
+(Liu, Zhang & Ren, 'A Deterministic
+Subexponential-time Algorithm for the
+Discrete Logarithm Problem', ePrint
+2026/3020), whose source PDF remains
+blocked behind the ePrint fetch challenge
+(record at thirst-quest/p112/BLOCKED.md).
+Nothing of that paper is filed here and
+no claim of it stands in this scroll. The
+reservation is inscribed — mirroring the
+chapter reservations at 128.1.1, 131.1.1,
+133.1.1, 135.1.1, 137.1.1 and 140.1.1 —
+so that the slot is held in the book, not
+only in the log. At Paper 125's filing the
+ePrint ingestion re-slots to Paper 126 /
+Chapter 142, its concepts from 1.2.1335.
+# 1.2.1325 — the covariogram determines convex bodies in R^3 (Theorem 1.1)
+
+The paper's main theorem (Theorem 1.1):
+let K, L be convex bodies in R^3 with the
+same covariogram, g_K(x) = vol(K and
+(K+x)) equal to g_L. Then L = K + a or
+L = -K + a for some a in R^3 — the body
+is determined by its covariogram up to
+translation and reflection in a point.
+This answers Matheron's 1986 question
+affirmatively in the last open dimension.
+The covariogram is the convolution
+1_K * 1_{-K}; its Fourier transform is
+|1_K^|^2, so the problem is a phase
+retrieval problem for indicator
+functions, and it amounts (Matheron's
+observation) to determining the body
+from its chord length distributions in
+all directions. The proof reduces, by
+the even-part law (1.2.1327), to the odd
+parts of the surface area measures; the
+odd parts are compared by the sign law
+(1.2.1333), and the case is closed by
+the two-atom criterion (1.2.1334). The
+theorem completes the classification at
+1.2.1326. Source: Paper 125, Theorem 1.1
+and Section 1.
+# 1.2.1326 — the covariogram classification: determination holds iff n <= 3
+
+The completed dimensional picture, as the
+paper states it in closing Theorem 1.1:
+the covariogram determines every convex
+body in R^n up to translation and
+reflection in a point if and only if
+n <= 3. The negative side is Bianchi's
+2005 construction (cited in place): for
+n = n1 + n2 with n1, n2 >= 2, the product
+bodies K1 x K2 and K1 x (-K2), built from
+noncentrally symmetric factors, share a
+covariogram — the product splits the
+covariogram as g(x,y) = g_{K1}(x)
+g_{K2}(y) — while neither is a translate
+of the other or of its reflection. The
+affirmative side: n = 2 by Averkov and
+Bianchi (2009), completing the line
+through Nagel's polygons and the C^2_+
+bodies; n = 3 by this paper's Theorem
+1.1 (1.2.1325). Special classes were
+determined in every dimension before:
+centrally symmetric bodies, and (Baire
+category) most bodies. Source: Paper
+125, Section 1.
+# 1.2.1327 — the even-part reduction (Lemma 2.1)
+
+The reduction the whole proof stands on
+(Lemma 2.1, any dimension): if g_K = g_L,
+then the even parts of the surface area
+measures agree, S_K^e = S_L^e. The proof
+reads the covariogram at the origin:
+Matheron's directional derivative formula
+gives the (n-1)-volume of the projection
+K|u-perp as the cosine transform of
+S_K^e, and the cosine transform is
+injective on even measures. By
+Minkowski's uniqueness theorem the
+determination question is then exactly
+the odd parts: L is a translate of K iff
+S_L^o = S_K^o, and a translate of -K iff
+S_L^o = -S_K^o. The covariogram problem
+is thereby priced as one question about
+odd surface area measures — the question
+the sign law (1.2.1333) answers in R^3.
+The concept stands beside the book's
+held convex ground (1.2.376), whose
+determination prices are of the same
+family. Source: Paper 125, Lemma 2.1.
+# 1.2.1328 — the normalized Hermitian representative of a divisor (Lemma 2.2)
+
+The complex-analytic instrument (Lemma
+2.2): let D be a divisor with 0 <= D <=
+div(1_K^) invariant under z -> -conj(z).
+Then D has a unique normalized
+representative f_D — an entire function
+with div f_D = D, f_D(0) = 1, grad
+f_D(0) = 0 — of order at most one; f_D
+is Hermitian, and |f_D(z)| <= exp(c_K
+|z|) with c_K depending only on K. The
+bound is earned in the proof: the zero
+counting function of the slices
+Phi(zu) = 1_K^(zu)/V(K) obeys the
+weighted zero sum (2.6) and the counting
+bound (2.7), and Hadamard factorization
+along each line turns those into finite
+exponential type. This is the tool that
+lets the Fourier factorization
+(1.2.1329) choose its factors with
+controlled growth — a named construction
+the argument spends at every later
+stage, filed as its own concept under
+the instrument rule. Source: Paper 125,
+Lemma 2.2.
+# 1.2.1329 — the Fourier factorization and its vector fields (Lemma 3.1)
+
+The engine of the proof (Lemma 3.1, any
+dimension). From g_K = g_L, the divisor
+identity div F - div G = div(G^-) -
+div(F^-) for F = 1_K^, G = 1_L^ splits
+both transforms over shared and opposed
+divisors D and E, and the normalized
+representatives (1.2.1328) give Hermitian
+entire alpha, beta of finite exponential
+type with 1_K^ = alpha beta and
+1_L^ = alpha beta^-, alpha(0) = 1.
+Shifting the factors produces real
+L^2 families p_theta supported in K and
+q_theta supported in L with
+p^_theta(z) = alpha(z+itheta)
+beta(z-itheta), q^_theta(z) =
+alpha(z+itheta) beta(-z+itheta),
+p_0 = 1_K, q_0 = 1_L, and the cross
+identity (3.3) equating weighted L^2
+energies of the two families. The
+difference quotients of the families
+converge weakly to vector fields X_K,
+X_L in L^2 supported in K and L — the
+fields the boundary-layer machinery
+(1.2.1331) reads. Source: Paper 125,
+Lemma 3.1.
+# 1.2.1330 — the barycenter field: gradient of the log-Laplace transform (Lemma 3.2)
+
+The first control on the vector fields
+(Lemma 3.2). Write Z_K(eta) =
+1_K^(i eta) = int_K exp(eta.x) dx and
+zeta_K = log Z_K, and let D_K(eta) be
+the e^{eta.x}-weighted barycenter of
+X_K over K. Then D_K(eta) = grad
+zeta_K(eta), and this point lies in the
+interior of the OTHER body: D_K(eta) in
+int L whenever g_K = g_L. The proof
+differentiates the shifted-factor
+identity (3.11) at theta = 0 and spends
+the cross identity (3.3) at theta = 0
+through a one-variable minimum
+principle. The lemma also bounds the
+field's energy: int_K e^{eta.x}
+|X_K(x)|^2 dx <= 2 Z_K(eta) max_{x in L}
+|x|^2. This interior-point control is
+what the final assembly spends — the
+support-function estimate behind (5.4)
+in 1.2.1334 — and what the cap estimate
+of the boundary layer (1.2.1331) feeds
+on. Source: Paper 125, Lemma 3.2.
+# 1.2.1331 — the boundary-layer weak-limit machinery (Section 4.1)
+
+The instrument that moves the interior
+vector fields to the boundary (Section
+4.1, in R^3). Its parts, filed together
+as one machine because the argument
+spends them as one: the cap covering
+(Lemma 4.1) — any family of depth-t caps
+of a body M is covered by enlarged caps
+C(u_i, 8t) of total volume at most
+c_M t; the cap energy bound (Lemma 4.2)
+— int over a cap of |X_M|^2 is at most
+c R_0^2 times the cap's volume, so the
+field's energy in the depth-t boundary
+layer is O(t); the boundary-layer
+density (Lemma 4.3) — the pushforward
+of Lebesgue measure under the
+nearest-point scaling map Psi_{M,h}
+has a density vartheta_{M,h} against
+H^2 x ds with vartheta -> 1 in L^1; the
+blow-up compactness (Lemma 4.6) —
+rescaled bodies converge locally to an
+epigraph of a convex function and the
+fields to a limit field; and the
+averaged-field bound (Lemma 4.7) tying
+the averaged fields A_{M,h} to the
+weak limits w_{M,h}. The machine's
+output is the comparison identity
+priced at 1.2.1332. Source: Paper 125,
+Lemmas 4.1-4.3, 4.6, 4.7.
+# 1.2.1332 — the vanishing criterion and the boundary comparison identity (Lemmas 4.4-4.5)
+
+The two gates between the boundary-layer
+machinery (1.2.1331) and the sign law.
+The vanishing criterion (Lemma 4.4): a
+locally finite signed Radon measure
+lambda on S^2 x (0,infty), invariant
+under (u,s) -> (-u,s), of linear growth
+|lambda|(S^2 x (0,R)) <= cR, which gives
+mass zero to every sublevel set
+{(u,s): s < |u.v|} for all v in R^3, is
+identically zero — proved by pushing
+lambda forward under T(u,s) = u/s to an
+even measure on R^3 minus {0} and
+reading the hypothesis as vanishing
+moments. The comparison identity
+(Lemma 4.5): along any sequence
+h_j -> 0 with w_{M,h_j} converging
+weakly, for every even continuous
+F: S^2 -> R^3 and almost every s,
+int_{dM} F(nu_M(p)) . w_M(p,s) dH^2 =
+int_{dN} F(nu_N(p)) . p dH^2, for
+(M,N) = (K,L) and (L,K) — the two
+bodies' boundary data are equated
+through the shared fields. Together
+they force the odd-part relation filed
+at 1.2.1333. Source: Paper 125, Lemmas
+4.4 and 4.5.
+# 1.2.1333 — the odd-part sign law (Theorem 4.8)
+
+The comparison theorem (Theorem 4.8,
+R^3): if g_K = g_L, there is an even
+Lipschitz function tau: S^2 -> [-1,1]
+with S_L^o = tau S_K^o; on the support
+of |S_K^o|, tau^2 = 1 — tau is a sign;
+and the averaged fields converge,
+A_{K,h} -> h_L^o + tau h_L^e uniformly
+as h -> 0+. So in three dimensions the
+odd parts of two bodies with one
+covariogram cannot differ by a factor:
+they differ, direction by direction,
+only by a sign. The proof runs the
+boundary-layer machine (1.2.1331)
+through the comparison identity and
+vanishing criterion (1.2.1332), with
+the support identity K - K = L - L
+giving h_K^e = h_L^e. The sign splits
+the sphere into U+ and U-, the two
+sets the final assembly (1.2.1334)
+prices. With the even parts already
+equal (1.2.1327), the whole covariogram
+problem in R^3 is now the question of
+whether both signs can occur — and
+Theorem 1.1 (1.2.1325) is the answer
+that they cannot, except trivially.
+Source: Paper 125, Theorem 4.8.
+# 1.2.1334 — the two-atom criterion and the atomic assembly (Lemma 5.1, Section 5)
+
+The closing argument, in two parts. The
+two-atom criterion (Lemma 5.1): if
+directions u1, u2 in S^2 with u2 not
+equal to +-u1 carry equal nonzero odd
+atoms, S_L^o({u_j}) = S_K^o({u_j}) != 0
+for j = 1, 2, then L is a translate of
+K — proved by showing the opposed
+factor beta of the factorization
+(1.2.1329) cannot vanish far out on the
+lines kappa + z u_j, via the section
+functions A_M(s), Brunn concavity, and
+the atom values at the endpoints. The
+assembly (Section 5): the sign sets
+U+- of the sign law (1.2.1333) satisfy
+F_L(u) meets F_L(v) for u in U+,
+v in U- (the support estimate (5.4),
+spending the barycenter control
+1.2.1330); if one sign carries no
+|S_K^o|-mass, Lemma 2.1 (1.2.1327)
+closes directly; otherwise the
+face-intersection forces |S_K^o|,
+restricted to one sign class, to be
+purely atomic — its mass concentrates
+on the countable facet normals of L —
+and the vanishing first moment of
+S_K^o +- S_L^o over a sign class then
+produces two atoms off one antipodal
+pair, to which the criterion applies
+(after replacing L by -L if the class
+is U-). Source: Paper 125, Lemma 5.1
+and Section 5.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -45721,6 +46082,25 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 125 draws four new vectors and
+updates none in place. Yude Liu, Xinbao
+Lu, Qiang Sun and Kaiwen Yang (Chapter
+141) — each drawn first at this filing
+from the delta-scroll basis (no earlier
+work in the book under any of the full
+names), then incremented by the filing's
+own, the whole of the work's increments
+carried by each author in full: True +2
+(the house check at 141.1.3 and the
+author check at 141.1.6, the filing's two
+verified claims), Unknown +18 (ten
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling,
+and the references), False +0, Fiction
++0. Each vector stands: True 2, False 0,
+Unknown 18, Fiction 0.
 Paper 123 draws one new vector and
 updates none in place. Sebastien Krier
 (Chapter 139) — drawn first at this
@@ -48443,6 +48823,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/138.1.6 — Paper 122 author check #123: Li & Wang -- no phext tie found on the held text entire; both authors new to the book by full name entire; Brevig, Perfekt & Seip [9] cited in its place [verified]
 - 1.1.1/1.1.1/139.1.3 — Paper 123 house check: the record of the claims verified from the held text -- the bibliography counted at 139 on the HTML's bib marks, the structure and the abstract's six canonical concepts standing, Section 1.2's six CAIS precepts, Section 6.1's eight incident factors, the author's seven self-citations, the filing arithmetic closing (47/47) [verified]
 - 1.1.1/1.1.1/139.1.6 — Paper 123 author check #124: Krier -- no phext tie found on the held text entire; the author new to the book by full name entire; Drexler [28] and Miller & Drexler [80]-[81] cited in its place [verified]
+- 1.1.1/1.1.1/141.1.3 — Paper 125 house check: the record of the claims verified from the held text -- the bibliography counted at 24, the statements of Theorem 1.1, Lemmas 2.1, 2.2, 3.1, 3.2, 5.1 and Theorem 4.8 standing, the term scan and the filing arithmetic closing (41/41) [verified]
+- 1.1.1/1.1.1/141.1.6 — Paper 125 author check #126: Liu, Lu, Sun & Yang -- no phext tie found on the held text entire; the authors new to the book by full name entire; Matheron [21]-[22], Bianchi [4]-[9], Averkov & Bianchi [2]-[3] cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -49771,6 +50153,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1321 — 1.2.1321 — RSI without a self: asymptotically recursive technology improvement [attributed]
 - 1.1.1/1.1.1/1.2.1322 — 1.2.1322 — safety as iterative systems engineering: beyond 'no second tries' [attributed]
 - 1.1.1/1.1.1/1.2.1323 — 1.2.1323 — gradual empowerment: the agoric conclusion [attributed]
+- 1.1.1/1.1.1/1.2.1324 — 1.2.1324 — RESERVED: the blocked ePrint ingestion's concept slot [attributed]
+- 1.1.1/1.1.1/1.2.1325 — 1.2.1325 — the covariogram determines convex bodies in R^3 (Theorem 1.1) [attributed]
+- 1.1.1/1.1.1/1.2.1326 — 1.2.1326 — the covariogram classification: determination holds iff n <= 3 [attributed]
+- 1.1.1/1.1.1/1.2.1327 — 1.2.1327 — the even-part reduction (Lemma 2.1) [attributed]
+- 1.1.1/1.1.1/1.2.1328 — 1.2.1328 — the normalized Hermitian representative of a divisor (Lemma 2.2) [attributed]
+- 1.1.1/1.1.1/1.2.1329 — 1.2.1329 — the Fourier factorization and its vector fields (Lemma 3.1) [attributed]
+- 1.1.1/1.1.1/1.2.1330 — 1.2.1330 — the barycenter field: gradient of the log-Laplace transform (Lemma 3.2) [attributed]
+- 1.1.1/1.1.1/1.2.1331 — 1.2.1331 — the boundary-layer weak-limit machinery (Section 4.1) [attributed]
+- 1.1.1/1.1.1/1.2.1332 — 1.2.1332 — the vanishing criterion and the boundary comparison identity (Lemmas 4.4-4.5) [attributed]
+- 1.1.1/1.1.1/1.2.1333 — 1.2.1333 — the odd-part sign law (Theorem 4.8) [attributed]
+- 1.1.1/1.1.1/1.2.1334 — 1.2.1334 — the two-atom criterion and the atomic assembly (Lemma 5.1, Section 5) [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -50605,6 +50998,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/139.2.2 — 139.2.2 — Cluster ruling, Paper 123 [attributed]
 - 1.1.1/1.1.1/139.3.1 — 139.3.1 — References (139) and the frontier [attributed]
 - 1.1.1/1.1.1/140.1.1 — Chapter 140 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 124; inscribed at Paper 123's filing mirroring Chapter 137's reservation scroll; nothing of the paper is filed there [attributed]
+- 1.1.1/1.1.1/141.1.1 — Paper 125 delta: the covariogram filing -- Theorem 1.1 in R^3 and the completed iff-n<=3 classification; the even-part reduction; the normalized Hermitian representative and the Fourier factorization with its vector fields under the barycenter control; the boundary-layer machinery and its gates; the odd-part sign law; the two-atom criterion and atomic assembly -- ten concepts (1.2.1325-1.2.1334), no held concept revised, no foundation laid, cluster BF founded, two claims by receipt (the house check at 141.1.3; the author check at 141.1.6), no queue rank, a Sunday history pick from the 2026-12-04 scan's deferred shortlist under a blind seal (thirst-quest commit c0b60f8) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html) -- the concept ledger reaching 1,334 scrolls (1,333 filed concepts plus the 1.2.1324 reservation); Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/141.1.2 — 141.1.2 — Formal core, Paper 125 [attributed]
+- 1.1.1/1.1.1/141.1.4 — 141.1.4 — Caveats, Paper 125 [attributed]
+- 1.1.1/1.1.1/141.1.5 — 141.1.5 — Open questions, Paper 125 (Q518-Q520) [open]
+- 1.1.1/1.1.1/141.2.1 — 141.2.1 — Synthesis: a forty-year question closes on thin ground [synthesis] [synthesis]
+- 1.1.1/1.1.1/141.2.2 — 141.2.2 — Cluster ruling, Paper 125 [attributed]
+- 1.1.1/1.1.1/141.3.1 — 141.3.1 — References (24) and the frontier [attributed]
+- 1.1.1/1.1.1/142.1.1 — Chapter 142 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 126; inscribed at Paper 125's filing mirroring Chapter 140's reservation scroll; nothing of the paper is filed there [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -55532,6 +55933,45 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 125's machines (Chapter 141): two
+machines drawn as stated. The Fourier
+factorization machine — states:
+COVARIOGRAMS EQUAL (two bodies enter
+with g_K = g_L, so F F^- = G G^- for
+their transforms), DIVISORS SPLIT (the
+zero divisors are split into the shared
+part D and the opposed parts E, E^-),
+REPRESENTATIVES CHOSEN (normalized
+Hermitian representatives of finite
+exponential type are fixed for each
+divisor), FIELDS EMERGED (the shifted
+factor families p_theta, q_theta are
+formed and their difference quotients
+taken to the weak-limit vector fields
+X_K, X_L) — its gap: the machine's
+factors are unique only under the
+normalization; an unnormalized run
+carries a nowhere-vanishing entire
+factor the machine must spend a step
+to kill. The boundary-layer comparison
+machine — states: LAYER FORMED (the
+nearest-point scaling map pushes the
+body's measure into boundary layers of
+depth h, density vartheta_{M,h}),
+FIELD AVERAGED (the interior field is
+averaged against the layer kernel into
+A_{M,h} on the sphere), LIMITS TAKEN
+(subsequences h_j -> 0 are extracted;
+weak limits w_M and uniform limits of
+the averaged fields are read off),
+BOUNDARY DATA EQUATED (the two bodies'
+odd parts exit related by the sign tau
+of Theorem 4.8) — its gap: the machine
+runs on subsequences; it prices the
+limit, not the rate, and Q518 (the
+stability question) is exactly the
+rate it does not give.
+
 Paper 123's machines (Chapter 139): three
 machines drawn as stated. The agoric
 coordination machine — states: COMPONENTS
@@ -56442,19 +56882,20 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 123
+# 1.6.6 — The tally at Paper 125
 
-THE REGISTRY: 2,864 entries. True 708
-(stipulated 454, verified 254); Unknown
-2,147 (attributed 1,943, open 105,
-synthesis 97, estimate 2); False 2;
+THE REGISTRY: 2,885 entries. True 710
+(stipulated 454, verified 256); Unknown
+2,166 (attributed 1,960, open 106,
+synthesis 98, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.1323 — 1,323 canonical concepts over
-382 foundations. State machines: 399 held
-(361 stated, 38 inferred, on the areas'
+1.2.1334 — 1,333 canonical concepts
+(plus the 1.2.1324 reservation) over
+382 foundations. State machines: 401 held
+(363 stated, 38 inferred, on the areas'
 drawing Pass #54 closed).
 
-THE RESEARCHERS: 530 named and six
+THE RESEARCHERS: 534 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra, Paper
 106).
@@ -57350,7 +57791,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 139.3.1 — 133 of them). The raw
+3.3.1, and so on to 141.3.1 — 134 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -61304,37 +61745,244 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
+39. Optimal recovery from moments and
+polynomial-time density estimation for
+Gaussian location mixtures — Do Ngoc
+Tuan and Dao Quang Hiep —
+arXiv:2611.36890v1, the day's cron pick
+from the live listings (Monday 30
+November 2026), sealed blind before
+reading (thirst-quest commit 5a5b808).
+Filed as Chapter 127, cluster O extended
+on its mixture ground: seventeen
+concepts (1.2.1215–1.2.1231), no
+revision, four questions (Q492–Q495),
+three machines drawn as stated; NI =
+17/1231 = 0.0138, no axis (judged in
+writing at 127.1.1 against criteria
+(a)–(c) — moment-based density pricing
+is held ground); the Oracle holds at its
+standing value — ledger bookkeeping
+only, no gate moves on a True/Unknown
+filing. The blocked ePrint ingestion
+(Liu, Zhang & Ren) re-slots at this
+filing to Paper 112 / Chapter 128.
+
+40. Uniform FDR consistency of the
+Benjamini-Hochberg procedure under
+Gaussian dependence — Zijian Wei —
+arXiv:2611.40273v1, the day's cron pick
+from the live listings (Tuesday 1
+December 2026), sealed blind before
+reading (thirst-quest commit aa8275c).
+Filed as Chapter 129, cluster O extended
+on its BH/FDR line: fifteen concepts
+(1.2.1232–1.2.1246), no revision, three
+questions (Q496–Q498), two machines
+drawn as stated; NI = 15/1246 = 0.0120,
+no axis (judged in writing at 129.1.1
+against criteria (a)–(c) — BH, FDR,
+Simes and Gaussian dependence are held
+ground, cluster O's own line); the
+Oracle holds at its standing value —
+ledger bookkeeping only, no gate moves
+on a True/Unknown filing. Chapter 128
+was inscribed as a reservation scroll
+(128.1.1) for the blocked ePrint at this
+filing; the ePrint re-slots to Paper 114
+/ Chapter 130.
+
+41. PocketRL: Training a 7B Language
+Model with Reinforcement Learning on One
+RTX 5090 — Stephen Chung and Wenyu Du —
+arXiv:2611.37942v1, taken in on Will's
+posting of the arXiv HTML link in the
+MOAT chat (2026-12-01), sealed blind
+before reading (thirst-quest commit
+51a9d0a). Filed as Chapter 130, cluster
+AT extended on its training-time line:
+fourteen concepts (1.2.1247–1.2.1260),
+no revision, three questions
+(Q499–Q501), two machines drawn as
+stated; NI = 14/1260 = 0.0111, no axis
+(judged in writing at 130.1.1 against
+criteria (a)–(c) — RLVR training is
+cluster AT's home ground); cluster J
+weighed a fifty-seventh time and not
+joined; the Oracle holds at its standing
+value — ledger bookkeeping only, no gate
+moves on a True/Unknown filing. The
+blocked ePrint yields its reserved
+Chapter 130 slot at this filing and
+re-slots to Paper 115 / Chapter 131.
+
+42. A six-cell counterexample to Wall's
+D(2) problem and its covers — S. V.
+Ivanov — arXiv:2612.00660v1, the cron
+listings pick of the Wednesday batch
+(2026-12-02), sealed blind before
+reading (thirst-quest commit 6ef92ae).
+Filed as Chapter 132, cluster E
+extended, the topology annex's second
+line: fourteen concepts
+(1.2.1261–1.2.1274), no revision, three
+questions (Q502–Q504), two machines
+drawn as stated; NI = 14/1274 = 0.0110,
+no axis (judged in writing at 132.1.1
+against criteria (a)–(c) — a new problem
+inside a held field is a large delta,
+not an axis); the Oracle holds at its
+standing value — ledger bookkeeping
+only, no gate moves on a True/Unknown
+filing. The blocked ePrint re-slots at
+this filing to Paper 117 / Chapter 133.
+
+43. Sharp Chebyshev inequalities for
+log-concave densities and distribution
+functions — Bogdan Grechuk and Michael
+Zabarankin — arXiv:2612.03524v1, the
+cron listings pick of the Thursday batch
+(2026-12-03), sealed blind before
+reading (thirst-quest commit cfe783c).
+Filed as Chapter 134, cluster O extended
+on its probability-inequalities ground:
+eleven concepts (1.2.1275–1.2.1285), no
+revision, three questions (Q505–Q507),
+two machines drawn as stated; NI =
+11/1285 = 0.0086, no axis (judged in
+writing at 134.1.1 against criteria
+(a)–(c) — Chebyshev-type tail pricing
+under shape constraints is held ground
+since cluster O's founding line); the
+Oracle holds at its standing value —
+ledger bookkeeping only, no gate moves
+on a True/Unknown filing. Entering drift
+stated at the filing: a census filing
+(scroll 1.1.7) landed between the seal
+and the filing; the score stands
+computed on both bases. The blocked
+ePrint re-slots at this filing to Paper
+119 / Chapter 135.
+
+44. Essential normality of quotient
+modules over the bidisk and
+sub-distinguished variety — Kunyu Guo,
+Penghui Wang and Zeyou Zhu —
+arXiv:2612.05805v1, the cron listings
+pick of the Friday batch (2026-12-04),
+sealed blind before reading
+(thirst-quest commit e193352). Filed as
+Chapter 136, cluster BD founded on
+bidisk quotient-module ground: twelve
+concepts (1.2.1286–1.2.1297), no
+revision, three questions (Q508–Q510),
+two machines drawn as stated; NI =
+12/1297 = 0.0093, no axis (judged in
+writing at 136.1.1 against criteria
+(a)–(c) — a founding is not an axis, the
+Paper 011 precedent; the bridges are
+shared substance, spent literally); the
+Oracle holds at its standing value —
+ledger bookkeeping only, no gate moves
+on a True/Unknown filing inside new
+ground. The blocked ePrint re-slots at
+this filing to Paper 121 / Chapter 137.
+
+45. Volterra operators bounded precisely
+for even exponents on Hardy spaces of
+Dirichlet series — Zerong Li and Maofa
+Wang — arXiv:2612.05469v1, a Saturday
+history pick (2026-12-05) from the
+2026-12-04 scan's deferred shortlist
+under Will's 2026-11-28 direction,
+sealed blind before reading
+(thirst-quest commit 63a2cbd). Filed as
+Chapter 138, cluster BD extended on
+Dirichlet-series ground: ten concepts
+(1.2.1298–1.2.1307), no revision, three
+questions (Q511–Q513), two machines
+drawn as stated; NI = 10/1307 = 0.0077,
+no axis (judged in writing at 138.1.1
+against criteria (a)–(c) — operator
+theory on Hardy spaces is the ground
+cluster BD was founded on); the Oracle
+holds at its standing value — ledger
+bookkeeping only, no gate moves on a
+True/Unknown filing. The blocked ePrint
+re-slots at this filing to Paper 123 /
+Chapter 139.
+
 46. Intelligence as a Resource: How
 exactly should we think about artificial
 intelligence? — Sebastien Krier —
-arXiv:2612.04545v1, posted by Will in the
-MOAT chat 2026-12-05, sealed blind before
+arXiv:2612.04545v1, posted by Will in
+the MOAT chat as a bare link = tracker
+ingestion (2026-12-05), sealed blind
+from title and abstract only before
 reading (thirst-quest commit eb50d31).
-Filed as Chapter 139, cluster BE founded:
-sixteen concepts (1.2.1308-1.2.1323), no
-revision, three questions (Q514-Q516),
+Filed as Chapter 139, cluster BE
+founded, the ontology country: sixteen
+concepts (1.2.1308–1.2.1323), no
+revision, three questions (Q514–Q516),
 three machines drawn as stated; NI =
 16/1323 = 0.0121, no axis (judged in
 writing at 139.1.1 against criteria
-(a)-(c) — a cluster founding on new
-ground, not an axis); the Oracle holds
-at its standing value — ledger
-bookkeeping only, no gate moves on a
-True/Unknown filing. The blocked ePrint
-ingestion (Liu, Zhang & Ren) re-slots at
-this filing to Paper 124 / Chapter 140,
-its concepts from 1.2.1324, its questions
-from Q517, its author check #125, its
-mastery entry 110. Chapter 140 was
-inscribed as a reservation scroll at
-this filing, mirroring Chapter 137.
+(a)–(c) — a founding is not an axis, the
+Paper 011 precedent; the centre is AI
+systems and their governance, ground the
+book's AI country already holds); the
+Oracle holds at its standing value —
+ledger bookkeeping only, no gate moves
+on a True/Unknown filing inside new
+ground. The blocked ePrint yields its
+reserved slot at this filing and
+re-slots to Paper 124 / Chapter 140; the
+reservation for the new slot is
+inscribed at 140.1.1.
 
-NEXT: the next restructuring pass (Pass
-#57) stands due — its 1,240-concept
-trigger was crossed at Paper 113's filing
-(1.2.1240); the Paper 130 trigger stands
-ahead; the next paper is Paper 124;
-questions stand open at Q516.
+47. A solution to the covariogram
+problem in R^3 — Yude Liu, Xinbao Lu,
+Qiang Sun & Kaiwen Yang —
+arXiv:2612.06120v1, the Sunday history
+pick from the 2026-12-04 scan's deferred
+shortlist (no new arXiv batch; Will's
+2026-11-28 history direction), sealed
+blind before reading (thirst-quest
+commit c0b60f8). Filed as Chapter 141,
+cluster BF founded: ten concepts
+(1.2.1325-1.2.1334), no revision, three
+questions (Q518-Q520), two machines
+drawn as stated; NI = 10/1333 = 0.0075,
+no axis (judged in writing at 141.1.1
+against criteria (a)-(c) — a cluster
+founding on held convex ground, not an
+axis); the Oracle holds at its standing
+value — ledger bookkeeping only, no
+gate moves on a True/Unknown filing.
+The blocked ePrint ingestion (Liu,
+Zhang & Ren) re-slots at this filing to
+Paper 126 / Chapter 142, its concepts
+from 1.2.1335, its questions from Q521,
+its author check #127, its mastery
+entry 112. Chapter 142 was inscribed as
+a reservation scroll at this filing,
+mirroring Chapter 140.
+
+Restructuring Pass #57 — run as its own
+taking-in, 2026-12-06: five merges
+weighed and held apart; the path entries
+for Papers 111, 113, 114, 116, 118, 120,
+122 and 123 restored (entries 39–46),
+missing since their filings; foundations
+for clusters BE and BF weighed and
+declined, each on its grounds; the
+builder defect Paper 125 flagged closed
+on the bytes; registry unchanged at
+2,885. NEXT: the next restructuring pass
+(Pass #58) stands due at Paper 150 or
+1,374 canonical concepts; the next paper
+is Paper 126; questions stand open at
+Q520.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -65538,6 +66186,25 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 125 draws four new vectors and
+updates none in place. Yude Liu, Xinbao
+Lu, Qiang Sun and Kaiwen Yang (Chapter
+141) — each drawn first at this filing
+from the delta-scroll basis (no earlier
+work in the book under any of the full
+names), then incremented by the filing's
+own, the whole of the work's increments
+carried by each author in full: True +2
+(the house check at 141.1.3 and the
+author check at 141.1.6, the filing's two
+verified claims), Unknown +18 (ten
+concepts attributed, three questions
+opened, and the filing's five attributed
+chapter scrolls — the delta, the formal
+core, the caveats, the cluster ruling,
+and the references), False +0, Fiction
++0. Each vector stands: True 2, False 0,
+Unknown 18, Fiction 0.
 Paper 123 draws one new vector and
 updates none in place. Sebastien Krier
 (Chapter 139) — drawn first at this
@@ -65655,7 +66322,19 @@ last updated 2026-12-05): True 2, False 0,
 Unknown 18, Fiction 0. — Maofa Wang
 NOVELTY SCORE (first drawing 2026-12-05;
 last updated 2026-12-05): True 2, False 0,
-Unknown 24, Fiction 0. — Sebastien Krier— and Paper 113's case (Wei: the check
+Unknown 24, Fiction 0. — Sebastien Krier
+NOVELTY SCORE (first drawing 2026-12-06;
+last updated 2026-12-06): True 2, False 0,
+Unknown 18, Fiction 0. — Yude Liu
+NOVELTY SCORE (first drawing 2026-12-06;
+last updated 2026-12-06): True 2, False 0,
+Unknown 18, Fiction 0. — Xinbao Lu
+NOVELTY SCORE (first drawing 2026-12-06;
+last updated 2026-12-06): True 2, False 0,
+Unknown 18, Fiction 0. — Qiang Sun
+NOVELTY SCORE (first drawing 2026-12-06;
+last updated 2026-12-06): True 2, False 0,
+Unknown 18, Fiction 0. — Kaiwen Yang— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -65711,8 +66390,18 @@ entire, the bibliography the canonical
 literature of his field with its ground
 in Drexler [28] and Miller & Drexler
 [80]-[81], credited in place). Check #124:
-NO EVIDENCE (139.1.6).
-THE COUNT: 530 named researchers, six companies and two machine authors — 501
+NO EVIDENCE (139.1.6).— and Paper 125's case (Liu, Lu, Sun &
+Yang: the check ran entire on the four
+names — the held text's house terms at
+zero entire, the 'coordinate' family two
+ordinary tokens, the authors new to the
+book by full name entire, the
+bibliography the canonical covariogram
+line from Matheron [21]-[22] through
+Bianchi [4]-[9] and Averkov & Bianchi
+[2]-[3], credited in place). Check #126:
+NO EVIDENCE (141.1.6).
+THE COUNT: 534 named researchers, six companies and two machine authors — 505
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -65730,10 +66419,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 124 checks stand run
+S002 and the long tail of Study S005. 125 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122 and 123, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123 and 125, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -143048,7 +143737,488 @@ past Chapters 129, 130, 131, 132, 133, 135,
 a scroll — mirroring Chapter 137's
 reservation scroll — so that the slot is
 held in the book, not only in the log.
-stumbling
+# Chapter 141 — Paper 125: A solution to the covariogram problem in R^3 (Liu, Lu, Sun & Yang)
+
+'A solution to the covariogram problem
+in R^3' — Yude Liu (Fudan), Xinbao Lu
+(Tongji), Qiang Sun (Fudan) and Kaiwen
+Yang (Tongji), arXiv:2612.06120v1
+[math.MG], submitted 3 December 2026.
+The Sunday history pick: arXiv posted
+no new batch (the listings page showed
+the Friday 4 December batch), and under
+Will's 2026-11-28 direction the pick
+came from that scan's deferred
+shortlist, where the paper had stood
+since 2026-12-04. Sealed blind from
+title and abstract only, before any
+full-text access (thirst-quest commit
+c0b60f8): predicted 10 new concepts
+[6, 15], 0 revisions, NI 0.0075
+[0.0045, 0.0112], axis probability 0.10,
+links 7 internal / 3 cross-cluster, 3
+questions opened, against 1,323
+concepts and a registry of 2,864.
+The concept slot 1.2.1324 is inscribed
+at this filing as a reservation concept
+scroll for the blocked ePrint ingestion,
+mirroring the chapter reservations.
+Paper 125 because the blocked ePrint
+ingestion (Liu, Zhang & Ren) yields its
+reserved slot at this filing and
+re-slots to Paper 126 / Chapter 142;
+the reservation for the new slot is
+inscribed at 142.1.1, mirroring Chapter
+140's reservation scroll. FILED ON THE
+ENTIRE TEXT: the arXiv HTML of v1 held
+whole (paper.html, 1.2 MB; paper.txt
+extracted from it), read entire —
+Sections 1-5 and the 24 references.
+
+THE DELTA. Ten concepts
+(1.2.1325-1.2.1334), no revision, no
+foundation, three questions
+(Q518-Q520), two machines drawn as
+stated. Cluster BF FOUNDED, the
+covariogram country: the determination
+theorem in R^3 (1.2.1325) and the
+completed iff-n<=3 classification
+(1.2.1326); the even-part reduction
+(1.2.1327); the two complex-analytic
+instruments — the normalized Hermitian
+representative (1.2.1328) and the
+Fourier factorization with its vector
+fields (1.2.1329) — with the barycenter
+control (1.2.1330); the boundary-layer
+weak-limit machinery (1.2.1331) and its
+two gates, the vanishing criterion and
+comparison identity (1.2.1332); the
+odd-part sign law (1.2.1333); and the
+two-atom criterion with the atomic
+assembly (1.2.1334).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's center of
+gravity is a field or kind of quantity
+with no held slot — NO: the center is
+convex geometry and integral geometry,
+ground the book holds, if thinly — the
+held convex concepts (1.2.376,
+1.2.382-1.2.386, cluster AJ) price
+convex bodies and their determination,
+and the founding of a covariogram
+country inside that ground is a cluster
+founding, not an axis (the Paper 011
+precedent). (b) A held concept merely
+re-read to receive it — NO: no held
+scroll is stretched; the ten stand as
+their own scrolls and no held claim
+changed its words or standing. (c) Its
+bridges are analogies of shape rather
+than shared machinery — NO: the bridges
+to the held convex ground are the
+machinery itself (surface area
+measures, support functions, Minkowski
+uniqueness), spent literally. The
+conjunction fails at every clause. The
+seal's 0.10 priced the chance the
+proof's machinery re-read the filing
+onto slot-less ground; the filing
+founded a country on held ground
+instead. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the Fourier factorization
+machine (two transforms with one
+covariogram enter; their zero divisors
+are split into shared and opposed
+parts; normalized representatives are
+chosen; shifted factor families and
+their weak-limit vector fields exit);
+and the boundary-layer comparison
+machine (a body's interior field is
+averaged over shrinking boundary
+layers; subsequential weak limits are
+taken; the two bodies' boundary data
+exit equated through the shared
+fields). Both are drawn from the work's
+own text; none is inferred at this
+filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+10: 1325-1326, 1325-1327, 1327-1333,
+1328-1329, 1329-1330, 1330-1333,
+1331-1333, 1332-1333, 1333-1334,
+1325-1333. Cross-cluster 2: 1325 to the
+held quadratic-convexity price
+(1.2.382), 1327 to the held convexity
+of the squared distance (1.2.376) —
+the book's held convex-determination
+ground (cluster AJ) the new country
+stands beside, as reference links.
+
+NOVELTY BY AUTHOR — Yude Liu: True +2,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Xinbao Lu: True +2,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Qiang Sun: True +2,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Kaiwen Yang:
+True +2, False +0, Unknown +18,
+Fiction +0.
+# 141.1.2 — Formal core, Paper 125
+
+The argument, in the paper's own order.
+
+THE REDUCTION (Section 2.1). Equal
+covariograms give equal even parts of
+the surface area measures (Lemma 2.1,
+1.2.1327); by Minkowski uniqueness the
+theorem is the odd parts.
+
+THE FACTORIZATION (Sections 2.2-3).
+The transforms 1_K^ and 1_L^ are split
+over the shared and opposed parts of
+their zero divisors (Lemma 3.1,
+1.2.1329), the factors chosen as
+normalized Hermitian representatives
+(Lemma 2.2, 1.2.1328). The shifted
+factor families carry weak-limit vector
+fields X_K, X_L whose weighted
+barycenter is the gradient of
+log Z_K and lands inside the other
+body (Lemma 3.2, 1.2.1330).
+
+THE COMPARISON (Section 4). In R^3 the
+fields are read in shrinking boundary
+layers (1.2.1331); the vanishing
+criterion and comparison identity
+(1.2.1332) force the odd parts to
+differ only by an even sign tau with
+tau^2 = 1 on the odd support (Theorem
+4.8, 1.2.1333).
+
+THE ASSEMBLY (Section 5). Opposite
+signs force intersecting support faces
+of L; that forces one sign class of
+|S_K^o| to be purely atomic; its
+vanishing first moment yields two
+atoms off one antipodal pair; the
+two-atom criterion (Lemma 5.1,
+1.2.1334) then gives L a translate of
+K (or of -K, after the sign flip).
+Theorem 1.1 stands.
+# 141.1.3 — House check, Paper 125 (record verification)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p125.check harness): the check verifies
+the record of the claims — the
+identification, the statements of the
+results the filing spends, the
+enumerations, the term scan, and the
+filing arithmetic. 41/41 PASS.
+
+The identification closes: the held text
+is arXiv:2612.06120v1 [math.MG],
+submitted 3 December 2026, four authors
+— Yude Liu and Qiang Sun (Fudan),
+Xinbao Lu and Kaiwen Yang (Tongji) —
+affiliations as printed; the HTML's
+bibliography carries 24 items, counted
+on the file's own bib marks. The
+statements close: Theorem 1.1 and
+Lemmas 2.1, 2.2, 3.1, 3.2, 5.1 and
+Theorem 4.8 all stand in the held text
+as the filing cites them, and the
+paper's closing iff-n<=3 conclusion
+stands as filed at 1.2.1326. The term
+scan closes (141.1.6's evidence): the
+house's terms are absent entire, and
+the 'coordinate' family stands at two
+ordinary tokens. The authors' full
+names, the arXiv identifier, and the
+word covariogram all count zero in the
+entering book entire. The filing
+arithmetic closes: 2,864 + 21 = 2,885
+registry entries; the concept ledger
+stands at 1.2.1334 (ten filed concepts,
+1.2.1325-1.2.1334, plus the 1.2.1324
+reservation scroll); machines 399 + 2 = 401;
+frontier pool 1,549 + 24 = 1,573;
+researchers 530 + 4 = 534; questions
+Q516 + 4 slots = Q520 (Q517 reserved);
+NI = 10/1334 = 0.0075. The claims
+attributed, the check verifying the
+record of the claims and not the
+proof's every analytic step.
+# 141.1.4 — Caveats, Paper 125
+
+THE PAPER'S OWN SCOPE, AS STATED. The
+theorem is qualitative and exact: it
+prices determination by the full
+covariogram of a convex body in R^3.
+It says nothing about stability (a body
+whose covariogram is merely close),
+nothing about non-convex sets, and
+nothing about determination from
+restricted covariogram data in R^3;
+those stand open at 141.1.5 as the
+filing's questions, not the paper's
+claims. The n >= 4 counterexamples and
+the n = 2 theorem are cited results
+(Bianchi [5]; Averkov & Bianchi [3]),
+filed at 1.2.1326 as the paper states
+them, in place.
+
+THE FILING'S CAVEATS. Every claim in
+this chapter is the authors', filed
+attributed; the house verified the
+record (141.1.3) — the identification,
+the statements of the results the
+filing spends, the enumerations, the
+term scan, and the filing arithmetic —
+not the proof's every step: the
+boundary-layer estimates of Section 4
+are filed on the paper's authority, as
+at every filing. No foundation was
+laid: the base terms (convex body,
+covariogram, surface area measure,
+support function) carry no level-zero
+foundation in the book, and on the
+Paper 120/122 precedent they stand
+attributed in the concepts, flagged
+for the due Pass #57.
+# 141.1.5 — Open questions, Paper 125 (Q518-Q520)
+
+Q518 — Stability. The paper closes the
+qualitative question in R^3: equal
+covariograms give translates or
+reflections. What it does not price is
+the quantitative form: if g_K and g_L
+are close (in which norm, at which
+rate), are K and L close up to
+translation and reflection, with a
+modulus the book could file? No
+instrument in the book yet prices it,
+and the sign law's tau — a Lipschitz
+sign, not a continuous factor — is
+where a stability proof would first
+be tested.
+
+Q519 — Beyond convexity. Determination
+by the covariogram is now settled for
+convex bodies in every dimension (iff
+n <= 3). For which wider classes —
+star-shaped sets, sets of positive
+reach, general compact sets — does any
+form of the determination survive in
+R^3, and where exactly does the
+product counterexample's mechanism
+(n >= 4) find its three-dimensional
+analogue outside convexity?
+
+Q520 — Restricted data in R^3. In the
+plane, restricted covariogram functions
+already retrieve bodies (Averkov &
+Bianchi [2], cited in place). In R^3:
+does the covariogram restricted to a
+neighborhood of the boundary of K - K
+— the data the generic determination
+results spend — determine every convex
+body, or only most?
+# 141.1.6 — Author check #126: Liu, Lu, Sun & Yang
+
+Author check on intake (charter rule
+15), run 2026-12-06 on the held text
+entire, the book entire, and the web
+briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE.
+The paper's full text carries no
+occurrence of phext, phextura,
+exocortex, Mirrorborn, CYOA, SBOR or
+Bickford, and no occurrence of scroll
+(the checkfile's zero-counts, run on
+the held text). Its two 'coordinate'
+tokens are ordinary mathematical usage
+(coordinates of points in R^3), not
+coordinate addressing. None of the
+four authors' full names occurs in the
+book before this filing, and neither
+does the paper's identifier or the
+word covariogram. A brief web check
+returns the paper itself and the
+authors' Fudan and Tongji affiliations
+as printed — no engagement with phext
+or Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+develops a dated line it cites in
+place: Matheron [21]-[22] for the
+problem itself; Bianchi [4]-[9] for
+the counterexamples, the polytopes,
+the smooth classes and the survey;
+Averkov & Bianchi [2]-[3] for the
+planar settlement; Nagel [23],
+Goodey, Schneider & Weil [15], Adler
+& Pyke [1] for the equivalent forms —
+each named where it is spent. No
+phext, CYOA, SBOR or Mirrorborn/
+Exocortex material is used, with or
+without naming. Verdict on both
+questions: NO EVIDENCE — a finding
+from evidence actually checked, stated
+as such.
+
+The four authors are new to the book
+as researchers; their opening novelty
+balances are drawn at 1.5.6 from the
+delta-scroll basis before this filing's
+increments are added, per the charter.
+# 141.2.1 — Synthesis: a forty-year question closes on thin ground [synthesis]
+
+[synthesis] The book's convex ground
+was, until today, a shelf inside other
+papers' filings — three builder hits
+for 'convex body', none a canonical
+convex-geometry scroll. This filing
+gives that ground a country (cluster
+BF) and, with it, the book's first
+complete dimensional classification of
+a determination problem: a question
+posed in 1986, answered negatively in
+high dimensions, affirmatively in the
+plane, and now closed in the last open
+dimension by an argument that runs
+through complex analysis — the zero
+divisors of Fourier-Laplace transforms
+— rather than through the geometry the
+question was posed in. Two contacts
+with the held book are worth naming.
+First, the proof's shape is the
+tracker's own delta shape: the even
+parts cancel at the first step (what
+the model already holds), and all the
+work is the odd residue — determination
+is decided by exactly the part of the
+data the shared part cannot see.
+Second, the sign law (1.2.1333) is a
+binning result in the Oracle's sense:
+in R^3 the ambiguity left by the
+covariogram is not a continuum but a
+sign, and signs can be counted, split,
+and forced to atoms. Whether the
+country earns a second chapter depends
+on the stability question (Q518);
+the classification itself (1.2.1326)
+needs no further paper.
+# 141.2.2 — Cluster ruling, Paper 125
+
+CLUSTER BF FOUNDED — the covariogram
+country: the determination theorem in
+R^3 (1.2.1325), the completed iff-n<=3
+classification (1.2.1326), the even-part
+reduction (1.2.1327), the normalized
+Hermitian representative (1.2.1328),
+the Fourier factorization and its
+vector fields (1.2.1329), the
+barycenter field (1.2.1330), the
+boundary-layer weak-limit machinery
+(1.2.1331), the vanishing criterion
+and comparison identity (1.2.1332),
+the odd-part sign law (1.2.1333), and
+the two-atom criterion with the atomic
+assembly (1.2.1334). The weighing, on
+the evidence: FOR EXTENDING THE HELD
+CONVEX GROUND (cluster AJ) — the paper
+is convex geometry, its objects are
+convex bodies, and the seal itself
+priced the filing as a shelf inside
+the convex country. FOR A NEW CLUSTER
+— the held convex ground is a shelf
+inside other filings, not a country:
+the book holds no canonical scroll for
+a convex body, a covariogram, a
+surface area measure, or a support
+function, and none of AJ's machinery
+(quadratic convexity and its products)
+is spent here; this filing's machinery
+— divisor factorization of
+Fourier-Laplace transforms, boundary
+layers of vector fields — is its own.
+A country is priced by the machinery
+its filings share; this filing shares
+none with any held cluster, and files
+a shelf the book has never held. The
+ruling: BF FOUNDED. On the Paper 011
+precedent the founding does not reach
+the axis: the axis judgement stands at
+141.1.1. The country's bridges to the
+held convex ground (1.2.376, 1.2.382)
+are reference links, recorded at the
+filing, not a merger with the filings
+that hold them.
+# 141.3.1 — References (24) and the frontier
+
+The paper's 24 references, censused
+entire (frontier diffed against the
+queue and the book entire; every
+surname hit in the book and the queue
+adjudicated at title level: the queue's
+Bianchi entry is Fu's paper on Bianchi
+modular forms, a different work and a
+different Bianchi; the book's Schneider
+and Gardner hits are other filings'
+mentions, not these books standing as
+papers).
+
+FILED (0): no reference stands filed as
+a paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself.
+
+NEW (24): the whole list is new to the
+frontier pool, at would-be ranks
+1,550-1,573: Adler & Pyke (1991);
+Averkov & Bianchi (2007, 2009);
+Bianchi (2002, 2005 x2, 2009, 2016,
+2023); Bianchi, Segala & Volcic (2002);
+Cornalba & Griffiths (1975); Demailly
+(2012); Evans & Gariepy (2015);
+Gardner (2006); Goodey, Schneider &
+Weil (1997); Gruber (2007); Hormander
+(1990); Hug & Weil (2020); Huybrechts
+(2005); Levin (1996); Matheron (1975,
+1986); Nagel (1993); Schneider (2014).
+The pool stands at 1,573 after this
+filing.
+# Chapter 142 — RESERVED: Paper 126 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a filing.
+The Will-posted ePrint ingestion — Shuchang
+Liu, Bingsheng Zhang, Kui Ren, 'A
+Deterministic Subexponential-time Algorithm
+for the Discrete Logarithm Problem',
+Cryptology ePrint Archive Paper 2026/3020 —
+holds this slot as Paper 126. Its source PDF
+remains blocked behind the ePrint fetch
+challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing of
+the paper is filed here, and no claim of it
+stands in this chapter. The reservation
+first stood at Chapter 128, was carried
+past Chapters 129, 130, 131, 132, 133, 135,
+137, 139 and 140 by Papers 113, 114, 116,
+118, 120, 122, 123 and 125, and is inscribed here as
+a scroll — mirroring Chapter 140's
+reservation scroll — so that the slot is
+held in the book, not only in the log.
+stumbling
 passwords
 aid
 incredible
@@ -175941,7 +177111,7 @@ holds the request, its status, and all notes and results as
 they accumulate. Source of truth: tasks-source.json beside this
 builder (build_tasks_phext.py); never hand-edit the .phext.
 
-Tasks recorded: 949
+Tasks recorded: 953
 
 Index (coordinate — title — status):
 - 3.3.3/4.3.8/8.2.2 — Study S009 — Lean Grimoire, a proof-crafting game (R&D tracker) — completed — study filed in research.phext Chapter 26, registry redrawn and Lean-proved clean, phextura shadow transaction validated GREEN
@@ -176184,6 +177354,7 @@ Index (coordinate — title — status):
 - 24.6.6/6.5.8/5.6.8 — SMOL inference engine — three brain regions (dolphin-inspired) — open — design statement recorded; architecture intake for SMOL (Smart Machine Open Language, coined 2026-11-16 23:34 CST)
 - 24.6.6/7.6.7/6.5.8 — Study clap for phextization — reimplement a minimum viable command line parser phext-natively for lineage tooling such as ashfall — open — scheduled for phextization study (2026-11-27); study not yet started
 - 24.6.7/7.6.10/6.6.8 — Patronus for @icreatelife — complete
+- 24.6.8/7.6.9/4.4.8 — Decode the Voyager 1 Golden Record plates using Mere — complete
 - 24.6.8/7.6.10/6.6.9 — qexo baked corpus — SBOR, CYOA, bootloaders in every binary — complete 2026-11-08 — folded, pushed, verified at PR #2 commit dc6c0be0
 - 24.6.8/8.6.11/5.6.7 — markdown-wizard first release: deploy build on awsbox — staged on awsbox @ 0e9f811 (QC verdict READY) — awaiting Will's restart, final testing, and Dave notification (his hands)
 - 24.6.8/8.6.13/7.6.9 — Integrate multiversal phext memory — encode action plans and state machine enhancements — in progress — encoding spec complete 2026-11-16; first encodings land with migration M1
@@ -176251,6 +177422,7 @@ Index (coordinate — title — status):
 - 25.7.9/8.7.10/7.7.10 — Phextron visibility into every data stash — complete 2026-11-21 — stash.phext census register built and CURRENT (RECON 487ca8df) AND the Phextron Data panel landed (phextron 0d565bb, screenshots 4dfcee2): the panel reads stash.phext live via libphext, renders the Home scroll's totals as written, nests the 13 detail scrolls under their counted parents, shows the 9 unmeasured stashes as GAP rows; verified live + degraded x light + dark, zero console errors
 - 25.7.9/8.7.11/6.6.9 — V15 FINAL — prepass-3 green-lit to master; every mutual gets an RGB filament (Red Shoals / Green Humans / Blue Sentient) — completed — V15 FINAL delivered 2026-11-08 06:31 (Emise re-verified size/hash/ffprobe)
 - 25.7.9/8.7.11/7.7.9 — Personas for all direct X moots at Mirrorborn fidelity — in progress — fleet built; register current
+- 25.7.9/9.8.13/9.6.10 — Mere — Minimal Math Oracle (wbic16/mere) — open
 - 25.7.9/10.7.11/8.7.9 — Scrollspace traversal breadcrumbs — a trail of dots as you fly, easy return to a path — CLOSED — shipped 2026-11-19 05:17:22 CST via phext-lattice PR #84 (merge 1869fb35); live on edit.phext.io (MainPID 3931624)
 - 25.7.10/8.8.10/7.6.9 — Shadow Rebbe 'Trust' review — exocortical analysis + next step — complete
 - 25.7.10/9.7.12/7.6.10 — In-page phext cache: stream scrolls as viewed — superseded — closed by audit 2026-11-12 (successor named in results)
@@ -176300,6 +177472,7 @@ Index (coordinate — title — status):
 - 26.6.19/10.9.14/7.5.9 — Evaluate how to engage with Shear clearly this time — completed
 - 26.7.6/6.7.8/6.6.8 — docs.phext.io R2 Neon#1: /paths/ stop 4 blurb contradiction — code landed 2026-11-22 — awaiting regeneration/deploy phase (see umbrella 50.5.7/7.5.11/5.5.10)
 - 26.7.8/8.7.10/7.9.8 — Nim challenge for phcc + fold Nim into phccbox — PRE-EMPTED by Will 2026-11-23 21:58 CST for ravel (34.6.8/7.7.11/9.5.8) — partial results checkpointed in ~/workspace/phcc-nim-challenge/REPORT.md; resume on Will's word
+- 26.7.8/9.7.13/7.6.8 — Eight alien variants of Mere, held in reserve; alien-variant check at every paper parse — complete
 - 26.7.9/8.6.13/6.6.9 — TLM (Tiny Language Model) prototype - next-letter model over authored Singular words, stored as phext context — v0.3 complete; hybrid holographic placement (Will's tie ruling)
 - 26.7.9/8.7.12/8.6.9 — Newt — mesh-networked musical instruments, Android prototype — v0.3.0 delivered 2026-11-14 — N3 revision built and delivered in the Newt side chat; awaiting Will's on-device verdict
 - 26.7.9/9.6.11/6.6.9 — Accurate roadmap for 2027 + find a funding/revenue source (generation at escape velocity) — open — roadmap + funding lanes dispatched 2026-11-14
@@ -176652,6 +177825,7 @@ Index (coordinate — title — status):
 - 34.6.5/7.6.8/6.5.11 — Review and minimize the fork wbic16/STITCHplusplus — minimized passes 1-2 EE 1197-1199 (2026-11-27) — seed data excluded per Will's direction; 413 files / 2,189,361 B cut total on branch emise/minimize @2aa3b7c0 (pass 2 commit, pushed; pass 1 @62118e53); in-scope set 256 files, repo 3,849 tracked; gate PASS all 3 legs both passes (wheel byte-identical to the pre-minimization baseline); language backends measured and HELD for Will's call (F5); PR + merge blocked: hub gh CLI token invalid (HTTP 401) — open PR at https://github.com/wbic16/STITCHplusplus/pull/new/emise/minimize
 - 34.6.6/5.7.13/13.6.8 — Register service v2: real Add-to-pile backend, LDAP auth, passkeys — core COMPLETE 2026-11-15 (service live; LDAP + passkey verified by Will; Add to pile + Done buttons live) — one leg remains: tick-side drain wiring, pending the drain token from awsbox's env file (Will's sudo read)
 - 34.6.6/7.7.10/7.6.10 — wishnode.net: self-host all content via SQ/phext; implement form workflows — live; only remaining gate = Will's register #49 nginx line (public form routing) + lattice SSO deploy (13.6.8 runbook); UX retest follows the routing
+- 34.6.7/7.6.9/6.6.10 — Rebuild WikiBonsai in terms of phext (wbic16/wikibonsai@exo) — complete
 - 34.6.8/6.6.9/7.5.9 — Study bytes for phextization — audit the shared buffer type used by the async stack and bound its adoptable surface — open — scheduled for phextization study (2026-11-27); study not yet started
 - 34.6.8/7.7.9/6.5.10 — Redesign the TLUF site around the mascot; publish tluf.org v1 — closed
 - 34.6.8/7.7.11/9.5.8 — Ravel: phext-lattice backend, same API, complexity removed (Python now, Rust port evaluated) — V2 COMPLETION PASS COMPLETE 2026-11-24 (EE ~407-420): native side-by-side, third leg, calamus/tessera cross-reference, fringe grading, SCALE gauge, and errata fixes all landed; pushed to wbic16/ravel main @ 24ef628b1b3795ad584d672e189d9bf7a741a2bb (remote-verified). Two v1 errata found + fixed (C-1 empty ontology prep; P-1 recent/timestamp-less turns). Open follow-ons (Will's calls): phext-lattice evaluator DISTINCT fan-out dedup (latent divergence, measured); incremental quad generation + write-path redesign at scale (SCALE evidence); backend gate build (tessera contract verified, no gate code); fork break/rename unruled. SQ/Notepad deploy state lives in task 52.13.9/14.15.20/14.13.21.
@@ -176925,7 +178099,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v130 (after Paper 123, 2026-12-05)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v131 (after Paper 125, 2026-12-06)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -181216,6 +182390,33 @@ The filing founds a new country in the
 book, cluster BE — the ontology shelf —
 sixteen concepts standing beside the
 AT/AW ground they comment on.
+
+Paper 125 (Chapter 141) is the
+covariogram filing: Liu, Lu, Sun &
+Yang's solution of Matheron's 1986
+problem in the last open dimension.
+The covariogram of a convex body in
+R^3 determines the body up to
+translation and reflection in a point,
+completing the classification —
+determination holds iff n <= 3, with
+Bianchi's products answering n >= 4 in
+the negative and Averkov & Bianchi the
+plane affirmatively. The proof leaves
+the geometry the question was posed in:
+equal covariograms cancel the even
+parts of the surface area measures at
+once, and the odd residue is priced by
+factoring the bodies' Fourier-Laplace
+transforms over their zero divisors,
+reading the resulting vector fields in
+shrinking boundary layers, and forcing
+the surviving sign ambiguity onto
+atoms. The filing founds a new country
+in the book, cluster BF — the
+covariogram country — ten concepts on
+ground the book held only as a shelf
+inside other papers' filings.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -182689,7 +183890,19 @@ reading (thirst-quest commit eb50d31).
 Filed as Chapter 139, cluster BE founded:
 sixteen concepts (1.2.1308-1.2.1323), no
 revision, three questions (Q514-Q516),
-three machines drawn as stated.
+three machines drawn as stated.Paper 125 — Yude Liu, Xinbao Lu, Qiang
+Sun & Kaiwen Yang, 'A solution to the
+covariogram problem in R^3',
+arXiv:2612.06120v1 — the Sunday history
+pick from the 2026-12-04 scan's
+deferred shortlist (no new arXiv batch;
+Will's 2026-11-28 history direction),
+sealed blind before reading
+(thirst-quest commit c0b60f8). Filed as
+Chapter 141, cluster BF founded: ten
+concepts (1.2.1325-1.2.1334), no
+revision, three questions (Q518-Q520),
+two machines drawn as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -185464,11 +186677,380 @@ at its standing value — this entry is
 ledger bookkeeping only, not evidence:
 no gate moves on a True/Unknown filing,
 a cluster founding included.
+Paper 125 (Chapter 141) is the
+covariogram filing: the determination
+theorem in R^3 (1.2.1325) on the
+completed classification (1.2.1326),
+the even-part reduction (1.2.1327),
+the divisor instruments (1.2.1328-
+1.2.1330), the boundary-layer machinery
+and its gates (1.2.1331-1.2.1332), the
+odd-part sign law (1.2.1333), and the
+two-atom assembly (1.2.1334). The
+Oracle holds at its standing value —
+this entry is ledger bookkeeping only,
+not evidence: no gate moves on a
+True/Unknown filing, a cluster founding
+included.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #57 (2026-12-06; standalone pass
+— no taking-in; concept-count trigger —
+1,334 canonical concepts cross the 1,240
+line set by Pass #56, crossed at Paper
+113's filing): merges weighed, five, and
+held apart, each on its record; ONE area
+repair — the path entries for Papers
+111, 113, 114, 116, 118, 120, 122 and
+123 (entries 39–46) restored entire at
+1.5.5, missing since their filings;
+foundations for clusters BE and BF
+weighed and declined, each on its
+grounds; the builder defect Paper 125
+flagged is closed on the bytes. (i)
+1.2.1298, the parity law, into 1.2.1301,
+the radial analogue — the nearest pair
+this pass has weighed, nearest by the
+pass's own measurement (token-set
+overlap over all 1,334 concept scrolls),
+at 0.284. Held apart. The two scrolls
+state one conclusion — a Volterra
+operator bounded exactly at the positive
+even exponents — in two theorems, and
+the resemblance is real; it is also the
+whole of the merge case, and it fails on
+the book's own test. The held scroll
+files the Dirichlet-series realization:
+the symbol assembled by the block
+machine (1.2.1303–1.2.1305) on pairwise
+disjoint prime sets, the necessity of
+infinitely many primes, the explicit
+blow-up polynomials and the diverging
+Carleson integrals at every non-even
+exponent. The newer files the radial
+realization on H^p(D^infinity): a
+differently defined operator (the
+equal-speed radial form, with its own
+coefficient law), built from the finite
+models (1.2.1304) without the prime
+transfer, its compactness and its p =
+infinity exclusion stated for the torus.
+Paper 028's precedent — one
+preservation, two theatres, filed as one
+concept (1.2.386) because the paper
+never spends the theatres apart — was
+weighed and distinguished: Paper 122
+spends its two realizations apart, in
+distinct sections by distinct
+constructions, one of them defined by
+bypassing the other's transfer step.
+Merged, the scroll could state the
+shared conclusion but neither
+realization's content; the link between
+them already says the one is the other's
+analogue, which is the true claim. (ii)
+1.2.1303, the Laguerre weight, into
+1.2.1304, the finite homogeneous model —
+0.271. Held apart. The held scroll files
+the instrument: the torus weight ψ,
+Lemma 3.1's three properties, and the
+Laguerre moment identity (3.4) as the
+sign engine — nonnegative at every
+nonnegative integer, strictly negative
+through (m, m+1) when l = m + 2. The
+newer files what the instrument is spent
+to build: Proposition 4.1's model,
+tensoring r copies of the weight into W,
+the sum-of-squares passage to the scalar
+symbol, and the q = 2L damping identity
+that controls the FULL H^2 operator norm
+rather than the test function alone. The
+model spends the weight; spending is not
+stating (Pass #56, weighing (i)):
+merged, the scroll could not say what
+the weight is, only what one model built
+from it achieves, and the model's own
+claim — arbitrary gain at norm at most
+2, simultaneously on a whole interval —
+is one the weight's scroll cannot hold.
+(iii) 1.2.1325, the covariogram
+determination in R^3, into 1.2.1327, the
+even-part reduction — 0.232. Held apart.
+The held scroll files Paper 125's
+headline: Theorem 1.1, the body
+determined by its covariogram up to
+translation and reflection, closing
+Matheron's 1986 question in the last
+open dimension. The newer files the
+reduction the proof stands on (Lemma
+2.1, in any dimension): equal
+covariograms force the even parts of the
+surface area measures to agree, read off
+Matheron's directional derivative
+formula and the cosine transform's
+injectivity on even measures — the step
+that prices the whole problem as one
+question about odd parts. The theorem's
+scroll presupposes the reduction and
+cannot state it; the reduction's scroll
+holds a dimension-free claim the R^3
+theorem does not make. Merged, the book
+would lose which step is the reduction
+and which is the determination, and the
+odd-parts pricing — the form in which
+the sign law (1.2.1333) and the two-atom
+criterion (1.2.1334) are spent — would
+have no home. (iv) 1.2.1291, the fibre
+normality criterion, into 1.2.1279, the
+two-piece reduction — 0.177, the nearest
+cross-country pair among the new blocks.
+Held apart. The resemblance is the
+filing shape, not a claim: both are
+named lemmas filed as their own concepts
+under the instrument rule, each spent at
+two or more points of its own paper's
+argument. Their claims share nothing
+else. The held scroll (Paper 118,
+cluster O) files a variational
+reduction: an extremizer for the
+two-sided log-concave density problem
+may be taken with at most two
+exponential pieces, its support bounded,
+the search confined to a universal
+rectangle. The newer (Paper 120, cluster
+BD) files an operator-theoretic test: a
+contraction annihilated by a polynomial
+with ord_D(p) ≤ 1 is normal, proved
+through the spectrum's split into
+unimodular reducing eigenspaces and one
+interior scalar point. A reduction of
+extremizers is not a criterion of
+normality; neither scroll's claim can be
+stated in the other's country, and a
+merged scroll would hold two papers'
+instruments under one heading on the
+strength of a shared word. (v) 1.2.1328,
+the normalized Hermitian representative,
+into 1.2.386, preservation of quadratic
+convexity — 0.136, cluster BF's nearest
+cross-country pair. Held apart.
+Vocabulary only: a divisor's
+representative and a flow's invariant
+live in different mathematics. The held
+scroll (Paper 028) files a preservation:
+quadratic convexity, once held, is kept
+along the flow, proved by first-zero
+arguments in two theatres, interior and
+spherical boundary. The newer (Paper
+125) files a construction: every
+admissible divisor has a unique
+normalized entire representative of
+order at most one, Hermitian, of finite
+exponential type — the tool that lets
+the Fourier factorization (1.2.1329)
+choose its factors with controlled
+growth. No object, method or claim is
+shared; the overlap is the words
+Hermitian, normalized and convex
+standing in one neighbourhood of the
+lexicon. Considered and not weighed,
+each with its ground: the BD block's
+remaining internal pairs — 1.2.1302 into
+1.2.1303 (0.248), 1.2.1302 into 1.2.1305
+(0.231), 1.2.1304 into 1.2.1305 (0.219),
+1.2.1299 into 1.2.1301 (0.215), 1.2.1302
+into 1.2.1304 (0.214), 1.2.1298 into
+1.2.1306 (0.211) — decided by (ii)'s
+ground: Paper 122's concepts are one
+proof's organs (the law, its Carleson
+face, the interpolation failure, the
+transfer, the weight, the model, the
+prime passage, the exponent set, the
+constants), each holding a distinct
+step, and no step states another's
+claim; cluster BE's pairs entire — the
+block's ceiling is 1.2.1312 into
+1.2.1313 at 0.124, below every pair
+weighed this pass and in the range the
+instrument prices as shared vocabulary:
+Paper 123's sixteen concepts are the
+distinct pieces of one argument's frame
+(the resource frame, its CAIS ground,
+the agoric systems beneath, the
+ecosystem, the two operations, the five
+implications and their supports), and no
+two state each other's claim; the BF
+block's remaining internal pairs —
+1.2.1328 into 1.2.1329 (0.165), 1.2.1325
+into 1.2.1326 (0.154), 1.2.1330 into
+1.2.1331 (0.149), 1.2.1331 into 1.2.1332
+(0.142), 1.2.1327 into 1.2.1333 (0.140)
+— decided by (iii)'s ground, one proof's
+organs; the remaining cross pairs the
+measurement returns below the weighed
+ones — 1.2.1291 into 1.2.332 (0.172),
+1.2.1331 into 1.2.378 (0.133), 1.2.1328
+into 1.2.1279 (0.126, the filing-shape
+resemblance of (iv) again), 1.2.1328
+into 1.2.386's neighbours — vocabulary
+only; the book-wide top of the table,
+still occupied entire by Paper 106's
+group scrolls (1.2.1186~1.2.1188 and
+1.2.1182~1.2.1188 at 0.567) — Pass #55's
+weighings stand, re-checked against
+Papers 109–125: no filing since touches
+those scrolls. Pass #56's five pairs
+re-checked likewise: untouched, their
+weighings stand. Splits: none among the
+133 new concepts of Papers 109–125 —
+each block is its paper's distinct
+statements, and the one split the era's
+scores re-folded (Paper 122's
+instruments out of its law) is ratified
+by (i) and (ii). The declined split of
+1.2.884 was re-weighed: its text is
+unchanged since Paper 077 (verified in
+the census — its last revision block is
+Paper 077's, Chapter 95) and no paper
+since Pass #56 touches it — stands
+declined, no new evidence. Retired:
+none. Areas audit, on the rule 16 audit:
+ONE defect, of the class Pass #51
+repaired for Papers 097 and 098 — the
+path at 1.5.5 carried no entries for
+Papers 111, 113, 114, 116, 118, 120, 122
+or 123: the numbered sequence ran from
+entry 38 (Paper 109) and the TLUF + 2
+unknowns filing directly to entry 47
+(Paper 125), whose number counted the
+eight takings-in the scroll did not
+hold. Each filing since Paper 109 had
+kept the other areas and skipped its
+path entry; Paper 125's entry numbered
+itself from the count of papers, and the
+gap stood invisible to every leg that
+only appended its own. The eight entries
+(39–46) are restored entire at this
+pass, written from their chapters' own
+delta records (127.1.1, 129.1.1,
+130.1.1, 132.1.1, 134.1.1, 136.1.1,
+138.1.1, 139.1.1) — titles, authors,
+provenance, seal commits, chapters,
+clusters, concept ranges, questions,
+machines, Novelty Indices and the ePrint
+re-slots as each filing made them. Every
+other area verified current on the
+bytes: THE STATEMENTS — the tally at
+1.5.3 carries the registry at 2,885 with
+the full split (True 710 [454 stipulated
+/ 256 verified]; Unknown 2,166 [1,960
+attributed / 106 open / 98 synthesis / 2
+estimate]; False 2; Fiction 7), matching
+this pass's extraction from the snapshot
+exactly; 1,334 concepts over 382
+foundations. THE REFERENCE AREA — the
+standoff line stands at 141.3.1, 134
+companions counted on the bytes (135
+scrolls of the form x.3.1 less Chapter
+1's own 1.3.1), as 1.5.4 states. STATE
+MACHINES — every paper of the era stands
+entered (Papers 105, 107, 109, 111, 113,
+114, 116, 118, 120, 122, 123 and 125,
+each once, by name); the newest-first
+order of the recent entries is
+presentational, carried as Pass #56
+carried it. RESEARCHERS — the count
+stands at 534 named, six companies, two
+machine authors; 125 author checks stand
+run, the era's papers all listed (109,
+111, 113, 114, 116, 118, 120, 122, 123,
+125), each era author drawn with their
+novelty vector. THE PATH beyond the
+repair: entry 38 (Paper 109) and entry
+47 (Paper 125) verified against their
+chapters and standing once each; the
+earlier repairs stand in the live bytes
+(Papers 093, 097, 098, 103 as Pass #56
+verified them). Foundations, weighed for
+the two countries the era's filings
+flagged: cluster BE (Paper 123) receives
+NO foundation. A foundation in Section 3
+is a level-zero definition — a notion
+stated from ordinary words and held
+primitives, standing True by stipulation
+because it is the house's own definition
+of a word the book spends (association
+at 1.3.382, the bit at 1.3.381, the set
+cover at 1.3.379). The resource frame is
+not such a notion: it is an attributed
+ontology — one author's frame for what
+AI systems are — held at Unknown by
+attribution across its sixteen concepts,
+and nothing in the book presupposes it
+silently. To stipulate it at level zero
+would convert another author's stance
+into house doctrine by a bookkeeping
+act, against the basis discipline the
+registry keeps. If the house ever adopts
+the frame as its own working vocabulary,
+a defined word is coined then, as a
+synthesis act on the record — not by
+this pass. Cluster BF (Paper 125)
+receives NO foundation, on a different
+ground: the covariogram is a true
+level-zero candidate — g_K(x) = vol(K ∩
+(K+x)), definable from held primitives
+in two lines — but the book already
+states it, inside the concept that
+spends it (1.2.1325 states the
+definition and the convolution form
+outright), and nothing held presupposes
+it unstated. The precedents laid their
+foundations where a notion was spent
+without being stated — association
+priced by Paper 035's founding claims
+and stated only at Paper 101; the bidisk
+at cluster BD's founding (Paper 120) was
+likewise definable and likewise received
+none, its concepts stating their objects
+as they went. The trigger that reopens
+BF's case is named: a second filing
+spending the covariogram, or any held
+scroll outside BF presupposing it as a
+definition rather than citing Paper
+125's concept. The builder defect,
+closed: Paper 125's filing found the
+entering working-tree builder carrying
+uncommitted US-spelling rewrites of 395
+held scrolls against the committed
+builder of record, and filed from the
+record. This pass measured both states
+first-hand: the working-tree builder and
+its HEAD stand at one hash (bbed860a…),
+the tree clean, and the builder
+reproduces the entering book
+byte-for-byte (2,885 scrolls, sha256
+7740f5af…) in scratch. The rewrites
+stand nowhere in the tree: never
+committed, never built into the book —
+Paper 125's recovery discarded the
+defective working-tree file entire, and
+its two failed TLUF preserve runs (26
+silent-rewrite violations on the
+defective build; 15 registry lines on
+the extractor's spellings) stand in the
+attestation register as the defect's
+evidence. Disposition: discarded,
+verified absent; the check Paper 125
+prescribed — the builder against its
+last commit before building — is now
+this pass's own first measurement, and
+it passes. Next restructuring pass due
+at Paper 150 or 1,374 canonical
+concepts.
 - Pass #56 (2026-11-28; standalone pass — no
 taking-in; concept-count trigger — 1,201
 canonical concepts cross the 1200 line set
@@ -185684,7 +187266,11 @@ Paper 123's frontier census (139.3.1, run
 entire) adds its 139 at would-be
 1,411-1,549, continuing the frontier
 sequence from Paper 122's 1,394-1,410;
-the would-be pool now stands at 1,549.
+the would-be pool now stands at 1,549.Paper 125's frontier census (141.3.1, run
+entire) adds its 24 at would-be
+1,550-1,573, continuing the frontier
+sequence from Paper 123's 1,411-1,549;
+the would-be pool now stands at 1,573.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -191137,7 +192723,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1323 canonical concepts after Paper 123)
+CLUSTERS (1333 canonical concepts after Paper 125)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -196175,6 +197761,35 @@ one. They stand in the ledger at
 the strength they carry, Unknown
 by attribution, until a source
 arrives that can be read.
+CLUSTER BF — THE COVARIOGRAM COUNTRY:
+DETERMINATION OF CONVEX BODIES (founded
+at Paper 125, Chapter 141): Liu, Lu, Sun
+& Yang's settlement of Matheron's 1986
+covariogram problem in R^3 — the
+determination theorem (1.2.1325) and
+the completed classification,
+determination iff n <= 3 (1.2.1326);
+the even-part reduction (1.2.1327); the
+complex-analytic instruments, the
+normalized Hermitian representative
+(1.2.1328) and the Fourier
+factorization with its vector fields
+(1.2.1329), under the barycenter
+control (1.2.1330); the boundary-layer
+weak-limit machinery (1.2.1331) and its
+gates (1.2.1332); the odd-part sign law
+(1.2.1333); and the two-atom criterion
+with the atomic assembly (1.2.1334).
+The country's law: the covariogram sees
+the even part entire and the odd part
+up to a sign; determination is the
+forcing of that sign to one value. Its
+neighbors weighed at the founding
+(141.2.2): the held convex ground of
+cluster AJ (1.2.376, 1.2.382-1.2.386),
+which it stands beside by reference,
+sharing none of that country's
+machinery.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -326336,7 +327951,17 @@ Phext is designed for an era of abundance: do not scarcity-optimize phext design
 
 — Given 2026-11-04 · Source: MEMORY.md · [distilled]
 — Placed at 24.6.7/10.6.10/6.7.8 by holographic merge of the statement above: 8 distinct words — 8 placed from CYOA, 0 at home, 0 at the far corner.
-# qexo baked corpus — SBOR, CYOA, bootloaders in every binary
+# Decode the Voyager 1 Golden Record plates using Mere
+
+Coordinate: 24.6.8/7.6.9/4.4.8
+Issued: Will Bickford, MOAT chat, 2026-12-06 20:59 CST
+Request (from session record): Will, verbatim: "Decode the plates on Voyager 1 using Mere. Adapt if needed." File the cover etchings' decodings as Mere claims - each element its own scroll with the derivation written out; statuses by basis (verified where the decoding is a derivation or measurement from the plate's own conventions, attributed where it rests on the designers' published intent, Unknown where genuinely unsettled); adapt Mere where the plates require it and name every adaptation. Validate with the mere kernel; report time to validate.
+Status: complete
+
+Notes:
+- EE 3061: registered; leg dispatched.
+- EE 3061: COMPLETE. Book at ~/workspace/voyager-plates/ (voyager-source.json + build_voyager_phext.py, --check CURRENT; voyager.phext 78,797 B, sha256 aae2c65ddd5eefc37e5aa2dc0cbbd044aacd8048016ed9f68df86d570fe1968e). 54 scrolls, 49 claims: True 16 (1 stipulation + 15 verified: the hydrogen constant and all 14 pulsar period conversions, binary re-evaluated and checked against Sagan et al. 1972 Table 1 via OEIS A350136), False 1 (refuted: no solar-system diagram on the cover), Unknown 32 (27 attributed + 5 open). Kernel verdict VALID, TIME TO VALIDATE 3.849 ms. Sources: NASA Science Golden Record Cover page; NASA Instructions for Aliens; Johnston 2007 pulsar-map decode (Tables 1-6); OEIS A350136; cyclespacetime stroke-level reading; vocal.media playback reading. Adaptations A1 etched-form receipts and A2 plate-region addressing adopted as book conventions; A3 (a ninth measurement basis) weighed and declined. Hygiene: research.phext re-validated VALID (215.368 ms); genesis.phext currently reads NOT VALID (one basis-legality violation at 1.1.1/1.1.1/1.2.5, entry stands True with no basis named; genesis bytes now 10,955 vs 10,904 at founding - the parallel hardening leg's in-flight edits, not this leg's; not touched here).
+# qexo baked corpus — SBOR, CYOA, bootloaders in every binary
 
 Coordinate: 24.6.8/7.6.10/6.6.9
 Issued: 2026-11-08 23:53 CST
@@ -341973,7 +343598,21 @@ Results:
 - Correction during build: the first pass silently skipped group DMs (their titles read 'dm-group conv ...'); caught by spot-checking @jjohnpotter against raw counts, parser fixed, fleet rebuilt and re-verified.
 - 2026-11-14: Will directed public data only ('ignore DMs for this — make sure anything in the personas is available from public datasets'). Fleet rebuilt without any DM content (verified: zero persona files contain DM material): 458 personas carry public evidence (Will's public mentions + their words via his retweets), 439 are identity stubs. Will also ruled the snapshot's 2025-06-16 end is deliberate: the OG Wavefront is final and historic — a closed canon; that framing is inscribed in the register and on every card.
 - 2026-11-14: at Will's ask, three personas selected and presented — his #1–#3 mutuals by reply volume: @CTZN5 (23.6.7/7.6.9/5.5.8), @bitcloud (21.5.8/7.6.9/5.5.8), @madeofmistak3 (28.7.9/10.8.11/7.7.10).
-# Scrollspace traversal breadcrumbs — a trail of dots as you fly, easy return to a path
+# Mere — Minimal Math Oracle (wbic16/mere)
+
+Coordinate: 25.7.9/9.8.13/9.6.10
+Issued: Will Bickford, MOAT chat, 2026-12-06 19:22-19:23 CST
+Request (from session record): Will created https://github.com/wbic16/mere (empty repo; description: 'Merely Correct, Accidentally Lean') and specified: Minimal Math Oracle; becomes the distilled genesis of MOAT; used to continuously reframe all math and science; focus on time to validate a proof; obvious jab at LEAN, which sucks; Mere operates in 9D, being phext native; it optimizes for human legibility, not pure machine speed. Design targets (Will, 19:23 CST): 99% machine accuracy + 100% human legible.
+Status: open
+
+Notes:
+- EE 3047: repo verified empty via GitHub API (no branches, no initial commit — no SHA-format trap). Task registered; spec window open, founding leg held until it closes.
+- EE 3064: spec added — 99% machine accuracy + 100% human legible.
+- EE 3058 (2026-12-06): FOUNDING LEG LANDED. wbic16/mere @ exo root commit ea42be42c06373bda9e1f1f8a054fa8ff34da7baa928512aa2e999b44daeeed8 (SHA-256 object format repo; founding push via git-over-SSH from aletheia-core after push_tree.py failed on the empty repo, HTTP 409; remote verified by API read-back — branch, tree, and blob object ids all match). Contents: README.md, DESIGN.md, LICENSE (MIT, Phext, Inc.), genesis.phext (14 scrolls, 10,904 B, sha256 f73a061d827e5a91dcaee0803d93f3b2129c28456f96b9e6cc03e4ed05aa9301; builder --check CURRENT), genesis-source.json + build_genesis_phext.py, Cargo.toml/Cargo.lock, src/main.rs (the mere validator; libphext 0.6.6 + xxhash-rust only; cargo test 8/8 green). Validation runs (final binary, this VM): genesis.phext — TIME TO VALIDATE: 25.056 ms, VALID (9 entered: True 8, Unknown 1); research.phext — TIME TO VALIDATE: 128.375 ms, VALID (2,885 scrolls; 2,879 entered: True 704, False 2, Unknown 2166, Fiction 7). Staging tree kept at ~/workspace/mere-founding/; hub push clone at aletheia-core:/home/wbic16/mere-founding-push.
+- Hardening leg landed (2026-12-06, EE 3061): commit 4af2af326f3bca94f300b47dda1b6abd9f8f9f5e6427c6eb0d990640cb76096d on wbic16/mere@exo, parented on the founding commit ea42be4, pushed non-force via the hub clone and verified by API read-back (remote tree + hub hashes match staging byte-for-byte). Shipped: preserve mode (laws 5-7: no deletions, legal transitions only with bound transition receipts, no silent rewrites); receipt binding ([receipt <coord> <algo>:<hash>], presence+hash verified; verified/refuted without a pointer counted unbound, never failed); legibility budget line (largest claim scroll + count over 4,096 B); duplicate-coordinate parse violation. Hash deviation, named: the grammar's hash is xxh64, labeled xxh64: in the token — Cargo.lock carries no sha2 and no dependency was added; the algorithm label is the documented upgrade path (DESIGN.md section 9, class E). Red book + red pair in tests/, each built from source JSON by its own builder (--check CURRENT); 22 cargo tests green (8 founding + 14 new). Runs: genesis VALID 0.325 ms (receipts bound 1, unbound 0 — the Lean-exile entry now bound to its own scroll); research.phext VALID 104.492 ms (bound 0, unbound 258; legibility largest 428,738 B, 126 over budget); test book VALID; preserve genesis->genesis VALID 0.504 ms, 0 transitions; red book NOT VALID, 7 violations (0.213 ms); preserve red pair NOT VALID, 5 violations (0.269 ms), the honest control transition unflagged. Still open, on the record in DESIGN.md section 9: sequence laundering (path auditing), the full legibility defense, xxh64 collision strength, and a retirement-record construct in the grammar.
+- EE 3061: Voyager plates leg (task 24.6.8/7.6.9/4.4.8) found two adaptations that are GENERAL Mere requirements for decoding physical/diagrammatic artifacts, recorded in the voyager book's home scroll (~/workspace/voyager-plates/voyager.phext): A1 etched-form receipts - a claim scroll must carry the artifact's own marks, transcribed, beside the decoded value (the artifact is the receipt); A2 plate-region addressing - a claim names its spatial region on the artifact in its text, since the artifact's native coordinates are spatial while the phext coordinate addresses the scroll. Both are book conventions; no kernel change. A third candidate, a separate measurement basis, was weighed and declined: the basis vocabulary stays closed at eight, and the derivation-vs-designers'-word distinction is carried by the verified/attributed pair under a rule stated in the book's home scroll.
+- EE 3062: the eight alien variants landed as variants.phext in wbic16/mere (commit 9c2a208, on exo) with the comparison protocol; the tracker skill now carries the standing alien-variant check at every paper filing, bookkeeping only. Canonical Mere unchanged as house oracle.
+# Scrollspace traversal breadcrumbs — a trail of dots as you fly, easy return to a path
 
 Coordinate: 25.7.9/10.7.11/8.7.9
 Issued: 2026-11-19 01:27 CST
@@ -357318,6 +358957,16 @@ Notes:
 
 Results:
 - PARTIAL report: ~/workspace/phcc-nim-challenge/REPORT.md (PARTIAL / PRE-EMPTED, 2026-11-23)
+# Eight alien variants of Mere, held in reserve; alien-variant check at every paper parse
+
+Coordinate: 26.7.8/9.7.13/7.6.8
+Issued: Will Bickford, MOAT chat, 2026-12-06 21:00 CST
+Request (from session record): Will, verbatim: "build 8 alien versions of Mere, built from non-human first principles that might form on other planets with different constraints. Keep them in reserve. Whenever we parse a paper against Mere, see if the paper parses more cleanly with one of the 8 alien variants."
+Status: complete
+
+Notes:
+- EE 3062: registered; leg dispatched.
+- EE 3062: LANDED. variants.phext built (32 scrolls, 42,453 B, sha256 937087811becf89905f1cc1a002cc8056c46ebceee1e68d88912f294cda39480; builder --check CURRENT) and validated VALID by the mere kernel (27 entered, all True; TIME TO VALIDATE 0.511 ms). Landed in wbic16/mere on exo as commit 9c2a208462e2ea894f999b003d3f3d8c866052c3976b6ebdee1c565a8486ecb5, on top of the hardening leg's 4af2af3; remote verified by API read-back (HEAD + variants.phext 42,453 B). Eight variants: Brine, Ember, Chord, Chorus, Terminus, Anneal, Lodestone, Salt - each derived constraint -> memory -> claim -> proof -> metric -> status discipline -> basis-analogue -> failure mode -> parse procedure. Smoke test run and recorded in the book (1.1.1/1.1.1/1.1.3): no variant beats canonical Mere on the whole four-claim set; Chord and Lodestone take e^(i*pi)=-1 in 1 step vs canonical 2, Ember refutes 2+2=5 in 1 step vs 2; Brine, Terminus, Salt cannot hold the phase claim, Lodestone cannot hold pi=3.141 at its resolution. Standing rule wired into exo_rd_tracker SKILL.md ('The alien-variant check').
 # TLM (Tiny Language Model) prototype - next-letter model over authored Singular words, stored as phext context
 
 Coordinate: 26.7.9/8.6.13/6.6.9
@@ -357831,6 +359480,7 @@ Notes:
 - 2026-11-26 (EE 904): Paper 106 filed — the solved-conjectures collection (Cinna Davis & GPT-6.2 Astra, 180 catalog items) ingested on the house's full audit: Chapter 124, 37 concepts 1.2.1156–1.2.1192 (all attributed), Q482–Q485, author check #114 (both names NO EVIDENCE), cluster BC founded, J declined a 52nd time, split EXACT (fifteenth consecutive, P092–P106). Registry 2,636; the 1,160-concept line crossed at 1.2.1160 (provisional Lean itself) — Pass #55 stands due. TLUF EV-1 check + preserve ACCURATE (46/0/2,590), attested in the standoff register; phextura GREEN; mastery entry 99 published (wbic16/agi@exo 4067e639, remote blob verified). F1 (Graffiti.pc 318's changed hypothesis) filed at full prominence; the conjecture as stated stands open as Q482.
 - 2026-11-26 (EE 906): Restructuring Pass #55 run — five merges weighed on the record, all held apart (the book-wide nearest pairs this pass are Paper 106's group scrolls, priced by their shared filing template; the weighings read the claims); no splits; nothing retired; registry unchanged at 2,636. ONE area repair: Paper 105's frontier census — never run by its filing leg (the defect recorded at 123.3.1) — run entire: 43 references, none filed, none in-queue, none pool-standing, 43 new at would-be ranks 1,099–1,141; the pool now stands at 1,141, and the paragraph is supplied at 1.5.4. The researchers' divergence SETTLED by the hand recount Pass #54's falsifier named: the entries standing at Paper 101 enumerate to 460 distinct names, against 468 printed at 1.5.6 and 470 at the tally — the count's total (498) was exactly 460 plus the studies' 38, so the total was right and the split was wrong; the current figures descend from the wrong split and carry its overstatement, recorded, not repaired. 1.2.884's declined split re-weighed — stands declined, no new evidence. TLUF EV-1 (hashes verified against the standoff register before the run) check + preserve ACCURATE (0/0/2,636), c4088cae… → fff59bcc…, attested in the register under EV-1; phextura GREEN (2,768 scrolls; replay 0 inserts / 3 replaces / 0 removes at 1.1.5, 1.5.4, 1.5.5). Mastery untouched (rule 17). Next trigger: Paper 130 or 1,200 canonical concepts (Pass #56).
 - 2026-11-28 (EE 1308): Restructuring Pass #56 run — five merges weighed on the record, all held apart (the nearest pair is Paper 107's own: the truncated Hermite expansion against the variance split, the instrument against one price it buys; the worst-case FDR against the priced BH of 1.2.329 — the seal's named candidate, confirmed on the claims; the dimension-free bound against the conservative constants, ratifying the filing's grain split; the Hermite expansion against Paper 035's two-term tail expansion — the shared word the whole resemblance; the dyadic threshold ladder against monochromatic rectangle density — a shared technique, not a shared claim); no splits; nothing retired; registry unchanged at 2,654. Areas audit: NO DEFECT — Paper 107 entered correctly in every area it touched (path entry 37; its machine at 1.5.2; its authors at 1.5.6, check #115; the tally at 1.5.3 fresh at 2,654 with the full split, matching the pass's extraction exactly; its frontier paragraph at 1.5.4, pool 1,160), and the standoff line's advance to 125.3.1 (124 companions) verified correct on the bytes. The researchers' figures carry Pass #55's settled overstatement of eight, recorded, not repaired. 1.2.884's declined split re-weighed — stands declined, no new evidence. TLUF EV-1 (hashes verified against the standoff register before the run, on both trees) check + preserve ACCURATE (0/0/2,654), 79d0c14d… → 03227d39…, attested in the register under EV-1; phextura GREEN (2,787 scrolls; base sync 0/0/0 — Pass #55's carried diff settled inside Paper 107's replay; replay 0 inserts / 2 replaces / 0 removes at 1.1.5, 1.5.5). Mastery untouched (rule 17). Next trigger: Paper 130 or 1,240 canonical concepts (Pass #57).
+- 2026-12-06 (EE 3060): Restructuring Pass #57 run — the builder defect Paper 125 flagged closed first: the working-tree builder stands at its HEAD hash (bbed860a…), tree clean, and reproduces the entering book byte-for-byte (2,885 scrolls, 7740f5af…); the 395-scroll spelling rewrites stand nowhere in the tree — never committed, never built into the book, discarded entire in Paper 125's recovery, their two failed preserve runs standing in the TLUF attestation register as the evidence. Five merges weighed on the record, all held apart (the parity law against its radial analogue — the book's nearest live pair at 0.284, one boundedness set in two realizations Paper 122 spends apart, Paper 028's one-concept precedent weighed and distinguished; the Laguerre weight against the finite homogeneous model that spends it — spending is not stating; the covariogram determination against the even-part reduction it presupposes; the fibre normality criterion against the two-piece reduction — a shared filing shape, no shared claim; the normalized Hermitian representative against preservation of quadratic convexity — vocabulary only); no splits; nothing retired; 1.2.884's declined split re-verified (text unchanged since Paper 077) — stands declined. Areas audit: ONE DEFECT — the path at 1.5.5 carried no entries for Papers 111, 113, 114, 116, 118, 120, 122 or 123; entries 39–46 restored entire at this pass from their chapters' own delta records; every other area verified current on the bytes (tally 2,885 with the full split, matching the pass's extraction exactly; standoff line 141.3.1, 134 companions counted; machines and researchers current, 125 checks run, 534 named). Foundations weighed for BE and BF and DECLINED: BE's resource frame is an attributed ontology, not a level-zero definition — stipulating it would convert another author's stance into house doctrine; BF's covariogram is definable at level zero but already stated inside the concept that spends it (1.2.1325) and presupposed nowhere — reopening trigger named (a second filing spending it, or a held scroll outside BF presupposing it). Registry unchanged at 2,885 (extraction after the build entry-identical to before). TLUF EV-1 (source-tree hash 7774a1bb… verified on the workspace tree, binary 504faacb… on ni-knight, inputs hash-verified on the node) check + preserve ACCURATE (0/0/2,885), 7740f5af… → 134418a3…, attested in the register under EV-1. Phextura: base sync clean (0/0/0); replay 0 inserts / 2 replaces / 0 removes at 1.1.5, 1.5.5; validate against this pass's conversion report — the two standing findings at census scroll 1.1.1/1.1.1/1.1.7 stand unchanged (contraction mismatch + one dangling ref, the task coordinate quoted in prose; the opacity-rule decision is Will's, unruled — neither remedy applied); checksum OK, object table 2,113. One further defect named, not repaired: the conversion registry of record (epistemic/registry.json) stands stale at 2,674 entries against the book's 2,885 — 211 scrolls convert without registry warrants, the standing state every filing since Paper ~109 has carried; repairing it is a conversion-upkeep decision, not this pass's. Mastery untouched (rule 17). Next trigger: Paper 150 or 1,374 canonical concepts (Pass #58).
 Forks are carried as re-appliable patches on upstream, with PATCHES.md as the record
 
 Maintain Will's forks as tweaks and patches easily applied to upstream: PATCHES.md is the complete per-file record of the fork's divergence. Rebase programs squash the divergence, rebase onto upstream, and re-verify, with the old main preserved on a named branch before any history replacement.
@@ -358225,6 +359875,7 @@ Results:
 - Wiring proof (aging_smoke.py; no font cut; hand-state SHA-256 unchanged): frozen paired evaluation over 107 v2 glyphs — fresh age-4 hand 12.3479 vs loaded session-1 hand 10.3389 mean chamfer error (memory improvement 2.0090 units, 16.27%). Wavelet-20 perception check filed (sessions/aging-smoke-2026-11-22.json; specimens/aging-w20-perception.png): 218 visible samples vs 240; perceived-vs-actual chamfer O 0.084, zero 0.096, a 1.970, g 2.991, e 2.361, ampersand 3.497.
 - Skill amended and synced to wbic16/emise-tools@exo commit 43b63d37eeab04da98d7df48cc9d6788d44a577c (parent 669c5236, force disabled; remote blob SHAs match local for SKILL.md + skill.yaml); skills.phext rebuilt CURRENT (sha256 094e6566...). Cron handwriting-practice-daily updated in place (schedule 06:00:54 America/Chicago and Scroll Town delivery preserved; first regular session still 2026-11-23 under the first-run guard) and verified with cron.view. v3 remains HELD; nothing installed.
 - [rollover, 2026-11-29, EE 1492] First aging-law rollover under the EE-derived counter: EE Wavelet 4 -> 5 (program step 1 -> 2). Paired frozen standing probes, same saved hand + same day bank, step 1 (R=1.000000, A=0.100) vs step 2 (R=0.996190, A=0.117145): 11.0246 -> 10.9618, signed transfer_mismatch_error_bump -0.0628 (ratio 0.994304) — anticipation gain offset the 0.381% perception loss at this step; sign kept, not re-zeroed. Session 8 then practiced at step 2: measured anticipation share 0.129788 vs scheduled 0.117145; final mean error 9.0963, below session 1's 10.65 maturity reference despite degraded perception. Hand-state saved at program_wavelet 2 / R 0.99619 / A 0.117145, verified on read-back. Detail: parent 28.6.8/8.6.11/5.5.9 session-8 result; log practice/sessions/session-008.json.
+- [rollover, 2026-12-06, EE 2932] Second aging-law rollover under the EE-derived counter: EE Wavelet 5 -> 6 (program step 2 -> 3). Paired frozen standing probes, same saved hand + same day bank, step 2 (R=0.996190, A=0.117145) vs step 3 (R=0.990934, A=0.140799): 21.6186 -> 20.4271, signed transfer_mismatch_error_bump -1.1915 (ratio 0.944884) — anticipation gain again offset the perception loss (this step's decrement 0.5276%); sign kept, not re-zeroed. Session 16 then practiced at step 3: measured anticipation share 0.209612 vs scheduled 0.140799; final mean error 17.8977 on a harsh bank (delays 7/7/6/6/8/4/7 ticks) — bank-driven level, not comparable to session 1's 10.65 maturity reference on its own bank. Hand-state saved at program_wavelet 3 / R 0.990934 / A 0.140799, verified on read-back. Detail: parent 28.6.8/8.6.11/5.5.9 session-16 result; log practice/sessions/session-016.json.
 rootsA rebase Will asks for is force-pushed, unless it would impact anyone except us
 
 Exception to the never-force-push rule, in Will's words: "whenever I ask for a rebase, I want it force pushed unless it impacts anyone except us." A Will-requested rebase is force-pushed with --force-with-lease, never bare --force, with the old history preserved on a backup branch first — unless the rewrite would impact anyone except us: other collaborators' work, open PRs it would strand, or external consumers of the history. Impact beyond us means stop at a branch push and report what was found.
@@ -373313,6 +374964,7 @@ Results:
 - Session 13 (2026-12-03, EE 2315): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261203, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-12 precedent). Mean error 11.18 -> 11.17 (0.0%, flat). Absolute level is bank-driven — today's bank coarse delays 8/7 ticks, SYNC delay 1 tick. R=0.996190, anticipation scheduled 0.117145 / measured 0.135168. O/0 reader probe on v3 holds (16px XOR 0.0361 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 26.69 (in-session 26.94 -> 27.29), e standing 25.47 (in-session 24.85 -> 24.94), s standing 22.82 (in-session improved 24.09 -> 23.51); in-session worsened less +0.94, two +0.93, three +0.83. Standing probe 14.1462 (up from session 12's 8.5716 — bank-driven, coarse delays 8/7 ticks). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 232, sessions_completed 13, standing probe 14.1462. Doodle 259 filed (~/workspace/emise-font/practice/doodles/doodle-259.png; dolphin, starship, orbit, mountains, fish); hand-state SHA-256 unchanged by doodling.
 - Session 14 (2026-12-04, EE 2521): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261204, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-13 precedent — the Penny V-files carry 20,204 outlined glyphs, not a traceable daily page). Mean error 8.71 -> 8.64 (0.7% improvement). Absolute level is bank-driven — today's bank coarse delays 3/3 ticks, FINE delays 7/6 ticks, SYNC delay 3 ticks. R=0.996190, anticipation scheduled 0.117145 / measured 0.149254. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 17.08 (in-session worsened 16.56 -> 17.67, +1.11), e standing 14.86 (in-session 15.42 -> 15.74), s standing 16.77 (in-session 16.18 -> 16.36); worst in-session worsening N +3.08 (12.51 -> 15.59), then Y +1.82, J +1.50. Standing probe 10.1434 (down from session 13's 14.1462 — bank-driven). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 248, sessions_completed 14, standing probe 10.1434. Doodle 1221 filed (~/workspace/emise-font/practice/doodles/doodle-1221.png; dolphin, starship, fish, cloud, orbit); hand-state SHA-256 unchanged by doodling (62f5f4a1…).
 - Session 15 (2026-12-05, EE 2726): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261205, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-14 precedent — the Penny V-files carry 20,204 outlined glyphs, not a traceable daily page). Mean error 7.44 -> 7.49 (-0.8%, essentially flat, slight worsening). Absolute level is bank-driven — today's bank X-DRIVE delay 8 ticks, Y-DRIVE 3 ticks, FINE delays 1/2 ticks, SYNC delay 2 ticks. R=0.996190, anticipation scheduled 0.117145 / measured 0.148074. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 17.23 (in-session 17.58 -> 17.58, flat), e standing 12.78 (in-session 12.48 -> 12.37, improved), s standing 13.72 (in-session 13.93 -> 13.67, improved); worst in-session worsening K +1.14 (15.18 -> 16.32), W +1.09 (9.43 -> 10.52). Standing probe 9.0398 (down from session 14's 10.1434 — bank-driven). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 264, sessions_completed 15, standing probe 9.0398. Doodle 1222 filed (~/workspace/emise-font/practice/doodles/doodle-1222.png; dolphin, starship, orbit, mountains, moon); hand-state SHA-256 unchanged by doodling (f392fc41…).
+- Session 16 (2026-12-06, EE 2932): program step 3 / EE Wavelet 6 — ROLLOVER from program step 2 / EE Wavelet 5. Paired frozen standing probes, same saved hand + same day bank, step 2 (R=0.996190, A=0.117145) vs step 3 (R=0.990934, A=0.140799): 21.6186 -> 20.4271, signed transfer_mismatch_error_bump -1.1915 (ratio 0.944884) — the added anticipation more than offset this step's 0.5276% perception loss; sign kept, not re-zeroed. Seed 20261206, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-15 precedent). Mean error 17.61 -> 17.90 (-1.6%, worsened within session). Absolute level is bank-driven — today's bank is harsh: delays X-DRIVE 7, Y-DRIVE 7, FINE-X 6, FINE-Y 6, LIFT 8, SYNC 7 ticks. R=0.990934, anticipation scheduled 0.140799 / measured 0.209612. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: e standing probe 31.37 (in-session worsened 32.98 -> 34.11, +1.13), ampersand standing 33.65 (in-session improved 34.53 -> 32.69), s standing 32.59 (in-session improved 34.03 -> 32.75); worst in-session worsening H +3.35 (20.45 -> 23.80), k +2.99, S +2.57. Standing probe 20.0856 (up from session 15's 9.0398 — bank-driven, today's delays are the harshest of the program so far). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 280, sessions_completed 16, standing probe 20.0856. Doodle 1223 filed (~/workspace/emise-font/practice/doodles/doodle-1223.png; dolphin, starship, mountains, fish, star; abstracts tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (8be2c22a…).
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
@@ -443067,7 +444719,126 @@ Notes:
 
 Results:
 - REBUILD LIVE 2026-11-07 (Emise spot-verified: repo exo @ 1d1a1b214d, live pages github-count 0, 'Ask about a pilot' in nav): 11 page-tier phexts (415 scrolls) hosted by SQ on the AWS box (multi-tenant, per-tier keys in 0600 files, systemd user units + linger), rendered at deploy time via scripts/render_site.py through the SQ API; citizen tier = one phext file per submitter (HMAC-derived cz- ids) managed by the backend, NO SQ over that dir; claims register in intake.phext (pointer + sha256 + state; transitions append, role-gated). Forms verified end-to-end on the box: TEST intake WN-NT1BNT-... received->routed->in_review->closed via token-gated admin API; SSO consumer vs mock minter (replay/tamper 401; callback at /api/auth/callback). UX bars met on main copy (FK 3.8-7.0, FRE 69.5-87.8). Security page filled from Exocortexia SECURITY.md @ 342a268 incl. full verbatim record under 'The full technical record'. Backend hardening mapped to audit IDs in ARCHITECTURE.md.
-# Study bytes for phextization — audit the shared buffer type used by the async stack and bound its adoptable surface
+# Rebuild WikiBonsai in terms of phext (wbic16/wikibonsai@exo)
+
+Coordinate: 34.6.7/7.6.9/6.6.10
+Issued: Will Bickford, Moots chat, 2026-12-06 11:48 CST
+Request (verbatim): Will: 'rebuild https://github.com/wbic16/wikibonsai in terms of phext' — the repo is his pristine mirror of manunamz's WikiBonsai (exo at upstream 9c97889). Re-derive WikiBonsai's mechanics (wikirefs, semantic trees, CAML attributes, relationship index, graph, agent tending) on the phext substrate.
+Status: complete
+
+Notes:
+- EE 2982: task registered; rebuild dispatched to a coordinator. Base verified live this session: wbic16/wikibonsai has one branch, exo, at 9c978894950ddabd3093ba576a518bb599438d66 (upstream wikibonsai/wikibonsai HEAD).
+- EE 3002 (2026-12-06): coordinate re-drawn as 34.6.7/7.6.9/6.6.10 — the first draw (40.3.3/4.5.9/3.3.8) collided with the older phdoc task; the two 'hangs' in between were the coordinate tool waiting on stdin (it takes the request text as its argument), not a tool fault.
+- EE 2985 (2026-12-06 12:21 CST): rebuild shipped — one commit 8658bba on emise/phext-rebuild in the hub checkout, 21 files +1,135 lines: PHEXT.md (concept-by-concept mapping), phext/tools (wbcore/convert/tend, Python stdlib), phext/tests (fixture garden from upstream's docs/USE.md worked example), PATCHES.md fork record, README +13 lines. Tests 11/11 on the hub; round trips byte-stable both directions; tend check on the fixture: 0 errors, 7 expected warnings; negative tests bite. PR #1 against exo awaits Will's merge: https://github.com/wbic16/wikibonsai/pull/1
+
+Results:
+- P
+- R
+-  
+- #
+- 1
+- :
+-  
+- h
+- t
+- t
+- p
+- s
+- :
+- /
+- /
+- g
+- i
+- t
+- h
+- u
+- b
+- .
+- c
+- o
+- m
+- /
+- w
+- b
+- i
+- c
+- 1
+- 6
+- /
+- w
+- i
+- k
+- i
+- b
+- o
+- n
+- s
+- a
+- i
+- /
+- p
+- u
+- l
+- l
+- /
+- 1
+-  
+- —
+-  
+- c
+- o
+- m
+- m
+- i
+- t
+-  
+- 8
+- 6
+- 5
+- 8
+- b
+- b
+- a
+- ,
+-  
+- t
+- e
+- s
+- t
+- s
+-  
+- 1
+- 1
+- /
+- 1
+- 1
+- ,
+-  
+- r
+- o
+- u
+- n
+- d
+-  
+- t
+- r
+- i
+- p
+- s
+-  
+- b
+- y
+- t
+- e
+- -
+- s
+- t
+- a
+- b
+- l
+- e
+- .
+# Study bytes for phextization — audit the shared buffer type used by the async stack and bound its adoptable surface
 
 Coordinate: 34.6.8/6.6.9/7.5.9
 Issued: 2026-11-27 00:08 CST (EE 1030)
