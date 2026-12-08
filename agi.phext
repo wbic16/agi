@@ -12,13 +12,13 @@ preserve the displaced text in the annex, logged below.
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
 - 1 skills (skills.phext): sha256 a26cf276105f…, 2237824 bytes, 515 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 91d01d2725b0…, 4370717 bytes, 954 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 2 tasks (tasks.phext): sha256 453114efe760…, 4372126 bytes, 954 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 134418a3a0cf…, 6713002 bytes, 2871 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 83113bcfc26d…, 6765894 bytes, 2896 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 14984 (incl. this Home)
+Merged scrolls: 15009 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2826,6 +2826,20 @@ this entry is ledger bookkeeping only,
 not evidence: no gate moves on a
 True/Unknown filing, a cluster founding
 included.
+Paper 127 (Chapter 143) is the
+spherical cap filing: the cap
+comparison theorem (1.2.1336) on its
+threshold pair (1.2.1337), the ridge
+equilibrium (1.2.1338), the critical
+BBL inequality and reflection
+interpolation (1.2.1339-1.2.1341), the
+two transfer instruments (1.2.1342-
+1.2.1343), and the consequence fan
+(1.2.1344-1.2.1349). The Oracle holds
+at its standing value — this entry is
+ledger bookkeeping only, not evidence:
+no gate moves on a True/Unknown
+filing, a cluster founding included.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3380,6 +3394,59 @@ the nearer one. No entering drift: the
 seal's basis (registry 2,864, concepts
 1,323) was the live book entering,
 verified first-hand.
+
+Paper 127 (2026-12-07), a Monday listings
+pick — a fresh arXiv batch (343 new
+submissions; the scan's triage partial at
+120 of 415 abstracts after 429 stops, the
+gap on the scan record); post-sample — the
+sample stands closed with its verdict
+FALSE, and this scoring is the instrument's
+continuing record, not a reopening. Sealed
+blind (thirst-quest commit 7b7ffde): 11 new
+concepts [7, 16], 0 revisions, Index
+0.0082 [0.0052, 0.0119], axis probability
+0.08, links 8 within / 3 across, 3
+questions. As it fell: 14 new concepts
+(1.2.1336-1.2.1349, cluster BG founded;
+the 1.2.1335 slot inscribed as a
+reservation concept scroll for the blocked
+ePrint paper), 0 revised, no axis, Index
+14/1347 = 0.0104 on the sealed basis
+(14/1349 = 0.0104 on the book's ledger
+denominator). The Index miss is 0.0022 and
+the count miss +3 — BOTH intervals
+covered: the skim underpriced the
+corollary fan by three, the abstract's
+'some consequences' naming one theorem
+where the paper files six consequence
+sections at the grain rule's grain. The
+rolling mean of the Index miss over the
+last ten scored papers moves to 0.0026
+(before 0.0024, after 0.0026 — the new
+0.0022 displaces a zero at the window's
+head and the mean rises slightly). The nulls on this paper,
+by the same script: Index errors N1
+0.0396, N2 0.0296, N3 0.0429 (the skim
+beats all three; N3 is the global-mean
+fallback — cluster BG was founded by this
+paper, so no same-cluster past exists in
+the paired log). Count errors N1 56.16,
+N2 1.47, N3 2.95 — N2 and N3 both beat
+the skim's count error of 3 this pass.
+Axis Brier: skim 0.0064 on the sealed
+0.08; N1 0.0025, N2 0.0014, N3 0.0400 —
+the nulls beat the skim on axis this
+pass, the 0.08 residual having priced a
+re-reading that did not occur. The
+coarser sensitivity filing (11 new, Index
+0.0082) lands on the Index point exactly
+(miss 0.0000) and inside both sealed
+intervals — the coarser grain was the
+nearer one, the reverse of Paper 125.
+No entering drift: the seal's basis
+(registry 2,885, concepts 1,333) was the
+live book entering, verified first-hand.
 tile
 aphantasiaoccasionally
 totally
@@ -40219,6 +40286,469 @@ pair, to which the criterion applies
 (after replacing L by -L if the class
 is U-). Source: Paper 125, Lemma 5.1
 and Section 5.
+# 1.2.1335 — RESERVED: the blocked ePrint ingestion's concept slot
+
+This scroll is a reservation, not a concept.
+The concept slot 1.2.1335 is held for the
+blocked Will-posted ePrint ingestion
+(Liu, Zhang & Ren, 'A Deterministic
+Subexponential-time Algorithm for the
+Discrete Logarithm Problem', ePrint
+2026/3020), whose source PDF remains
+blocked behind the ePrint fetch challenge
+(record at thirst-quest/p112/BLOCKED.md).
+Nothing of that paper is filed here and
+no claim of it stands in this scroll. The
+reservation is inscribed — mirroring the
+concept reservation at 1.2.1324 and the
+chapter reservations — so that the slot is
+held in the book, not only in the log. At
+Paper 127's filing the ePrint ingestion
+re-slots to Paper 128 / Chapter 144, its
+reservation concept at 1.2.1350 and its
+concepts from 1.2.1351.
+# 1.2.1336 — Farber's spherical cap conjecture, proved: the simplex leaves least uncovered (Theorem 1.1)
+
+The paper's main theorem (Theorem 1.1):
+let 3 <= N <= D+1, U = (u_1,...,u_N) unit
+centers on S^{D-1}, h_U(x) = max_i <u_i,x>,
+and F_{U,D}(t) = sigma{h_U <= t} the
+uncovered fraction at threshold t. Then
+for every U and every t in [-1,1],
+F_{U,D}(t) >= F_{Delta_N,D}(t): D+1
+congruent caps cover the largest area,
+at every angular radius simultaneously,
+when their centers form a regular
+simplex — Farber's 1968 conjecture
+(thesis [7], Conjecture 3'), proved here
+for N = D+1 and extended to the whole
+range 3 <= N <= D+1. At a fixed t the
+simplex is the unique maximizer, up to
+orthogonal maps and relabeling, exactly
+on the window of 1.2.1337. The proof
+reduces to the intermediate range
+(1.2.1337), prices a minimizer by its
+ridge weights (1.2.1338), and identifies
+it by reflection and interpolation
+(1.2.1340-1.2.1341). Its consequences
+run through two transfer instruments
+(1.2.1342-1.2.1343) to Gaussian maxima,
+decoding, testing, mean width, ball
+unions, circumscribed simplices and
+transitive graphs (1.2.1344-1.2.1349).
+Source: Paper 127, Theorem 1.1 and
+Section 1.
+# 1.2.1337 — the packing and covering thresholds t_P, t_C, and the intermediate range
+
+The two thresholds that bound the
+theorem's hard range (Section 2.1).
+t_P = sqrt((N-2)/(2(N-1))), the packing
+threshold: cap interiors are disjoint
+iff c_ij <= 2t^2-1; Delta_N packs for
+t >= t_P and attains the sum of the
+individual areas, and at t_P every
+maximizer packs, forcing all
+c_ij = -1/(N-1); above t_P noncongruent
+perturbations still pack, so uniqueness
+fails there. t_C = 1/(N-1), the covering
+threshold: full coverage at t > 0 needs
+tB inside conv{u_i}, hence N = D+1, and
+barycentric summation gives (N-1)t <= 1
+with equality at t_C forcing the regular
+simplex; Delta_N covers for t <= t_C.
+Between them lies the intermediate
+range — 0 < t < t_P, with t > t_C when
+N = D+1 — where every configuration has
+overlapping cap interiors and an open
+uncovered patch, and where Farber's
+obstruction lives: for D >= 4 the
+triple-overlap threshold
+t_3 = sqrt((D-2)/(3D)) exceeds t_C, so
+triple overlaps coexist with uncovered
+directions at the proposed optimizer
+and pairwise areas no longer determine
+the union area. The uniqueness window
+of Theorem 1.1 is exactly t in [t_C,t_P]
+(D = N-1) and t in (0,t_P] (D > N-1).
+Source: Paper 127, Section 2.1.
+# 1.2.1338 — ridge weights and the PSD equilibrium UW = 0 (Lemma 2.1, Proposition 2.2, Lemma 3.1(1))
+
+The first-variation instrument
+(Section 2.2). For the uncovered
+polyhedron P = intersection of
+{d_i >= 0}, d_i(x) = t - <u_i,x>, with
+facets F_i, the ridge weights are
+W_ij = H^{D-2}(F_i and F_j and B) /
+sqrt(1-c_ij^2) for i != j (0 for
+antipodal centers) and
+W_ii = -sum_{j!=i} c_ij W_ij — eq. (2.2).
+Lemma 2.1: along a differentiable path
+of centers the weights are continuous
+and d/dh |S^{D-1}| F_{U(h),D}(t) =
+sum_{i<j} W_ij(h) c'_ij(h); at a
+minimizer, UW = 0. Proposition 2.2: at
+a minimizer W is positive semidefinite
+and nonzero, and the graph of active
+pairs (W_ij > 0) is connected — a
+closest pair is always active, and the
+second-order expansion in a normal
+direction gives W >= 0. Lemma 3.1(1)
+adds the ridge identity the reflection
+argument spends: for an active pair,
+W_ij^2 = W_ii W_jj — equality in
+Cauchy-Schwarz on the ridge, proved at
+1.2.1340-1.2.1341. The weights are the
+prices at which a minimizer's ridges
+push against each other; the whole
+identification of the maximizer is read
+off their equilibrium. Source: Paper
+127, Sections 2.2 and 3.
+# 1.2.1339 — the critical Borell–Brascamp–Lieb inequality and its equality case
+
+The comparison engine of the proof
+(Section 3.3): the Borell–Brascamp–
+Lieb inequality at its critical
+(endpoint) exponent. On the projective
+chart of 1.2.1340 the measure is
+dmu(z) = xi(z)^{-n} dH^n(z) /
+(t|u_i-u_j|), n = D-1, whose density's
+(-1/n)-power is a constant times the
+affine height xi — exactly the critical
+case, in which BBL gives, for Minkowski
+combinations, mu((1-lambda)X + lambda Y)
+>= min{mu(X), mu(Y)} — eq. (3.5). With
+the height factor E(A) = e^{-m(A)/w}
+built from the relative mass, this
+yields E(C_gamma) <= E(M) <=
+(1-lambda)E(A) + lambda E(A') —
+eq. (3.4) — so q(theta) = E(C_theta)
+is convex in the interpolation
+parameter. The equality case is spent
+as hard as the inequality: the chord
+slope between the endpoint derivatives
+(1.2.1340) gives a/w <= r <= w/b while
+positive semidefiniteness gives
+w^2 <= ab; hence ab = w^2, q is affine,
+and the interpolation is exact,
+C_theta = (1-theta)C_0 + theta C_1 —
+eq. (3.6). Source: Paper 127,
+Section 3.3 (Borell [5]; Brascamp &
+Lieb [6]; Gardner [10], cited in place).
+# 1.2.1340 — projective reflection and the facet interpolation C_theta (Sections 3.1-3.2)
+
+The reflection instrument. R_ij is the
+linear reflection in (u_i-u_j)^perp,
+exchanging u_i, u_j and the facets
+F_j, F_i; R_ij fixes u_k iff
+c_ik = c_jk — eq. (3.1). On H_i the
+reflection acts by R x = x -
+(s/(1-c))(u_i-u_j) with s = d_j on H_i,
+and every other wall moves in
+proportion to the same s:
+d_k(Rx) = d_k(x) + delta_k s,
+delta_k = (c_ik-c_jk)/(1-c). Dividing
+by s gives the projective coordinate
+z = x/s on the affine plane
+Pi = {<u_i-u_j, z> = 1} with height
+xi(z) = <u_i,z>/t = 1/s, in which wall
+velocity is constant. The interpolated
+facet family C_theta = K and
+(intersection over k != i,j of
+{ell_k + theta delta_k >= 0}),
+0 <= theta <= 1, joins the images of
+F_i and B and of (RF_j) and B. Its
+bookkeeping is the relative mass
+m(A) = integral of (1_A - 1_{C_0}) dmu
+and the endpoint fluxes
+m'_0 = W_ij - W_ii, m'_1 = W_jj - W_ij
+— eq. (3.3) — read off the equilibrium
+UW = 0 of 1.2.1338. The interpolation
+is the path along which the critical
+BBL inequality (1.2.1339) is spent.
+Source: Paper 127, Sections 3.1-3.2
+(the ridge variation and projective
+reflection appear in the authors'
+earlier preprint [20], cited in place).
+# 1.2.1341 — spherical-contact rigidity and the identification c_ij = -1/(N-1) (Lemma 3.1(2), Section 3.5)
+
+The equality case turned into symmetry
+(Sections 3.4-3.5). At a spherical
+contact |z| = xi(z) of an interpolated
+facet, strict convexity of the ball
+forces the representing endpoints to
+coincide with the contact point. If an
+active ridge F_i and F_k crosses the
+sphere, projecting ridge points onto
+the moving wall produces a spherical
+contact on that wall for small
+theta > 0, forcing delta_k = 0, i.e.
+c_ik = c_jk: the reflection R_ij fixes
+the third center u_k — Lemma 3.1(2).
+The identification then runs in both
+span cases. Full span (r = D, so
+D = N-1): W = vv^T is rank one, all
+pairs are active, and the star of
+reflections at a vertex outside B gives
+every transposition fixing all other
+centers. Deficient span (r < D): along
+a spanning tree of the active graph,
+Lemma 3.1(1) forces W = vv^T with
+v > 0 and every ridge reaching outside
+B, and Lemma 3.1(2) applies edge by
+edge. Either way the transpositions
+generate all permutations, so all
+c_ij = c; the Gram matrix
+(1-c)I + c 11^T is singular, giving
+1+(N-1)c = 0 — every minimizer is the
+regular simplex, unique up to
+orthogonal transformation. Source:
+Paper 127, Sections 3.4-3.5.
+# 1.2.1342 — Gaussian radius conditioning: the sphere-to-Gaussian transfer (instrument)
+
+The transfer instrument of Section 4.1.
+Write a Gaussian vector as G = R Theta
+with radius R = |G| independent of the
+direction Theta; conditioning on
+|G| = r turns the distribution of the
+maximum into a fixed-threshold
+spherical quantity — for a Gram
+realization Sigma of U, the conditional
+maximum has distribution function
+F_{U,N}(t/r) — so the cap comparison
+(1.2.1336) at every radius integrates
+to a comparison of Gaussian maxima.
+The same conditioning works for any
+G = R Theta with independent
+nonnegative radius R; it also gives
+that the nearest-center angle
+min_i arccos<u_i, Theta> is
+stochastically smallest at Delta_N, so
+the simplex minimizes every
+nondecreasing angular loss in
+expectation. Spent at Corollary 4.1
+(1.2.1344), the decoding identity and
+weak simplex inequality (1.2.1345), the
+mean-width value (1.2.1347), and, in
+eigenspace-projection form, the
+transitive-graph bound (1.2.1349).
+Source: Paper 127, Section 4.1.
+# 1.2.1343 — shell and layer-cake integration over concentric spheres (instrument)
+
+The second transfer instrument. A
+Euclidean or spherical configuration
+is met shell by shell: at radius r the
+covered (or cut) fraction is a
+fixed-threshold spherical quantity
+1 - F_{U,D}(tau(r)) — for ball unions
+tau(r) = (r^2+a^2-b^2)/(2ar) — and the
+cap comparison (1.2.1336) at every
+shell integrates, against the shell's
+own area element, to the volume or
+measure comparison. Its layer-cake form
+writes a decoding probability as
+P_c(p) = (1/N) integral over the
+superlevel radii b_s of the noise
+density of the ball-union volumes
+V_p(b_s) ds, so a comparison of volumes
+at every radius becomes a comparison
+of decoding probabilities. Spent at
+the ball unions and radial-noise
+decoding (1.2.1345, 1.2.1348), the
+circumscribed-simplex measures
+(1.2.1348), the spherical inball shells
+of Corollary 4.7 (1.2.1348), and the
+hyperbolic remark in the Klein model.
+Source: Paper 127, Sections 4.3-4.5.
+# 1.2.1344 — Gaussian maxima are dominated by the regular-simplex correlation (Corollary 4.1)
+
+Corollary 4.1: for N >= 3 and any
+centered jointly Gaussian
+(Y_1,...,Y_N) with unit variances,
+max_i Y_i is stochastically dominated
+by sqrt(N/(N-1)) * max_i (Z_i - Zbar),
+Z_i independent standard normal: the
+regular-simplex correlation matrix
+Sigma* (off-diagonals -1/(N-1)) is the
+least favorable correlation for a
+Gaussian maximum. At each positive
+threshold the distribution functions
+are unequal unless every off-diagonal
+covariance is -1/(N-1); in particular
+E max_i Y_i <= sqrt(N/(N-1)) E max_i
+Z_i with equality exactly at Sigma*.
+This is the Gaussian maximum formulation
+of [13, Conjecture 1.4], and the N = 2
+case is Mulgund's Gaussian maximum
+domination theorem [16], recovered in
+the text. It is the cap comparison
+(1.2.1336) read through radius
+conditioning (1.2.1342), and it is the
+load-bearing consequence for the
+testing prices of 1.2.1346 and the
+graph bound of 1.2.1349. Source:
+Paper 127, Corollary 4.1.
+# 1.2.1345 — the weak simplex inequality and radial-noise decoding (Corollary 4.4)
+
+The channel consequence. By the
+exponential-moment identity
+P_c(aU) = e^{-a^2/2} E e^{a M_Sigma} / N
+— eq. (4.1) — and monotonicity in the
+amplitude, Corollary 4.1 gives the weak
+simplex inequality: equal-energy
+signals at a regular simplex maximize
+the probability of correct decoding in
+isotropic Gaussian noise of any
+positive variance, uniquely up to
+orthogonal maps and relabeling —
+Shannon's question, through Rice [17].
+Corollary 4.4 extends it by the
+layer-cake instrument (1.2.1343): for
+equiprobable signals p_i and
+independent additive noise with density
+psi(|z|), psi nonincreasing, the
+simplex tuple p* = a Delta_N maximizes
+the optimal (maximum-likelihood)
+probability of correct decoding, and a
+nonregular tuple also maximizes it
+precisely when all pairwise distances
+are at least twice the noise's
+essential support radius. For N = D+1
+at equal norms this settles Farber's
+Conjectures 1, 2, 2' [7] and
+Conjectures 1.3, 2.1 of [1]; Farber's
+per-sphere Conjecture 3 is verified in
+the proof shell by shell. Source:
+Paper 127, Section 4.1 and
+Corollary 4.4.
+# 1.2.1346 — the sharp common cutoff, strong FWER control, and the marginal screening score test (Section 4.2)
+
+The testing consequences, spent under
+arbitrary correlations. Let t_alpha be
+the unique value with
+Pr(M_{Sigma*} > t_alpha) = alpha,
+M_{Sigma*} the regular-simplex maximum.
+Then the global test rejecting when
+max_i X_i > t_alpha has level alpha
+over ALL correlation matrices, t_alpha
+is the smallest such common cutoff, and
+rejecting H_i: mu_i <= 0 when
+X_i > t_alpha gives strong family-wise
+error rate control at alpha for every
+mean vector, in finite samples —
+Jin–Ke–Wang [21, Theorem 3] had stated
+this conditional on the Gaussian
+maximum domination that Corollary 4.1
+(1.2.1344) now supplies. The regression
+form: for Y = X beta + eps, fixed n x p
+design with unit-norm columns and
+eps ~ N(0, I_n), the cutoff at N = p
+gives a level-alpha global test from
+the largest marginal screening score
+max_j (X^T Y)_j, and exact alpha is
+attained by a regular-simplex design
+iff p <= n+1; the rank-restricted
+sharp bound for p > n+1 stands open
+at Q522. Source: Paper 127,
+Section 4.2.
+# 1.2.1347 — the regular simplex maximizes mean width, Euclidean and spherical (Corollaries 4.2 and 4.8)
+
+Corollary 4.2: for N >= 3 and
+D >= N-1, among polytopes in the closed
+Euclidean unit ball with at most N
+vertices, the inscribed centered
+regular (N-1)-simplex uniquely
+maximizes mean width, up to orthogonal
+maps — the Euclidean simplex mean
+width conjecture ([13, Conjectures 1.1
+and 1.4]; [12]). The value is
+w(conv Delta_N) = (2/E|G|) *
+sqrt(N/(N-1)) * E max_{i<=N} Z_i, from
+the derivative of the decoding identity
+at amplitude 0+ and radial
+independence: w(conv U) =
+2 E M_Sigma / E|G|. Corollary 4.8 is
+its spherical form, by polarity: among
+spherical d-simplices contained in
+B_o(b), 0 < b < pi/2, the regular
+simplex inscribed in the ball uniquely
+maximizes U_1, up to isometries fixing
+o, where 2U_1(K) is the probability
+that a uniform random great hypersphere
+meets K; polarity sends the inball
+problem (1.2.1348) to this price via
+U_1(K) = 1/2 - vol_d(K*)/vol_d(S^d).
+Source: Paper 127, Corollaries 4.2
+and 4.8.
+# 1.2.1348 — ball unions and circumscribed-simplex measures: the shell consequences (Corollaries 4.3, 4.5, 4.6, 4.7)
+
+The shell-integration (1.2.1343)
+consequences. Corollary 4.3: for
+2 <= N <= D+1 and b > 0, the volume of
+a union of open balls B(p_i, b) is at
+most that at p* = a Delta_N; for
+b >= b_P = a sqrt(N/(2(N-1))), half the
+simplex edge, equality holds precisely
+for regular tuples — [1, Conjecture
+2.1]. Corollary 4.5 (Tanner's spherical
+sections, [19, Conjecture 2]): for Q
+the intersection of D+1 closed
+half-spaces containing aB, the section
+areas satisfy s_Q(r) >= s_{T_a}(r) at
+every r > 0, T_a the regular
+circumscribed simplex. Corollary 4.6:
+for every locally finite
+rotation-invariant Borel measure mu,
+mu(Q) >= mu(T_a), with equality, when
+mu has an a.e.-positive density,
+precisely for orthogonal images of
+T_a — [1, Conjectures 3.3-3.4]; the
+radial density may be nonmonotone.
+Corollary 4.7 (the spherical inball
+problem): every spherical d-simplex
+containing B_o(a) has
+vol_d(S and B_o(R)) >=
+vol_d(T and B_o(R)) at every R, T the
+regular circumscribed simplex —
+Basit–Lángi's Problem 1 for d >= 4
+[2], Open Problem 2 of [4]. Source:
+Paper 127, Corollaries 4.3, 4.5,
+4.6, 4.7.
+# 1.2.1349 — independence in transitive graphs: the Harangi–Virág bound, its equivariant limit, and the vertex-transitivity boundary (Corollaries 4.9, 4.10; Proposition 4.11)
+
+The graph consequences. Corollary 4.9:
+for a nonempty finite simple d-regular
+arc-transitive graph, d >= 3, and every
+adjacency eigenvalue lambda < d, the
+invariant Gaussian eigenvector at
+lambda has strict local-maximum
+probability at least q_d(lambda) at
+each vertex, q_d(lambda) the
+positive-orthant probability of d
+centered unit-variance Gaussians with
+common correlation (d-2-lambda) /
+(2(d-1)); in particular
+alpha(G) >= |V| q_d(lambda_min). The
+proof projects a Gaussian onto the
+lambda-eigenspace and spends the
+domination of 1.2.1344 on the neighbor
+residuals. Corollary 4.10: on an
+infinite connected d-regular
+arc-transitive graph, for every eta > 0
+there is an equivariant random
+independent set from i.i.d. labels with
+Pr(v in I) >= q_d(lambda*) - eta,
+lambda* the bottom of the spectrum.
+Proposition 4.11 draws the boundary:
+the connected vertex-transitive graphs
+G_m = K_{31,31} (x) C_{2m+1} have
+degree 33, least eigenvalue arbitrarily
+close to -33, and independence ratio
+strictly below q_33(lambda_min) —
+vertex-transitivity alone does not
+carry the bound at a fixed degree,
+refuting the uniform form of [11,
+Conjecture 2.10]. Source: Paper 127,
+Section 4.6.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -46082,6 +46612,27 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 127 draws four new vectors and
+updates none in place. Jiashun Jin,
+Jiaming Li, Hu Tan and Jingming Wang
+(Chapter 143) — each drawn first at
+this filing from the delta-scroll
+basis (no earlier work in the book
+under any of the full names), then
+incremented by the filing's own, the
+whole of the work's increments carried
+by each author in full: True +2 (the
+house check at 143.1.3 and the author
+check at 143.1.6, the filing's two
+verified claims), Unknown +22
+(fourteen concepts attributed, three
+questions opened, and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the
+references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 22, Fiction 0.
 Paper 125 draws four new vectors and
 updates none in place. Yude Liu, Xinbao
 Lu, Qiang Sun and Kaiwen Yang (Chapter
@@ -48825,6 +49376,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/139.1.6 — Paper 123 author check #124: Krier -- no phext tie found on the held text entire; the author new to the book by full name entire; Drexler [28] and Miller & Drexler [80]-[81] cited in its place [verified]
 - 1.1.1/1.1.1/141.1.3 — Paper 125 house check: the record of the claims verified from the held text -- the bibliography counted at 24, the statements of Theorem 1.1, Lemmas 2.1, 2.2, 3.1, 3.2, 5.1 and Theorem 4.8 standing, the term scan and the filing arithmetic closing (41/41) [verified]
 - 1.1.1/1.1.1/141.1.6 — Paper 125 author check #126: Liu, Lu, Sun & Yang -- no phext tie found on the held text entire; the authors new to the book by full name entire; Matheron [21]-[22], Bianchi [4]-[9], Averkov & Bianchi [2]-[3] cited in place [verified]
+- 1.1.1/1.1.1/143.1.3 — Paper 127 house check: the record of the claims verified from the held text -- the bibliography counted at 21 on the source's bib entries, Theorem 1.1, Lemma 2.1, Proposition 2.2, Lemma 3.1, Corollaries 4.1-4.10 and Proposition 4.11 standing, the term scan and the filing arithmetic closing (46/46) [verified]
+- 1.1.1/1.1.1/143.1.6 — Paper 127 author check #128: Jin, Li, Tan & Wang -- no phext tie found on the held text entire; the authors new to the book by full name entire; Farber [7], Fejes Toth [8]-[9], Tanner [19], Harangi & Virag [11], Balitskiy, Karasev & Tsigler [1], Borell [5], Brascamp & Lieb [6] and the authors' own preprint [20] cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -50164,6 +50717,21 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1332 — 1.2.1332 — the vanishing criterion and the boundary comparison identity (Lemmas 4.4-4.5) [attributed]
 - 1.1.1/1.1.1/1.2.1333 — 1.2.1333 — the odd-part sign law (Theorem 4.8) [attributed]
 - 1.1.1/1.1.1/1.2.1334 — 1.2.1334 — the two-atom criterion and the atomic assembly (Lemma 5.1, Section 5) [attributed]
+- 1.1.1/1.1.1/1.2.1335 — 1.2.1335 — RESERVED: the blocked ePrint ingestion's concept slot [attributed]
+- 1.1.1/1.1.1/1.2.1336 — 1.2.1336 — Farber's spherical cap conjecture, proved: the simplex leaves least uncovered (Theorem 1.1) [attributed]
+- 1.1.1/1.1.1/1.2.1337 — 1.2.1337 — the packing and covering thresholds t_P, t_C, and the intermediate range [attributed]
+- 1.1.1/1.1.1/1.2.1338 — 1.2.1338 — ridge weights and the PSD equilibrium UW = 0 (Lemma 2.1, Proposition 2.2, Lemma 3.1(1)) [attributed]
+- 1.1.1/1.1.1/1.2.1339 — 1.2.1339 — the critical Borell–Brascamp–Lieb inequality and its equality case [attributed]
+- 1.1.1/1.1.1/1.2.1340 — 1.2.1340 — projective reflection and the facet interpolation C_theta (Sections 3.1-3.2) [attributed]
+- 1.1.1/1.1.1/1.2.1341 — 1.2.1341 — spherical-contact rigidity and the identification c_ij = -1/(N-1) (Lemma 3.1(2), Section 3.5) [attributed]
+- 1.1.1/1.1.1/1.2.1342 — 1.2.1342 — Gaussian radius conditioning: the sphere-to-Gaussian transfer (instrument) [attributed]
+- 1.1.1/1.1.1/1.2.1343 — 1.2.1343 — shell and layer-cake integration over concentric spheres (instrument) [attributed]
+- 1.1.1/1.1.1/1.2.1344 — 1.2.1344 — Gaussian maxima are dominated by the regular-simplex correlation (Corollary 4.1) [attributed]
+- 1.1.1/1.1.1/1.2.1345 — 1.2.1345 — the weak simplex inequality and radial-noise decoding (Corollary 4.4) [attributed]
+- 1.1.1/1.1.1/1.2.1346 — 1.2.1346 — the sharp common cutoff, strong FWER control, and the marginal screening score test (Section 4.2) [attributed]
+- 1.1.1/1.1.1/1.2.1347 — 1.2.1347 — the regular simplex maximizes mean width, Euclidean and spherical (Corollaries 4.2 and 4.8) [attributed]
+- 1.1.1/1.1.1/1.2.1348 — 1.2.1348 — ball unions and circumscribed-simplex measures: the shell consequences (Corollaries 4.3, 4.5, 4.6, 4.7) [attributed]
+- 1.1.1/1.1.1/1.2.1349 — 1.2.1349 — independence in transitive graphs: the Harangi–Virág bound, its equivariant limit, and the vertex-transitivity boundary (Corollaries 4.9, 4.10; Proposition 4.11) [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -51006,6 +51574,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/141.2.2 — 141.2.2 — Cluster ruling, Paper 125 [attributed]
 - 1.1.1/1.1.1/141.3.1 — 141.3.1 — References (24) and the frontier [attributed]
 - 1.1.1/1.1.1/142.1.1 — Chapter 142 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 126; inscribed at Paper 125's filing mirroring Chapter 140's reservation scroll; nothing of the paper is filed there [attributed]
+- 1.1.1/1.1.1/143.1.1 — Paper 127 delta: the spherical cap filing -- Farber's conjecture proved for 3 <= N <= D+1 with its uniqueness window; the threshold pair and intermediate range; the ridge-weight equilibrium; the critical Borell-Brascamp-Lieb inequality along the projective reflection interpolation, closed by spherical-contact rigidity; the radius-conditioning and shell transfer instruments; the consequence fan (Gaussian maxima, decoding, testing, mean width, ball unions and circumscribed simplices, transitive graphs) -- fourteen concepts (1.2.1336-1.2.1349), no held concept revised, no foundation laid, cluster BG founded, two claims by receipt (the house check at 143.1.3; the author check at 143.1.6), no queue rank, a Monday listings pick under a blind seal (thirst-quest commit 7b7ffde) -- FILED ON THE ENTIRE TEXT: arXiv holds no HTML for v1; the PDF held whole (paper.pdf) with the LaTeX source beside it -- the concept ledger reaching 1,349 scrolls (1,347 filed concepts plus the 1.2.1324 and 1.2.1335 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/143.1.2 — 143.1.2 — Formal core, Paper 127 [attributed]
+- 1.1.1/1.1.1/143.1.4 — 143.1.4 — Caveats, Paper 127 [attributed]
+- 1.1.1/1.1.1/143.1.5 — 143.1.5 — Open questions, Paper 127 (Q522-Q524) [open]
+- 1.1.1/1.1.1/143.2.1 — 143.2.1 — Synthesis: one comparison, seven countries [synthesis] [synthesis]
+- 1.1.1/1.1.1/143.2.2 — 143.2.2 — Cluster ruling, Paper 127 [attributed]
+- 1.1.1/1.1.1/143.3.1 — 143.3.1 — References (21) and the frontier [attributed]
+- 1.1.1/1.1.1/144.1.1 — Chapter 144 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 128; inscribed at Paper 127's filing mirroring Chapter 142's reservation scroll; nothing of the paper is filed there [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -55933,6 +56509,61 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 127's machines (Chapter 143): four
+machines drawn as stated. The ridge-weight
+first-variation machine — states: CENTERS
+MOVING (a differentiable path of distinct
+unit centers enters with t fixed), RIDGES
+WEIGHED (the ridge weights W_ij of eq.
+(2.2) are computed on the uncovered
+polyhedron), EQUILIBRIUM READ (at a
+minimizer UW = 0, W >= 0, and the active
+graph connected exit) — its gap: the
+machine prices an extremum it is handed;
+it does not find one, and outside the
+intermediate range it is not needed. The
+projective reflection–BBL interpolation
+machine — states: FACET REFLECTED (R_ij
+exchanges the two facets and fixes a
+third center exactly when c_ik = c_jk),
+CHART PROJECTIVIZED (the projective
+coordinate z = x/s makes every wall move
+by parallel translation), MASSES COMPARED
+(the critical BBL inequality orders the
+relative masses along C_theta), EQUALITY
+READ (the affine case forces the exact
+interpolation and the ridge identity
+W_ij^2 = W_ii W_jj) — its gap: the machine
+runs one ridge at a time; the global
+identification needs the transpositions
+of every active ridge composed. The
+radius-conditioning transfer machine —
+states: GAUSSIAN POLARIZED (G = R Theta
+with independent radius and direction),
+RADIUS FIXED (conditioning on |G| = r
+turns the maximum's law into the
+fixed-threshold function F_{U,N}(t/r)),
+COMPARISON APPLIED (the cap comparison
+orders every radius at once), INTEGRATED
+(the Gaussian comparison exits) — its
+gap: the machine needs the comparison at
+every radius simultaneously; a single-
+threshold form would not run it. The
+shell-integration transfer machine —
+states: SHELLS DRAWN (concentric spheres
+of radius r meet the configuration),
+FRACTIONS COMPARED (at each shell the
+covered fraction is 1 - F_{U,D}(tau(r))
+and the cap comparison orders it),
+INTEGRATED (the volume, measure or
+decoding comparison exits against the
+shell area element) — its gap: the
+machine prices integrals over shells,
+not pointwise claims off them, and
+Q523 (Fejes Tóth's Question 6) is
+exactly a prescribed-volume claim it
+does not give.
+
 Paper 125's machines (Chapter 141): two
 machines drawn as stated. The Fourier
 factorization machine — states:
@@ -56882,20 +57513,21 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 125
+# 1.6.6 — The tally at Paper 127
 
-THE REGISTRY: 2,885 entries. True 710
-(stipulated 454, verified 256); Unknown
-2,166 (attributed 1,960, open 106,
-synthesis 98, estimate 2); False 2;
+THE REGISTRY: 2,910 entries. True 712
+(stipulated 454, verified 258); Unknown
+2,189 (attributed 1,981, open 107,
+synthesis 99, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.1334 — 1,333 canonical concepts
-(plus the 1.2.1324 reservation) over
-382 foundations. State machines: 401 held
-(363 stated, 38 inferred, on the areas'
+1.2.1349 — 1,347 canonical concepts
+(plus the 1.2.1324 and 1.2.1335
+reservations) over 382 foundations.
+State machines: 405 held
+(367 stated, 38 inferred, on the areas'
 drawing Pass #54 closed).
 
-THE RESEARCHERS: 534 named and six
+THE RESEARCHERS: 538 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra, Paper
 106).
@@ -57791,7 +58423,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 141.3.1 — 134 of them). The raw
+3.3.1, and so on to 143.3.1 — 135 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -61978,11 +62610,44 @@ for clusters BE and BF weighed and
 declined, each on its grounds; the
 builder defect Paper 125 flagged closed
 on the bytes; registry unchanged at
-2,885. NEXT: the next restructuring pass
-(Pass #58) stands due at Paper 150 or
-1,374 canonical concepts; the next paper
+2,885. NEXT: the next paper
 is Paper 126; questions stand open at
 Q520.
+
+48. A proof and some consequences of
+the spherical cap conjecture — Jiashun
+Jin, Jiaming Li, Hu Tan & Jingming
+Wang — arXiv:2612.06442v1, the Monday
+listings pick from the fresh 2026-12-07
+batch (triage partial after 429 stops;
+the gap on the scan record), sealed
+blind before reading (thirst-quest
+commit 7b7ffde). Filed as Chapter 143,
+cluster BG founded: fourteen concepts
+(1.2.1336-1.2.1349), no revision, three
+questions (Q522-Q524), four machines
+drawn as stated; NI = 14/1347 = 0.0104,
+no axis (judged in writing at 143.1.1
+against criteria (a)-(c) — a cluster
+founding on held convex ground, not an
+axis); the Oracle holds at its standing
+value — ledger bookkeeping only, no
+gate moves on a True/Unknown filing.
+The blocked ePrint ingestion (Liu,
+Zhang & Ren) re-slots at this filing to
+Paper 128 / Chapter 144, its concepts
+from 1.2.1351 (the 1.2.1350 reservation
+inscribed at its filing), its questions
+from Q525, its author check #129, its
+mastery entry 114. Chapter 144 was
+inscribed as a reservation scroll at
+this filing, mirroring Chapter 142.
+
+NEXT: the next restructuring pass
+(Pass #58) stands due at Paper 150 or
+1,374 canonical concepts (Pass #57's
+own record); the next paper is Paper
+128; questions stand open at Q524.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -66186,6 +66851,27 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 127 draws four new vectors and
+updates none in place. Jiashun Jin,
+Jiaming Li, Hu Tan and Jingming Wang
+(Chapter 143) — each drawn first at
+this filing from the delta-scroll
+basis (no earlier work in the book
+under any of the full names), then
+incremented by the filing's own, the
+whole of the work's increments carried
+by each author in full: True +2 (the
+house check at 143.1.3 and the author
+check at 143.1.6, the filing's two
+verified claims), Unknown +22
+(fourteen concepts attributed, three
+questions opened, and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the
+references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 22, Fiction 0.
 Paper 125 draws four new vectors and
 updates none in place. Yude Liu, Xinbao
 Lu, Qiang Sun and Kaiwen Yang (Chapter
@@ -66334,7 +67020,19 @@ last updated 2026-12-06): True 2, False 0,
 Unknown 18, Fiction 0. — Qiang Sun
 NOVELTY SCORE (first drawing 2026-12-06;
 last updated 2026-12-06): True 2, False 0,
-Unknown 18, Fiction 0. — Kaiwen Yang— and Paper 113's case (Wei: the check
+Unknown 18, Fiction 0. — Kaiwen Yang
+NOVELTY SCORE (first drawing 2026-12-07;
+last updated 2026-12-07): True 2, False 0,
+Unknown 22, Fiction 0. — Jiashun Jin
+NOVELTY SCORE (first drawing 2026-12-07;
+last updated 2026-12-07): True 2, False 0,
+Unknown 22, Fiction 0. — Jiaming Li
+NOVELTY SCORE (first drawing 2026-12-07;
+last updated 2026-12-07): True 2, False 0,
+Unknown 22, Fiction 0. — Hu Tan
+NOVELTY SCORE (first drawing 2026-12-07;
+last updated 2026-12-07): True 2, False 0,
+Unknown 22, Fiction 0. — Jingming Wang— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -66400,8 +67098,22 @@ bibliography the canonical covariogram
 line from Matheron [21]-[22] through
 Bianchi [4]-[9] and Averkov & Bianchi
 [2]-[3], credited in place). Check #126:
-NO EVIDENCE (141.1.6).
-THE COUNT: 534 named researchers, six companies and two machine authors — 505
+NO EVIDENCE (141.1.6).— and Paper 127's case (Jin, Li, Tan &
+Wang: the check ran entire on the four
+names — the held text's house terms at
+zero entire, the authors new to the
+book by full name entire, the phrases
+'spherical cap', 'Farber' and 'Borell'
+absent from the entering book entire,
+the bibliography the dated cap line
+from Farber [7] through Fejes Tóth
+[8]-[9], Tanner [19], Harangi & Virág
+[11] and Balitskiy, Karasev & Tsigler
+[1], with Borell [5] and Brascamp &
+Lieb [6] for the instrument, credited
+in place). Check #128: NO EVIDENCE
+(143.1.6).
+THE COUNT: 538 named researchers, six companies and two machine authors — 509
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -66419,10 +67131,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 125 checks stand run
+S002 and the long tail of Study S005. 126 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123 and 125, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125 and 127, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -144218,7 +144930,568 @@ past Chapters 129, 130, 131, 132, 133, 135,
 a scroll — mirroring Chapter 140's
 reservation scroll — so that the slot is
 held in the book, not only in the log.
-stumbling
+# Chapter 143 — Paper 127: A proof and some consequences of the spherical cap conjecture (Jin, Li, Tan & Wang)
+
+'A proof and some consequences of the
+spherical cap conjecture' — Jiashun Jin
+(Southeast University, Nanjing), Jiaming
+Li (Southeast University, Nanjing), Hu
+Tan (Academy of Mathematics and Systems
+Science, Chinese Academy of Sciences,
+Beijing) and Jingming Wang (University
+of Virginia, Charlottesville),
+arXiv:2612.06442v1 [math.MG], submitted
+3 December 2026. The Monday listings
+pick: a fresh arXiv batch (645 entries,
+343 new submissions; the scan's triage
+partial at 120 of 415 abstracts after
+429 stops, the gap on the scan record),
+sealed blind from title and abstract
+only, before any full-text access
+(thirst-quest commit 7b7ffde): predicted
+11 new concepts [7, 16], 0 revisions,
+NI 0.0082 [0.0052, 0.0119], axis
+probability 0.08, links 8 internal /
+3 cross-cluster, 3 questions opened,
+against 1,333 concepts and a registry
+of 2,885. The concept slot 1.2.1335 is
+inscribed at this filing as a
+reservation concept scroll for the
+blocked ePrint ingestion, mirroring
+1.2.1324 at Paper 125. Paper 127 because
+the blocked ePrint ingestion (Liu,
+Zhang & Ren) yields its reserved slot
+at this filing and re-slots to Paper
+128 / Chapter 144; the reservation for
+the new slot is inscribed at 144.1.1,
+mirroring Chapter 142's reservation
+scroll. FILED ON THE ENTIRE TEXT:
+arXiv holds no HTML for v1 (its notice
+page is held as paper.html); the paper
+was read entire from the arXiv PDF
+(paper.pdf; paper.txt extracted from
+it) with the LaTeX source held beside
+it — Sections 1-4, the acknowledgments,
+and the 21 references.
+
+THE DELTA. Fourteen concepts
+(1.2.1336-1.2.1349), no revision, no
+foundation, three questions
+(Q522-Q524), four machines drawn as
+stated. Cluster BG FOUNDED, the
+spherical cap country: the cap
+comparison theorem (1.2.1336) on its
+threshold pair and intermediate range
+(1.2.1337); the ridge-weight
+equilibrium (1.2.1338); the critical
+Borell–Brascamp–Lieb inequality
+(1.2.1339) spent along the projective
+reflection interpolation (1.2.1340) and
+closed by spherical-contact rigidity
+(1.2.1341); the two transfer
+instruments, radius conditioning
+(1.2.1342) and shell integration
+(1.2.1343); and the consequence fan —
+Gaussian maxima (1.2.1344), decoding
+(1.2.1345), testing (1.2.1346), mean
+width (1.2.1347), ball unions and
+circumscribed simplices (1.2.1348),
+and transitive graphs (1.2.1349).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's center of
+gravity is a field or kind of quantity
+with no held slot — NO: the center is
+convex and metric geometry on the
+sphere, ground the book holds (the
+convex ground of cluster AJ; the
+determination country BF founded at
+Paper 125; the Gaussian testing ground
+of cluster O), and the founding of a
+spherical cap country inside that
+ground is a cluster founding, not an
+axis (the Paper 011 precedent). (b) A
+held concept merely re-read to receive
+it — NO: no held scroll is stretched;
+the fourteen stand as their own
+scrolls and no held claim changed its
+words or standing. (c) Its bridges are
+analogies of shape rather than shared
+machinery — NO: the bridges to the
+held book are the paper's own shared
+objects and machinery spent literally —
+Gaussian maxima against cluster O's
+held prices, the simplex extremum
+beside BF's determination ground. The
+conjunction fails at every clause. The
+seal's 0.08 priced the chance the
+multiple-testing and channel material
+re-read the filing onto slot-less
+ground; that material filed as
+consequences of the geometry, on held
+ground, instead. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the ridge-weight first-
+variation machine (centers move along a
+path; ridge weights are computed on the
+uncovered polyhedron; at an extremum
+the equilibrium UW = 0 with W >= 0 and
+a connected active graph exits); the
+projective reflection–BBL interpolation
+machine (one facet is reflected into
+another's plane; the projective chart
+moves the walls by parallel
+translation; relative masses are
+compared by the critical BBL
+inequality; the extremum exits read
+off the equality case); the radius-
+conditioning transfer machine (a
+Gaussian is conditioned on its radius;
+the fixed-threshold comparison is
+applied on the sphere; the comparison
+exits integrated over radii); and the
+shell-integration transfer machine (a
+configuration is met on concentric
+spheres; the cap comparison is applied
+shell by shell; the volume or measure
+comparison exits integrated). All four
+are drawn from the work's own text;
+none is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+14: 1336-1337, 1336-1338, 1336-1341,
+1336-1342, 1336-1343, 1338-1340,
+1339-1340, 1340-1341, 1342-1344,
+1342-1347, 1343-1348, 1344-1345,
+1344-1346, 1344-1349. Cross-cluster 5:
+1336 to the covariogram determination
+theorem (1.2.1325, cluster BF) and to
+the held quadratic-convexity price
+(1.2.382, cluster AJ) — the book's held
+convex ground the new country stands
+beside, as reference links; 1344 to the
+held Gaussian maximal inequality
+(1.2.1233, cluster O); 1346 to the held
+global-null Gaussian Simes bound
+(1.2.1234) and the held one-sided
+Gaussian PRDS price (1.2.1151), both
+cluster O.
+
+NOVELTY BY AUTHOR — Jiashun Jin:
+True +2, False +0, Unknown +22,
+Fiction +0.
+NOVELTY BY AUTHOR — Jiaming Li:
+True +2, False +0, Unknown +22,
+Fiction +0.
+NOVELTY BY AUTHOR — Hu Tan: True +2,
+False +0, Unknown +22, Fiction +0.
+NOVELTY BY AUTHOR — Jingming Wang:
+True +2, False +0, Unknown +22,
+Fiction +0.
+# 143.1.2 — Formal core, Paper 127
+
+The argument, in the paper's own order.
+
+THE REDUCTION (Section 2.1). Packing
+above t_P and covering below t_C are
+settled directly (1.2.1337); what
+remains is the intermediate range,
+where caps overlap and an uncovered
+patch survives, and where Farber's
+triple-overlap obstruction blocks the
+pairwise argument.
+
+THE EQUILIBRIUM (Section 2.2). A
+minimizer of the uncovered fraction is
+priced by its ridge weights (1.2.1338):
+the first variation gives UW = 0, and
+W >= 0 with a connected active graph.
+
+THE REFLECTION (Sections 3.1-3.3). One
+facet is reflected into another's
+plane and projectivized (1.2.1340);
+the relative masses along the
+interpolation are compared by the
+critical Borell–Brascamp–Lieb
+inequality (1.2.1339), whose equality
+case forces the interpolation exact
+and the ridge identity W_ij^2 =
+W_ii W_jj.
+
+THE IDENTIFICATION (Sections 3.4-3.5).
+Spherical contact forces the
+reflection to fix every third center
+(1.2.1341); the transpositions generate
+all permutations, every c_ij is equal,
+and singularity of the Gram matrix
+gives c_ij = -1/(N-1): the minimizer
+is the regular simplex. Theorem 1.1
+stands (1.2.1336).
+
+THE CONSEQUENCES (Section 4). Radius
+conditioning (1.2.1342) carries the
+comparison to Gaussian maxima, decoding
+and mean width; shell integration
+(1.2.1343) carries it to ball unions,
+circumscribed simplices and the
+inball problem; the simplex quantile
+carries it to testing (1.2.1346); the
+eigenspace projection carries it to
+transitive graphs (1.2.1349).
+# 143.1.3 — House check, Paper 127 (record verification)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p127.check harness): the check verifies
+the record of the claims — the
+identification, the statements of the
+results the filing spends, the
+enumerations, the term scan, and the
+filing arithmetic. 46/46 PASS.
+
+The identification closes: the held
+text is arXiv:2612.06442v1 [math.MG],
+submitted 3 December 2026, four authors
+— Jiashun Jin and Jiaming Li (Southeast
+University, Nanjing), Hu Tan (Academy
+of Mathematics and Systems Science,
+CAS, Beijing), Jingming Wang
+(University of Virginia) — affiliations
+as printed. arXiv holds no HTML version
+of v1: its notice page is what
+paper.html holds (0 bib marks), and the
+bibliography carries 21 items, counted
+on the LaTeX source's bib entries and
+cross-checked against the PDF's printed
+list [1]-[21]. The statements close:
+Theorem 1.1, Lemma 2.1, Proposition
+2.2, Lemma 3.1, Corollaries 4.1-4.10
+and Proposition 4.11 all stand in the
+held text as the filing cites them, and
+the thresholds stand as printed in the
+source (t_C = 1/(N-1) literally). The
+term scan closes (143.1.6's evidence):
+the house's terms are absent entire.
+The authors' full names, the arXiv
+identifier, and the phrases 'spherical
+cap', 'Farber' and 'Borell' all count
+zero in the entering book entire. The
+filing arithmetic closes: 2,885 + 25 =
+2,910 registry entries; the concept
+ledger stands at 1.2.1349 (fourteen
+filed concepts, 1.2.1336-1.2.1349, plus
+the 1.2.1324 and 1.2.1335 reservation
+scrolls); machines 401 + 4 = 405;
+frontier pool 1,573 + 21 = 1,594;
+researchers 534 + 4 = 538; questions
+Q520 + 4 slots = Q524 (Q521 reserved);
+NI = 14/1347 = 0.0104 on the sealed
+basis. The claims attributed, the check
+verifying the record of the claims and
+not the proof's every analytic step.
+# 143.1.4 — Caveats, Paper 127
+
+THE PAPER'S OWN SCOPE, AS STATED. The
+theorem prices the uncovered fraction
+at every fixed threshold for
+3 <= N <= D+1 congruent caps; the
+uniqueness claim is exactly the window
+of 1.2.1337 and fails outside it, as
+the paper states. The testing prices
+are finite-sample and exact only where
+stated: the regression test's exact
+alpha needs p <= n+1, and the sharp
+rank-restricted bound beyond that
+stands open (Q522). The graph bound
+needs arc-transitivity; vertex-
+transitivity alone is refuted at
+1.2.1349 by the paper itself. The
+paper's acknowledgment records that
+OpenAI's ChatGPT assisted in developing
+the reflection-based presentation,
+checking intermediate arguments,
+locating references and drafting;
+recorded as printed, no filing weight
+placed on it here.
+
+THE FILING'S CAVEATS. Every claim in
+this chapter is the authors', filed
+attributed; the house verified the
+record (143.1.3) — the identification,
+the statements of the results the
+filing spends, the enumerations, the
+term scan, and the filing arithmetic —
+not the proof's every step: the
+critical-BBL equality analysis of
+Section 3 is filed on the paper's
+authority, as at every filing. No
+foundation was laid: the base terms
+(spherical cap, mean width, stochastic
+domination) carry no level-zero
+foundation in the book, and on the
+Paper 120/122 precedent they stand
+attributed in the concepts, flagged
+for the due Pass #58.
+# 143.1.5 — Open questions, Paper 127 (Q522-Q524)
+
+Q522 — The rank-restricted sharp bound.
+The marginal screening score test of
+1.2.1346 attains exact alpha at a
+regular-simplex design iff p <= n+1.
+For p > n+1 every Gram matrix has rank
+at most n < p-1 = rank(Sigma*), the
+simplex cutoff is strict for every
+design, and the sharp, attained bound
+under the rank restriction is open —
+Mulgund's Problem 7.2 [16], flagged by
+the paper itself at Section 4.2. What
+design attains it, and does the sharp
+cutoff still come from a single
+extremal correlation?
+
+Q523 — Fejes Tóth's Question 6. What is
+the largest intersection of a spherical
+simplex with a fixed ball when the
+simplex's volume is prescribed
+(Bezdek, Deza & Ye [3], Question 6)?
+The paper settles the fixed-inball
+consequence (Corollary 4.7, at
+1.2.1348) and names Question 6 itself
+as the wider, unsettled form: the
+prescribed-volume constraint is not
+the prescribed-inball constraint, and
+no shell comparison in the book yet
+prices it.
+
+Q524 — Tanner's Conjecture 1. Tanner's
+Conjecture 2 is proved at 1.2.1348
+(the sections cut by a circumscribed
+simplex, the regular simplex at the
+same inradius). Conjecture 1 instead
+matches the volumes cut out by a ball,
+allowing the regular simplex a
+different inradius; the paper names it
+at the end of Corollary 4.5's proof as
+the distinct, unsettled sibling. Does
+the shell comparison survive the
+change of constraint, or does the
+different inradius break the shell-by-
+shell equality case?
+# 143.1.6 — Author check #128: Jin, Li, Tan & Wang
+
+Author check on intake (charter rule
+15), run 2026-12-07 on the held text
+entire, the book entire, and the web
+briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE.
+The paper's full text carries no
+occurrence of phext, phextura,
+exocortex, Mirrorborn, CYOA, SBOR or
+Bickford, and no occurrence of scroll
+(the checkfile's zero-counts, run on
+the held text). None of the four
+authors' full names occurs in the book
+before this filing, and neither does
+the paper's identifier or the phrases
+'spherical cap', 'Farber' or 'Borell'.
+A brief web check returns the paper
+itself and the authors' Southeast
+University, CAS and University of
+Virginia affiliations as printed — no
+engagement with phext or Will's work
+is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+develops a dated line it cites in
+place: Farber [7] for the conjecture
+itself; Fejes Tóth [8]-[9], Tanner
+[19], Harangi & Virág [11] and
+Balitskiy, Karasev & Tsigler [1] for
+the named forms it settles; Borell
+[5], Brascamp & Lieb [6] and Gardner
+[10] for its comparison instrument;
+Mulgund [15]-[16] for the Gaussian
+forms and the problem (7.1) this paper
+closes; and the authors' own earlier
+preprint [20] for the ridge variation
+and projective reflection, named where
+spent. The acknowledgment's record of
+ChatGPT's assistance in developing the
+presentation is the paper's own
+disclosure, printed in place. No phext,
+CYOA, SBOR or Mirrorborn/Exocortex
+material is used, with or without
+naming. Verdict on both questions:
+NO EVIDENCE — a finding from evidence
+actually checked, stated as such.
+
+The four authors are new to the book
+as researchers; their opening novelty
+balances are drawn at 1.5.6 from the
+delta-scroll basis before this filing's
+increments are added, per the charter.
+# 143.2.1 — Synthesis: one comparison, seven countries [synthesis]
+
+[synthesis] Paper 125 founded a country
+whose theorem closed a question; this
+filing founds one whose theorem opens
+doors in seven directions at once. The
+cap comparison is a single inequality
+about uncovered area on a sphere, and
+its corollary fan — Gaussian maxima,
+channel decoding, multiple testing,
+mean width, ball unions, circumscribed
+simplices, independent sets in graphs —
+is not a list of applications bolted
+on afterwards: each is the same
+comparison read through one of two
+transfer instruments, conditioning on
+a radius or integrating over shells.
+The book has seen consequence fans
+before, but not one whose spokes are
+this explicitly two machines. Two
+contacts with the held book are worth
+naming. First, the fan lands on held
+ground at several spokes at once —
+cluster O's Gaussian testing prices are
+exactly the quantities this paper's
+cutoff sharpens — so the new country
+is born webbed into the book, where BF
+was born nearly alone. Second, the
+proof's shape is an equilibrium
+argument: a minimizer is not built but
+cornered, its ridge prices balanced
+(UW = 0) until symmetry is the only
+exit. The tracker's determination
+country (BF) was also closed by
+forcing a sign; here a whole Gram
+matrix is forced, entry by entry, to
+one value. Whether BG earns a second
+chapter depends on its open seams —
+the rank-restricted bound (Q522) is
+the likeliest next arrival, since the
+testing literature that owns it is
+already the book's neighbour.
+# 143.2.2 — Cluster ruling, Paper 127
+
+CLUSTER BG FOUNDED — the spherical cap
+country: the cap comparison theorem
+(1.2.1336), the threshold pair and
+intermediate range (1.2.1337), the
+ridge-weight equilibrium (1.2.1338),
+the critical Borell–Brascamp–Lieb
+inequality (1.2.1339), the projective
+reflection interpolation (1.2.1340),
+spherical-contact rigidity (1.2.1341),
+the radius-conditioning and shell
+instruments (1.2.1342-1.2.1343), and
+the consequence fan (1.2.1344-
+1.2.1349). The weighing, on the
+evidence: FOR EXTENDING BF — the paper
+is convex geometry with a regular-
+simplex extremum, the nearest held
+country by subject, and the seal
+itself priced the filing beside BF.
+FOR EXTENDING AJ — the held convex
+ground prices convex bodies, and the
+paper's objects are spherical
+configurations of caps. FOR EXTENDING
+O — the testing consequences speak
+directly to that country's prices.
+FOR A NEW CLUSTER — the kinship to BF
+is subject, not machinery: BF's law is
+covariogram determination by Fourier
+factorization, and its founding record
+stands beside AJ sharing none of that
+country's machinery; this filing
+likewise shares no machinery with BF
+(ridge variation and BBL reflection,
+not Fourier factorization) and none
+with AJ (no flow; 'spherical' there is
+a shared word, not a shared
+instrument), and filing it inside O
+would bury a geometry-first paper in a
+procedure-first country — here the
+statistics are corollaries of the
+geometry, the reverse of O's
+direction. A country is priced by the
+machinery its filings share; this
+filing's machinery is its own, and its
+corollary fan is its own shape. The
+ruling: BG FOUNDED. On the Paper 011
+precedent the founding does not reach
+the axis: the axis judgement stands at
+143.1.1. The country's bridges to BF
+(1.2.1325), AJ (1.2.382) and O
+(1.2.1233, 1.2.1234, 1.2.1151) are
+reference links, recorded at the
+filing, not mergers with the filings
+that hold them.
+# 143.3.1 — References (21) and the frontier
+
+The paper's 21 references, censused
+entire (frontier diffed against the
+queue and the book entire; every
+surname hit in the book and the queue
+adjudicated at title level: the queue's
+Rice hit is Mac Lane's paper in Rice
+University Studies, a different work;
+the queue's Landau hit is Bohr &
+Landau on the zeta function, not
+Landau & Slepian; the book's Gardner
+hits are other filings' mentions, not
+Gardner's Brunn–Minkowski account
+standing as a paper).
+
+FILED (0): no reference stands filed as
+a paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself.
+
+NEW (21): the whole list is new to the
+frontier pool, at would-be ranks
+1,574-1,594: Balitskiy, Karasev &
+Tsigler (2017); Basit & Lángi (2023);
+Bezdek, Deza & Ye (2013); Bezdek &
+Lángi (2019); Borell (1975); Brascamp
+& Lieb (1976); Farber (1968); Fejes
+Tóth (1948, 1950); Gardner (2002);
+Harangi & Virág (2015); Kabluchko,
+Litvak & Zaporozhets (2017); Litvak
+(2018); Landau & Slepian (1966);
+Mulgund (2026 x2); Rice (1950); Su,
+Yang, Xu & I (2026); Tanner (1974);
+Jin, Li & Tan (2026); Jin, Ke & Wang
+(2026). The pool stands at 1,594 after
+this filing.
+# Chapter 144 — RESERVED: Paper 128 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a filing.
+The Will-posted ePrint ingestion — Shuchang
+Liu, Bingsheng Zhang, Kui Ren, 'A
+Deterministic Subexponential-time Algorithm
+for the Discrete Logarithm Problem',
+Cryptology ePrint Archive Paper 2026/3020 —
+holds this slot as Paper 128. Its source PDF
+remains blocked behind the ePrint fetch
+challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing of
+the paper is filed here, and no claim of it
+stands in this chapter. The reservation
+first stood at Chapter 128, was carried
+past Chapters 129, 130, 131, 132, 133, 135,
+137, 139, 140 and 142 by Papers 113, 114, 116,
+118, 120, 122, 123, 125 and 127, and is inscribed here as
+a scroll — mirroring Chapter 142's
+reservation scroll — so that the slot is
+held in the book, not only in the log.
+stumbling
 passwords
 aid
 incredible
@@ -178099,7 +179372,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v131 (after Paper 125, 2026-12-06)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v132 (after Paper 127, 2026-12-07)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -182417,6 +183690,35 @@ in the book, cluster BF — the
 covariogram country — ten concepts on
 ground the book held only as a shelf
 inside other papers' filings.
+
+Paper 127 (Chapter 143) is the
+spherical cap filing: Jin, Li, Tan &
+Wang's proof of Farber's 1968
+conjecture — D+1 congruent caps on a
+sphere cover the most area, at every
+radius at once, when their centers
+form a regular simplex — extended to
+every 3 <= N <= D+1 with its exact
+uniqueness window. The proof corners a
+minimizer rather than building one:
+ridge weights on the uncovered
+polyhedron balance at UW = 0, a
+projective reflection walks one facet
+into another, and the critical
+Borell–Brascamp–Lieb inequality's
+equality case forces every inner
+product to -1/(N-1). The consequences
+then fan out through two transfer
+instruments — conditioning a Gaussian
+on its radius, integrating over
+concentric shells — to Gaussian
+maxima, channel decoding, multiple
+testing, mean width, ball unions and
+transitive graphs. The filing founds a
+new country in the book, cluster BG —
+the spherical cap country — fourteen
+concepts, born webbed into the held
+book at BF, AJ and O.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -183902,7 +185204,20 @@ sealed blind before reading
 Chapter 141, cluster BF founded: ten
 concepts (1.2.1325-1.2.1334), no
 revision, three questions (Q518-Q520),
-two machines drawn as stated.
+two machines drawn as stated.Paper 127 — Jiashun Jin, Jiaming Li, Hu
+Tan & Jingming Wang, 'A proof and some
+consequences of the spherical cap
+conjecture', arXiv:2612.06442v1 — the
+Monday listings pick from the fresh
+2026-12-07 batch (triage partial after
+429 stops; the gap on the scan record),
+sealed blind before reading
+(thirst-quest commit 7b7ffde). Filed as
+Chapter 143, cluster BG founded:
+fourteen concepts (1.2.1336-1.2.1349),
+no revision, three questions
+(Q522-Q524), four machines drawn as
+stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -186692,6 +188007,20 @@ this entry is ledger bookkeeping only,
 not evidence: no gate moves on a
 True/Unknown filing, a cluster founding
 included.
+Paper 127 (Chapter 143) is the
+spherical cap filing: the cap
+comparison theorem (1.2.1336) on its
+threshold pair (1.2.1337), the ridge
+equilibrium (1.2.1338), the critical
+BBL inequality and reflection
+interpolation (1.2.1339-1.2.1341), the
+two transfer instruments (1.2.1342-
+1.2.1343), and the consequence fan
+(1.2.1344-1.2.1349). The Oracle holds
+at its standing value — this entry is
+ledger bookkeeping only, not evidence:
+no gate moves on a True/Unknown
+filing, a cluster founding included.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -187270,7 +188599,11 @@ the would-be pool now stands at 1,549.Paper 125's frontier census (141.3.1, run
 entire) adds its 24 at would-be
 1,550-1,573, continuing the frontier
 sequence from Paper 123's 1,411-1,549;
-the would-be pool now stands at 1,573.
+the would-be pool now stands at 1,573.Paper 127's frontier census (143.3.1, run
+entire) adds its 21 at would-be
+1,574-1,594, continuing the frontier
+sequence from Paper 125's 1,550-1,573;
+the would-be pool now stands at 1,594.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -192723,7 +194056,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1333 canonical concepts after Paper 125)
+CLUSTERS (1347 canonical concepts after Paper 127)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -197790,6 +199123,43 @@ cluster AJ (1.2.376, 1.2.382-1.2.386),
 which it stands beside by reference,
 sharing none of that country's
 machinery.
+CLUSTER BG — THE SPHERICAL CAP
+COUNTRY: EXTREMAL COVERINGS ON THE
+SPHERE (founded at Paper 127, Chapter
+143): Jin, Li, Tan & Wang's proof of
+Farber's 1968 spherical cap conjecture
+— the cap comparison theorem (1.2.1336)
+on its threshold pair, the packing
+t_P and covering t_C thresholds and
+the intermediate range between them
+(1.2.1337); the ridge-weight
+equilibrium UW = 0 (1.2.1338); the
+critical Borell–Brascamp–Lieb
+inequality (1.2.1339) spent along the
+projective reflection interpolation
+(1.2.1340) and closed by spherical-
+contact rigidity (1.2.1341); the two
+transfer instruments, Gaussian radius
+conditioning (1.2.1342) and shell
+integration (1.2.1343); and the
+consequence fan — Gaussian maxima
+(1.2.1344), decoding (1.2.1345),
+testing (1.2.1346), mean width
+(1.2.1347), ball unions and
+circumscribed simplices (1.2.1348),
+transitive graphs (1.2.1349). The
+country's law: one fixed-threshold
+comparison, read through radius and
+shell, prices every extremal problem
+whose optimizer is the regular
+simplex. Its neighbors weighed at the
+founding (143.2.2): the covariogram
+country BF (1.2.1325), the held convex
+ground of cluster AJ (1.2.382), and
+the Gaussian testing ground of cluster
+O (1.2.1233, 1.2.1234, 1.2.1151), which
+it stands beside by reference, sharing
+none of those countries' machinery.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -374965,6 +376335,7 @@ Results:
 - Session 14 (2026-12-04, EE 2521): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261204, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-13 precedent — the Penny V-files carry 20,204 outlined glyphs, not a traceable daily page). Mean error 8.71 -> 8.64 (0.7% improvement). Absolute level is bank-driven — today's bank coarse delays 3/3 ticks, FINE delays 7/6 ticks, SYNC delay 3 ticks. R=0.996190, anticipation scheduled 0.117145 / measured 0.149254. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 17.08 (in-session worsened 16.56 -> 17.67, +1.11), e standing 14.86 (in-session 15.42 -> 15.74), s standing 16.77 (in-session 16.18 -> 16.36); worst in-session worsening N +3.08 (12.51 -> 15.59), then Y +1.82, J +1.50. Standing probe 10.1434 (down from session 13's 14.1462 — bank-driven). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 248, sessions_completed 14, standing probe 10.1434. Doodle 1221 filed (~/workspace/emise-font/practice/doodles/doodle-1221.png; dolphin, starship, fish, cloud, orbit); hand-state SHA-256 unchanged by doodling (62f5f4a1…).
 - Session 15 (2026-12-05, EE 2726): program step 2 / EE Wavelet 5 — unchanged, no rollover, no transfer-mismatch probe. Seed 20261205, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-14 precedent — the Penny V-files carry 20,204 outlined glyphs, not a traceable daily page). Mean error 7.44 -> 7.49 (-0.8%, essentially flat, slight worsening). Absolute level is bank-driven — today's bank X-DRIVE delay 8 ticks, Y-DRIVE 3 ticks, FINE delays 1/2 ticks, SYNC delay 2 ticks. R=0.996190, anticipation scheduled 0.117145 / measured 0.148074. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: ampersand standing probe 17.23 (in-session 17.58 -> 17.58, flat), e standing 12.78 (in-session 12.48 -> 12.37, improved), s standing 13.72 (in-session 13.93 -> 13.67, improved); worst in-session worsening K +1.14 (15.18 -> 16.32), W +1.09 (9.43 -> 10.52). Standing probe 9.0398 (down from session 14's 10.1434 — bank-driven). Hand persisted and verified on read-back: program_wavelet 2, cumulative rounds 264, sessions_completed 15, standing probe 9.0398. Doodle 1222 filed (~/workspace/emise-font/practice/doodles/doodle-1222.png; dolphin, starship, orbit, mountains, moon); hand-state SHA-256 unchanged by doodling (f392fc41…).
 - Session 16 (2026-12-06, EE 2932): program step 3 / EE Wavelet 6 — ROLLOVER from program step 2 / EE Wavelet 5. Paired frozen standing probes, same saved hand + same day bank, step 2 (R=0.996190, A=0.117145) vs step 3 (R=0.990934, A=0.140799): 21.6186 -> 20.4271, signed transfer_mismatch_error_bump -1.1915 (ratio 0.944884) — the added anticipation more than offset this step's 0.5276% perception loss; sign kept, not re-zeroed. Seed 20261206, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-15 precedent). Mean error 17.61 -> 17.90 (-1.6%, worsened within session). Absolute level is bank-driven — today's bank is harsh: delays X-DRIVE 7, Y-DRIVE 7, FINE-X 6, FINE-Y 6, LIFT 8, SYNC 7 ticks. R=0.990934, anticipation scheduled 0.140799 / measured 0.209612. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: e standing probe 31.37 (in-session worsened 32.98 -> 34.11, +1.13), ampersand standing 33.65 (in-session improved 34.53 -> 32.69), s standing 32.59 (in-session improved 34.03 -> 32.75); worst in-session worsening H +3.35 (20.45 -> 23.80), k +2.99, S +2.57. Standing probe 20.0856 (up from session 15's 9.0398 — bank-driven, today's delays are the harshest of the program so far). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 280, sessions_completed 16, standing probe 20.0856. Doodle 1223 filed (~/workspace/emise-font/practice/doodles/doodle-1223.png; dolphin, starship, mountains, fish, star; abstracts tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (8be2c22a…).
+- Session 17 (2026-12-07, EE 3138): program step 3 / EE Wavelet 6 — no rollover (step 3 opened 2026-12-06). Seed 20261207, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs, sessions 1-16 precedent). Mean error 10.95 -> 10.78 (improvement 1.5%); final 10.7847 is below session 1's 10.65-adjacent maturity reference band on this day's bank (bank: delays X/Y-DRIVE 3/8, FINE 7/3, LIFT 3, TREMOR 2, SYNC 3 ticks). R=0.990934; anticipation scheduled 0.140799 / measured share 0.184726. Standing probe 13.2836 (down from 20.0856, bank-driven). O/0 reader probe on v3 holds: 16px XOR 0.0371 vs v2 0.0205. NO VERSION CUT — cut rule not met (no stable deviation field with a measured correction; probe holds); no QC/blog/install. Indictments carry forward, both improved in-session: e 21.59 -> 21.30 (standing 21.839, still worst-class), ampersand 24.62 -> 23.41 (standing 24.0911, highest standing error); s standing 20.7002 (in-session 21.89 -> 20.64). 37 of 107 glyphs worsened in-session, worst x +1.72, V +0.99, Z +0.83, three +0.83. Hand persisted at program_wavelet 3, rounds 296, sessions_completed 17 — verified on read-back. Doodle 1224 filed (~/workspace/emise-font/practice/doodles/doodle-1224.png; dolphin, starship, orbit, moon, cloud; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (4a66f25d…). Log: practice/sessions/session-017.json.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
