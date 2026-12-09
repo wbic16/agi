@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v132 (after Paper 127, 2026-12-07)
+# World-model narrative — v134 (after Paper 130, 2026-12-08)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4664,6 +4664,80 @@ new country in the book, cluster BG —
 the spherical cap country — fourteen
 concepts, born webbed into the held
 book at BF, AJ and O.
+
+Paper 129 (Chapter 145) is the
+Weisfeiler-Leman filing: Pikhurko &
+Verbitsky price exactly how different
+two graphs can be while a
+Weisfeiler-Leman refinement cannot
+tell them apart. Inside one k-WL class
+the edit distance reaches the largest
+value the definition allows — half of
+all vertex pairs, under every
+relabelling — whenever the dimension
+grows slower than log n, and a
+positive quadratic separation survives
+even at logarithmic dimension, making
+the robust-isomorphism upper bound of
+Dahan, Grohe, Neuen & Novotný sharp
+and answering their question in the
+negative. One construction carries
+both prices: graphs built on fibres
+over a binary evaluation code, whose
+adjacencies a random block
+complementation then scrambles without
+the refinement ever noticing. Spent a
+second way, the same family separates
+the domination number from k+1 to a
+logarithmic height, the largest ratio
+its class allows. The filing founds a
+new country in the book, cluster BH —
+the Weisfeiler-Leman country — nine
+concepts, born webbed into the held
+book at BG, S and BC.
+
+Paper 130 (Chapter 146) is the
+FormalGen filing: Marom & Buehler's
+multi-agent framework formalises
+published physical mechanisms as
+category-theoretic models — typed
+interfaces, laws as domain-
+preserving morphisms — mutates the
+verified compositions with genetic
+operators, gates every claim
+through source review and a Lean
+certificate before finite-element
+testing, and prices its own search:
+interface typing and joint
+feasibility cut 33,631 candidate
+connections to 1,013, ranking by
+compatibility recovers 100 verified
+connections at 97% fewer candidates
+than connectivity, and proofs of
+individual laws assemble without
+new search into certified chains
+that grow 27-fold as the registry
+grows fourfold in proofs. Its
+flagship couples sunflower
+phototropism to bamboo's graded
+wall through bending-induced fiber
+reorientation, predicting a
+2.46-fold stiffening the
+simulations return at 2.447
+between prescribed orientations —
+while the rotation itself fails its
+test, a failure the filing keeps.
+Every certificate in the chapter
+files attributed under the book's
+Lean standing, and the paper's
+passing Riemann-hypothesis sentence
+is recorded as what it cites: the
+announcement the book already holds
+as Paper 032. The filing founds a
+new country, cluster BI — the
+FormalGen country — nine concepts,
+born webbed into the held book at
+BC and the category ground.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -6162,7 +6236,34 @@ Chapter 143, cluster BG founded:
 fourteen concepts (1.2.1336-1.2.1349),
 no revision, three questions
 (Q522-Q524), four machines drawn as
-stated.
+stated.Paper 129 — Oleg Pikhurko & Oleg
+Verbitsky, 'Edit distance and
+domination within Weisfeiler-Leman
+classes', arXiv:2612.11574v1 — the
+Tuesday listings pick from the fresh
+2026-12-08 batch (triage partial after
+the API-route block and a 429 stop;
+the gap on the scan record), sealed
+blind before reading (thirst-quest
+commit 60fb3f1). Filed as Chapter 145,
+cluster BH founded: nine concepts
+(1.2.1350-1.2.1358), no revision, two
+questions (Q525-Q526), two machines
+drawn as stated.Paper 130 — Lee Marom & Markus J.
+Buehler, 'FormalGen: Agentic
+formalization and verification of
+physical mechanisms for
+compositional design',
+arXiv:2611.41809v1 — posted by Will
+in the MOAT chat 2026-12-08 and
+integrated on his instruction,
+sealed blind before reading
+(thirst-quest commit 5cc669b).
+Filed as Chapter 146, cluster BI
+founded: nine concepts
+(1.2.1359-1.2.1367), no revision,
+two questions (Q527-Q528), three
+machines drawn as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -8966,6 +9067,42 @@ at its standing value — this entry is
 ledger bookkeeping only, not evidence:
 no gate moves on a True/Unknown
 filing, a cluster founding included.
+Paper 129 (Chapter 145) is the
+Weisfeiler-Leman filing: k-WL
+refinement and equivalence (1.2.1350),
+edit distance and its universal
+ceiling (1.2.1351-1.2.1352), the two
+separation theorems (1.2.1353-
+1.2.1354), the evaluation-vector
+construction and block complementation
+(1.2.1355-1.2.1356), the domination
+gap (1.2.1357), and the FPC and
+Sherali-Adams prices (1.2.1358). The
+Oracle holds at its standing value —
+this entry is ledger bookkeeping only,
+not evidence: no gate moves on a
+True/Unknown filing, a cluster
+founding included.
+Paper 130 (Chapter 146) is the
+FormalGen filing: the four-stage
+pipeline (1.2.1359), the
+interface-and-law representation
+(1.2.1360), the Lean gate
+(1.2.1361), the mutation operators
+(1.2.1362), the typing screen and
+compatibility ranking
+(1.2.1363-1.2.1364), proof reuse
+(1.2.1365), the fiber-reorientation
+mechanism (1.2.1366), and its
+finite-element test (1.2.1367). The
+Oracle holds at its standing value
+— this entry is ledger bookkeeping
+only, not evidence: no gate moves
+on a filing whose verified claims
+arrive by a checker this book gives
+no weight, its remaining claims
+attributed under the UNKNOWN gate,
+already met.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9548,7 +9685,15 @@ the would-be pool now stands at 1,573.Paper 127's frontier census (143.3.1, run
 entire) adds its 21 at would-be
 1,574-1,594, continuing the frontier
 sequence from Paper 125's 1,550-1,573;
-the would-be pool now stands at 1,594.
+the would-be pool now stands at 1,594.Paper 129's frontier census (145.3.1, run
+entire) adds its 26 at would-be
+1,595-1,620, continuing the frontier
+sequence from Paper 127's 1,574-1,594;
+the would-be pool now stands at 1,620.Paper 130's frontier census (146.3.1, run
+entire) adds its 47 at would-be
+1,621-1,667, continuing the frontier
+sequence from Paper 129's 1,595-1,620;
+the would-be pool now stands at 1,667.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -15001,7 +15146,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1347 canonical concepts after Paper 127)
+CLUSTERS (1365 canonical concepts after Paper 130)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -20105,6 +20250,91 @@ the Gaussian testing ground of cluster
 O (1.2.1233, 1.2.1234, 1.2.1151), which
 it stands beside by reference, sharing
 none of those countries' machinery.
+
+CLUSTER BH — THE WEISFEILER-LEMAN
+COUNTRY: HOW FAR APART GRAPHS INSIDE
+ONE REFINEMENT CLASS CAN SIT (founded
+at Paper 129, Chapter 145): Pikhurko &
+Verbitsky's pricing of the blindness
+of the k-dimensional Weisfeiler-Leman
+refinement — refinement and
+equivalence (1.2.1350); edit distance
+under relabelling (1.2.1351) on its
+universal ceiling of half of all pairs
+(1.2.1352); the maximal separation at
+sub-logarithmic dimension (1.2.1353)
+and the quadratic separation at
+logarithmic dimension that makes the
+Dahan–Grohe–Neuen–Novotný bound sharp
+(1.2.1354); the binary evaluation-vector
+construction on fibres X x F_2^D
+(1.2.1355) and its distance instrument,
+random block complementation
+(1.2.1356); the domination gap from
+k+1 to (1/k - o(1)) log_2 n with its
+Theta_k(ln n) ratio (1.2.1357); and
+the FPC inapproximability and
+Sherali-Adams gap prices (1.2.1358).
+The country's law: one construction —
+fibres over an evaluation code,
+complemented at random between fibres —
+is invisible to the refinement at
+every block choice, so the class's
+internal distances are priced by the
+code's independence and the
+complementation's randomness alone.
+Its neighbors weighed at the founding
+(145.2.2): the spherical cap country
+BG (1.2.1349, its transitive-graph
+price), the logic ground of cluster S
+(1.2.171), and the claim corpus BC
+(1.2.1171, its total-domination
+price), which it stands beside by
+reference, sharing none of those
+countries' machinery.
+
+CLUSTER BI — THE FORMALGEN COUNTRY:
+AGENTIC FORMALISATION OF PHYSICAL
+MECHANISMS FOR COMPOSITIONAL DESIGN
+(founded at Paper 130, Chapter 146):
+Marom & Buehler's design discipline —
+published mechanisms autoformalised as
+string diagrams over typed interfaces
+(1.2.1360), assembled and mutated by
+agents inside a four-stage pipeline
+(1.2.1359) whose every claim passes
+source review and a Lean certificate
+before testing (1.2.1361); the genetic
+operators that edit verified diagrams
+under interface obligations (1.2.1362);
+the typing and joint-feasibility screen
+that cuts a knowledge graph's 33,631
+proposed connections to 1,013
+(1.2.1363) and the compatibility
+ranking that recovers verified
+connections at 97% fewer candidates
+(1.2.1364); proof reuse, the assembled
+domain guarantees that grow 27-fold in
+certified chains as the registry's
+proofs grow fourfold (1.2.1365); and
+the country's first designed mechanism,
+bending-induced fiber reorientation
+(1.2.1366), with its finite-element
+test and its kept failure (1.2.1367).
+The country's law: a mechanism earns
+reuse by carrying its interfaces,
+assumptions and guarantees with it —
+what has been checked once is spent
+again wherever its conditions hold,
+and every new connection owes a fresh
+check. Its neighbours weighed at the
+founding (146.2.2): the claim corpus BC
+(1.2.1160, the Lean standing under
+which the whole country files) and the
+book's held category ground (1.2.251),
+which it stands beside by reference,
+sharing none of those countries'
+subjects.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -22875,6 +23105,42 @@ at its standing value — this entry is
 ledger bookkeeping only, not evidence:
 no gate moves on a True/Unknown
 filing, a cluster founding included.
+Paper 129 (Chapter 145) is the
+Weisfeiler-Leman filing: k-WL
+refinement and equivalence (1.2.1350),
+edit distance and its universal
+ceiling (1.2.1351-1.2.1352), the two
+separation theorems (1.2.1353-
+1.2.1354), the evaluation-vector
+construction and block complementation
+(1.2.1355-1.2.1356), the domination
+gap (1.2.1357), and the FPC and
+Sherali-Adams prices (1.2.1358). The
+Oracle holds at its standing value —
+this entry is ledger bookkeeping only,
+not evidence: no gate moves on a
+True/Unknown filing, a cluster
+founding included.
+Paper 130 (Chapter 146) is the
+FormalGen filing: the four-stage
+pipeline (1.2.1359), the
+interface-and-law representation
+(1.2.1360), the Lean gate
+(1.2.1361), the mutation operators
+(1.2.1362), the typing screen and
+compatibility ranking
+(1.2.1363-1.2.1364), proof reuse
+(1.2.1365), the fiber-reorientation
+mechanism (1.2.1366), and its
+finite-element test (1.2.1367). The
+Oracle holds at its standing value
+— this entry is ledger bookkeeping
+only, not evidence: no gate moves
+on a filing whose verified claims
+arrive by a checker this book gives
+no weight, its remaining claims
+attributed under the UNKNOWN gate,
+already met.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -23481,6 +23747,117 @@ intervals — the coarser grain was the
 nearer one, the reverse of Paper 125.
 No entering drift: the seal's basis
 (registry 2,885, concepts 1,333) was the
+live book entering, verified first-hand.
+
+Paper 129 (2026-12-08), a Tuesday listings
+pick — a fresh arXiv batch (875 new
+submissions; the scan's triage partial at
+44 of 875 abstracts after the API-route
+fetch block and a 429 hard stop, the
+gap on the scan record); post-sample — the
+sample stands closed with its verdict
+FALSE, and this scoring is the instrument's
+continuing record, not a reopening. Sealed
+blind (thirst-quest commit 60fb3f1): 9 new
+concepts [6, 13], 0 revisions, Index
+0.0066 [0.0044, 0.0095], axis probability
+0.10, links 7 within / 3 across, 2
+questions. As it fell: 9 new concepts
+(1.2.1350-1.2.1358, cluster BH founded),
+0 revised, no axis, Index
+9/1358 = 0.0066 on the sealed basis.
+The Index miss is 0.0000 and
+the count miss 0 — BOTH intervals
+covered, and the point estimates land
+exactly: the abstract enumerated its
+delta honestly, two theorem lines, one
+construction, one instrument, one gap
+and its prices filing at the grain the
+skim priced. The
+rolling mean of the Index miss over the
+last ten scored papers moves to 0.0021
+(before 0.0026, after 0.0021 — the new
+0.0000 displaces the window's oldest
+entry). The nulls on this paper,
+by the same script: Index errors N1
+0.0434, N2 0.0334, N3 0.0466 (the skim
+beats all three; N3 is the global-mean
+fallback — cluster BH was founded by this
+paper, so no same-cluster past exists in
+the paired log). Count errors N1 62.00,
+N2 3.53, N3 2.05 — both N2 and N3 lose
+to the skim's exact 0 this pass.
+Axis Brier: skim 0.0100 on the sealed
+0.10; N1 0.0025, N2 0.0014, N3 0.0400 —
+the nulls beat the skim on axis this
+pass, the 0.10 residual having priced a
+logic-centred re-reading that did not
+occur. The
+coarser sensitivity filing (7 new, Index
+0.0052) sits inside both sealed
+intervals (miss 0.0014, count miss -2)
+— the headline grain was the nearer
+one this pass, the reverse of Paper 127.
+No entering drift: the seal's basis
+(registry 2,910, concepts 1,349) was the
+live book entering, verified first-hand.
+
+Paper 130 (2026-12-08), a Will-posted
+paper — posted by Will in the MOAT chat
+with the single instruction
+'integrate'; post-sample — the
+sample stands closed with its verdict
+FALSE, and this scoring is the instrument's
+continuing record, not a reopening. Sealed
+blind (thirst-quest commit 5cc669b): 9 new
+concepts [6, 13], 0 revisions, Index
+0.0066 [0.0044, 0.0095], axis probability
+0.12, links 9 within / 4 across, 2
+questions. As it fell: 9 new concepts
+(1.2.1359-1.2.1367, cluster BI founded),
+0 revised, no axis, Index
+9/1367 = 0.0066 on the sealed basis.
+The Index miss is 0.0000 and
+the count miss 0 — BOTH intervals
+covered, and the point estimates land
+exactly: the abstract enumerated its
+delta honestly, a pipeline, a
+representation, a gate, operators, a
+screen, a ranking, a reuse instrument,
+a mechanism and its test filing at the
+grain the skim priced. The
+rolling mean of the Index miss over the
+last ten scored papers moves to 0.0015
+(before 0.0021, after 0.0015 — the new
+0.0000 displaces the window's oldest
+entry). The nulls on this paper,
+by the same script: Index errors N1
+0.0434, N2 0.0334, N3 0.0467 (the skim
+beats all three; N3 is the global-mean
+fallback — cluster BI was founded by this
+paper, so no same-cluster past exists in
+the paired log). Count errors N1 62.47,
+N2 3.53, N3 2.05 — both N2 and N3 lose
+to the skim's exact 0 this pass. Links:
+within foretold 9, came 16 — the fourth
+consecutive internal undercount in the
+recent run, the interface and the gate
+standing as hubs; across foretold 4,
+came 3, the fourth bridge the seal
+priced unspent.
+Axis Brier: skim 0.0144 on the sealed
+0.12; N1 0.0025, N2 0.0014, N3 0.0400 —
+the nulls beat the skim on axis this
+pass, the 0.12 residual having priced a
+gate-centred re-reading that did not
+occur. The
+coarser sensitivity filing (7 new, Index
+0.0051) sits inside both sealed
+intervals (miss 0.0015, count miss -2)
+— the headline grain was the nearer
+one this pass, as at Paper 129.
+No entering drift: the seal's basis
+(registry 2,928, concepts 1,358) was the
 live book entering, verified first-hand.
 # Build the home — the question-ranking census [synthesis]
 
@@ -60621,6 +60998,771 @@ carry the bound at a fixed degree,
 refuting the uniform form of [11,
 Conjecture 2.10]. Source: Paper 127,
 Section 4.6.
+# 1.2.1350 — k-dimensional Weisfeiler-Leman refinement and k-WL equivalence
+
+The paper's ground notion (Section
+2.1). For k >= 2, the k-dimensional
+Weisfeiler-Leman refinement colours
+k-tuples of vertices: the initial
+colour of a tuple records all
+equalities and adjacencies between its
+coordinates (and any vertex colours);
+each later colour records the previous
+colour together with, for every vertex
+b, the multiset of colours of the k
+tuples got by replacing one coordinate
+by b. For k = 1 this is ordinary
+colour refinement of single vertices.
+Two graphs are k-WL-equivalent, G
+equiv_k H, when every colour has the
+same multiplicity in both graphs at
+every round, equivalently once both
+partitions have stabilised;
+equivalence at k implies equivalence
+at every j <= k. By Cai, Fürer &
+Immerman [9], G equiv_k H iff G and H
+satisfy the same sentences of
+(k+1)-variable first-order logic with
+counting quantifiers (Section 2.3) —
+the bridge this filing draws to the
+book's logic ground (1.2.171, cluster
+S). Increasing k gives a stronger
+isomorphism test; everything this
+paper prices is how much two graphs
+inside one k-WL class can still differ
+(1.2.1351, 1.2.1357). Source: Paper
+129, Sections 2.1 and 2.3.
+# 1.2.1351 — Edit distance under relabelling
+
+For graphs G and H on one vertex set,
+delta(G,H) counts the pairs on which
+their adjacency relations differ. The
+edit distance minimises over
+relabellings: delta_edit(G,H) = min
+over G' isomorphic to G on V(H) of
+delta(G',H) (eq. (1)) — each edge
+insertion or deletion costs one and
+relabelling is free. It is unchanged
+by adjoining isolated vertices to both
+graphs, and clique blowups preserve
+k-WL equivalence without preserving
+the normalised distance (Lemma 5). The
+paper prices this distance inside a
+single k-WL class (1.2.1350): its
+ceiling is 1.2.1352, its maximal
+separation 1.2.1353, and its
+logarithmic-dimension separation
+1.2.1354. Source: Paper 129, Sections
+1.1 and 2.4.
+# 1.2.1352 — The universal ceiling: edit distance at most (1/2) C(n,2) inside a WL class
+
+Any two 1-WL-equivalent graphs of
+order n >= 2 have edit distance at
+most (1/2) C(n,2) (Section 2.5).
+Colour refinement determines the
+degree sequence, so the two graphs
+have the same number e of edges; under
+a uniformly random vertex bijection
+the expected number of disagreements
+is 2e(1 - e/M) with M = C(n,2), which
+is at most M/2, and some bijection
+attains at most the expectation. Since
+M/2 < n^2/4, the range 0 < eps < 1/4
+in Theorem 2 (1.2.1354) is the full
+non-trivial range for WL-equivalent
+graphs. This ceiling is the bound
+Theorem 1 (1.2.1353) attains
+asymptotically: the largest separation
+the definition allows. Source: Paper
+129, Subsection 2.5.
+# 1.2.1353 — Theorem 1: maximal separation at sub-logarithmic dimension
+
+Theorem 1: let k(n) be a positive
+integer-valued function with k(n) =
+o(ln n). Then the maximum of
+delta_edit(G,H) / C(n,2), over
+n-vertex graphs G equiv_{k(n)} H,
+tends to 1/2 as n grows — the
+universal ceiling of 1.2.1352,
+attained asymptotically. In particular
+the statement covers every constant k.
+The proof runs backwards through the
+paper: Theorem 2 (1.2.1354) is proved
+first, and since k(n) = o(ln n)
+eventually sits below the logarithmic
+dimension of Theorem 2, monotonicity
+of WL equivalence in k carries the
+pair over; the matching upper bound is
+eq. (8) of 1.2.1352. The construction
+spent is the evaluation-vector family
+of 1.2.1355 randomised by 1.2.1356.
+Source: Paper 129, Theorem 1 and
+Section 5.
+# 1.2.1354 — Theorem 2: quadratic separation at logarithmic dimension — the Dahan-Grohe-Neuen-Novotný bound is sharp
+
+Theorem 2: for every 0 < eps < 1/4
+there are constants C_eps > 0 and n_0
+such that for every n >= n_0 some
+graphs G, H of order n satisfy G
+equiv_{floor(C_eps ln n)} H and
+delta_edit(G,H) >= (1/4 - eps) n^2 — a
+positive quadratic separation
+surviving at logarithmic WL dimension.
+Dahan, Grohe, Neuen & Novotný [11,
+Theorem 5.9] had proved that
+O(eps^{-1} ln n)-WL distinguishes
+every pair at edit distance at least
+eps n^2; Theorem 2 makes the
+dependence on n sharp for each fixed
+eps, and answers their question [11,
+p. 18] in the negative: no dimension
+depending only on eps suffices. Their
+earlier lower bound gave distance
+n^2/k at dimension k; this filing's
+pair keeps a constant fraction of n^2.
+The proof prices the random codes of
+Lemma 10 (binary entropy against the
+union bound) and spends 1.2.1355 with
+1.2.1356. Source: Paper 129, Theorem 2
+and Section 5.
+# 1.2.1355 — The binary evaluation-vector construction: fibres X x F_2^D and evaluations u . phi(x)
+
+The paper's central construction
+(Section 3). Let X have q >= 2
+elements, and let phi : X -> F_2^D
+satisfy the independence condition
+(9): every set of at most k distinct
+evaluation vectors phi(x) is linearly
+independent over F_2 (equivalently no
+non-empty sum of at most k of them is
+zero). For a symmetric f : X x X ->
+F_2 with zero diagonal, the graph G_f
+on the vertex set X x F_2^D joins
+distinct (x,u) and (y,v) exactly when
+u . phi(y) + v . phi(x) + f(x,y) = 0
+(eq. (10)). The set V_x = {x} x F_2^D
+is the fibre of x; every G_f is (q
+2^{D-1} - 1)-regular. Lemma 7: under
+(9), G_f equiv_k G_g for all such f, g
+— even with every fibre individually
+coloured. Duplicator's strategy in the
+(k+1)-pebble bijection game translates
+each occupied fibre by a vector w_x
+solving the compatibility equations
+(12)-(13); at most k occupied fibres
+constrain the next bijection, and (9)
+makes the system solvable. The columns
+define a binary linear code whose
+projection onto any at most k
+coordinates is surjective (Remark 8).
+Random choices of phi exist by Lemma
+10 (for the edit-distance theorems)
+and by the planted greedy choice of
+Lemma 11 (for domination, 1.2.1357:
+k+1 planted columns summing to zero,
+and many columns retained in every
+small-codimension subspace's
+orthogonal complement). The
+construction descends from Cai-Fürer-
+Immerman twists, with one low-
+dimensional binary evaluation code in
+place of per-edge assignments. Source:
+Paper 129, Sections 1.3 and 3.
+# 1.2.1356 — Random block complementation between fibres
+
+The distance instrument (Lemma 9,
+Section 4), stated independently of
+the code construction. Partition a
+graph's vertices into q parts of size
+n/q; for each pair of parts
+independently choose a uniform bit
+f(i,j), and complement the adjacencies
+between the two parts exactly when the
+bit is 1. Then with probability at
+least 1/2 the complemented graph sits
+at edit distance at least (1/2 - beta)
+n^2 / 2 from any fixed graph H of the
+same order, with beta = 1/(2q) +
+tau/q^2 and tau as in eq. (14): the
+proof prices a transversal against
+every relabelling by a Chernoff bound
+and a union bound over all (T, b)
+choices. In the construction of
+1.2.1355, changing f(x,y) complements
+precisely the block between the fibres
+V_x and V_y, so the lemma prices the
+construction's distance after
+arbitrary relabellings (eq. (19)); the
+same random choice of f, with the
+planted columns of Lemma 11, is what
+defeats small dominating sets in
+1.2.1357. One instrument, two spends:
+WL-invariance is carried by 1.2.1355
+while this lemma carries the distance.
+Source: Paper 129, Lemma 9 and Section
+4.
+# 1.2.1357 — Theorem 3: the domination gap inside a k-WL class, and the largest ratio Theta_k(ln n)
+
+Theorem 3: fix k >= 2. For every
+sufficiently large n there are k-WL-
+equivalent graphs G_n and H_n of order
+n with gamma(G_n) = k+1 and gamma(H_n)
+>= (1/k - o(1)) log_2 n, where gamma
+is the domination number. The small
+side is best possible for any gap:
+k-WL detects a dominating set of size
+at most j for each j <= k (Lemma 6, by
+the counting-logic characterisation),
+so no gap can start below k+1. The
+small graph is built on the planted
+columns of Lemma 11 (1.2.1355): the
+set {(x,0) : x in K} over the k+1
+planted fibres dominates by the parity
+identity (26) and (35); the large side
+is a random f (1.2.1356) under which
+no r = m - c log_2 m vertices dominate
+outside the first fibre, padded to
+every order n by a clique joined to
+V_1. With the fractional domination
+argument of Subsection 6.1 — gamma_f
+is 1-WL-invariant (Rubalcaba) and
+gamma <= (1 + ln n) gamma_f (Lovász) —
+the largest ratio of domination
+numbers inside one k-WL class is
+Theta_k(ln n) for every fixed k >= 1
+(eq. (38)), answering Arvind,
+Fuhlbrück, Köbler & Verbitsky's
+question for every fixed dimension.
+The book's held domination ground
+stands at 1.2.1171 (cluster BC), a
+total-domination price of a different
+shape. Source: Paper 129, Theorem 3
+and Section 6.
+# 1.2.1358 — FPC inapproximability of domination, and the Sherali-Adams integrality gap Theta_k(log n)
+
+The complexity prices of Theorem 3
+(1.2.1357). Corollary 4: no algorithm
+expressible in fixed-point logic with
+counting (FPC) can approximate the
+domination number of an n-vertex graph
+within a factor o(ln n) —
+unconditional hardness in the
+Atserias-Dawar framework, resting on
+the fact that every FPC-expressible
+property is k-WL-invariant for some k.
+Further, by Atserias & Maneva's
+interleaving of the Sherali-Adams and
+counting-logic hierarchies, their
+preservation theorem for local linear
+programs applies to each fixed level
+of the Sherali-Adams relaxation of
+Minimum Dominating Set, and Theorem 3
+then implies the integrality gap of
+the standard integer programming
+formulation remains Theta_k(log n) at
+every fixed level k of that hierarchy
+— while the basic LP relaxation
+already achieves an O(log n)
+approximation. Source: Paper 129,
+Section 1.2 and Corollary 4.
+# 1.2.1359 — FormalGen: the four-stage agentic pipeline for compositional physical design
+
+The paper's framework (Results,
+'Agentic Algorithm'; Fig. 1a).
+FormalGen takes a description of a
+mechanism or of a desired response and
+works through four stages around a
+verification core. CORPUS: an agent
+selects source papers from passages
+retrieved in two indexed collections —
+here a bioinspired corpus of 1,362
+papers and a stimulus-responsive
+materials and mechanics corpus of 863
+(2,225 in all) — and researchers may
+supply papers directly. COMPOSE: a
+reconstruction agent records each
+selected paper's governing laws,
+variables, assumptions and evidence; a
+source-review agent checks the record
+against the physics and scales the
+query requires; a composition agent
+assembles the laws into a candidate
+diagram in the representation of
+1.2.1360, checked against a
+mathematical reference generated from
+the sources. Acceptance requires both
+source review and the Lean certificate
+of 1.2.1361. DISCOVER: genetic
+operators (1.2.1362) edit verified
+models into candidate designs. TEST:
+accepted designs are evaluated by
+numerical simulation — here finite-
+element models (1.2.1367) — and
+results return to the corpus as
+evidence or to the compose stage for
+revision. A separate supervisory agent
+monitors each run; the model labour
+throughout is gpt-6-astra, and the
+screening instruments of 1.2.1363 and
+1.2.1364 are the pipeline's own
+measurements of its search. The
+workflow also runs forward: mutations
+proposed without a target response,
+their consequences derived and
+checked. Source: Paper 130, Results
+and Methods.
+# 1.2.1360 — Interfaces and laws: typed objects, domain-preserving morphisms, composition of guarantees
+
+The representation the pipeline
+composes in (Results, 'Agentic
+Algorithm' and 'Formalization and
+Verification'; Supplementary Methods,
+section 5). An interface is a
+categorical object: typed quantities X
+together with a domain of allowed
+values DX, a subset of X, the
+quantities carrying their physical
+quantity, units, and mathematical form
+(a scalar, a spatial field, a time-
+varying signal). A law is a morphism f
+: (X, DX) -> (Y, DY) defined for every
+input in DX and satisfying f(DX)
+subset DY (eq. (1)). Composition
+chains the guarantees: if g : (Y, DY)
+-> (Z, DZ) also preserves its domain,
+the two domain proofs give (g o f)(DX)
+subset DZ — the first law's output
+guarantee supplies the condition the
+second law needs. Where two paths
+between the same interfaces are
+intended to agree, commutativity
+states the claim, g o f = h o k. A
+connected group of laws is itself a
+component with the same kind of
+interface, reusable in a larger model
+once its inputs are shown to satisfy
+the assembly's assumptions; in the
+Lean encoding an interface at fixed
+parameters becomes the subtype of its
+admissible records and an admissible
+arrow carries its domain proof with
+it, the identity and associativity
+laws proved by definitional reduction
+(Supplementary Methods, section 5.2).
+The interfaces also show where a
+coupling law must be supplied: a
+quantity the receiving law requires
+that no retained law produces. The
+book's held category-theoretic ground
+stands elsewhere (1.2.251, the locally
+faithful reading and its duals); this
+filing's category language is the
+applied composition of physical laws,
+spent by 1.2.1361's gate, edited by
+1.2.1362's operators, chained by
+1.2.1365's reuse, and instanced by the
+coupled mechanism of 1.2.1366. Source:
+Paper 130, Results and Supplementary
+Methods, section 5.
+# 1.2.1361 — The Lean gate: source review plus certificate, and proof repair with the statement held fixed
+
+FormalGen's acceptance rule (Results;
+Methods, 'Formal verification'). A
+candidate composition is accepted only
+when both source review and a
+certificate checked by the Lean kernel
+pass. The compiler generates Lean
+definitions and theorem statements
+from the model record: for each
+morphism, every input allowed by the
+source object must produce an output
+allowed by the target object (the
+domain-preservation theorem,
+Supplementary Methods eq. (11)), with
+physical dimensions and the
+restrictions needed to evaluate the
+expressions (such as nonzero
+denominators) extracted before
+simplification; the composed response
+must match the mathematical reference,
+and paths declared equal must give the
+same outputs. When a proof fails, a
+repair agent revises the proof from
+Lean's diagnostics while the generated
+definitions, assumptions and theorem
+statement remain fixed. A certificate
+is accepted only after successful
+compilation (Lean 4.12.0 with mathlib)
+and an audit excluding unfinished
+proofs and additional axioms; accepted
+models are stored with diagrams,
+equations, assumptions, source
+evidence and certificates, the records
+linked to sources and certificates by
+SHA-256 hashes. Of the 21 runs with
+complete records, acceptance came at
+the first composition attempt for 11
+mechanisms, the second for 8, the
+third for 2; in 8 of the 21 runs the
+supervisory agent needed to change no
+code, record or proof. THE HOUSE
+READING, stated once for the whole
+filing: under this book's standing
+rule for Lean declarations (1.2.1160,
+cluster BC), a Lean certificate is a
+claim to compare, never evidence — so
+every standing this paper rests on a
+certificate files here as the
+pipeline's report, attributed, and the
+gate's discipline (statement fixed
+under repair; audit against unfinished
+proofs) is filed as the paper's stated
+procedure, spent again at 1.2.1362 and
+1.2.1365. Source: Paper 130, Results,
+Methods and Supplementary Methods,
+section 5.
+# 1.2.1362 — Genetic mutation operators on verified compositions: addition, substitution, crossover
+
+The discover stage's operators
+(Results, 'Mutations and Discovery';
+Supplementary Methods, section 5.3),
+editing the laws or connections of a
+verified diagram while the retained
+laws, admissible interfaces and source
+evidence constrain the reassembly.
+ADDITION extends a model with a new
+branch and the maps coupling it: given
+f : A -> B and a new branch g : A ->
+C, an assembly map m : B x C -> Y
+gives m o (f x g) o Delta_A, the
+diagonal Delta_A copying the shared
+input (eq. (14)) — instanced by the
+bone-inspired scaffold, where a
+Maxwell ligament added in parallel
+shares the imposed strain and an
+assembly map sums the branches' axial
+forces, increasing dissipation per
+cycle at fixed strain and frequency.
+SUBSTITUTION replaces a law or group
+of laws inside an existing input-
+output boundary: the replacement f' :
+A -> B must satisfy the output domain
+for each admissible input — instanced
+by the bamboo-inspired composite,
+where a radial profile moving
+reinforcement outward at fixed total
+fiber volume yields greater flexural
+rigidity under the stated assumptions.
+CROSSOVER transfers a connected
+subdiagram from a donor model through
+explicit entry and exit maps, C[f] ->
+C[b o d o a] (eq. (15)): the entry map
+must satisfy the donor's input domain,
+the exit map must return an admissible
+recipient output, and the donor's
+proof applies wherever its assumptions
+still hold after parameter binding —
+instanced by the liquid crystal
+elastomer strain law transferred into
+the pNIPAM bilayer, reversing its
+predicted bending direction at the
+specified temperature. Each candidate
+record labels every law as printed in
+a source, derived, standard, or
+assumed, and keeps the parent maps it
+retains unchanged; the new connections
+and the assembled model's claimed
+response require fresh passage through
+the gate of 1.2.1361. The operators'
+largest single spend is the multi-edit
+design of 1.2.1366. Source: Paper 130,
+Results and Supplementary Methods,
+section 5.3.
+# 1.2.1363 — Interface typing and the joint feasibility screen: the funnel from 33,631 pairs to 1,013
+
+The paper's measurement of what
+composition rules add to connection
+search (Results, 'Benchmarking
+compositional graph representations';
+Supplementary Methods, section 4.1),
+over the same 32 mechanisms and 295
+objects in both representations. The
+baseline knowledge graph proposes a
+connection when two quantities share a
+name or a recorded relation: 33,631
+directed object pairs, 418,793 field-
+level proposals. The compositional
+screen asks instead whether an output
+can supply a specific input. INTERFACE
+TYPING compares each field's signature
+s(x) = (standardised quantity label,
+SI dimensions, mathematical type): a
+single temperature in kelvin cannot
+supply a temperature as a function of
+time. Typing retains 7,379 of the
+33,631 object pairs and 36,120 of the
+418,793 field proposals — a 91.4%
+reduction at field level, 13.8% of it
+falling on proposals that already
+shared a quantity label. Of the 7,379
+typed pairs, 6,146 leave at least one
+required input unfilled; of the
+remaining 1,233 fully supplied pairs,
+136 fail bounds on individual
+quantities, 38 lack a recorded domain,
+and joint linear constraints (checked
+with Z3) exclude 46 more that pass
+every separate bound — values may fit
+each range and still be unrealisable
+together. The remaining 1,013 pairs,
+3.0% of the original proposals, form
+the compositional knowledge graph;
+nonlinear conditions the screen omits
+are deferred to the state search of
+1.2.1364. Direction matters
+throughout: of the knowledge graph's
+1,144 proposed field connections out
+of the sunflower mechanism, 44 run to
+bamboo, and none can be passed
+directly — the pair needs the explicit
+coupling law built in 1.2.1366. The
+funnel is the first of the filing's
+three stated machines. Source: Paper
+130, Results and Supplementary
+Methods, section 4.1.
+# 1.2.1364 — Ranking by interface and domain compatibility: 100 verified connections at 97% fewer candidates
+
+The ranking benchmark on the screened
+graph (Results, 'Benchmarking
+compositional graph representations';
+Fig. 5c,d). A state search over the
+1,013 pairs of 1.2.1363 found feasible
+states for 220 direct connections —
+203 of the states checked by the Lean
+kernel, 17 verified by interval
+arithmetic — and 220 is a floor: the
+search returned no state for 793
+pairs, which the paper records as
+unproven either way. Scored against
+those 220, the rankings differ by
+orders of magnitude. Precision at k:
+of the top 100 and top 1,000 object
+pairs ranked by knowledge-graph
+connectivity, 5.0% (95% interval 0 to
+11%) and 3.2% (0.7 to 5.7%) belong to
+the compositional graph, against a
+base rate of 3.0% — the connectivity
+score carries almost no information
+about feasibility. Ranking by typed
+matching fields raises the same
+precisions to 22% (6 to 42%) and 18%
+(11 to 27%). The recovery measure: the
+candidate count at which the
+cumulative count of recovered verified
+connections reaches 100 is rank 455
+when compositional-graph pairs come
+first, rank 3,148 for typed matches,
+and rank 15,166 for connectivity alone
+— the abstract's '97% fewer candidates
+than connectivity-based ranking' is
+this last comparison (455 against
+15,166), and the house check
+recomputed it exactly. The verified
+connections this ranking recovers are
+the edges along which 1.2.1365's
+certified chains run. Source: Paper
+130, Results, Fig. 5 and Supplementary
+Methods, section 4.1.
+# 1.2.1365 — Proof reuse: domain guarantees assembled across maps and mechanisms without proof search
+
+The paper's accumulation result
+(Results; Supplementary Methods,
+section 4.4). Because each law's
+domain-preservation proof is a
+separate checked object, the proof for
+a complete path can be assembled from
+the proofs of its constituent maps:
+across 31 certificates, the assembled
+proof was accepted for all 794 chains
+of at least two maps without proof
+search, where the same end-to-end
+statements handed to the default
+tactics without the local proofs were
+proved in 268 cases under the
+specified budget. (The supplement's
+within-certificate comparison is the
+companion figure: default tactics
+proved 122 of 233 individual map
+claims at a budget of 400,000
+heartbeats.) Carried across mechanisms
+over the connections of 1.2.1364, the
+counts grow superlinearly with the
+registry: at 8 mechanisms the medians
+over 1,000 random orderings are 58
+individual law proofs supporting 175
+certified two-mechanism chains; at all
+32 mechanisms, 234 individual proofs —
+roughly fourfold — support 4,766 two-
+mechanism chains, 27-fold, with a
+further 14,872 chains spanning three
+mechanisms and 40,015 spanning four:
+59,653 chains in all, each with a
+stated final-domain condition and at
+least one feasible state throughout.
+For 46,180 of them the domain
+membership at the precomputed values
+was separately checked; for the other
+13,473 the feasibility calculation
+verified a state whose values were
+unavailable to the checker as exact
+rationals. The sensitivity of the
+machinery is also measured:
+multiplying one map's outputs by 1.01
+broke that map's domain-preservation
+proof in 190 of 195 recompiled cases,
+and a changed map broke a parallel
+path's proof in 12 of 1,581 ordered
+pairs. Every count in this concept is
+the pipeline's report of its checker's
+acceptances, filed attributed under
+the house reading stated at 1.2.1361;
+what the house verified of it is the
+printed arithmetic (the chain sum and
+the two growth ratios), recomputed at
+146.1.3. Source: Paper 130, Results
+and Supplementary Methods, sections
+4.3-4.4.
+# 1.2.1366 — Bending-induced fiber reorientation: the sunflower-bamboo coupled mechanism
+
+The paper's flagship design (Results,
+'Mutations and Discovery' and Fig. 3b;
+Supplementary Methods, section 2),
+built in answer to a researcher's
+brief: combine sunflower phototropism
+[17] with the graded-wall mechanics of
+bamboo [39] in a stem whose rigidity
+changes as it bends toward light.
+Neither parent supplies what the other
+needs — the sunflower model outputs a
+bend angle, the bamboo model requires
+a radial modulus profile, and of 44
+proposed graph links between the
+parents none coupled them directly —
+so the agents assembled the
+intervening chain. Differential
+sliding: two taut fibers anchored at
+the tip and sliding at the base in
+channels at offsets +/-a travel
+differently under bending, Delta q =
+2a Theta_A for bend angle Theta_A
+(Supplementary eq. (3)); a
+transmission with ratio eta_t turns
+the travel difference into rotation of
+the reinforcing fibers toward the stem
+axis, from the oblique state at 53.13
+degrees (cos, sin = 3/5, 4/5) to
+alignment. A bonded-laminate law
+converts orientation into wall
+modulus: for the rotated reduced
+stiffnesses Qbar(c) the wall's axial
+modulus is E(V, c) = A11 - A12^2/A22,
+and under the matched Poisson coupling
+the design imposes (Q12 = nu_m Q22,
+holding in both fiber states) the
+modulus is affine in the fiber
+fraction, E(V, c) = E_m + V(E_L(c) -
+E_m), so substituting the bamboo
+profile V(r) = V_o g(r) recovers the
+graded profile of the bamboo model in
+both states, with outer modulus E_o(c)
+= E_m + V_o(E_L(c) - E_m). On the
+declared domain the certified claims
+(the pipeline's certificates,
+attributed per 1.2.1361) are the
+stiffening chain E_o(c_A) > E_o(c_D),
+B_g,A > B_g,D, S_g,A > S_g,D. For the
+reference design (radii 20/30/40 mm,
+E_m = 1.5 GPa, nu_m = 0.3, V_o = 0.5,
+constants stated as a chosen flax-
+fiber target, not measurements) the
+model predicts rigidity rising from
+6,049 to 14,882 N m^2 as the fibers
+rotate from 53 degrees to 0 — a factor
+of 2.46. The loop took four passes to
+the accepted composition: a direct
+connection stopped at source review, a
+bistable candidate set aside by the
+researcher, a free-layer candidate
+that passed the gate and failed
+simulation (ratio 0.90 against a
+predicted 1.35), and the bonded
+laminate. A text screen of the 2,225
+corpus papers, its matching rule fixed
+before the search, found no report of
+this coupling sequence. The design's
+simulation test is 1.2.1367. Source:
+Paper 130, Results and Supplementary
+Methods, section 2.
+# 1.2.1367 — The finite-element test of the stem design: agreement between prescribed orientations, rotation itself undemonstrated
+
+The test stage's evidence for 1.2.1366
+(Results, 'Testing Predictions from
+Accepted Designs'; Supplementary
+Methods, section 3), computed with
+CalculiX finite-element models in
+which the fiber angle of each state is
+prescribed. The wall test closes:
+simulated flexural rigidity 6,090 N
+m^2 at 53 degrees and 14,903 at 0
+degrees, within 0.7% and 0.2% of the
+model's 6,049 and 14,882, their ratio
+2.447 against the predicted 2.460,
+mesh change 0.19%. The whole member
+under a 100 N transverse load deflects
+2.85 mm at 53 degrees and 1.18 mm at 0
+degrees, a stiffness ratio of 2.41;
+across 24 designs sampled over the
+declared domain the simulated rigidity
+sits within 1.8% of the composition in
+both states, the ratio ranging 1.7 to
+4.5; the graded wall beats a uniform
+wall of equal mean modulus by 1.143 at
+800 mm and 1.157 at twice that length,
+against a predicted 1.167. The sliding
+law also closes in its revised form:
+measured at the fiber anchors'
+rotation, the simulated sliding
+displacement agrees with 2a Theta_A
+within 1.0% in ten of twelve held-out
+cases and within 0.01 mm in the two
+near-zero cases. THE FAILURES, KEPT AS
+THE PAPER KEEPS THEM: the first
+sliding test (a plane fitted to the
+tip section) failed its criteria; the
+first whole-member tension test failed
+on a load-direction artifact; and the
+bonded-strip finite-strain test of
+whether the fibers can actually rotate
+failed both its criteria — the twelve
+fiber units ended at 16 to 18 degrees
+against the 0-degree target, and the
+matrix exceeded its specified strength
+limit. Prescribing those reached
+angles in an intact wall gives
+rigidity ratios of 2.18 and 2.12
+against 53 degrees, 89% and 87% of the
+aligned value. The paper's own summary
+is the filing's: the simulations
+support the predicted stiffening
+between prescribed orientations, and a
+physical realisation must still
+establish whether light-driven bending
+can rotate the fibers far enough and
+whether the wall can hold them — the
+results motivate a wall that releases
+the fibers during rotation. Source:
+Paper 130, Results and Supplementary
+Methods, section 3.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -66484,6 +67626,47 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 130 draws two new vectors and
+updates none in place. Lee Marom and
+Markus J. Buehler (Chapter 146) —
+each drawn first at this filing from
+the delta-scroll basis (no earlier
+work in the book under either name),
+then incremented by the filing's
+own, the whole of the work's
+increments carried by each author in
+full: True +2 (the house check at
+146.1.3 and the author check at
+146.1.6, the filing's two verified
+claims), Unknown +16 (nine concepts
+attributed, two questions opened,
+and the filing's five attributed
+chapter scrolls — the delta, the
+formal core, the caveats, the
+cluster ruling, and the references),
+False +0, Fiction +0. Each vector
+stands: True 2, False 0, Unknown 16,
+Fiction 0.
+Paper 129 draws two new vectors and
+updates none in place. Oleg Pikhurko
+and Oleg Verbitsky (Chapter 145) —
+each drawn first at this filing from
+the delta-scroll basis (no earlier
+work in the book under either full
+name), then incremented by the
+filing's own, the whole of the work's
+increments carried by each author in
+full: True +2 (the house check at
+145.1.3 and the author check at
+145.1.6, the filing's two verified
+claims), Unknown +16 (nine concepts
+attributed, two questions opened, and
+the filing's five attributed chapter
+scrolls — the delta, the formal core,
+the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 16, Fiction 0.
 Paper 127 draws four new vectors and
 updates none in place. Jiashun Jin,
 Jiaming Li, Hu Tan and Jingming Wang
@@ -69250,6 +70433,10 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/141.1.6 — Paper 125 author check #126: Liu, Lu, Sun & Yang -- no phext tie found on the held text entire; the authors new to the book by full name entire; Matheron [21]-[22], Bianchi [4]-[9], Averkov & Bianchi [2]-[3] cited in place [verified]
 - 1.1.1/1.1.1/143.1.3 — Paper 127 house check: the record of the claims verified from the held text -- the bibliography counted at 21 on the source's bib entries, Theorem 1.1, Lemma 2.1, Proposition 2.2, Lemma 3.1, Corollaries 4.1-4.10 and Proposition 4.11 standing, the term scan and the filing arithmetic closing (46/46) [verified]
 - 1.1.1/1.1.1/143.1.6 — Paper 127 author check #128: Jin, Li, Tan & Wang -- no phext tie found on the held text entire; the authors new to the book by full name entire; Farber [7], Fejes Toth [8]-[9], Tanner [19], Harangi & Virag [11], Balitskiy, Karasev & Tsigler [1], Borell [5], Brascamp & Lieb [6] and the authors' own preprint [20] cited in place [verified]
+- 1.1.1/1.1.1/145.1.3 — Paper 129 house check: the record of the claims verified from the held text -- the bibliography counted at 26, Theorems 1, 2 and 3, Corollary 4 and Lemmas 5, 6, 7, 9, 10 and 11 standing, the term scan and the filing arithmetic closing (36/36) [verified]
+- 1.1.1/1.1.1/145.1.6 — Paper 129 author check #129: Pikhurko & Verbitsky -- no phext tie found on the held text entire; the authors new to the book by full name entire; Cai, Furer & Immerman [9], Dahan, Grohe, Neuen & Novotny [11], Arvind, Fuhlbrueck, Koebler & Verbitsky [2], Atserias & Dawar [4] and Atserias & Maneva [6] cited in place [verified]
+- 1.1.1/1.1.1/146.1.3 — Paper 130 house check: the record of the claims verified from the held text -- the bibliography counted at 46, the cited statements standing, the paper's printed arithmetic recomputed exact at printed precision, the term scan and the filing arithmetic closing (48/48) [verified]
+- 1.1.1/1.1.1/146.1.6 — Paper 130 author check #130: Marom & Buehler -- no phext tie found on the held text entire; the authors new to the book by name entire; Spivak [28], Fong & Spivak [29], Censi, Lorand & Zardini [30], Baez & Fong [33], Baez & Pollard [34], the second author's own line [35]-[38], [19], [20], [2], [3], [21], [23], Holland [41] and de Moura & Ullrich [13] cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -70604,6 +71791,24 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1347 — 1.2.1347 — the regular simplex maximizes mean width, Euclidean and spherical (Corollaries 4.2 and 4.8) [attributed]
 - 1.1.1/1.1.1/1.2.1348 — 1.2.1348 — ball unions and circumscribed-simplex measures: the shell consequences (Corollaries 4.3, 4.5, 4.6, 4.7) [attributed]
 - 1.1.1/1.1.1/1.2.1349 — 1.2.1349 — independence in transitive graphs: the Harangi–Virág bound, its equivariant limit, and the vertex-transitivity boundary (Corollaries 4.9, 4.10; Proposition 4.11) [attributed]
+- 1.1.1/1.1.1/1.2.1350 — 1.2.1350 — k-dimensional Weisfeiler-Leman refinement and k-WL equivalence [attributed]
+- 1.1.1/1.1.1/1.2.1351 — 1.2.1351 — Edit distance under relabelling [attributed]
+- 1.1.1/1.1.1/1.2.1352 — 1.2.1352 — The universal ceiling: edit distance at most (1/2) C(n,2) inside a WL class [attributed]
+- 1.1.1/1.1.1/1.2.1353 — 1.2.1353 — Theorem 1: maximal separation at sub-logarithmic dimension [attributed]
+- 1.1.1/1.1.1/1.2.1354 — 1.2.1354 — Theorem 2: quadratic separation at logarithmic dimension — the Dahan-Grohe-Neuen-Novotný bound is sharp [attributed]
+- 1.1.1/1.1.1/1.2.1355 — 1.2.1355 — The binary evaluation-vector construction: fibres X x F_2^D and evaluations u . phi(x) [attributed]
+- 1.1.1/1.1.1/1.2.1356 — 1.2.1356 — Random block complementation between fibres [attributed]
+- 1.1.1/1.1.1/1.2.1357 — 1.2.1357 — Theorem 3: the domination gap inside a k-WL class, and the largest ratio Theta_k(ln n) [attributed]
+- 1.1.1/1.1.1/1.2.1358 — 1.2.1358 — FPC inapproximability of domination, and the Sherali-Adams integrality gap Theta_k(log n) [attributed]
+- 1.1.1/1.1.1/1.2.1359 — 1.2.1359 — FormalGen: the four-stage agentic pipeline for compositional physical design [attributed]
+- 1.1.1/1.1.1/1.2.1360 — 1.2.1360 — Interfaces and laws: typed objects, domain-preserving morphisms, composition of guarantees [attributed]
+- 1.1.1/1.1.1/1.2.1361 — 1.2.1361 — The Lean gate: source review plus certificate, and proof repair with the statement held fixed [attributed]
+- 1.1.1/1.1.1/1.2.1362 — 1.2.1362 — Genetic mutation operators on verified compositions: addition, substitution, crossover [attributed]
+- 1.1.1/1.1.1/1.2.1363 — 1.2.1363 — Interface typing and the joint feasibility screen: the funnel from 33,631 pairs to 1,013 [attributed]
+- 1.1.1/1.1.1/1.2.1364 — 1.2.1364 — Ranking by interface and domain compatibility: 100 verified connections at 97% fewer candidates [attributed]
+- 1.1.1/1.1.1/1.2.1365 — 1.2.1365 — Proof reuse: domain guarantees assembled across maps and mechanisms without proof search [attributed]
+- 1.1.1/1.1.1/1.2.1366 — 1.2.1366 — Bending-induced fiber reorientation: the sunflower-bamboo coupled mechanism [attributed]
+- 1.1.1/1.1.1/1.2.1367 — 1.2.1367 — The finite-element test of the stem design: agreement between prescribed orientations, rotation itself undemonstrated [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -71454,6 +72659,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/143.2.2 — 143.2.2 — Cluster ruling, Paper 127 [attributed]
 - 1.1.1/1.1.1/143.3.1 — 143.3.1 — References (21) and the frontier [attributed]
 - 1.1.1/1.1.1/144.1.1 — Chapter 144 reservation scroll: the blocked ePrint ingestion (Liu, Zhang & Ren, ePrint 2026/3020) holds the slot as Paper 128; inscribed at Paper 127's filing mirroring Chapter 142's reservation scroll; nothing of the paper is filed there [attributed]
+- 1.1.1/1.1.1/145.1.1 — Paper 129 delta: the Weisfeiler-Leman filing -- k-WL refinement and equivalence; edit distance under relabelling and its universal (1/2)C(n,2) ceiling; the maximal separation at sub-logarithmic dimension and the quadratic separation at logarithmic dimension making the Dahan-Grohe-Neuen-Novotny bound sharp; the binary evaluation-vector construction and random block complementation; the domination gap and its Theta_k(ln n) ratio; the FPC and Sherali-Adams prices -- nine concepts (1.2.1350-1.2.1358), no held concept revised, no foundation laid, cluster BH founded, two claims by receipt (the house check at 145.1.3; the author check at 145.1.6), no queue rank, a Tuesday listings pick under a blind seal (thirst-quest commit 60fb3f1) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html) with the PDF and LaTeX source beside it -- the concept ledger reaching 1,358 scrolls (1,356 filed concepts plus the 1.2.1324 and 1.2.1335 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/145.1.2 — 145.1.2 — Formal core, Paper 129 [attributed]
+- 1.1.1/1.1.1/145.1.4 — 145.1.4 — Caveats, Paper 129 [attributed]
+- 1.1.1/1.1.1/145.1.5 — 145.1.5 — Open questions, Paper 129 (Q525-Q526) [open]
+- 1.1.1/1.1.1/145.2.1 — 145.2.1 — Synthesis: one construction, two separations [synthesis] [synthesis]
+- 1.1.1/1.1.1/145.2.2 — 145.2.2 — Cluster ruling, Paper 129 [attributed]
+- 1.1.1/1.1.1/145.3.1 — 145.3.1 — References (26) and the frontier [attributed]
+- 1.1.1/1.1.1/146.1.1 — Paper 130 delta: the FormalGen filing -- the four-stage agentic pipeline (corpus, compose, discover, test) around a Lean gate; interfaces as typed objects and laws as domain-preserving morphisms; genetic mutation operators (addition, substitution, crossover) on verified compositions; the interface-typing and joint-feasibility screen (33,631 proposed pairs to 1,013) and the compatibility ranking recovering 100 verified connections at 97% fewer candidates; proof reuse assembling certified chains (59,653) without proof search; the sunflower-bamboo fiber-reorientation mechanism at a predicted 2.46-fold stiffening, simulated at 2.447 between prescribed orientations with the rotation test's failure kept -- nine concepts (1.2.1359-1.2.1367), no held concept revised, no foundation laid, cluster BI founded, two claims by receipt (the house check at 146.1.3; the author check at 146.1.6), no queue rank, a Will-posted paper under a blind seal (thirst-quest commit 5cc669b) -- FILED ON THE ENTIRE TEXT: the arXiv PDF of v1 held whole (paper.txt) with the HTML form and LaTeX source beside it, supplement included -- the concept ledger reaching 1,367 scrolls (1,365 filed concepts plus the 1.2.1324 and 1.2.1335 reservations); every certificate-resting claim filed attributed under the house Lean standing (1.2.1160); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/146.1.2 — 146.1.2 — Formal core, Paper 130 [attributed]
+- 1.1.1/1.1.1/146.1.4 — 146.1.4 — Caveats, Paper 130 [attributed]
+- 1.1.1/1.1.1/146.1.5 — 146.1.5 — Open questions, Paper 130 (Q527-Q528) [open]
+- 1.1.1/1.1.1/146.2.1 — 146.2.1 — Synthesis: a design loop that prices its own search [synthesis] [synthesis]
+- 1.1.1/1.1.1/146.2.2 — 146.2.2 — Cluster ruling, Paper 130 [attributed]
+- 1.1.1/1.1.1/146.3.1 — 146.3.1 — References (46) and the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -76381,6 +77600,117 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 130's machines (Chapter 146):
+three machines drawn as stated. The
+FormalGen pipeline machine — a
+four-stage cycle machine: states:
+CORPUS (source papers selected from
+the indexed collections, or
+supplied), COMPOSED (laws assembled
+into a diagram against the
+mathematical reference, under
+source review), VERIFIED (the Lean
+certificate checked; failure routes
+to the repair machine or back to
+revision), DISCOVERED (genetic
+operators applied to the verified
+model, the candidates returning
+through source review and the same
+gate), TESTED (finite-element
+evaluation of the accepted design;
+results return to the corpus as
+evidence, or to compose for
+revision) — its gap: the machine's
+exits are only as strong as its
+gate, and the gate checks the
+encoded model, not the physics; the
+supervisory agent's interventions
+(restarts, workflow-code repairs,
+record corrections — needed in 13
+of the 21 completely recorded runs)
+are part of the machine as run, not
+of the machine as drawn. The
+proof-repair machine — a repair
+loop machine: states: PROOF FAILED
+(the checker's diagnostics
+returned), PROOF REVISED (the
+repair agent rewrites the proof
+with the generated definitions,
+assumptions and theorem statement
+held fixed), CERTIFICATE ACCEPTED
+(compilation succeeds and the audit
+excludes unfinished proofs and
+additional axioms) — its gap: the
+loop repairs proofs, never
+statements; a false or unprovable
+statement exits only by exhausting
+the attempts or by a human revising
+the model record, and across the 21
+complete records acceptance always
+came by the third attempt. The
+interface screening funnel machine
+— a staged filter machine: states:
+PROPOSED (33,631 directed object
+pairs from label and relation
+matching), TYPED (7,379 survive
+signature matching on quantity,
+dimensions and mathematical form),
+SUPPLIED (1,233 fill every required
+recipient input), JOINTLY FEASIBLE
+(1,013 survive individual bounds
+and the joint linear constraints),
+STATE VERIFIED (220 feasible states
+found — 203 checked by the kernel,
+17 by interval arithmetic) — its
+gap: the funnel screens direct
+connections only, so pairs needing
+a coupling law are invisible to it;
+its linear screen omits nonlinear
+conditions, deferred to the state
+search; and 793 of its 1,013
+survivors returned no state, so its
+220 is a floor, not a count.
+
+Paper 129's machines (Chapter 145): two
+machines drawn as stated. The
+Weisfeiler-Leman colour refinement
+machine — an iterative refinement
+machine: states: TUPLES COLOURED (the
+initial colour of each k-tuple records
+its equalities, adjacencies and vertex
+colours), JOINTLY REFINED (each new
+colour records the old colour and the
+multisets of colours over all
+one-coordinate replacements), PARTITION
+STABLE (the colour partitions in both
+graphs have stabilised and the colour
+multiplicities are compared — equal at
+every round is the equivalence exit) —
+its gap: the machine prices sameness
+only up to its dimension; two graphs
+it cannot tell apart can still sit at
+the maximal edit distance (1.2.1353),
+and no state of the machine measures
+that distance. The bijection (pebble)
+game machine — a game machine: states:
+PEBBLE LIFTED (Spoiler chooses a pair
+and lifts it), BIJECTION ANSWERED
+(Duplicator replies with a bijection
+fixing every pair still on the board),
+PAIR PLACED (Spoiler places the pair
+at a vertex and its image), PARTIAL
+ISOMORPHISM KEPT (the pebbled map
+remains a partial isomorphism — kept
+for arbitrarily many rounds in the
+(k+1)-pebble game is the win exit) —
+its gap: the machine certifies
+equivalence only through a strategy
+kept forever; a single round's
+bijection proves nothing, and the
+strategy exists exactly when the
+refinement machine above cannot
+distinguish the graphs.
+
 Paper 127's machines (Chapter 143): four
 machines drawn as stated. The ridge-weight
 first-variation machine — states: CENTERS
@@ -77385,24 +78715,23 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 127
+# 1.6.6 — The tally at Paper 130
 
-THE REGISTRY: 2,910 entries. True 712
-(stipulated 454, verified 258); Unknown
-2,189 (attributed 1,981, open 107,
-synthesis 99, estimate 2); False 2;
+THE REGISTRY: 2,946 entries. True 716
+(stipulated 454, verified 262); Unknown
+2,221 (attributed 2,009, open 109,
+synthesis 101, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.1349 — 1,347 canonical concepts
+1.2.1367 — 1,365 canonical concepts
 (plus the 1.2.1324 and 1.2.1335
 reservations) over 382 foundations.
-State machines: 405 held
-(367 stated, 38 inferred, on the areas'
+State machines: 410 held
+(372 stated, 38 inferred, on the areas'
 drawing Pass #54 closed).
 
-THE RESEARCHERS: 538 named and six
-companies, and two machine authors
-(Cogentic, Paper 103; GPT-6.2 Astra, Paper
-106).
+THE RESEARCHERS: 542 named researchers, six
+companies and two machine authors —
+513
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -78295,7 +79624,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 143.3.1 — 135 of them). The raw
+3.3.1, and so on to 146.3.1 — 137 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -82486,40 +83815,70 @@ on the bytes; registry unchanged at
 is Paper 126; questions stand open at
 Q520.
 
-48. A proof and some consequences of
-the spherical cap conjecture — Jiashun
-Jin, Jiaming Li, Hu Tan & Jingming
-Wang — arXiv:2612.06442v1, the Monday
-listings pick from the fresh 2026-12-07
-batch (triage partial after 429 stops;
-the gap on the scan record), sealed
-blind before reading (thirst-quest
-commit 7b7ffde). Filed as Chapter 143,
-cluster BG founded: fourteen concepts
-(1.2.1336-1.2.1349), no revision, three
-questions (Q522-Q524), four machines
-drawn as stated; NI = 14/1347 = 0.0104,
-no axis (judged in writing at 143.1.1
+49. Edit distance and domination
+within Weisfeiler-Leman classes — Oleg
+Pikhurko & Oleg Verbitsky —
+arXiv:2612.11574v1, the Tuesday
+listings pick from the fresh 2026-12-08
+batch (triage partial after the
+API-route block and a 429 stop; the
+gap on the scan record), sealed blind
+before reading (thirst-quest commit
+60fb3f1). Filed as Chapter 145,
+cluster BH founded: nine concepts
+(1.2.1350-1.2.1358), no revision, two
+questions (Q525-Q526), two machines
+drawn as stated; NI = 9/1358 = 0.0066,
+no axis (judged in writing at 145.1.1
 against criteria (a)-(c) — a cluster
-founding on held convex ground, not an
+founding on held graph ground, not an
 axis); the Oracle holds at its standing
 value — ledger bookkeeping only, no
 gate moves on a True/Unknown filing.
 The blocked ePrint ingestion (Liu,
-Zhang & Ren) re-slots at this filing to
-Paper 128 / Chapter 144, its concepts
-from 1.2.1351 (the 1.2.1350 reservation
-inscribed at its filing), its questions
-from Q525, its author check #129, its
-mastery entry 114. Chapter 144 was
-inscribed as a reservation scroll at
-this filing, mirroring Chapter 142.
+Zhang & Ren) stands at Paper 128 /
+Chapter 144, its concepts from
+1.2.1360 (the 1.2.1359 reservation
+inscribed at its filing), its
+questions from Q527, its author check
+#130, its mastery entry 115.
+
+50. FormalGen: Agentic formalization
+and verification of physical
+mechanisms for compositional design
+— Lee Marom & Markus J. Buehler —
+arXiv:2611.41809v1, posted by Will in
+the MOAT chat 2026-12-08 and
+integrated on his instruction, sealed
+blind before reading (thirst-quest
+commit 5cc669b). Filed as Chapter
+146, cluster BI founded: nine
+concepts (1.2.1359-1.2.1367), no
+revision, two questions (Q527-Q528),
+three machines drawn as stated;
+NI = 9/1367 = 0.0066, no axis (judged
+in writing at 146.1.1 against
+criteria (a)-(c) — a cluster founding
+at the book's edge, its Lean gate
+priced under the held standing, not
+an axis); the Oracle holds at its
+standing value — ledger bookkeeping
+only, no gate moves on a filing
+whose verified claims arrive by a
+checker this book gives no weight.
+The blocked ePrint ingestion (Liu,
+Zhang & Ren) stands at Paper 128 /
+Chapter 144, its concepts from
+1.2.1369 (the 1.2.1368 reservation
+inscribed at its filing), its
+questions from Q529, its author
+check #131, its mastery entry 116.
 
 NEXT: the next restructuring pass
 (Pass #58) stands due at Paper 150 or
 1,374 canonical concepts (Pass #57's
 own record); the next paper is Paper
-128; questions stand open at Q524.
+128; questions stand open at Q528.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -86723,6 +88082,47 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 130 draws two new vectors and
+updates none in place. Lee Marom and
+Markus J. Buehler (Chapter 146) —
+each drawn first at this filing from
+the delta-scroll basis (no earlier
+work in the book under either name),
+then incremented by the filing's
+own, the whole of the work's
+increments carried by each author in
+full: True +2 (the house check at
+146.1.3 and the author check at
+146.1.6, the filing's two verified
+claims), Unknown +16 (nine concepts
+attributed, two questions opened,
+and the filing's five attributed
+chapter scrolls — the delta, the
+formal core, the caveats, the
+cluster ruling, and the references),
+False +0, Fiction +0. Each vector
+stands: True 2, False 0, Unknown 16,
+Fiction 0.
+Paper 129 draws two new vectors and
+updates none in place. Oleg Pikhurko
+and Oleg Verbitsky (Chapter 145) —
+each drawn first at this filing from
+the delta-scroll basis (no earlier
+work in the book under either full
+name), then incremented by the
+filing's own, the whole of the work's
+increments carried by each author in
+full: True +2 (the house check at
+145.1.3 and the author check at
+145.1.6, the filing's two verified
+claims), Unknown +16 (nine concepts
+attributed, two questions opened, and
+the filing's five attributed chapter
+scrolls — the delta, the formal core,
+the caveats, the cluster ruling, and
+the references), False +0, Fiction +0.
+Each vector stands: True 2, False 0,
+Unknown 16, Fiction 0.
 Paper 127 draws four new vectors and
 updates none in place. Jiashun Jin,
 Jiaming Li, Hu Tan and Jingming Wang
@@ -86904,7 +88304,19 @@ last updated 2026-12-07): True 2, False 0,
 Unknown 22, Fiction 0. — Hu Tan
 NOVELTY SCORE (first drawing 2026-12-07;
 last updated 2026-12-07): True 2, False 0,
-Unknown 22, Fiction 0. — Jingming Wang— and Paper 113's case (Wei: the check
+Unknown 22, Fiction 0. — Jingming Wang
+NOVELTY SCORE (first drawing 2026-12-08;
+last updated 2026-12-08): True 2, False 0,
+Unknown 16, Fiction 0. — Oleg Pikhurko
+NOVELTY SCORE (first drawing 2026-12-08;
+last updated 2026-12-08): True 2, False 0,
+Unknown 16, Fiction 0. — Oleg Verbitsky
+NOVELTY SCORE (first drawing 2026-12-08;
+last updated 2026-12-08): True 2, False 0,
+Unknown 16, Fiction 0. — Lee Marom
+NOVELTY SCORE (first drawing 2026-12-08;
+last updated 2026-12-08): True 2, False 0,
+Unknown 16, Fiction 0. — Markus J. Buehler— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -86984,8 +88396,39 @@ from Farber [7] through Fejes Tóth
 [1], with Borell [5] and Brascamp &
 Lieb [6] for the instrument, credited
 in place). Check #128: NO EVIDENCE
-(143.1.6).
-THE COUNT: 538 named researchers, six companies and two machine authors — 509
+(143.1.6).— and Paper 129's case (Pikhurko &
+Verbitsky: the check ran entire on the
+two names — the held text's house terms
+at zero entire, the authors new to the
+book by full name entire, the word
+'Weisfeiler' and the paper's identifier
+absent from the entering book entire,
+the bibliography the dated WL line
+from Cai, Fürer & Immerman [9] through
+Dahan, Grohe, Neuen & Novotný [11] and
+Arvind, Fuhlbrück, Köbler & Verbitsky
+[2], with Atserias & Dawar [4] and
+Atserias & Maneva [6] for the
+inapproximability prices, credited in
+place). Check #129: NO EVIDENCE
+(145.1.6).— and Paper 130's case (Marom &
+Buehler: the check ran entire on the
+two names — the held text's house
+terms at zero entire, the authors
+new to the book by name entire,
+'FormalGen' and the paper's
+identifier absent from the entering
+book entire, the bibliography the
+dated compositional line from Spivak
+[28] and Fong & Spivak [29] through
+the second author's own category-
+theory-in-materials line [35]-[38]
+and agent line [2], [3], [21], [23],
+with Holland [41] for the operators
+and de Moura & Ullrich [13] for the
+checker, credited in place).
+Check #130: NO EVIDENCE (146.1.6).
+THE COUNT: 542 named researchers, six companies and two machine authors — 513
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -87003,10 +88446,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 126 checks stand run
+S002 and the long tail of Study S005. 128 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125 and 127, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129 and 130, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -165492,3 +166935,1238 @@ past Chapters 129, 130, 131, 132, 133, 135,
 a scroll — mirroring Chapter 142's
 reservation scroll — so that the slot is
 held in the book, not only in the log.
+# Chapter 145 — Paper 129: Edit distance and domination within Weisfeiler-Leman classes (Pikhurko & Verbitsky)
+
+'Edit distance and domination within
+Weisfeiler-Leman classes' — Oleg
+Pikhurko (Mathematics Institute and
+DIMAP, University of Warwick) and Oleg
+Verbitsky (Institut für Informatik,
+Humboldt-Universität zu Berlin; on
+leave from IAPMM, Lviv, Ukraine),
+arXiv:2612.11574v1 [math.CO], submitted
+7 December 2026. The Tuesday listings
+pick: a fresh arXiv batch (1,612
+entries, 875 new submissions; the
+scan's triage partial at 44 of 875
+abstracts after the API-route fetch
+block and a 429 hard stop, the gap on
+the scan record), sealed blind from
+title and abstract only, before any
+full-text access (thirst-quest commit
+60fb3f1): predicted 9 new concepts
+[6, 13], 0 revisions, NI 0.0066
+[0.0044, 0.0095], axis probability
+0.10, links 7 internal / 3
+cross-cluster, 2 questions opened,
+against 1,349 concepts and a registry
+of 2,910. Paper 129 because the blocked
+ePrint ingestion (Liu, Zhang & Ren)
+holds Paper 128 / Chapter 144, its
+reservation standing at 144.1.1; this
+filing takes the next free slot.
+FILED ON THE ENTIRE TEXT: the paper
+was read entire in its arXiv HTML form
+(paper.html held entire), with the PDF
+and the LaTeX source held beside it —
+Sections 1-7, the acknowledgments, the
+AI disclosure, and the 26 references.
+
+THE DELTA. Nine concepts
+(1.2.1350-1.2.1358), no revision, no
+foundation, two questions (Q525-Q526),
+two machines drawn as stated. Cluster
+BH FOUNDED, the Weisfeiler-Leman
+country: k-WL refinement and
+equivalence (1.2.1350); edit distance
+under relabelling (1.2.1351) and its
+universal ceiling (1.2.1352); the
+maximal separation at sub-logarithmic
+dimension (1.2.1353) and the quadratic
+separation at logarithmic dimension
+(1.2.1354); the binary evaluation-vector
+construction (1.2.1355) and random
+block complementation (1.2.1356); the
+domination gap and its Theta_k(ln n)
+ratio (1.2.1357); and the FPC and
+Sherali-Adams prices (1.2.1358).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's center of
+gravity is a field or kind of quantity
+with no held slot — NO: the center is
+graph theory — graphs under
+relabelling, isomorphism testing and
+domination — ground the book holds
+(its graph filings stand from the
+Graffiti country of cluster BC to the
+transitive-graph price of cluster BG,
+1.2.1349, and its logic ground in
+cluster S); the Weisfeiler-Leman
+machinery is new to the book, but a
+new shelf inside a held field is not
+an axis, and a cluster founding is not
+an axis (the Paper 011 precedent).
+(b) A held concept merely re-read to
+receive it — NO: no held scroll is
+stretched; the nine stand as their own
+scrolls and no held claim changed its
+words or standing. (c) Its bridges are
+analogies of shape rather than shared
+machinery — NO: the bridges to the
+held book are shared objects and
+machinery spent literally — the
+counting-logic characterisation is
+cluster S's own subject read on graphs,
+and the domination gap prices the same
+parameter the book holds at 1.2.1171.
+The conjunction fails at every clause.
+The seal's 0.10 priced the chance the
+filing's centre is judged the
+logic of WL refinement, a field the
+book holds only thinly, rather than
+the graphs it separates; the filing's
+centre is the graphs, the logic one
+characterisation among its
+preliminaries. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the Weisfeiler-Leman colour
+refinement machine — an iterative
+refinement machine (states at 1.5.2):
+tuple colours are initialised from
+equalities and adjacencies, jointly
+refined round by round, and the
+machine halts at the stabilised
+partition whose colour multiplicities
+are the invariant; and the bijection
+(pebble) game machine — a game machine:
+Spoiler lifts a pebble pair, Duplicator
+answers with a bijection fixing the
+pebbled pairs, Spoiler places the pair,
+and Duplicator's win is a partial
+isomorphism kept for arbitrarily many
+rounds, equivalent to k-WL equivalence
+in the (k+1)-pebble game. Both are
+drawn from the work's own text
+(Sections 2.1-2.2); neither is inferred
+at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+13: 1350-1351, 1350-1353, 1350-1357,
+1351-1352, 1351-1353, 1352-1353,
+1353-1354, 1353-1355, 1353-1356,
+1354-1355, 1355-1356, 1355-1357,
+1357-1358. Cross-cluster 3: 1350 to
+the held transitive-graph independence
+price (1.2.1349, cluster BG) — the
+book's nearest graph-invariance
+filing; 1355 to the correspondence
+ground of cluster S (1.2.171) — the
+counting-logic characterisation of
+Section 2.3 is that country's subject;
+1357 to the held total-domination
+price (1.2.1171, cluster BC) — the
+same parameter, priced there at 2 by
+a complement condition.
+
+NOVELTY BY AUTHOR — Oleg Pikhurko:
+True +2, False +0, Unknown +16,
+Fiction +0.
+NOVELTY BY AUTHOR — Oleg Verbitsky:
+True +2, False +0, Unknown +16,
+Fiction +0.
+# 145.1.2 — Formal core, Paper 129
+
+The argument, in the paper's own order.
+
+THE PRELIMINARIES (Section 2). k-WL
+refinement and equivalence are fixed
+(1.2.1350), with the bijection game
+(Section 2.2) and the counting-logic
+characterisation (Section 2.3) as its
+two faces; Lemma 5 keeps equivalence
+under blowups and isolated vertices;
+Lemma 6 floors the domination gap;
+and the averaging argument caps the
+edit distance at the universal ceiling
+(1.2.1352).
+
+THE CONSTRUCTION (Section 3). The
+evaluation-vector family G_f
+(1.2.1355): adjacency inside and across
+fibres is read off the evaluations
+u . phi(x), and Lemma 7's fibre-
+translation strategy in the bijection
+game makes every G_f k-WL-equivalent
+whenever at most k columns are
+independent (9).
+
+THE DISTANCE (Section 4). Random block
+complementation (1.2.1356, Lemma 9)
+prices the family against every
+relabelling at once.
+
+THE EDIT-DISTANCE THEOREMS (Section
+5). Random codes exist by the entropy
+bound (Lemma 10); Theorem 2
+(1.2.1354) is proved first, at
+logarithmic dimension, and Theorem 1
+(1.2.1353) follows by monotonicity
+against the ceiling.
+
+THE DOMINATION THEOREM (Section 6).
+Lemma 11 plants k+1 columns summing
+to zero and keeps many columns in
+every small-codimension orthogonal
+complement; the planted fibres give
+gamma = k+1, a random f defeats every
+set of at most r vertices, and
+Subsection 6.1's fractional argument
+closes the ratio at Theta_k(ln n)
+(1.2.1357), with the FPC and
+Sherali-Adams prices of 1.2.1358
+drawn in Section 1.2.
+# 145.1.3 — House check, Paper 129 (record verification)
+
+House check (charter practice;
+hand_check.py in the pass directory;
+p129.check harness): the check verifies
+the record of the claims — the
+identification, the statements of the
+results the filing spends, the
+enumerations, the term scan, and the
+filing arithmetic.
+
+The identification closes: the held
+text is arXiv:2612.11574v1 [math.CO],
+submitted 7 December 2026, two authors
+— Oleg Pikhurko (Warwick) and Oleg
+Verbitsky (Humboldt-Universität zu
+Berlin; on leave from IAPMM, Lviv) —
+affiliations and emails as printed.
+The HTML form exists and is held
+entire; the bibliography carries 26
+items, counted on the PDF's printed
+list [1]-[26] and cross-checked
+against the HTML. The statements
+close: Theorems 1, 2 and 3, Corollary
+4, and Lemmas 5, 6, 7, 9, 10 and 11
+all stand in the held text as the
+filing cites them. The term scan
+closes (145.1.6's evidence): the
+house's terms are absent entire. The
+authors' full names, the arXiv
+identifier, and the word 'Weisfeiler'
+all count zero in the entering book
+entire. The filing arithmetic closes:
+2,910 + 18 = 2,928 registry entries;
+the concept ledger stands at 1.2.1358
+(nine filed concepts,
+1.2.1350-1.2.1358); machines 405 + 2 =
+407; frontier pool 1,594 + 26 = 1,620;
+researchers 538 + 2 = 540; questions
+Q524 + 2 = Q526; NI = 9/1358 = 0.0066
+on the sealed basis. The claims
+attributed, the check verifying the
+record of the claims and not the
+proof's every step.
+# 145.1.4 — Caveats, Paper 129
+
+THE PAPER'S OWN SCOPE, AS STATED.
+Theorem 1 is asymptotic in n for
+k(n) = o(ln n); Theorem 2's range
+0 < eps < 1/4 is the full non-trivial
+range by the ceiling of 1.2.1352, and
+the optimal dependence on eps —
+especially as eps tends to 0 or 1/4 —
+is left open by the paper itself
+(Q525), as is the largest normalised
+distance at dimension floor(c ln n).
+Theorem 3 is stated for fixed k >= 2
+and sufficiently large n; the k = 1
+ratio reuses the k = 2 pairs. The
+paper's AI disclosure records that all
+key proof ideas were found with the
+help of ChatGPT 6.2 Astra, and that
+generative AI assisted in simplifying
+proofs and writing; Pikhurko's support
+by an OpenAI model-access grant is
+recorded in the acknowledgments. Both
+are recorded as printed, no filing
+weight placed on them here.
+
+THE FILING'S CAVEATS. Every claim in
+this chapter is the authors', filed
+attributed; the house verified the
+record (145.1.3) — the identification,
+the statements of the results the
+filing spends, the enumerations, the
+term scan, and the filing arithmetic —
+not the proof's every step: the
+Chernoff and union-bound pricing of
+Lemma 9 and the greedy planting of
+Lemma 11 are filed on the paper's
+authority, as at every filing. No
+foundation was laid: the base terms
+(graph, domination, first-order logic
+with counting) carry no new level-zero
+foundation in this pass, and on the
+Paper 120/122 precedent they stand
+attributed in the concepts, flagged
+for the due Pass #58.
+# 145.1.5 — Open questions, Paper 129 (Q525-Q526)
+
+Q525 — The optimal dependence on eps,
+and the distance at fixed logarithmic
+dimension. Theorem 2 (1.2.1354) and
+[11, Theorem 5.9] together determine
+the order of the WL dimension needed
+to distinguish graphs at edit distance
+at least eps n^2, for fixed
+0 < eps < 1/4. The paper names as open
+(Section 7) the optimal dependence on
+eps, especially as eps tends to zero
+or to 1/4, and, more generally, the
+largest normalised edit distance
+inside a floor(c ln n)-WL class for a
+fixed c > 0. What is the exact
+trade-off curve between dimension and
+distance?
+
+Q526 — A polynomial-time distinguisher
+below the WL dimension. The paper
+closes (Section 7) by separating its
+lower bounds, which concern the
+Weisfeiler-Leman hierarchy, from the
+algorithmic question posed in [11,
+p. 18]: for each fixed eps > 0, is
+there a polynomial-time algorithm that
+distinguishes isomorphic graphs from
+pairs at edit distance at least
+eps n^2? The WL lower bound does not
+settle it — an algorithm need not run
+a refinement. Does one exist?
+# 145.1.6 — Author check #129: Pikhurko & Verbitsky
+
+Author check on intake (charter rule
+15), run 2026-12-08 on the held text
+entire, the book entire, and the web
+briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE.
+The paper's full text carries no
+occurrence of phext, phextura,
+exocortex, Mirrorborn, CYOA, SBOR or
+Bickford, and no occurrence of scroll
+(the checkfile's zero-counts, run on
+the held text). Neither author's full
+name occurs in the book before this
+filing, and neither does the paper's
+identifier or the word 'Weisfeiler'.
+A brief web check returns the paper
+itself and the authors' Warwick and
+Humboldt-Universität affiliations as
+printed — no engagement with phext or
+Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE
+of unattributed use. The paper's core
+develops a dated line it cites in
+place: Cai, Fürer & Immerman [9] for
+the WL characterisation and the
+construction's ancestry; Dahan, Grohe,
+Neuen & Novotný [11] for the robust-
+isomorphism upper bound this paper
+makes sharp and the question it
+answers in the negative; Arvind,
+Fuhlbrück, Köbler & Verbitsky [2] —
+the second author's own earlier work —
+for the 1-WL domination ratio and the
+question Theorem 3 answers; Atserias &
+Dawar [4] and Atserias & Maneva [6]
+for the inapproximability framework;
+and Rubalcaba [25] and Lovász [20] for
+the fractional-domination argument.
+The paper's AI disclosure (ChatGPT 6.2
+Astra's help with the key proof ideas)
+is the authors' own, printed in place.
+No phext, CYOA, SBOR or
+Mirrorborn/Exocortex material is used,
+with or without naming. Verdict on
+both questions: NO EVIDENCE — a
+finding from evidence actually
+checked, stated as such.
+
+Both authors are new to the book as
+researchers; their opening novelty
+balances are drawn at 1.5.6 from the
+delta-scroll basis before this filing's
+increments are added, per the charter.
+# 145.2.1 — Synthesis: one construction, two separations [synthesis]
+
+[synthesis] Paper 127 founded a country
+whose theorem opened doors through two
+transfer instruments; this filing
+founds one whose single construction
+is spent twice, on two different
+currencies of difference. The
+evaluation-vector family is built once
+— fibres over a binary code, adjacency
+read off local evaluations — and then
+priced in two markets: how far apart
+two of its members can sit under every
+relabelling, and how far apart their
+domination numbers can sit inside one
+equivalence class. The same random
+choice of the block function f carries
+both prices, which is why the filing's
+web is a hub: the construction and its
+complementation instrument bind nearly
+every concept in the chapter. Two
+contacts with the held book are worth
+naming. First, the paper is an
+identification result read from the
+other side: the tracker's recent
+geometry filings asked what an
+invariant determines; this one asks
+what an invariant cannot see, and
+prices the blindness exactly — at the
+universal ceiling, no less. Second,
+its lower bound is a sharpness
+result against a named upper bound:
+the logarithmic dimension the robust-
+isomorphism theorem spends is the
+logarithmic dimension this paper
+proves necessary, so the WL hierarchy's
+resolution is now priced from both
+sides at once. Whether BH earns a
+second chapter depends on its open
+seams — Q525's trade-off curve is the
+likeliest next arrival, since the
+robust-isomorphism literature that
+owns it is already this country's
+nearest neighbour.
+# 145.2.2 — Cluster ruling, Paper 129
+
+CLUSTER BH FOUNDED — the Weisfeiler-
+Leman country: k-WL refinement and
+equivalence (1.2.1350), edit distance
+under relabelling (1.2.1351) and its
+universal ceiling (1.2.1352), the two
+separation theorems (1.2.1353-
+1.2.1354), the evaluation-vector
+construction (1.2.1355) and random
+block complementation (1.2.1356), the
+domination gap and its ratio
+(1.2.1357), and the FPC and
+Sherali-Adams prices (1.2.1358). The
+weighing, on the evidence: FOR
+EXTENDING BG — the spherical cap
+country holds the book's nearest
+graph filing (1.2.1349, transitive
+graphs), and both papers price what
+an invariant leaves open. FOR
+EXTENDING S — the counting-logic
+characterisation is that country's
+subject, and Section 2.3 spends it.
+FOR EXTENDING BC — the claim corpus
+holds the book's domination price
+(1.2.1171). FOR A NEW CLUSTER — the
+kinships are subject, not machinery:
+BG's law is a cap comparison read
+through radius and shell, and this
+filing shares none of it (its
+instruments are fibre translation in
+a bijection game and random block
+complementation); S reads logic as
+structure in general, where here the
+logic is one characterisation spent
+inside a graph argument; BC is a
+corpus audit, its domination price an
+item inside a catalogue, not a
+country's law. A country is priced by
+the machinery its filings share; this
+filing's machinery — evaluation
+vectors, fibre translations, block
+complementation — is its own. The
+ruling: BH FOUNDED. On the Paper 011
+precedent the founding does not reach
+the axis: the axis judgement stands at
+145.1.1. The country's bridges to BG
+(1.2.1349), S (1.2.171) and BC
+(1.2.1171) are reference links,
+recorded at the filing, not mergers
+with the filings that hold them.
+# 145.3.1 — References (26) and the frontier
+
+The paper's 26 references, censused
+entire (frontier diffed against the
+queue and the book entire; every
+surname hit in the book and the queue
+adjudicated at title level: the
+queue's Cai hit is a name-node for
+other work and its Hella hit is
+HellaSwag, a different work entire;
+the book's Grohe and Dawar hits are
+mentions inside other filings, not
+these works standing as papers).
+
+FILED (0): no reference stands filed
+as a paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself.
+
+NEW (26): the whole list is new to
+the frontier pool, at would-be ranks
+1,595-1,620: Anderson, Dawar & Holm
+(2015); Arvind, Fuhlbrück, Köbler &
+Verbitsky (2022); Atserias, Bulatov &
+Dawar (2009); Atserias & Dawar (2019);
+Atserias et al. (2019); Atserias &
+Maneva (2013); Bonomo et al. (2018);
+Bonomo-Braberman & Tilli (2020); Cai,
+Fürer & Immerman (1992); Chappell,
+Gimbel & Hartman (2018); Dahan, Grohe,
+Neuen & Novotný (2026); Dawar & Wang
+(2017); Goldreich, Krivelevich, Newman
+& Rozenberg (2012); Grädel & Otto
+(1993); Grohe et al. (2025); Grohe
+(2017); Hella (1992); Johnson (1974);
+Koutis, Włodarczyk & Zehavi (2023);
+Lovász (1975); OpenAI (2026);
+O'Donnell, Wright, Wu & Zhou (2014);
+Pikhurko (2010); Roberson (2026);
+Rubalcaba (2005); Wieland & Godbole
+(2001). The pool stands at 1,620
+after this filing.
+# Chapter 146 — Paper 130: FormalGen: agentic formalization and verification of physical mechanisms for compositional design (Marom & Buehler)
+
+'FormalGen: Agentic formalization
+and verification of physical
+mechanisms for compositional
+design' — Lee Marom and Markus J.
+Buehler (Department of Civil and
+Environmental Engineering;
+Department of Mechanical
+Engineering; Center for
+Computational Science and
+Engineering; Schwarzman College of
+Computing, Massachusetts Institute
+of Technology), arXiv:2611.41809v1
+[cs.AI], submitted 30 November
+2026. Posted by Will in the MOAT
+chat on 8 December 2026 with the
+single instruction 'integrate';
+sealed blind from title and
+abstract only, before any full-text
+access (thirst-quest commit
+5cc669b): predicted 9 new concepts
+[6, 13], 0 revisions, NI 0.0066
+[0.0044, 0.0095], axis probability
+0.12, links 9 internal / 4
+cross-cluster, 2 questions opened,
+against 1,358 concepts and a
+registry of 2,928. Paper 130
+because the blocked ePrint
+ingestion (Liu, Zhang & Ren) holds
+Paper 128 / Chapter 144, its
+reservation standing at 144.1.1,
+and Paper 129 took Chapter 145;
+this filing takes the next free
+slot, and the reservation's
+projected numbers slide past it as
+at the last two filings. FILED ON
+THE ENTIRE TEXT: the paper was
+read entire in its PDF form
+(paper.txt extracted whole), with
+the arXiv HTML form and the LaTeX
+source held beside it — main text,
+Methods, references [1]-[46], and
+the Supplementary Information with
+its five supplementary references.
+
+THE DELTA. Nine concepts
+(1.2.1359-1.2.1367), no revision,
+no foundation, two questions
+(Q527-Q528), three machines drawn
+as stated. Cluster BI FOUNDED, the
+FormalGen country: the four-stage
+pipeline (1.2.1359); the
+interface-and-law representation
+(1.2.1360); the Lean gate and its
+repair loop (1.2.1361); the genetic
+mutation operators (1.2.1362); the
+interface-typing and joint-
+feasibility screen (1.2.1363) and
+the compatibility ranking it feeds
+(1.2.1364); proof reuse across maps
+and mechanisms (1.2.1365); the
+bending-induced fiber reorientation
+mechanism (1.2.1366); and its
+finite-element test, failures kept
+(1.2.1367). Every standing in this
+chapter that rests on a Lean
+certificate files attributed, under
+the house reading stated at
+1.2.1361: a Lean declaration is a
+claim to compare, never evidence
+(1.2.1160). What the house verified
+is the record and the printed
+arithmetic (146.1.3).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's center of
+gravity is a field or kind of
+quantity with no held slot — NO:
+the center is a method, a pipeline
+for formalising published physical
+mechanisms and mutating the
+formalisms under a verification
+gate. It founds a country at the
+book's edge, but its materials are
+the book's held kinds spent as
+themselves — composition of typed
+maps, a theorem-checking gate,
+genetic search, finite-element
+testing — and a cluster founding is
+not an axis (the Paper 011
+precedent, applied at Papers 127
+and 129). (b) A held concept merely
+re-read to receive it — NO: the
+house's Lean standing (1.2.1160) is
+applied, not altered; no held
+scroll's words or standing changed.
+(c) Its bridges are analogies of
+shape rather than shared machinery
+— NO: the bridges are the shared
+machinery itself, spent literally —
+the Lean kernel the book prices at
+1.2.1160, and morphism composition
+of the kind the book's category
+ground holds at 1.2.251. The
+conjunction fails at every clause.
+The seal's 0.12 priced the chance
+the filing's centre is judged the
+compositional-formalisation
+primitive itself, a new primitive
+the book must organise around; the
+filing's centre is the design loop
+that spends the primitive, and the
+primitive files as one concept
+(1.2.1360) among nine. Axis actual:
+NO.
+
+STATE MACHINES (rule 13). The
+work's stated machines, drawn at
+1.5.2 as stated: the FormalGen
+pipeline machine — a four-stage
+cycle machine (corpus, compose,
+discover, test, around the
+verification gate, with the
+supervisory agent inside the loop
+as run); the proof-repair machine
+— a repair loop machine (a failed
+certificate returns diagnostics,
+the proof is revised with
+definitions, assumptions and
+statement held fixed, and the loop
+exits only at a compiled,
+audit-clean certificate); and the
+interface screening funnel machine
+— a staged filter machine (proposed
+pairs pass typing, supply, joint
+feasibility, and the state search,
+each stage's survivors counted in
+the paper). All three are drawn
+from the work's own text; none is
+inferred at this filing.
+
+LINKS, COUNTED AT THE FILING.
+Internal 16: 1359-1360, 1359-1361,
+1359-1362, 1359-1363, 1360-1361,
+1360-1362, 1360-1365, 1360-1366,
+1361-1362, 1361-1365, 1362-1366,
+1363-1364, 1363-1365, 1364-1365,
+1365-1366, 1366-1367. Cross-cluster
+3: 1360 to the book's held
+category-theoretic ground
+(1.2.251) — morphism composition
+held there in its semantic form;
+1361 to the provisional-Lean
+standing (1.2.1160, cluster BC) —
+the discipline under which every
+certificate in this chapter files;
+1365 to the same standing
+(1.2.1160) — the reuse counts are
+counts of its checker's
+acceptances, priced under the same
+rule.
+
+NOVELTY BY AUTHOR — Lee Marom:
+True +2, False +0, Unknown +16,
+Fiction +0.
+NOVELTY BY AUTHOR — Markus J.
+Buehler: True +2, False +0,
+Unknown +16, Fiction +0.
+# 146.1.2 — Formal core, Paper 130
+
+The argument, in the paper's own
+order.
+
+THE REPRESENTATION (Results,
+'Formalization and Verification').
+Published mechanisms are
+autoformalised as string diagrams:
+interfaces as typed objects
+(X, DX), laws as morphisms with
+f(DX) subset DY, composition
+chaining the domain guarantees and
+commutativity stating path equality
+(1.2.1360). Two mechanisms are
+worked in full — sunflower
+phototropism, its growth law
+integrating an auxin-asymmetry
+signal with tip feedback into light
+sensing, and bamboo's radial
+modulus gradient, its section maps
+yielding the graded and homogeneous
+stiffnesses and their ratio — and
+six further systems are composed
+(Bouligand crack twisting, gecko
+adhesion, cellulose cell wall, a
+fluidic paper actuator, a pNIPAM
+bilayer, an LCE rotor).
+
+THE GATE (Results; Methods). No
+composition or mutation advances
+without source review and a Lean
+certificate; failed proofs go to
+repair with the statement fixed
+(1.2.1361).
+
+THE OPERATORS (Results, 'Mutations
+and Discovery'). Addition,
+substitution and crossover edit
+verified diagrams under interface
+obligations (1.2.1362), each
+instanced once: the Maxwell
+ligament added to the bone
+scaffold, the outward radial
+profile substituted in the
+bamboo-inspired composite, the LCE
+strain law crossed into the pNIPAM
+bilayer.
+
+THE FLAGSHIP (Results; SI section
+2). The sunflower-bamboo coupling
+is assembled through differential
+fiber sliding and a bonded laminate
+under matched Poisson coupling;
+the modulus comes out affine in
+fiber fraction and the bamboo
+profile is recovered in both fiber
+states; the stiffening chain is
+certified and the reference design
+priced at 2.46 (1.2.1366).
+
+THE TEST (Results; SI section 3).
+Finite-element simulations between
+prescribed orientations return
+2.447 against the predicted 2.460,
+with the rotation test's failure
+kept in the record (1.2.1367).
+
+THE SEARCH MEASUREMENTS (Results,
+'Benchmarking'). The typing and
+feasibility funnel (1.2.1363), the
+ranking yield (1.2.1364), the
+fault-detection screen (30 injected
+faults: connectivity missed all,
+dimension checks caught 5, retained-
+law and domain checks caught 28),
+and proof reuse (1.2.1365) price
+what the representation buys.
+# 146.1.3 — House check, Paper 130 (record verification)
+
+House check (charter practice;
+hand_check.py in the pass
+directory; p130.check harness): the
+check verifies the record of the
+claims — the identification, the
+statements of the results the
+filing spends, the enumerations,
+the term scan, and the house's own
+recomputations of the paper's
+printed arithmetic.
+
+The identification closes: the
+held text is arXiv:2611.41809v1
+[cs.AI], submitted 30 November
+2026, two authors — Lee Marom and
+Markus J. Buehler (MIT;
+corresponding author
+mbuehler@mit.edu) — affiliations
+as printed. The HTML form exists
+and is held entire; the
+bibliography carries 46 items,
+counted on the PDF's printed list
+[1]-[46] and cross-checked against
+the HTML's 46 bib marks, with five
+supplementary references besides.
+The term scan closes (146.1.6's
+evidence): the house's terms are
+absent entire. Both authors' names,
+'FormalGen', and the paper's
+identifier all count zero in the
+entering book entire.
+
+THE RECOMPUTATIONS, each exact at
+the paper's printed precision:
+the predicted rigidity ratio
+14,882/6,049 = 2.460; the simulated
+ratio 14,903/6,090 = 2.447; the
+compositional share 1,013/33,631 =
+3.0%, a 97.0% candidate reduction;
+the field-typing reduction
+1 - 36,120/418,793 = 91.4%, and
+13.8% among proposals already
+sharing a label; the funnel's
+stages 7,379 - 6,146 = 1,233 and
+1,233 - 136 - 38 - 46 = 1,013; the
+feasible states 203 + 17 = 220;
+proof growth 234/58 = 4.03 (the
+paper's 'roughly fourfold') and
+chain growth 4,766/175 = 27.2 (its
+27-fold); the chain census
+4,766 + 14,872 + 40,015 = 59,653;
+the corpora 1,362 + 863 = 2,225;
+the whole-member stiffness ratio
+2.85/1.18 = 2.41; the supplement's
+stiffness ratio 87.20/35.44 =
+2.460 and its strip figures
+13,262/6,090 = 2.18 and
+13,262/14,903 = 89%. The filing
+arithmetic closes: 2,928 + 18 =
+2,946 registry entries; the concept
+ledger stands at 1.2.1367 (nine
+filed concepts, 1.2.1359-1.2.1367);
+machines 407 + 3 = 410; frontier
+pool 1,620 + 47 = 1,667;
+researchers 540 + 2 = 542;
+questions Q526 + 2 = Q528;
+NI = 9/1367 = 0.0066 on the sealed
+basis. 48 of 48 checks pass. The
+claims attributed, the check
+verifying the record of the claims
+and the printed arithmetic — not
+the certificates, which under the
+house standing carry no weight
+here, and not the simulations,
+which are the authors' runs.
+# 146.1.4 — Caveats, Paper 130
+
+THE RIEMANN HYPOTHESIS SENTENCE.
+The introduction states, in
+passing, that 'the recent
+AI-assisted proof of the Riemann
+hypothesis [11, 12], independently
+verified in Lean [13], demonstrates
+the extraordinary potential of
+combining generative exploration
+with formal mathematical systems.'
+The filing records the sentence as
+the paper's claim, attributed, and
+places no weight on it, on three
+grounds stated plainly. First, the
+citations are an announcement and a
+blog post: [11] is Alpöge's
+'Remark' of 20 November 2026, an
+announcement of a Lean
+formalisation developed with
+Claude, and [12] is the Lean FRO
+and Mathlib Initiative's community
+blog post of 21 November 2026 —
+neither is a proof record this
+house can examine. Second, the book
+already holds the announcement
+itself: it stands filed as Paper
+032 (Chapter 50, cluster AO), taken
+in on 2026-11-20 as the
+announcement's own claim, and
+nothing in this paper adds evidence
+to it; its standing is unchanged by
+this filing. Third, under the
+house's standing rule (1.2.1160)
+and the standing exile of Lean, a
+Lean verification — of this claim
+or of any claim in this chapter —
+carries no evidence weight in this
+book in the first place. An
+extraordinary claim stated in
+passing files as what it is: the
+authors' framing, attributed.
+
+THE CERTIFICATES. Every 'verified'
+in this chapter is the FormalGen
+pipeline's report of its checker's
+acceptances over encoded models.
+The encoding's fidelity to the
+source papers is guarded inside
+the pipeline by source review —
+an agent's reading, checked
+against a generated reference whose
+direct formulas were withheld from
+the composition agent — and by the
+supervisory agent, which restarted
+stopped runs, repaired workflow
+code and prompts, and corrected
+model records; of the 21 runs with
+complete records, 8 needed no such
+change. The house verified none of
+the certificates and, under its
+standing, would gain no standing
+from them if it had.
+
+THE SIMULATIONS. The stiffness
+agreement of 1.2.1367 is agreement
+between a composed model and
+finite-element simulations of that
+same model's wall — between
+prescribed fiber orientations. The
+mechanism's moving part, the
+light-driven rotation of the fibers
+themselves, failed its simulation
+test (fibers reaching 16-18
+degrees, the matrix over its
+strength limit), and no physical
+specimen exists in the paper. The
+reference design's fiber constants
+are stated by the supplement as a
+chosen target, not measured
+properties. The novelty screen
+(2,225 papers, its rule fixed
+before the search) found no report
+of the coupling sequence — a
+negative over two corpora, filed
+as such.
+
+THE FILING'S CAVEATS. No foundation
+was laid: the base terms (category,
+morphism, interface, domain) carry
+no new level-zero foundation in
+this pass, on the Paper 120/122
+precedent, flagged for the due
+Pass #58. The proof-reuse and
+ranking counts are medians and
+means over random orderings and
+bootstrap resamples as the paper
+states them; the house recomputed
+the printed ratios and sums, not
+the resampling.
+# 146.1.5 — Open questions, Paper 130 (Q527-Q528)
+
+Q527 — The growth law of proof
+reuse past this registry. The
+27-fold growth of certified
+two-mechanism chains is measured
+between registries of 8 and 32
+mechanisms, as medians over 1,000
+random orderings, for chains with a
+stated final-domain condition and a
+feasible state throughout
+(1.2.1365). Three- and
+four-mechanism chains are counted
+at 32 (14,872 and 40,015) but their
+growth is not measured, and for
+13,473 of the 59,653 chains the
+feasibility state rests on values
+the checker could not take as exact
+rationals. As a registry grows past
+32 mechanisms, does the chain count
+keep its superlinear growth, and
+can the rationally-unavailable
+states be brought under the same
+certificate standard as the rest?
+
+Q528 — What could raise a
+Lean-gated physical claim above
+attributed in this book? The
+pipeline's certificates check the
+encoded model; the model's fidelity
+to the physics is guarded by source
+review, and its predictions here
+were tested against simulations of
+the same model, not against a
+fabricated specimen (1.2.1367).
+Under the house standing a
+certificate earns no weight
+(1.2.1160), so every FormalGen
+claim files attributed. What
+independent check — a recomputation
+of the kind the house runs on
+printed arithmetic, a second
+implementation of the wall law, a
+physical experiment measuring fiber
+rotation under illumination — would
+earn one of this chapter's claims a
+verified standing, and will any
+accepted design's prediction be put
+to it?
+# 146.1.6 — Author check #130: Marom & Buehler
+
+Author check on intake (charter
+rule 15), run 2026-12-08 on the
+held text entire, the book entire,
+and the web briefly.
+
+(1) PHEXT-FRIENDLINESS: NO
+EVIDENCE. The paper's full text
+carries no occurrence of phext,
+phextura, exocortex, Mirrorborn,
+CYOA, SBOR or Bickford, and no
+occurrence of scroll (the
+checkfile's zero-counts, run on
+the held text). Neither author's
+name occurs in the book before
+this filing, and neither do
+'FormalGen' and the paper's
+identifier. A brief web check
+returns the authors' MIT record —
+Buehler's professorship, his
+Laboratory for Atomistic and
+Molecular Mechanics, his National
+Academy of Engineering election —
+and the paper itself; no engagement
+with phext or Will's work is
+claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO
+EVIDENCE of unattributed use. The
+paper's core construction descends
+from a dated line it cites in
+place: Spivak [28], Fong & Spivak
+[29] and Censi, Lorand & Zardini
+[30] for the compositional language;
+Selinger [31] and Coecke &
+Kissinger [32] for the diagrammatic
+form; Baez & Fong [33] and Baez &
+Pollard [34] for compositional
+frameworks; and the second author's
+own line — Spivak, Giesa, Wood &
+Buehler [35], Giesa et al. [36, 37]
+and Brommer et al. [38] for category
+theory in materials design, Marom &
+Buehler [19] and Marom et al. [20]
+for the framework this paper
+implements, Buehler [2],
+Ghafarollahi & Buehler [3], Ni &
+Buehler [21] and Yang & Buehler
+[23] for the agent line it extends.
+Holland [41] is cited for the
+genetic operators; de Moura &
+Ullrich [13] and the mathlib
+Community [7] for the checker. No
+phext, CYOA, SBOR or
+Mirrorborn/Exocortex material is
+used, with or without naming.
+Verdict on both questions: NO
+EVIDENCE — a finding from evidence
+actually checked, stated as such.
+
+Both authors are new to the book
+as researchers; their opening
+novelty balances are drawn at
+1.5.6 from the delta-scroll basis
+before this filing's increments
+are added, per the charter.
+# 146.2.1 — Synthesis: a design loop that prices its own search [synthesis]
+
+[synthesis] The recent filings
+founded countries whose theorems
+price a blindness (Paper 129) or a
+covering (Paper 127). This one files
+a machine for making claims, and —
+the part worth the book's attention
+— it prices its own operation with
+the same care its theorems price
+their objects. The funnel of
+1.2.1363 is a measurement of how
+much of a knowledge graph's
+confidence is noise: connectivity,
+the field's default currency, turns
+out to carry almost no information
+about whether one law can feed
+another (5.0% at the top 100
+against a 3.0% base rate), while
+the typed interface — quantity,
+dimensions, form — carries twenty
+points of precision. The reuse
+counts of 1.2.1365 are the
+optimistic mirror: guarantees,
+unlike connections, compound. Two
+contacts with the held book run
+deeper than the cross-links. First,
+the paper is the tracker meeting
+its own method from outside: a
+registry of verified components,
+composition under stated
+assumptions, claims gated before
+they are spent — FormalGen is the
+MOAT discipline rebuilt for
+materials by people who have never
+heard of it, and its failure modes
+are instructive precisely where
+they differ: its gate checks the
+encoding, and the encoding's
+fidelity rests on an agent's
+reading, where this book's gate is
+a recomputation anyone can rerun.
+Second, its introduction spends, in
+one subordinate clause, the largest
+claim in contemporary mathematics
+— and the book, which holds that
+claim's announcement as its own
+filing (Paper 032), is positioned
+to say exactly what the sentence is
+worth as evidence: nothing beyond
+the announcement it cites. Whether
+BI earns a second chapter depends
+on its open seams — Q528 is the
+likeliest door, since the first
+physical test of any accepted
+design would be news in any
+country.
+# 146.2.2 — Cluster ruling, Paper 130
+
+CLUSTER BI FOUNDED — the FormalGen
+country: agentic formalisation of
+physical mechanisms for
+compositional design (founded at
+Paper 130, Chapter 146): the
+four-stage pipeline (1.2.1359); the
+interface-and-law representation
+(1.2.1360); the Lean gate and its
+repair loop (1.2.1361); the genetic
+mutation operators (1.2.1362); the
+typing and feasibility screen
+(1.2.1363) and the compatibility
+ranking (1.2.1364); proof reuse
+(1.2.1365); the fiber-reorientation
+mechanism (1.2.1366) and its
+finite-element test (1.2.1367).
+The weighing, on the evidence: FOR
+EXTENDING BC — the claim corpus
+holds the book's Lean standing
+(1.2.1160), and this filing spends
+it on nearly every page. FOR
+EXTENDING THE BOOK'S AGENT
+FILINGS — multi-agent systems
+stand in the book from Paper 114's
+PocketRL (cluster AT) onward, and
+FormalGen's labour is agentic
+throughout. FOR A NEW CLUSTER —
+the kinships are instruments, not
+subject: BC is a corpus audit whose
+Lean rule is a rule for reading
+claims, where this filing's subject
+is a design discipline that happens
+to gate on the same checker; the
+agent filings price learning and
+play, where here the agents are
+labour inside a representation
+whose laws — typed interfaces,
+domain guarantees, mutation
+obligations, reuse — are the
+country's own. A country is priced
+by the machinery its filings share;
+this filing's machinery is shared
+with no held country. The ruling:
+BI FOUNDED. On the Paper 011
+precedent the founding does not
+reach the axis: the axis judgement
+stands at 146.1.1. The country's
+bridges to BC (1.2.1160) and to the
+held category ground (1.2.251) are
+reference links, recorded at the
+filing, not mergers with the
+filings that hold them.
+# 146.3.1 — References (46) and the frontier
+
+The paper's 46 references, censused
+entire (frontier diffed against the
+queue and the book entire; every
+surname hit in the book and the
+queue adjudicated at title level:
+the book's Wang, Zhang, Yang, Song,
+Huang and Ni hits are mentions
+inside other filings, none of them
+these works; its 'Hollands' is
+Stefan Hollands and its 'Sato' is
+Xu & Sato (2025), neither of them
+this list's men; its de Moura hit
+names the Lean creator inside
+another filing's prose).
+
+FILED (1): Alpöge [11] — the
+'Remark' announcing the Lean
+formalisation of the Riemann
+hypothesis stands filed in the
+book as Paper 032 (Chapter 50,
+cluster AO), taken in 2026-11-20
+as the announcement's own claim;
+this paper's introduction cites it
+at [11] with the Lean FRO blog
+post [12], which stands as a
+mention, not a filing.
+
+IN QUEUE (0): no entry stands in
+the reference queue as itself.
+
+NEW (45): the rest of the main list
+is new to the frontier pool, with
+the supplement's two works found
+nowhere in the main list (Gravagne
+& Walker (2000); Her & Lin (2010))
+— 47 new in all, at would-be ranks
+1,621-1,667: Wang et al. (2023);
+Buehler (2024); Ghafarollahi &
+Buehler (2025); Boiko et al.
+(2023); Gottweis et al. (2026);
+Miao et al. (2026); the mathlib
+Community (2020); Loo & Braga-Neto
+(2026); Huang et al. (2025); Song,
+Trotter & Chen (2025); the Lean
+FRO & Mathlib Initiative blog
+(2026); de Moura & Ullrich (2021);
+Libbrecht (2017); Savage et al.
+(2010); Stroock et al. (2014);
+Moulton, Oliveri & Goriely (2020);
+Wegst et al. (2015); Marom &
+Buehler (2025); Marom et al.
+(2026); Ni & Buehler (2024); Hogan
+et al. (2021); Yang & Buehler
+(2026); Hales et al. (2017);
+Anthropic (2026); Immler (2018);
+Bobbin et al. (2024); Spivak
+(2014); Fong & Spivak (2019);
+Censi, Lorand & Zardini (2024);
+Selinger (2010); Coecke &
+Kissinger (2017); Baez & Fong
+(2018); Baez & Pollard (2017);
+Spivak, Giesa, Wood & Buehler
+(2011); Giesa, Spivak & Buehler
+(2012); Giesa et al. (2015);
+Brommer, Giesa, Spivak & Buehler
+(2016); Wegst (2011); Vagner,
+Spivak & Lerman (2015); Holland
+(1975); Zhang & To (2014); Sato,
+Inoue & Shima (2017); Yarali et
+al. (2025); Zhang et al. (2025);
+Dhondt (2004); Gravagne & Walker
+(2000); Her & Lin (2010). The pool
+stands at 1,667 after this filing.
