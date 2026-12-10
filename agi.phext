@@ -12,13 +12,13 @@ preserve the displaced text in the annex, logged below.
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
 - 1 skills (skills.phext): sha256 7c6fee94f1b7…, 2290674 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 7555f3186056…, 4450222 bytes, 962 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 2 tasks (tasks.phext): sha256 1c12daed8664…, 4456080 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 209b3b7f9cd0…, 6862699 bytes, 2932 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 f6cf1a19224b…, 6974517 bytes, 2971 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 15059 (incl. this Home)
+Merged scrolls: 15100 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2876,6 +2876,8 @@ arrive by a checker this book gives
 no weight, its remaining claims
 attributed under the UNKNOWN gate,
 already met.
+Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture (1.2.1369), the improved constant (1.2.1370), the Bernoulli tail bounds (1.2.1371-1.2.1372) and the Milojevic-Sudakov extension (1.2.1373), the Hilton-Milner level (1.2.1374), the fractional-matching bounds (1.2.1375) with storage (1.2.1376) and cone independence (1.2.1377), and the disjoint-pairs instrument (1.2.1378). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3594,6 +3596,136 @@ one this pass, as at Paper 129.
 No entering drift: the seal's basis
 (registry 2,928, concepts 1,358) was the
 live book entering, verified first-hand.
+
+Paper 131 (2026-12-09), a cron listings
+paper — the Wednesday batch pick from a
+partial triage (73 of 433 abstract-triaged
+before the fetch layer's 429 stops; the
+gap on the scan record); post-sample — the
+sample stands closed with its verdict
+FALSE, and this scoring is the instrument's
+continuing record, not a reopening. Sealed
+blind (thirst-quest commit 4db838d): 11 new
+concepts [7, 16], 0 revisions, Index
+0.0080 [0.0051, 0.0116], axis probability
+0.07, links 10 within / 5 across, 3
+questions. As it fell: 10 new concepts
+(1.2.1369-1.2.1378, cluster BJ founded),
+0 revised, no axis, Index
+10/1377 = 0.0073 on the sealed basis.
+The Index miss is 0.0007 and
+the count miss -1 — BOTH intervals
+covered: the skim priced one concept
+the filing's grain did not spend (the
+Hajek coupling criterion, spent inside
+the improved-constant concept whose
+proof it serves). The
+rolling mean of the Index miss over the
+last ten scored papers moves to 0.0012
+(before 0.0015, after 0.0012 — the new
+0.0007 displaces the window's oldest
+entry). The nulls on this paper,
+by the same script: Index errors N1
+0.0427, N2 0.0328, N3 0.0460 (the skim
+beats all three; N3 is the global-mean
+fallback — cluster BJ was founded by this
+paper, so no same-cluster past exists in
+the paired log). Count errors N1 61.95,
+N2 2.53, N3 1.05 — all three lose
+to the skim's 1 this pass. Links:
+within foretold 10, came 14 — the fifth
+consecutive internal undercount in the
+recent run, the instrument concept and
+the applications chain standing as
+hubs; across foretold 5,
+came 0 — the seal's premise, not its
+arithmetic: the abstract's five named
+grounds are held by no cluster in the
+book, so every bridge landed inside
+the new country.
+Axis Brier: skim 0.0049 on the sealed
+0.07; N1 0.0025, N2 0.0014, N3 0.0400 —
+the nulls beat the skim on axis this
+pass, the 0.07 residual having priced a
+tail- or cone-centred re-reading that did
+not occur. The
+coarser sensitivity filing (8 new, Index
+0.0058) sits inside both sealed
+intervals (miss 0.0022, count miss -3)
+— the headline grain was the nearer
+one this pass, as at Papers 129 and 130.
+No entering drift: the seal's basis
+(registry 2,946, concepts 1,367) was the
+live book entering, verified first-hand.
+Paper 132 (2026-12-09), a Will-posted
+paper — posted in the MOAT chat and
+integrated on Will's instruction the
+same day; post-sample — the sample
+stands closed with its verdict FALSE,
+and this scoring is the instrument's
+continuing record, not a reopening.
+Sealed blind (thirst-quest commit
+e672980): 9 new concepts [6, 14], 0
+revisions, Index 0.0065 [0.0043,
+0.0101], axis probability 0.08, links
+8 within / 4 across, 2 questions. As
+it fell: 11 new concepts
+(1.2.1379-1.2.1389, cluster BK
+founded), 0 revised, no axis, Index
+11/1386 = 0.0079 on the sealed basis.
+The Index miss is 0.0014 and the count
+miss +2 — BOTH intervals covered: the
+skim folded two concepts the filing's
+grain spent separately (the
+replacement schedules into the method
+they parametrize; reverse replacement
+into the block-level transfers), the
+filing following the paper's own
+section structure. The rolling mean of
+the Index miss over the last ten
+scored papers moves to 0.0011 (before
+0.0012, after 0.0011 — the new 0.0014
+displaces the window's oldest entry).
+The nulls on this paper, by the same
+script: Index errors N1 0.0421, N2
+0.0321, N3 0.0453 (the skim beats all
+three; N3 is the global-mean fallback
+— cluster BK was founded by this
+paper, so no same-cluster past exists
+in the paired log). Count errors N1
+61.37, N2 1.53, N3 0.05 — N2 and N3
+both beat the skim's 2 this pass, N3's
+global mean landing nearly on the
+count. Links: within foretold 8, came
+14 — the sixth consecutive internal
+undercount in the recent run, the
+method concept standing as hub and the
+two metrics cross-binding; across
+foretold 4, came 1 — the seal's
+premise again, at half the size: the
+abstract's named grounds (CKA, kernel
+alignment, the Platonic line) are held
+by no cluster in the book, and the one
+bridge that exists runs to a ground
+the abstract never names (the held
+distillation concepts, spent as a
+contrast). Axis Brier: skim 0.0064 on
+the sealed 0.08; N1 0.0025, N2 0.0014,
+N3 0.0400 — the flat nulls beat the
+skim on axis this pass, the 0.08
+residual having priced a re-centring
+of the book on representational
+alignment that did not occur. The
+coarser sensitivity filing (9 new,
+Index 0.0065) lands on the sealed
+Index point exactly, count miss 0 —
+the folded grain was the skim's own
+grain this pass, the reverse of Papers
+129-131, where the headline grain was
+the nearer one. No entering drift: the
+seal's basis (registry 2,965, concepts
+1,375) was the live book entering,
+verified first-hand.
 tile
 aphantasiaoccasionally
 totally
@@ -41661,6 +41793,969 @@ results motivate a wall that releases
 the fibers during rotation. Source:
 Paper 130, Results and Supplementary
 Methods, section 3.
+# 1.2.1369 — The Manickam-Miklos-Singhi conjecture settled: at least C(n-1,k-1) nonnegative k-sums for n >= 4k
+
+The paper's first result (Theorem
+1.1), settling a conjecture open for
+nearly forty years. For positive
+integers n, k with n >= 4k, every
+sequence x1 >= ... >= xn of real
+numbers with nonnegative sum has at
+least C(n-1,k-1) of its k-subsets with
+nonnegative sum, and the bound is
+attained if and only if x2 + ... +
+x_{k+1} < 0 -- in which case the
+nonnegative k-sums are exactly those
+containing x1, the extremal example
+(n-1, -1, ..., -1) being the type. In
+the paper's notation A(n,k) is the
+minimum count and f(k) the least n
+from which the minimum is C(n-1,k-1)
+for all larger n; the theorem is f(k)
+<= 4k. The prior record it closes:
+f(2) = 6, f(3) = 11, f(k) = 3k+2 for 4
+<= k <= 7 by linear programming
+(Hartke & Stolee), against upper
+bounds that ran from order k^{2k+1}
+(Bier & Manickam) through exp(O(k log
+log k)) (Tyomkyn) and 2k^3, then 33k^2
+(Alon, Huang & Sudakov, via the
+fractional matching number of the
+negative link), 8k^2 (Chowdhury,
+Sarkis & Shahriari), to the only
+previous linear bound 1046k
+(Pokrovskiy). The proof spends the
+instrument of 1.2.1378 on both sides
+of the disjoint-pairs count. A
+concurrent independent proof by Fan &
+Chen [13] was learned of during final
+preparation and is recorded at
+147.1.4. Source: Paper 131, sections
+1.1, 1.2 and 4.
+# 1.2.1370 — Beyond the constant 4: the bound holds for n >= (4-delta)k for all large k
+
+The paper's second result (Theorem
+1.2): there exist an absolute constant
+delta > 0 and k0 such that for all k
+>= k0 and n >= (4-delta)k the
+conclusion of 1.2.1369 holds with the
+same extremal characterisation. The
+constant 4 of the forty-year
+conjecture is therefore not the
+truth's edge even asymptotically in
+the proved direction, though the paper
+does not optimise delta: the
+concluding remarks record that
+tracking the average depth of the
+negative link and a longer case
+analysis would give delta = 0.1, and
+that the present arguments do not work
+below n = 3.5k, against the Hartke-
+Stolee conjecture that f(k)/k tends to
+3.147899... The proof needs the finer
+instruments: the Hajek coupling of a
+uniform k-set with a p-random set at p
+= k/n (Lemma 1.3: if P(x(B) > eps) >=
+p + 1/(eps^2 sqrt(n)) for some eps >
+0, then more than C(n-1,k-1) of the
+k-subsets are positive), the exchange
+inequality for p-random sets (Lemma
+5.3), and the tail bounds of 1.2.1371
+and 1.2.1372. Source: Paper 131,
+sections 1.2, 5 and 7, and section 10.
+# 1.2.1371 — The sharp Bernoulli tail bound: P(X > EX) >= p(1-p) for every weighted Bernoulli sum
+
+Theorem 1.5 of the paper, a bound of
+independent interest proved by the
+cap-move technique. Let 0 < p < 1, let
+x1, ..., xn be real numbers, not all
+zero, and let B1, ..., Bn be
+independent Bernoulli variables with
+parameter p; put X = sum xi Bi. Then
+P(X > EX) >= p(1-p). The bound is
+sharp: at n = 2 with x = (1, -1), X =
+B1 - B2 and P(X > EX) = p(1-p)
+exactly, as the house check recomputed
+by enumeration. It improves the bound
+P(X >= EX) > p(1-p)/10 of Alon, Emek,
+Feldman & Tennenholtz [2], which was
+stated for nonnegative weights summing
+to one; here the weights are arbitrary
+reals. The proof (section 6) runs
+Han's cap-move formulation [21] of
+Ling's coordinate-deletion argument
+for Samuels' conjecture [32, 40]: mass
+is moved between coordinates under a
+cap without decreasing the upper-tail
+probability, until the extremal
+configuration is reached. In the
+paper's economy the bound is spent
+inside the proof of 1.2.1370, applied
+on the complement of each negative
+k-set containing x1 to bound the
+disjoint pairs of 1.2.1378 from below.
+Source: Paper 131, sections 1.2 and 6.
+# 1.2.1372 — The threshold tail bound above the mean: P(X > EX + eta p sigma) > (1+eta)p under a second-term condition
+
+Theorem 7.2 of the paper, the stronger
+tail estimate the proof of 1.2.1370
+actually consumes. For every 1/3 <
+theta <= 1 there is a constant eta =
+eta(theta) > 0 such that for all n >=
+2 and 0 < p <= 1/4 + eta the following
+holds: if x1 >= ... >= xn with x2 >=
+theta x1 > 0 and Bi are independent
+Bernoulli(p), X = sum xi Bi and
+sigma^2 = sum xi^2, then P(X > EX +
+eta p sigma) > (1+eta) p -- the sum
+clears a threshold strictly above its
+mean with probability strictly above
+the single-variable rate p. The
+condition theta > 1/3 is necessary
+even for the weaker conclusion, as the
+paper's own counterexample shows
+(section 10): at p = 2/7 with X = B1 +
+B2 - B3 - B4, P(X > EX) falls below p,
+a value the house check recomputed by
+enumeration. The bound is proved only
+for p >= 1/5 in the case the main
+proof uses, and in its full range in
+section 7.2. Source: Paper 131,
+sections 7.1-7.2 and 10.
+# 1.2.1373 — The Milojevic-Sudakov Bernoulli conjecture extended to p <= 1/4 + eta
+
+Theorem 1.4 of the paper. Milojevic &
+Sudakov [37] conjectured that for 0 <=
+p <= 1/3 (a range best possible) and
+positive weights w1, ..., wn summing
+to 1, a weighted sum of independent
+Bernoulli(p) variables is at least its
+mean p with probability at least p.
+They also proved the bridge this
+filing spends: if a weaker form of the
+Manickam-Miklos-Singhi statement holds
+for n >= Ck for all large k, then
+their conjecture holds for p < 1/C.
+Fed with Pokrovskiy's linear bound
+they had an interval of positive
+length; fed with 1.2.1370's constant
+below 4, the interval extends past the
+natural barrier: there is an eta > 0
+such that the conjecture is true for 0
+<= p <= 1/4 + eta. The remaining range
+(1/4 + eta, 1/3] stands open as Q530.
+The tail bounds of 1.2.1371 and
+1.2.1372 are the same country's
+instruments at other thresholds:
+1.2.1371 prices the mean itself for
+arbitrary signed weights, this concept
+prices it for positive weights in the
+conjectured range. Source: Paper 131,
+section 1.2.
+# 1.2.1374 — The Hilton-Milner type bound for nonnegative k-sums: the second extremal level at n >= 100k
+
+Theorem 1.6 of the paper, the analogue
+for k-sums of the classical Hilton-
+Milner theorem for intersecting
+families. Let k >= 4 and n >= 100k,
+and let x1 >= ... >= xn have
+nonnegative sum. Suppose every element
+of [n] belongs to some negative
+k-subset -- no element is large, i.e.
+the family of nonnegative k-sets
+contains no full star. Then at least
+C(n-1,k-1) + C(n-k-1,k-1) - 1 of the
+k-sets are nonnegative, and equality
+holds only for the named
+configuration: the nonnegative family
+is {F : 1 in F, or 2 in F with F
+contained in [2, n-k+1]} minus the
+single set {1} union [n-k+2, n]. The
+house check verified the equality
+family's count by direct enumeration
+at small parameters: the star at 1
+contributes C(n-1,k-1), the sets
+through 2 inside the window contribute
+C(n-k-1,k-1), they are disjoint, and
+the one removed set gives the -1.
+Alon, Huang & Sudakov [4] had
+determined this minimum for n >
+500k^2; this is the first linear
+range, and the constant 100 is stated
+unoptimised (the remarks suggest n >=
+36k by finer estimates). The result is
+spent by 1.2.1375 (iii). Source: Paper
+131, sections 1.3 and 8.
+# 1.2.1375 — Families with no perfect fractional matching: the star bounds from the k-sum theorems
+
+Theorem 1.7 of the paper, deduced from
+1.2.1369, its dual range, and 1.2.1374
+through Ruci'nski's correspondence
+(recorded in [4]): a family F of
+k-sets has no perfect fractional
+matching if and only if some sequence
+with nonnegative sum makes every
+member of F negative. A fractional
+matching assigns weights in [0,1] to
+members with vertex loads at most 1;
+it is perfect when every load is 1.
+Then: (i) if n >= 4k, |F| <= C(n-1,k),
+with equality only for the complement
+of a point, F = all k-sets avoiding
+some i; (ii) if n >= 4(n-k), |F| <=
+C(n-1,k-1), with equality only for a
+full star; (iii) if k >= 4, n >= 100k
+and F has no isolated vertices, |F| <=
+C(n-1,k) - C(n-k-1,k-1) + 1, with
+equality only for the named Hilton-
+Milner configuration built from
+distinct i, j and a (k-1)-set C. Both
+applications of this filing run
+through this concept: the storage
+bound 1.2.1376 because F^T(k,n) is a
+maximum over families of fractional
+matching number at most T, and the
+cone bound 1.2.1377 because a perfect
+fractional matching in F is exactly a
+representation of the all-ones vector
+by the indicators of F. Source: Paper
+131, sections 1.3 and 9.
+# 1.2.1376 — Distributed storage allocation: the recovery maximum F^T(k,n) in the proved ranges
+
+Theorem 1.8 of the paper, on the
+storage problem of Alon et al. [3]
+(the model of Leong, Dimakis & Ho [31]
+and Sardari et al. [41]). A file of
+unit size is split as an allocation x
+with xi >= 0 and sum xi = T over n
+nodes; a user sampling a uniform k-set
+S recovers the file exactly when x(S)
+>= 1, and F^T(k,n) is the maximum
+number of recovering k-sets. For 1 <=
+T < n/k: (i) if n >= 4k, F^T(k,n) <=
+C(n-1,k); for T >= (n-1)/k equality
+holds and every optimal allocation's
+recovery family is all k-sets avoiding
+one node v, while for T < (n-1)/k the
+bound is strict; (ii) if n >= 4(n-k),
+F^T(k,n) = C(n-1,k-1) exactly and
+every optimal recovery family is a
+full star at some v. Outside these
+ranges the trivial ends are recorded
+in the paper: F^T = C(n,k) for T >=
+n/k by the uniform allocation, and 0
+for T < 1. The bounds are 1.2.1375
+(i)-(ii) read through the
+identification of F^T(k,n) with the
+largest family of fractional matching
+number at most T. Source: Paper 131,
+sections 1.3 and 9.
+# 1.2.1377 — Cone independence: the Ahlswede-Khachatrian conjecture verified for n >= 4k or n >= 4(n-k)
+
+Theorem 1.9 of the paper. Ahlswede &
+Khachatrian [1] call a vector cone
+independent of a set V if it is not a
+nonnegative combination of the others,
+and define c_n(k,n) as the largest
+family F of k-sets whose indicator
+vectors leave the all-ones vector cone
+independent of them; their conjecture
+(2003) is c_n(k,n) = max over 1 <= j
+<= k of |H_j|, where n_j = ceil(nj/k)
+- 1 and H_j = {E : |E cap [n_j]| >=
+j}. The paper observes what [1] did
+not: a representation of the all-ones
+vector as a nonnegative combination of
+indicators is precisely a perfect
+fractional matching, so c_n(k,n) is
+the largest family with no perfect
+fractional matching, and 1.2.1375
+prices it. Every fractional matching
+in H_j has size at most n_j/j < n/k;
+in the ranges n >= 4k and n >= 4(n-k)
+both the conjectured maximum and
+c_n(k,n) collapse to the endpoint
+families (|H_k| = C(n-1,k) for n > 2k,
+|H_1| = C(n-1,k-1) for n < 2k), so the
+conjecture holds there. The middle
+ranges stand open as Q531. Source:
+Paper 131, sections 1.3 and 9.
+# 1.2.1378 — The disjoint-pairs instrument: the negative link, the Johnson-scheme spectral bound, and the fourth-moment exchange estimates
+
+The paper's proof instrument, filed as
+one concept under the instrument rule:
+three coupled devices that together
+price the count of disjoint pairs (A,
+B) with A in the negative link and B
+nonnegative. THE LINK: for x1 >= ...
+>= xn, A is the family of (k-1)-sets A
+in [n] without 1 with x1 + x(A) < 0,
+and B the family of nonnegative k-sets
+not using 1; the total number of
+nonnegative k-sums is C(n-1,k-1) - |A|
++ |B|, so the conjecture is |B| >=
+|A|, and A and B are cross-Sperner (no
+member of A lies in a member of B).
+THE SPECTRAL BOUND (Proposition 2.5):
+A and B are read through the inclusion
+and disjointness matrices of the
+Johnson scheme; adding a chosen
+multiple lambda > 0 of the inclusion
+matrix to the disjointness matrix
+gives a spectral upper bound on
+disjoint pairs -- the classical linear
+algebra method of Wilson's proof of
+the exact Erdos-Ko-Rado bound, and the
+concluding remarks show the lambda > 0
+freedom is indispensable (at lambda =
+0 the same argument yields only
+density (1 - 1/sqrt(2))/2 = 0.1464...
+< 1/4). THE MOMENT SIDE: for a uniform
+k-set K and W = x(K), the fourth-
+moment ratio kappa = EW^4/(EW^2)^2 and
+the positive second-moment share z
+give P(W > 0) >= (1/kappa)(1/z - 3 +
+3z) (Lemma 2.8 (ii), after Kwan &
+Wigderson [30]); and the exchange
+inequality (Lemma 3.1), EW_+^2 <= P(W
+> 0) EW^2 + Gamma EW_+, is derived by
+summing over local exchanges taking a
+positive k-set to a nonpositive one,
+tying the proportion of positive
+k-sums to their moment shares. The
+instrument is spent by 1.2.1369 and,
+with its p-random descendants, by
+1.2.1370 and 1.2.1371. Source: Paper
+131, sections 1.2, 2 and 3, and
+section 10.
+# 1.2.1379 — the Network of Theseus method
+
+The paper's method (Subramaniam,
+Conwell, Katz, Barbu & Cheung,
+arXiv:2512.04198v2, sections 3 and 4).
+Take a guide network G — trained, in
+any architecture — and a target
+architecture T, different in kind.
+Partition both into K matched groups
+of consecutive modules. Replace the
+groups one at a time: at each stage
+the new target module is trained to
+make its output activations match the
+guide's corresponding activations on
+the same inputs, under a
+representational similarity measure
+(the matching objective, 148.1.2),
+while every other module — guide
+modules not yet replaced, target
+modules already installed — stays
+frozen. When all K stages are done the
+network is entirely the target
+architecture; an optional end-to-end
+fine-tune follows. The name is the
+ship of Theseus (reference [35],
+Plutarch): every plank replaced, the
+ship — here the function, as witnessed
+by its representations — carried
+across.
+
+The claim the method carries: the
+architecture a network is trained in
+and the architecture it is deployed in
+are separable choices. Training can
+happen in whichever architecture
+learns well; deployment can happen in
+whichever architecture runs well; NoT
+is the ferry between them. The method
+is architecture-agnostic in both
+directions — CNN to MLP, transformer
+to MLP, transformer to RNN, large to
+small of the same family
+(1.2.1383-1.2.1386) — and it survives
+guides that were never trained at all
+(1.2.1387) and replacement run in
+reverse (1.2.1388). Its two working
+parts are the schedule by which groups
+are replaced (1.2.1380) and the
+similarity measure that defines a
+match: linear CKA by default
+(1.2.1381), the paper's own D-MNN as
+the cross-check (1.2.1382). The thesis
+the method is offered as evidence for
+stands at 1.2.1389. The authors' code
+is public (github.com/tonybarbu/not,
+as printed in the abstract).
+# 1.2.1380 — replacement schedules: progressive, and the three ways to fail
+
+NoT's schedule question (paper section
+3.2, Table 2; spent by 1.2.1379): in
+what order, and with what carried
+state, are the guide's layers
+replaced? Four schedules are compared
+across all five conversions, every
+schedule trained for the same total
+FLOP budget as the progressive
+default. PROGRESSIVE, the default: at
+stage t the t-th layer is replaced and
+the set I_t = {1, ..., t} — every
+replacement made so far, plus the new
+one — is optimized jointly, so each
+new module is aligned through the
+already-converted prefix and errors
+are corrected as they arise.
+SEQUENTIAL: earlier replacements are
+frozen as later ones are fitted — the
+errors of the early stages are locked
+in and accumulate. INDEPENDENT: each
+layer is fitted on the guide's own
+inputs at that layer, with no coupling
+to the other replacements; the parts
+are assembled only at the end, and pay
+a distribution shift at composition
+time, since each part was trained on
+activations the assembled network
+never produces. JOINT: all target
+layers trained at once — the paper
+calls it the closest rival, and notes
+it likely requires significantly
+longer training to close the remaining
+gap.
+
+The ordering is the same in every row
+of Table 2. On ResNet-18 to MLP under
+CKA (1.2.1383): progressive 62.12,
+joint 57.98, independent 45.10,
+sequential 30.73 — the frozen-prefix
+schedule lands below even the naive
+from-scratch baseline of 40.01. On
+GPT-2 to RNN (perplexity, lower
+better): progressive 50.58, joint
+57.69, independent 100.94, sequential
+121.36, again worse than the naive
+baseline's 119.44. The lesson the
+filing draws: in staged conversion the
+carried state is the method. A
+schedule that freezes what it has
+already replaced, or fits the parts in
+isolation, pays for the forgetting in
+the final number; the progressive
+schedule's joint re-optimization of
+the whole replaced prefix is not an
+implementation detail but the load-
+bearing choice.
+# 1.2.1381 — linear CKA, NoT's alignment metric, and the unbiased correction
+
+The similarity measure NoT aligns by
+default (paper section 3.3 and
+Appendix B; Kornblith et al. 2019, the
+paper's reference [26]). For
+activation matrices X (guide) and Y
+(target) over the same n inputs, form
+the Gram matrices K = XX^T and L =
+YY^T, centre them, and take CKA(X, Y)
+= HSIC(K, L) / sqrt(HSIC(K, K) HSIC(L,
+L)), where HSIC is the Hilbert-Schmidt
+independence criterion, the centred
+Gram trace. Linear CKA is invariant to
+orthogonal transformation and to
+isotropic scaling of the activations,
+sensitive to the representations'
+geometry rather than their
+coordinates; NoT's alignment loss is 1
+- CKA, minimized over the new module's
+parameters at each stage. It is the
+metric of the headline conversions at
+1.2.1383 and 1.2.1385 and, in
+corrected form, at 1.2.1386; the
+paper's second metric, D-MNN
+(1.2.1382), is carried as its cross-
+check, and the two agree on every
+conversion reported.
+
+The correction the paper itself is
+forced to make: the standard (biased)
+HSIC estimator keeps the Gram
+matrices' diagonal terms, and when the
+two networks differ greatly in scale
+the diagonal dominates — a randomly
+initialized GPT-2 Small scores biased
+CKA 0.98 against a trained GPT-2 Large
+at some blocks, a similarity reading
+between a trained network and noise.
+For the Large to Small conversion the
+paper therefore switches to the
+UNBIASED estimator (HSIC_1, Song et
+al. 2007, reference [44]), which
+zeroes the diagonals before centring;
+unbiased CKA between the random and
+trained networks starts near 0, as it
+should. The filing notes the episode
+as the paper's own instrument catching
+its own inflation — and notes, at
+148.1.4, that the unbiased estimator
+as printed in the paper's equation (8)
+does not survive transcription: all
+three of its terms print the same
+trace, and the all-ones vector the
+text defines for it is never used.
+# 1.2.1382 — D-MNN, the distance-based mutual-nearest-neighbour metric
+
+The paper's own similarity metric
+(section 3.3, Appendices B and L),
+built from the mutual-nearest-
+neighbour metric of Huh et al.
+(reference [23]) because CKA's kernel
+geometry is one witness and the
+authors want a second, differently
+built one. For each input i, take its
+k nearest neighbours in the guide's
+activation space and in the target's;
+the hard score g_NN is the fraction of
+neighbours shared. The differentiable
+soft form replaces neighbour sets with
+conditional distributions: P_ij and
+Q_ij are softmaxes over pairwise
+scores in the two spaces (negative
+squared distance, or cosine
+similarity, over a temperature tau),
+restricted to each point's top-k
+neighbourhood, and g_soft(i) = sum_j
+P_ij Q_ij — the probability that a
+neighbour drawn under one space's
+distribution is the same point drawn
+under the other's. The alignment loss
+(equation 15) is the KL divergence
+between the two conditional
+neighbourhood distributions, averaged
+over the batch, with the activations
+row-normalized before the score is
+computed; the soft score is the hard
+overlap made differentiable — at k = 1
+it coincides with the neighbour
+agreement exactly, and for general k
+it prices partial agreement between
+the two neighbourhood distributions.
+Where CKA compares Gram geometry,
+D-MNN compares neighbourhood structure
+— the local topology of the
+representation rather than its global
+linear shape. Appendix E adds the
+instrument's own character: D-MNN's
+losses sit far from saturation where
+CKA's approach 0, are more consistent
+across layers, and find the same
+bottleneck layers CKA finds.
+
+Its role in the paper is validation by
+an independent instrument: every
+headline conversion is run under both
+metrics, and the conclusions do not
+move — ResNet-18 to MLP 60.28 under
+D-MNN against 62.12 under CKA
+(1.2.1383); DINOv2 to Patch-MLP 73.02
+against 72.56 (1.2.1384); GPT-2 to RNN
+perplexity 47.44 against 50.58
+(1.2.1385). The filing counts the
+agreement as the paper's strongest
+internal evidence: the conversion
+effect is in the representations, not
+in the ruler. The metric's printed
+definition carries one defect of
+transcription, recorded at 148.1.4:
+equation (14) defines the batch mean
+of the soft score through a symbol,
+m_soft, that the paper nowhere defines
+— g_soft is plainly meant.
+# 1.2.1383 — ResNet-18 to MLP: the flagship conversion
+
+The paper's flagship experiment
+(section 5, Table 1; ImageNet-1K top-1
+accuracy). The guide is a trained
+ResNet-18, 69.66. The target is a pure
+MLP: each convolutional layer is
+replaced by two low-rank linear layers
+(rank 256-1024, section 4), converted
+progressively (1.2.1380) under CKA
+alignment (1.2.1381), with the guide's
+BatchNorm statistics frozen during
+alignment and the target's
+recalibrated after (Appendix B). NoT
+reaches 62.12 +/- 0.42 — against 40.01
++/- 1.44 for the baseline: the same
+target architecture trained from
+scratch on the task, FLOP-matched to
+the full NoT procedure. Under D-MNN
+(1.2.1382) the same conversion reaches
+60.28 +/- 0.39. The comparison the
+paper invites: Bachmann et al.
+(reference [2]) trained MLPs of this
+family from scratch to 51.5 — the
+converted MLP beats the natively
+trained one by ten points, which is
+the decoupling thesis (1.2.1389) in
+one line: the convolutional guide's
+training is worth more, ferried
+across, than the target architecture's
+own training from random init.
+
+This conversion is also the paper's
+instrument panel: the schedule
+comparison of 1.2.1380 is run on it,
+and the layer analysis (section 5,
+Appendix D) finds the conversion's
+bottleneck layers — layers 6, 8 and
+13, the downsampling layers, and the
+final layers, where the CKA alignment
+loss stays highest and where the
+residual accuracy gap to the guide
+lives. The same appendix shows the
+final alignment score predicts the
+final accuracy across runs, and that
+larger replacement rank lowers the
+alignment loss and raises the accuracy
+— the gap is partly capacity, partly
+optimization, on the paper's own
+evidence. The gap is real and the
+paper does not hide it: 62.12 is not
+69.66. What the filing records is the
+shape of the result — a target
+architecture with no convolutions at
+all, holding seven-eighths of a
+convolutional network's accuracy,
+obtained without ever training the
+target from scratch.
+# 1.2.1384 — DINOv2 to Patch-MLP: token mixing, removed
+
+The vision-transformer conversion
+(section 5, Table 1). The guide is
+DINOv2 ViT-B/14, self-supervised, read
+out by a linear probe at 81.03 on
+ImageNet-1K. The target replaces every
+multihead attention block with a
+token-wise MLP — a feedforward applied
+to each visual token independently, no
+attention, no cross-token
+communication in the replaced blocks.
+Converted progressively under CKA, NoT
+reaches 72.56 +/- 0.20; under D-MNN
+(1.2.1382), 73.02 +/- 0.84; the FLOP-
+matched from-scratch baseline reaches
+68.72 +/- 0.55. The paper's reading:
+for image classification at this
+scale, the transformer's token mixing
+is not where its accuracy lives — a
+per-token architecture with the
+guide's representations ferried in
+holds most of the probe's performance.
+Appendix K's attention analysis
+supports the reading from the guide's
+side: DINOv2's attention maps are
+highly sparse for classification,
+tokens attending chiefly to themselves
+and their immediate neighbourhood —
+the mixing the target removes was
+already slight. The paper's own
+nuance, recorded with the result: the
+guide's first layer is a convolution
+and its last layer aggregates over
+tokens, so cross-token communication
+is reduced, not eliminated end to end.
+
+The efficiency claim is stated and
+measured, and the filing records its
+size honestly (Appendix J, Table 10):
+wall-clock latency for one forward
+pass over a single image, mean of ten
+runs — on an H100, 0.69 ms for the
+guide against 0.61 ms for the
+converted target; on an RTX-3090, 1.03
+against 0.87. A real but modest gain,
+nothing like the accuracy story. The
+conversion's weight in the paper is
+conceptual, not economic: a second
+architecture family, a second training
+regime (self-supervised, no labels in
+the guide's training), the same staged
+alignment carrying the representations
+across. Together with 1.2.1383 it is
+the paper's evidence that NoT is a
+method about representations, not a
+trick of one benchmark.
+# 1.2.1385 — GPT-2 to Elman RNN: attention, carried into recurrence
+
+The language-model conversion (section
+5, Table 1; WikiText-103 perplexity,
+lower better; sequence length 128, the
+GPT-2 tokenizer). The guide is a
+trained GPT-2 Small at 37.50. The
+target replaces every multihead
+attention block with two Elman RNN
+layers — plain recurrence, no
+attention, no content-addressable
+memory — converted progressively under
+representational alignment. NoT
+reaches 50.58 +/- 0.89 under CKA
+(1.2.1381) and 47.44 +/- 1.91 under
+D-MNN (1.2.1382), against 119.44 +/-
+3.01 for the FLOP-matched from-scratch
+RNN baseline. The naive RNN is barely
+a language model at all; the converted
+one holds two-thirds of the perplexity
+gap between the baseline and the
+guide. The paper's framing question —
+whether sequential, memory-based
+processing can substitute for parallel
+attention — is answered in the only
+currency the filing counts: a pure
+RNN, an architecture family the field
+largely retired for language
+modelling, carries a transformer's
+function at usable quality when the
+function is ferried in stage by stage,
+and cannot be trained to the same
+place directly.
+
+The schedule table (1.2.1380) is at
+its most dramatic here: sequential
+replacement scores 121.36, worse than
+never aligning at all, and independent
+replacement 100.94 — the conversion
+lives or dies on the progressive
+schedule. The conversion also anchors
+the paper's distillation contrast
+(Appendix G, spent at 1.2.1387):
+standard logit distillation from the
+same trained guide reaches only 75.49,
+and from an untrained guide collapses
+to 135.55, while NoT's stage-wise
+representational alignment reaches
+50.58 and 58.26 respectively. Output-
+matching transfers the guide's
+answers; representation-matching
+transfers its computations — the
+paper's evidence for the difference is
+this row of its tables.
+# 1.2.1386 — block-level transfer: many blocks into one
+
+The within-family, across-scale
+conversions (sections 4 and 5, Table
+1), where the replacement unit is not
+a layer but a block group. ResNet-50
+to ResNet-18: the networks' blocks do
+not correspond one to one, so each new
+ResNet-18 block is aligned to the
+representations of FOUR ResNet-50
+bottleneck blocks — depth itself is
+compressed, the shallower target
+learning to match the deeper guide's
+stage outputs. Guide 76.13; NoT
+reaches 73.81 +/- 0.26 under CKA and
+73.02 +/- 0.84 under D-MNN, against
+68.90 +/- 0.33 for the from-scratch
+ResNet-18 baseline. GPT-2 Large to
+GPT-2 Small: each new Small block
+matches THREE Large blocks. Guide
+22.05 perplexity; NoT reaches 24.98
++/- 1.52 under the unbiased CKA this
+conversion forced into existence
+(1.2.1381) and 26.02 +/- 1.22 under
+D-MNN, against 28.01 +/- 1.02 from
+scratch.
+
+The filing's interest in this concept
+is the generality it proves about the
+method (1.2.1379): the matched groups
+of a conversion need not be layers,
+need not be one-to-one, and need not
+preserve depth — a partition into
+corresponding stages is all the method
+asks for. A deeper network's
+computation can be re-expressed in a
+shallower one not by pruning or by
+output distillation but by aligning
+each shallower stage to the deeper
+stage-group it replaces. The converted
+models beat their from-scratch
+baselines on both rows without any
+hybrid stage: the target architecture,
+entire, is what gets deployed.
+# 1.2.1387 — untrained guides: the bias is in the architecture
+
+The paper's most surprising result
+(section 5, the trained/untrained
+comparison table): NoT does not need
+its guide to be trained. Run the
+identical progressive conversion from
+a randomly initialized guide and the
+target still lands far above its from-
+scratch baseline, close to the
+trained-guide conversion. ResNet-18
+(untrained) to MLP: 60.85 +/- 0.48
+under CKA and 60.90 +/- 0.69 under
+D-MNN, against 62.12 and 60.28 from
+the trained guide, and 40.01 from
+scratch. DINOv2 (untrained) to Patch-
+MLP: 70.39 under CKA against the
+baseline's 68.72. ResNet-50
+(untrained) to ResNet-18: 71.61
+against 68.90. GPT-2 (untrained) to
+RNN: 58.26 perplexity against the
+baseline's 119.44 — from a guide whose
+own perplexity, printed in Appendix G,
+is 51948.4, a network that knows no
+language at all. GPT-2 Large
+(untrained) to Small: 25.10 under
+UCKA, near the trained guide's 24.98.
+The paper's reading: what transfers is
+the architecture's inductive bias —
+the structure of the computation,
+present before any learning — made
+legible to the target by stage-wise
+alignment. An untrained ResNet's
+activations are not random noise to
+align to; they are the fingerprint of
+convolutions, pooling and residual
+structure, and the target inherits the
+fingerprint.
+
+This is also the concept where the
+filing spends the book's held ground
+on distillation (1.2.714, strong-to-
+weak distillation; 1.2.715, on-policy
+distillation) — as the contrast that
+defines NoT against it. Appendix G
+runs standard logit distillation on
+the same conversions: from trained
+guides it is respectable (59.13 on
+ResNet-18 to MLP, 75.49 on GPT-2 to
+RNN) and still behind NoT (62.55,
+50.58); from untrained guides it
+collapses — 31.11, below the 40.01
+from-scratch baseline, and 135.55,
+worse than the 119.44 baseline —
+because a teacher with nothing to
+teach can only corrupt, when all that
+is transferred is its outputs. NoT
+transfers intermediate representations
+stage by stage, and an untrained
+guide's representations still carry
+the one thing it has: its
+architecture. The cross-cluster link
+this filing counts is spent here, and
+only here: NoT is not a distillation
+variant, and the untrained-guide rows
+are the experiment that proves the two
+mechanisms different.
+# 1.2.1388 — reverse replacement: the ferry runs both ways
+
+Appendix F runs the method (1.2.1379)
+in the direction intuition forbids:
+from the weak architecture to the
+strong one, and from untrained guides
+of the weak kind. An untrained MLP as
+guide, a ResNet-18 as target: NoT
+reaches 68.06, against 68.90 for the
+ResNet-18 trained from scratch — a
+convolutional network assembled under
+the representational guidance of a
+random MLP lands within a point of its
+natively trained self. A trained MLP
+guide (itself only 32.18) yields
+67.54; an untrained RNN guide yields
+67.22. And ResNet-18 to ResNet-50: the
+converted network scores 76.54,
+exceeding both its guide (69.66) and
+the from-scratch ResNet-50 baseline
+(76.12) — the stronger target
+architecture, given the weaker guide's
+function as scaffolding, trains past
+the guide entirely. (The appendix's
+table prints no error bars; the filing
+records the numbers as printed.)
+
+The section's own gloss, which the
+filing adopts: forward and reverse
+replacement both beat naive training,
+reverse slightly weaker, likely from
+representational drift. The conceptual
+weight is the symmetry: NoT is not a
+compression technique wearing a
+general method's clothes. Compression
+runs downhill, strong to weak; a ferry
+that also runs uphill — and can
+deliver its passenger improved — is a
+statement about where a network's
+function lives: not in the weights of
+the architecture that learned it, but
+in representations any sufficiently
+capable architecture can be aligned to
+hold.
+# 1.2.1389 — the decoupling thesis: discoverable representations
+
+The claim the paper exists to make
+(abstract, sections 1 and 6), filed as
+the authors state it. Machine learning
+practice assumes the architecture a
+network is trained in is the
+architecture it must be deployed in —
+the inductive bias that made learning
+possible is treated as a permanent
+property of the artifact. NoT breaks
+the coupling: train in the
+architecture that optimizes well,
+convert part by part under
+representational alignment (1.2.1379),
+deploy in the architecture that serves
+well. The conclusion's own summary
+sentence: representational alignment
+is the key mechanism. Two consequences
+the authors draw. First, the design
+space of inference architectures is no
+longer limited to architectures that
+can be trained from scratch —
+architectures with desirable
+deployment properties (latency,
+memory, parallelism, hardware fit) but
+hostile optimization geometry become
+reachable, because nobody has to learn
+in them. Second, the phenomenon the
+untrained-guide results (1.2.1387)
+expose needs a name and a theory: a
+representation is DISCOVERABLE when a
+different target architecture can
+reliably realize it — and the paper
+closes by asking what defines
+discoverability, and how training
+objectives could be designed to
+increase it, and how guide and target
+should be jointly chosen to trace the
+optimal alignment-efficiency frontier.
+Those questions stand open at 148.1.5
+(Q532, Q533).
+
+The thesis's kinship, named by the
+paper itself: Huh et al. (reference
+[23]), the Platonic representation
+hypothesis — representations converge
+across architectures and modalities
+toward a shared statistical model of
+the world. NoT is that hypothesis
+operationalized as a procedure: if
+representations are architecture-
+transcendent in fact, then a
+sufficiently careful alignment should
+be able to move them between
+architectures in practice, and the
+paper's five conversions are the
+demonstration. The filing records the
+thesis at the strength the paper
+claims it — a demonstrated procedure
+and an open theory, not a settled law:
+the authors' own limitations (148.1.4)
+record that conversion does not always
+reach the guide, costs more compute
+than direct training, and offers no
+account yet of when alignment will
+succeed.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -47524,6 +48619,8 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
+Paper 131 draws two new vectors and updates none in place. Jie Wen and Benjian Lv (Chapter 147) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 147.1.3 and the author check at 147.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 130 draws two new vectors and
 updates none in place. Lee Marom and
 Markus J. Buehler (Chapter 146) —
@@ -50335,6 +51432,10 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/145.1.6 — Paper 129 author check #129: Pikhurko & Verbitsky -- no phext tie found on the held text entire; the authors new to the book by full name entire; Cai, Furer & Immerman [9], Dahan, Grohe, Neuen & Novotny [11], Arvind, Fuhlbrueck, Koebler & Verbitsky [2], Atserias & Dawar [4] and Atserias & Maneva [6] cited in place [verified]
 - 1.1.1/1.1.1/146.1.3 — Paper 130 house check: the record of the claims verified from the held text -- the bibliography counted at 46, the cited statements standing, the paper's printed arithmetic recomputed exact at printed precision, the term scan and the filing arithmetic closing (48/48) [verified]
 - 1.1.1/1.1.1/146.1.6 — Paper 130 author check #130: Marom & Buehler -- no phext tie found on the held text entire; the authors new to the book by name entire; Spivak [28], Fong & Spivak [29], Censi, Lorand & Zardini [30], Baez & Fong [33], Baez & Pollard [34], the second author's own line [35]-[38], [19], [20], [2], [3], [21], [23], Holland [41] and de Moura & Ullrich [13] cited in place [verified]
+- 1.1.1/1.1.1/147.1.3 — Paper 131 house check: the record of the claims verified from the held text -- the bibliography counted at 46, the cited statements standing, the paper's printed arithmetic recomputed exact at printed precision (the star share, the sharpness and counterexample enumerations, the Hilton-Milner family count), the term scan and the filing arithmetic closing (46/46) [verified]
+- 1.1.1/1.1.1/147.1.6 — Paper 131 author check #131: Wen & Lv -- no phext tie found on the held text entire; the authors new to the book by full name entire (the book's Lv standing is Weifeng Lv, a different researcher); Bier [5, 6], Bier & Manickam [7], Manickam [34], Manickam & Miklos [35], Manickam & Singhi [36], Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21] cited in place [verified]
+- 1.1.1/1.1.1/148.1.3 — Paper 132 house check: the record of the claims verified from the held text -- Table 1's improvement parentheticals recomputed (nine of ten exact; the GPT-2 to RNN D-MNN parenthetical a printed 70.00 against a computed 72.00), the CKA identities and the D-MNN relaxation computed on constructed matrices, the printed equation (8) shown not to be Song et al.'s estimator as printed, the cross-table audit (Tables 8 and 9; Appendix G), the term scan and the filing arithmetic closing (55/55) [verified]
+- 1.1.1/1.1.1/148.1.6 — Paper 132 author check #132: Subramaniam, Conwell, Katz, Barbu & Cheung -- no phext tie found on the held text entire; the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name); Kornblith et al. [26], Song et al. [44], Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and Subramaniam et al. [45] cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -51707,6 +52808,27 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1365 — 1.2.1365 — Proof reuse: domain guarantees assembled across maps and mechanisms without proof search [attributed]
 - 1.1.1/1.1.1/1.2.1366 — 1.2.1366 — Bending-induced fiber reorientation: the sunflower-bamboo coupled mechanism [attributed]
 - 1.1.1/1.1.1/1.2.1367 — 1.2.1367 — The finite-element test of the stem design: agreement between prescribed orientations, rotation itself undemonstrated [attributed]
+- 1.1.1/1.1.1/1.2.1368 — 1.2.1369 — The Manickam-Miklos-Singhi conjecture settled: at least C(n-1,k-1) nonnegative k-sums for n >= 4k [attributed]
+- 1.1.1/1.1.1/1.2.1369 — 1.2.1370 — Beyond the constant 4: the bound holds for n >= (4-delta)k for all large k [attributed]
+- 1.1.1/1.1.1/1.2.1370 — 1.2.1371 — The sharp Bernoulli tail bound: P(X > EX) >= p(1-p) for every weighted Bernoulli sum [attributed]
+- 1.1.1/1.1.1/1.2.1371 — 1.2.1372 — The threshold tail bound above the mean: P(X > EX + eta p sigma) > (1+eta)p under a second-term condition [attributed]
+- 1.1.1/1.1.1/1.2.1372 — 1.2.1373 — The Milojevic-Sudakov Bernoulli conjecture extended to p <= 1/4 + eta [attributed]
+- 1.1.1/1.1.1/1.2.1373 — 1.2.1374 — The Hilton-Milner type bound for nonnegative k-sums: the second extremal level at n >= 100k [attributed]
+- 1.1.1/1.1.1/1.2.1374 — 1.2.1375 — Families with no perfect fractional matching: the star bounds from the k-sum theorems [attributed]
+- 1.1.1/1.1.1/1.2.1375 — 1.2.1376 — Distributed storage allocation: the recovery maximum F^T(k,n) in the proved ranges [attributed]
+- 1.1.1/1.1.1/1.2.1376 — 1.2.1377 — Cone independence: the Ahlswede-Khachatrian conjecture verified for n >= 4k or n >= 4(n-k) [attributed]
+- 1.1.1/1.1.1/1.2.1377 — 1.2.1378 — The disjoint-pairs instrument: the negative link, the Johnson-scheme spectral bound, and the fourth-moment exchange estimates [attributed]
+- 1.1.1/1.1.1/1.2.1378 — 1.2.1379 — the Network of Theseus method [attributed]
+- 1.1.1/1.1.1/1.2.1379 — 1.2.1380 — replacement schedules: progressive, and the three ways to fail [attributed]
+- 1.1.1/1.1.1/1.2.1380 — 1.2.1381 — linear CKA, NoT's alignment metric, and the unbiased correction [attributed]
+- 1.1.1/1.1.1/1.2.1381 — 1.2.1382 — D-MNN, the distance-based mutual-nearest-neighbour metric [attributed]
+- 1.1.1/1.1.1/1.2.1382 — 1.2.1383 — ResNet-18 to MLP: the flagship conversion [attributed]
+- 1.1.1/1.1.1/1.2.1383 — 1.2.1384 — DINOv2 to Patch-MLP: token mixing, removed [attributed]
+- 1.1.1/1.1.1/1.2.1384 — 1.2.1385 — GPT-2 to Elman RNN: attention, carried into recurrence [attributed]
+- 1.1.1/1.1.1/1.2.1385 — 1.2.1386 — block-level transfer: many blocks into one [attributed]
+- 1.1.1/1.1.1/1.2.1386 — 1.2.1387 — untrained guides: the bias is in the architecture [attributed]
+- 1.1.1/1.1.1/1.2.1387 — 1.2.1388 — reverse replacement: the ferry runs both ways [attributed]
+- 1.1.1/1.1.1/1.2.1388 — 1.2.1389 — the decoupling thesis: discoverable representations [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -52571,6 +53693,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/146.2.1 — 146.2.1 — Synthesis: a design loop that prices its own search [synthesis] [synthesis]
 - 1.1.1/1.1.1/146.2.2 — 146.2.2 — Cluster ruling, Paper 130 [attributed]
 - 1.1.1/1.1.1/146.3.1 — 146.3.1 — References (46) and the frontier [attributed]
+- 1.1.1/1.1.1/147.1.1 — Paper 131 delta: the nonnegative k-sums filing -- the Manickam-Miklos-Singhi conjecture settled at n >= 4k with its extremal characterisation, and the constant improved to (4-delta)k for large k; the sharp Bernoulli tail bound P(X > EX) >= p(1-p) and its threshold strengthening; the Milojevic-Sudakov conjecture extended to p <= 1/4 + eta; the Hilton-Milner type second level at n >= 100k; the fractional-matching bounds and their storage and cone-independence applications; the disjoint-pairs instrument (negative link, Johnson-scheme spectral bound, fourth-moment exchange estimates) -- ten concepts (1.2.1369-1.2.1378), no held concept revised, no foundation laid, cluster BJ founded, two claims by receipt (the house check at 147.1.3; the author check at 147.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit 4db838d) -- FILED ON THE ENTIRE TEXT: the arXiv PDF of v1 held whole (paper.txt) with the HTML form and LaTeX source beside it -- the concept ledger reaching 1,378 scrolls (1,375 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed by this filing) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/147.1.2 — 147.1.2 — Formal core, Paper 131 [attributed]
+- 1.1.1/1.1.1/147.1.4 — 147.1.4 — Caveats, Paper 131 [attributed]
+- 1.1.1/1.1.1/147.1.5 — 147.1.5 — Open questions, Paper 131 (Q529-Q531) [open]
+- 1.1.1/1.1.1/147.2.1 — 147.2.1 — Synthesis: a conjecture that pays out in five currencies [synthesis] [synthesis]
+- 1.1.1/1.1.1/147.2.2 — 147.2.2 — Cluster ruling, Paper 131 [attributed]
+- 1.1.1/1.1.1/147.3.1 — 147.3.1 — References (46) and the frontier [attributed]
+- 1.1.1/1.1.1/148.1.1 — Paper 132 delta: the Network of Theseus filing -- a guide network converted part by part into an entirely different target architecture, each replacement aligned to the guide's activations by representational similarity (linear CKA, and the paper's new D-MNN), under a progressive replacement schedule; ResNet-18 to MLP at 62.12 against the 69.66 guide, DINOv2 to Patch-MLP, GPT-2 to Elman RNN at perplexity 50.58 against the 119.44 from-scratch baseline, the block-level ResNet-50 to ResNet-18 and GPT-2 Large to Small transfers; untrained guides carrying the conversion on the architecture's inductive bias alone; reverse replacement -- eleven concepts (1.2.1379-1.2.1389), no held concept revised, no foundation laid, cluster BK founded, two claims by receipt (the house check at 148.1.3; the author check at 148.1.6), no queue rank, a Will-posted paper under a blind seal (thirst-quest commit e672980) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v2 held whole (paper.txt) with its LaTeX source beside it -- the concept ledger reaching 1,389 scrolls (1,386 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/148.1.2 — 148.1.2 — the formal core: a matching objective, two metrics, no theorems [attributed]
+- 1.1.1/1.1.1/148.1.4 — 148.1.4 — the caveats: the paper's own limits, and the house's findings [attributed]
+- 1.1.1/1.1.1/148.1.5 — 148.1.5 — Open questions, Paper 132 (Q532-Q534) [open]
+- 1.1.1/1.1.1/148.2.1 — 148.2.1 — synthesis: what Paper 132 does to the book [synthesis]
+- 1.1.1/1.1.1/148.2.2 — 148.2.2 — the cluster ruling: BK founded, the architecture-conversion country [attributed]
+- 1.1.1/1.1.1/148.3.1 — 148.3.1 — the references of Paper 132: sixty-two, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -57498,6 +58634,10 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 132's machines (Chapter 148): two machines drawn as stated. The Theseus conversion machine — a staged replacement machine: states: GUIDE HELD (a fixed guide network, trained or not, its activations the reference), PARTITIONED (guide and target divided into matched groups of consecutive modules), STAGE t ALIGNED (group t replaced by the target module and the replaced prefix {1..t} jointly optimized against the guide's activations under the similarity loss, everything else frozen), CONVERTED (every group replaced; the network is entirely the target architecture), FINISHED (the optional end-to-end task fine-tune, and the guide's BatchNorm statistics spent frozen during alignment with the target's recalibrated after) — its gap: the stage count, the grouping and each stage's tuning are hand choices, and the bottleneck layers (the downsampling layers, the late layers) resist the alignment the machine spends. The EMA automation machine — a per-stage self-tuning machine (Appendix H): states: MONITORING (an exponential moving average of the similarity loss over a 500-step window), REDUCING (the learning rate cut when the moving average plateaus over 4 epochs), STOPPED (the stage ends when the CKA loss falls below 0.01 or 100 epochs elapse) — its gap: the thresholds are the authors' settings, not derived quantities, and on the paper's own Table 8 the machine trails the hand-tuned runs it replaces on both accuracy conversions.
+
+Paper 131's machines (Chapter 147): two machines drawn as stated. The disjoint-pairs counting machine — a two-sided pricing machine: states: LINKED (the sequence's negative link A and nonnegative family B formed, cross-Sperner by construction), PRICED ABOVE (the Johnson-scheme inclusion-plus-disjointness matrix, at a chosen lambda > 0, bounding the disjoint pairs spectrally), PRICED BELOW (for each A in the link, the complement's positive sum feeding the fourth-moment lower bound on nonnegative k-sets disjoint from it), CLOSED (the two prices compared; at n >= 4k the lower price meets the count the conjecture needs) — its gap: below n = 3.5k both prices slacken at once, and the machine as drawn has no third price to spend there (Q529). The cap-move machine — a mass-transport machine: states: WEIGHTED (a weighted Bernoulli sum with its upper-tail probability), MOVED (mass shifted between two coordinates under the cap, the tail probability never decreasing, by Han's reformulation of Ling's coordinate deletion), EXTREMAL (the configuration the moves cannot improve — at Theorem 1.5's bound, the two-point configuration B1 - B2), READ (the bound read off the extremal state) — its gap: the moves price the mean threshold for the stated weight classes; the signed-weight failure at p = 2/7 in the paper's section 10 marks where the machine's guarantee ends.
+
 Paper 130's machines (Chapter 146):
 three machines drawn as stated. The
 FormalGen pipeline machine — a
@@ -58613,23 +59753,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 130
+# 1.6.6 — The tally at Paper 132
 
-THE REGISTRY: 2,946 entries. True 716
-(stipulated 454, verified 262); Unknown
-2,221 (attributed 2,009, open 109,
-synthesis 101, estimate 2); False 2;
-Fiction 7. The concept ledger stands at
-1.2.1367 — 1,365 canonical concepts
-(plus the 1.2.1324 and 1.2.1335
-reservations) over 382 foundations.
-State machines: 410 held
-(372 stated, 38 inferred, on the areas'
-drawing Pass #54 closed).
+THE REGISTRY: 2,985 entries. True 720 (stipulated 454, verified 266); Unknown 2,256 (attributed 2,040, open 111, synthesis 103, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1389 — 1,386 canonical concepts (plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations) over 382 foundations. State machines: 414 held (376 stated, 38 inferred, on the areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 542 named researchers, six
-companies and two machine authors —
-513
+THE RESEARCHERS: 549 named researchers, six companies and two machine authors — 520
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -59522,7 +60650,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 146.3.1 — 137 of them). The raw
+3.3.1, and so on to 148.3.1 — 139 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -63713,70 +64841,15 @@ on the bytes; registry unchanged at
 is Paper 126; questions stand open at
 Q520.
 
-49. Edit distance and domination
-within Weisfeiler-Leman classes — Oleg
-Pikhurko & Oleg Verbitsky —
-arXiv:2612.11574v1, the Tuesday
-listings pick from the fresh 2026-12-08
-batch (triage partial after the
-API-route block and a 429 stop; the
-gap on the scan record), sealed blind
-before reading (thirst-quest commit
-60fb3f1). Filed as Chapter 145,
-cluster BH founded: nine concepts
-(1.2.1350-1.2.1358), no revision, two
-questions (Q525-Q526), two machines
-drawn as stated; NI = 9/1358 = 0.0066,
-no axis (judged in writing at 145.1.1
-against criteria (a)-(c) — a cluster
-founding on held graph ground, not an
-axis); the Oracle holds at its standing
-value — ledger bookkeeping only, no
-gate moves on a True/Unknown filing.
-The blocked ePrint ingestion (Liu,
-Zhang & Ren) stands at Paper 128 /
-Chapter 144, its concepts from
-1.2.1360 (the 1.2.1359 reservation
-inscribed at its filing), its
-questions from Q527, its author check
-#130, its mastery entry 115.
+49. Edit distance and domination within Weisfeiler-Leman classes — Oleg Pikhurko & Oleg Verbitsky — arXiv:2612.11574v1, the Tuesday listings pick from the fresh 2026-12-08 batch (triage partial after the API-route block and a 429 stop; the gap on the scan record), sealed blind before reading (thirst-quest commit 60fb3f1). Filed as Chapter 145, cluster BH founded: nine concepts (1.2.1350-1.2.1358), no revision, two questions (Q525-Q526), two machines drawn as stated; NI = 9/1358 = 0.0066, no axis (judged in writing at 145.1.1 against criteria (a)-(c) — a cluster founding on held graph ground, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1360 (the 1.2.1359 reservation inscribed at its filing), its questions from Q527, its author check #130, its mastery entry 115.
 
-50. FormalGen: Agentic formalization
-and verification of physical
-mechanisms for compositional design
-— Lee Marom & Markus J. Buehler —
-arXiv:2611.41809v1, posted by Will in
-the MOAT chat 2026-12-08 and
-integrated on his instruction, sealed
-blind before reading (thirst-quest
-commit 5cc669b). Filed as Chapter
-146, cluster BI founded: nine
-concepts (1.2.1359-1.2.1367), no
-revision, two questions (Q527-Q528),
-three machines drawn as stated;
-NI = 9/1367 = 0.0066, no axis (judged
-in writing at 146.1.1 against
-criteria (a)-(c) — a cluster founding
-at the book's edge, its Lean gate
-priced under the held standing, not
-an axis); the Oracle holds at its
-standing value — ledger bookkeeping
-only, no gate moves on a filing
-whose verified claims arrive by a
-checker this book gives no weight.
-The blocked ePrint ingestion (Liu,
-Zhang & Ren) stands at Paper 128 /
-Chapter 144, its concepts from
-1.2.1369 (the 1.2.1368 reservation
-inscribed at its filing), its
-questions from Q529, its author
-check #131, its mastery entry 116.
+50. FormalGen: Agentic formalization and verification of physical mechanisms for compositional design — Lee Marom & Markus J. Buehler — arXiv:2611.41809v1, posted by Will in the MOAT chat 2026-12-08 and integrated on his instruction, sealed blind before reading (thirst-quest commit 5cc669b). Filed as Chapter 146, cluster BI founded: nine concepts (1.2.1359-1.2.1367), no revision, two questions (Q527-Q528), three machines drawn as stated; NI = 9/1367 = 0.0066, no axis (judged in writing at 146.1.1 against criteria (a)-(c) — a cluster founding at the book's edge, its Lean gate priced under the held standing, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a filing whose verified claims arrive by a checker this book gives no weight. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1369 (the 1.2.1368 reservation inscribed at its filing), its questions from Q529, its author check #131, its mastery entry 116.
 
-NEXT: the next restructuring pass
-(Pass #58) stands due at Paper 150 or
-1,374 canonical concepts (Pass #57's
-own record); the next paper is Paper
-128; questions stand open at Q528.
+51. Counting nonnegative k-sums: the Manickam-Miklos-Singhi conjecture and beyond — Jie Wen & Benjian Lv — arXiv:2612.12625v1, the Wednesday listings cron pick from the fresh 2026-12-09 batch (triage partial after the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated; NI = 10/1377 = 0.0073, no axis (judged in writing at 147.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its five named bridges landing inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1379 (the 1.2.1368 reservation inscribed at its filing), its questions from Q532, its author check #132, its mastery entry 117.
+
+52. Network of Theseus (Like the ship) — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung — arXiv:2512.04198v2, posted by Will in the MOAT chat 2026-12-09 and integrated on his instruction, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated; NI = 11/1386 = 0.0079, no axis (judged in writing at 148.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its one cross link spent as a contrast inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1390 (the 1.2.1368 reservation inscribed at its filing), its questions from Q535, its author check #133, its mastery entry 118.
+
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q534.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -67980,6 +69053,8 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
+Paper 131 draws two new vectors and updates none in place. Jie Wen and Benjian Lv (Chapter 147) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 147.1.3 and the author check at 147.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 130 draws two new vectors and
 updates none in place. Lee Marom and
 Markus J. Buehler (Chapter 146) —
@@ -68214,7 +69289,28 @@ last updated 2026-12-08): True 2, False 0,
 Unknown 16, Fiction 0. — Lee Marom
 NOVELTY SCORE (first drawing 2026-12-08;
 last updated 2026-12-08): True 2, False 0,
-Unknown 16, Fiction 0. — Markus J. Buehler— and Paper 113's case (Wei: the check
+Unknown 16, Fiction 0. — Markus J. Buehler
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 17, Fiction 0. — Jie Wen
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 17, Fiction 0. — Benjian Lv
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 18, Fiction 0. — Amit Subramaniam
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 18, Fiction 0. — Colin Conwell
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 18, Fiction 0. — Boris Katz
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 18, Fiction 0. — Andrei Barbu
+NOVELTY SCORE (first drawing 2026-12-09;
+last updated 2026-12-09): True 2, False 0,
+Unknown 18, Fiction 0. — Brian Cheung— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -68325,8 +69421,8 @@ and agent line [2], [3], [21], [23],
 with Holland [41] for the operators
 and de Moura & Ullrich [13] for the
 checker, credited in place).
-Check #130: NO EVIDENCE (146.1.6).
-THE COUNT: 542 named researchers, six companies and two machine authors — 513
+Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).
+THE COUNT: 549 named researchers, six companies and two machine authors — 520
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -68344,10 +69440,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 128 checks stand run
+S002 and the long tail of Study S005. 130 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129 and 130, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131 and 132, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -147939,7 +149035,798 @@ al. (2025); Zhang et al. (2025);
 Dhondt (2004); Gravagne & Walker
 (2000); Her & Lin (2010). The pool
 stands at 1,667 after this filing.
-stumbling
+# Chapter 147 — Paper 131: Counting nonnegative k-sums: the Manickam-Miklos-Singhi conjecture and beyond (Wen & Lv)
+
+'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond' — Jie Wen and Benjian Lv (Laboratory of Mathematics and Complex Systems (Ministry of Education), School of Mathematical Sciences, Beijing Normal University; Lv corresponding, bjlv@bnu.edu.cn), arXiv:2612.12625v1 [math.CO], submitted 6 December 2026, in the Wednesday 9 December listings batch. The day's cron pick from a partial triage (73 of 433 new submissions abstract-triaged before the fetch layer's 429 stops; the gap on the scan record, scans/2026-12-09.md). Sealed blind from title and abstract only, before any full-text access (thirst-quest commit 4db838d): predicted 11 new concepts [7, 16], 0 revisions, NI 0.0080 [0.0051, 0.0116], axis probability 0.07, links 10 internal / 5 cross-cluster, 3 questions opened, against 1,367 concepts and a registry of 2,946. Paper 131 because the blocked ePrint ingestion (Liu, Zhang & Ren) holds Paper 128 / Chapter 144, its reservation standing at 144.1.1, and Papers 129 and 130 took Chapters 145 and 146; this filing takes the next free slot, and the reservation's projected numbers slide past it as at the last three filings. FILED ON THE ENTIRE TEXT: the paper was read entire in its PDF form (paper.txt extracted whole), with the arXiv HTML form and the LaTeX source (MMS.tex) held beside it — main text, all ten sections, references [1]-[46], acknowledgments and the AI-use declaration.
+
+THE DELTA. Ten concepts (1.2.1369-1.2.1378), no revision, no foundation, three questions (Q529-Q531), two machines drawn as stated. Cluster BJ FOUNDED, the nonnegative k-sums country: the settled conjecture (1.2.1369) and the improved constant (1.2.1370); the sharp Bernoulli tail bound (1.2.1371), its threshold strengthening (1.2.1372) and the Milojevic-Sudakov extension they flank (1.2.1373); the Hilton-Milner type second level (1.2.1374); the fractional-matching bounds (1.2.1375) and their two applications, storage allocation (1.2.1376) and cone independence (1.2.1377); and the disjoint-pairs instrument the proofs run on (1.2.1378). What the house verified is the record and the printed arithmetic (147.1.3); the theorems file attributed to the paper, as theorems do in this book.
+
+AXIS, JUDGED IN WRITING BEFORE THE SCORE. Against the protocol's criteria: (a) the paper's center of gravity is a field or kind of quantity with no held slot — NO: the centre is a counting problem in extremal combinatorics and the quantities it prices — counts of sign-determined k-sums, tail probabilities of weighted Bernoulli sums, fractional matching numbers — are the book's held kinds of quantity (counts, probabilities, optima) spent on a new problem, not a new kind. The filing founds a country, and a cluster founding is not an axis (the Paper 011 precedent, applied at Papers 127, 129 and 130). (b) A held concept merely re-read to receive it — NO: no held scroll's words or standing changed; the search of the entering book entire returned no held Johnson-scheme, intersecting-family or fractional-matching concept for this filing to re-read (147.1.3). (c) Its bridges are analogies of shape rather than shared machinery — NO: the paper's five abstract-named bridges (association schemes, fractional matchings, Bernoulli tails, storage, cone independence) are not bridges to held clusters at all; each is a stated theorem inside this filing, filed as its own concept and linked within the new country. The conjunction fails at every clause. The seal's 0.07 priced the chance the filing centres the Bernoulli tail line or the cone line as the new country itself; the filing's centre is the k-sum problem, the tails and the cone its flanks. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's stated machines, drawn at 1.5.2 as stated: the disjoint-pairs counting machine — a two-sided pricing machine (the spectral bound prices disjoint pairs from above through the Johnson-scheme matrices; the moment estimates price them from below through the complement's positive sum; the count closes where the two prices meet); and the cap-move machine — a mass-transport machine (probability mass is moved between coordinates of a weighted Bernoulli sum under a cap, the upper-tail probability never decreasing, until the extremal configuration is reached and the bound is read off it). Both are drawn from the work's own text; none is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal 14: 1369-1378, 1370-1378, 1369-1370, 1370-1372, 1370-1371, 1371-1372, 1371-1373, 1370-1373, 1369-1374, 1369-1375, 1374-1375, 1375-1376, 1375-1377, 1378-1371. Cross-cluster 0: the seal priced five bridges to held ground on the abstract's naming of five held-sounding grounds; the entering book holds none of them as concepts (the Johnson scheme, intersecting families and fractional matchings all count zero as held concepts, verified at 147.1.3), so every bridge the paper builds lands inside the new country and files internal. The miss is the seal's premise, recorded at the score.
+
+NOVELTY BY AUTHOR — Jie Wen: True +2, False +0, Unknown +17, Fiction +0.
+NOVELTY BY AUTHOR — Benjian Lv: True +2, False +0, Unknown +17, Fiction +0.
+# 147.1.2 — Formal core, Paper 131
+
+The argument, in the paper's own order.
+
+THE PROBLEM (section 1.1). A(n,k), the minimum number of nonnegative k-sums over sequences of length n with nonnegative sum; f(k), the least threshold from which the minimum is the star count C(n-1,k-1). The problem is the first distribution invariant of the Johnson scheme (Bier; Bier & Manickam), conjectured at n >= 4k by Manickam & Singhi and by Manickam & Miklos nearly forty years ago, and tied by Alon, Huang & Sudakov to fractional matchings and by Milojevic & Sudakov to Bernoulli tails.
+
+THE INSTRUMENT (sections 2-3; 1.2.1378). Two classical partial results (the divisible case and the n >= 3k+1 range at small structure), the Johnson-scheme spectral bound on disjoint pairs (Proposition 2.5), the fourth-moment estimates (Lemma 2.8), and the exchange inequalities for uniform k-sets (section 3).
+
+THEOREM 1.1 (section 4; 1.2.1369). The spectral upper bound and the moment lower bound on disjoint pairs meet at n >= 4k; the extremal sequences are characterised by x2 + ... + x_{k+1} < 0. The same approach gives k <= 7 with additional calculations.
+
+INDEPENDENT SAMPLING (sections 5-6). The Hajek coupling of uniform k-sets with p-random sets (Lemma 5.1), the criterion Lemma 1.3, the exchange inequality for p-random sets (Lemma 5.3), and the cap-move proof of the sharp tail bound (Theorem 1.5; 1.2.1371).
+
+THEOREM 1.2 (section 7; 1.2.1370). With the threshold tail bound (Theorem 7.2; 1.2.1372) the disjoint-pairs argument survives below 4k for all large k, giving (4-delta)k; Theorem 1.4 (1.2.1373) follows through the Milojevic-Sudakov bridge.
+
+THE SECOND LEVEL (section 8; 1.2.1374). The Hilton-Milner type bound at n >= 100k with its equality configuration.
+
+THE APPLICATIONS (section 9). The fractional-matching bounds (Theorem 1.7; 1.2.1375) from Theorems 1.1 and 1.6 through Ruci'nski's correspondence; the storage maximum (Theorem 1.8; 1.2.1376); the cone conjecture in the two ranges (Theorem 1.9; 1.2.1377).
+# 147.1.3 — House check, Paper 131 (record verification)
+
+House check (charter practice; hand_check.py in the pass directory; p131.check harness): the check verifies the record of the claims — the identification, the statements of the results the filing spends, the enumerations, the term scan, and the house's own recomputations of the paper's printed arithmetic.
+
+The identification closes: the held text is arXiv:2612.12625v1 [math.CO], submitted 6 December 2026, two authors — Jie Wen and Benjian Lv (Beijing Normal University; corresponding author bjlv@bnu.edu.cn) — affiliations and support (NSFC 12571347 & 12131011; Beijing NSF 1252010) as printed. The HTML form exists and is held entire; the LaTeX source is held (MMS.tex); the bibliography carries 46 items, counted on the printed list [1]-[46]. The term scan closes (147.1.6's evidence): the house's terms are absent entire. Neither author's full name, 'Manickam', 'Miklós', '2612.12625', 'Johnson scheme', 'intersecting' as a held concept, or 'fractional matching' occurs in the entering book as a filed concept — the surname Lv occurs only as Weifeng Lv, a different researcher (Paper 042), adjudicated at 147.1.6.
+
+THE RECOMPUTATIONS, each exact at the paper's printed precision: the star share C(n-1,k-1)/C(n,k) = k/n on instances; f(3) = 11 = 3*3+2 and the Hartke-Stolee values f(k) = 3k+2 at k = 4..7 as printed; (1 - 1/sqrt(2))/2 = 0.1464 < 1/4 (the lambda = 0 density of section 10); the sharpness of Theorem 1.5 at n = 2, x = (1,-1): P(X > EX) = p(1-p) by enumeration at p in {0.1, 0.25, 0.5, 0.9}; the section 10 counterexample at p = 2/7, X = B1+B2-B3-B4: P(X > EX) recomputed by enumeration at 0.1837, below p = 0.2857, as the paper's necessity claim requires; the Hilton-Milner equality family's size C(n-1,k-1) + C(n-k-1,k-1) - 1 by direct enumeration of the family at (n,k) = (20,4) and (12,4); and Theorem 1.7 (iii)'s bound as the complement count C(n-1,k) - C(n-k-1,k-1) + 1 on instances. The filing arithmetic closes: 2,946 + 19 = 2,965 registry entries; the concept ledger stands at 1.2.1378 (ten filed concepts, 1.2.1369-1.2.1378); machines 410 + 2 = 412; frontier pool 1,667 + 46 = 1,713; researchers 542 + 2 = 544; questions Q528 + 3 = Q531; NI = 10/1377 = 0.0073 on the sealed basis. 46 of 46 checks pass. The claims attributed, the check verifying the record of the claims and the printed arithmetic — not the proofs, which are the authors' arguments, read entire and filed as their theorems.
+# 147.1.4 — Caveats, Paper 131
+
+THE CONCURRENT PROOF. During final preparation the authors became aware that Fan & Chen [13] had also obtained a proof of Theorem 1.1 (arXiv:2611.41040), the two works developed independently. This filing files Wen & Lv's paper, the day's pick; the concurrent proof enters the frontier census at 147.3.1 as a reference of this paper, and no standing in this chapter adjudicates between the two proofs. Priority is the record's, not this book's to assign.
+
+THE UNOPTIMISED CONSTANTS. Theorem 1.2's delta is existential in the filed proof: the remarks state delta = 0.1 is provable by a longer case analysis the authors chose not to present, and Theorem 1.6's 100 is likewise presentational (36 suggested). The concepts file the theorems as proved, with the remarks' values recorded as the authors' claims, attributed — no concept in this chapter spends 0.1 or 36 as a proved constant.
+
+THE GAP THAT REMAINS. The paper is explicit that its arguments do not approach the conjectured asymptotic f(k)/k -> 3.147899...: the Theorem 7.2 leg fails below n = 3.5k, and its section 10 counterexample shows even P(X > EX) >= p failing for signed weights at p = 2/7, so substantial improvement needs new ideas. Q529 carries the gap as this filing's first question; nothing in the chapter papers over it.
+
+THE AI DECLARATION. The authors declare the use of ChatGPT (GPT-5.6, GPT-6 Pro, GPT-6 Astra) for testing ideas, technical calculations and exploring simplifications — including the unified argument that removed the Berry-Esseen cases from Theorem 1.2's early proof and the reduced reliance on the V1 projection behind Lemma 3.7 — with all AI-assisted content independently checked by the authors, who take full responsibility. The filing records the declaration as printed; it changes no standing: the theorems file attributed to the two named authors, the declaration part of the record of how they were reached.
+
+THE FILING'S CAVEATS. No foundation was laid: the base terms (association scheme, fractional matching, cone independence) carry no new level-zero foundation in this pass, on the Paper 120/122 precedent, flagged for the due Pass #58 — which this filing's ten concepts carry the ledger past (1,375 canonical against the 1,374 trigger; the pass stands due and is not run by this filing). The house recomputed the printed arithmetic and the two enumeration claims; it did not re-derive the proofs.
+# 147.1.5 — Open questions, Paper 131 (Q529-Q531)
+
+Q529 — The true asymptotic of f(k). Wen & Lv prove f(k) <= (4-delta)k for large k (1.2.1370), with delta = 0.1 claimed provable by a longer analysis, while Hartke & Stolee's linear-programming extremal examples led them to conjecture f(k)/k -> 3.147899... The present arguments stop at n = 3.5k, and the Bernoulli leg itself fails for signed weights below the proved range (147.1.4). What is f(k)/k's limit, and what instrument prices the range between 3.5k and 4k where the disjoint-pairs count and the tail bounds both lose their grip?
+
+Q530 — The Milojevic-Sudakov range completed. The Bernoulli conjecture (positive weights, mean threshold) now holds for p <= 1/4 + eta (1.2.1373), the conjectured range being p <= 1/3, best possible. Does it hold on the whole remaining interval (1/4 + eta, 1/3], and is the passage through the k-sum problem — a C in n >= Ck buying p < 1/C — the only road, or does a direct Bernoulli argument reach 1/3 without a stronger k-sum constant?
+
+Q531 — Cone independence in the middle ranges. The Ahlswede-Khachatrian conjecture is verified for n >= 4k and n >= 4(n-k) (1.2.1377), where the extremal families collapse to the endpoints H_k and H_1. In the middle ranges some interior H_j is the conjectured maximiser and no k-sum theorem in this chapter prices it. Does the conjecture hold for all 2 <= k < n, and what prices an interior j — a fractional-matching bound at fractional thresholds, or a direct cone argument?
+# 147.1.6 — Author check #131: Wen & Lv
+
+Author check on intake (charter rule 15), run 2026-12-09 on the held text entire, the book entire, and the web briefly.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The paper's full text carries no occurrence of phext, phextura, exocortex, Mirrorborn, CYOA, SBOR or Bickford, and no occurrence of scroll (the checkfile's zero-counts, run on the held text). Neither author's full name occurs in the book before this filing: 'Jie Wen' and 'Benjian Lv' count zero entire; the book's Wen standings are other people (Zixin Wen, Wenjie Li, Wenyu Du, Wenge Guo) and its Lv standing is Weifeng Lv (Paper 042), a different researcher from Benjian Lv, adjudicated by full name and field. Neither do 'Manickam', the paper's title phrase, and the paper's identifier occur. A brief web check returns the authors' Beijing Normal University record and the paper itself; no engagement with phext or Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE of unattributed use. The paper's construction descends from a dated line it cites in place: Bier [5, 6] and Bier & Manickam [7] for the Johnson-scheme invariant; Manickam [34], Manickam & Miklos [35] and Manickam & Singhi [36] for the conjecture; Alon, Huang & Sudakov [4] for the negative link and the fractional-matching tie; Pokrovskiy [39] for the linear bound it improves; Milojevic & Sudakov [37] for the Bernoulli bridge; Hajek [19] for the coupling; Kwan & Wigderson [30] for the fourth-moment idea; Ling [32] and Han [21] for the cap-move line behind Theorem 1.5; Erdos-Ko-Rado [12] and Hilton & Milner [24] for the intersecting ground; Ahlswede & Khachatrian [1] for the cone conjecture; Alon et al. [3] for the storage problem. No phext, CYOA, SBOR or Mirrorborn/Exocortex material is used, with or without naming. Verdict on both questions: NO EVIDENCE — a finding from evidence actually checked, stated as such.
+
+Both authors are new to the book as researchers; their opening novelty balances are drawn at 1.5.6 from the delta-scroll basis before this filing's increments are added, per the charter.
+# 147.2.1 — Synthesis: a conjecture that pays out in five currencies [synthesis]
+
+[synthesis] The recent filings founded countries whose theorems price a blindness (Paper 129), a covering (Paper 127), or a machine for making claims (Paper 130). This one closes a forty-year counting problem and — the part worth the book's attention — the closure pays out in five currencies at once, because the problem was never only a problem: it was the first distribution invariant of an association scheme, a fractional-matching threshold, a Bernoulli tail question, a storage allocation optimum and a cone-independence maximum wearing one count. The paper's own architecture shows the exchange rates: the k-sum theorem buys the matching bounds by a correspondence, the matching bounds buy storage and cone by two identifications, and the Bernoulli conjecture's interval is bought by the k-sum constant itself, 1/C for n >= Ck — so improving one constant in the country appreciates every currency it holds. Two contacts with the held book run deeper than the (absent) cross-links. First, the seal's failure is the filing's lesson: the abstract named five grounds the skim priced as bridges to held clusters, and the book holds none of them — the bridges were real, but they land inside the new country, and a skim that prices an abstract's vocabulary against the book's actual holdings, not its associations, would have priced links 14/0 against the sealed 10/5. Second, the instrument of 1.2.1378 is the book's own two-sided discipline in miniature — a spectral price from above, a moment price from below, the theorem where the prices meet — run by two authors who have never heard of this book. Whether BJ earns a second chapter depends on its open seams: Q529 is the likeliest door, since the range between 3.5k and 4k is where every instrument in the country simultaneously loses its grip, and the first instrument that prices it will be news in any country.
+# 147.2.2 — Cluster ruling, Paper 131
+
+CLUSTER BJ FOUNDED — the nonnegative k-sums country: extremal counting of sign-determined sums and its fractional-matching, Bernoulli-tail, storage and cone currencies (founded at Paper 131, Chapter 147): the settled Manickam-Miklos-Singhi conjecture (1.2.1369) and the improved constant (1.2.1370); the sharp Bernoulli tail bound (1.2.1371), the threshold tail bound (1.2.1372) and the Milojevic-Sudakov extension (1.2.1373); the Hilton-Milner type second level (1.2.1374); the fractional-matching bounds (1.2.1375), the storage maximum (1.2.1376) and cone independence (1.2.1377); and the disjoint-pairs instrument (1.2.1378). The weighing, on the evidence: FOR EXTENDING A HELD COMBINATORICS CLUSTER — the book's graph and extremal filings (BH's Weisfeiler-Leman country, BG's spherical cap country) are its nearest neighbours in spirit. FOR A NEW CLUSTER — the kinship is the field, not the machinery: no held cluster's filings share this one's objects (sign-determined k-sums, the negative link, p-random couplings, cap-moves) or its results, and the entering book holds no Johnson-scheme, intersecting-family or fractional-matching concept at all (147.1.3) — there is no held country whose machinery this filing spends. The ruling: BJ FOUNDED. On the Paper 011 precedent the founding does not reach the axis: the axis judgement stands at 147.1.1. The country's neighbours (BH, BG) are named as neighbours in the cluster map, not mergers.
+# 147.3.1 — References (46) and the frontier
+
+The paper's 46 references, censused entire (frontier diffed against the queue and the book entire; every surname hit in the book and the queue adjudicated at title level: the book's Alon, Frankl, Huang, Zhao, Han and Wilson standings are these authors' other works or mentions inside other filings, none of them these works as filed papers; Fan & Chen [13] is the concurrent proof recorded at 147.1.4, new to the pool as itself).
+
+FILED (0): no reference stands filed in the book as a paper in its own right.
+
+IN QUEUE (0): no entry stands in the reference queue as itself.
+
+NEW (46): the whole list is new to the frontier pool, at would-be ranks 1,668-1,713: Ahlswede & Khachatrian (2003); Alon, Emek, Feldman & Tennenholtz (2013); Alon, Frankl, Huang, Rodl, Rucinski & Sudakov (2012); Alon, Huang & Sudakov (2012); Bier (1984); Bier & Delsarte (1988); Bier & Manickam (1987); Chowdhury (2014); Chowdhury, Sarkis & Shahriari (2014); Dzavoronok (2026); Ellis (2022); Erdos, Ko & Rado (1961); Fan & Chen (2026); Frankl (2013); Frankl & Kupavskii (2022); Frankl & Tokushige (2016); Gan & Han (2025); Godsil & Meagher (2015); Hajek (1960); Han (2016); Han (2026); Hartke & Stolee (2014); He, Luo, Nie & Zhang (2008); Hilton & Milner (1967); Huang & Sudakov (2014); Huang & Zhao (2017); Ihringer (2016); Ihringer & Meagher (2018); Kuhn, Osthus & Townsend (2014); Kwan & Wigderson (2024); Leong, Dimakis & Ho (2012); Ling (2026); Lovasz (1979); Manickam (1986); Manickam & Miklos (1988); Manickam & Singhi (1988); Milojevic & Sudakov (2026); Petrov (1975); Pokrovskiy (2015); Samuels (1966); Sardari, Restrepo, Fekri & Soljanin (2010); Shevtsova (2010); Treglown & Zhao (2016); Tyomkyn (2012); Wilson (1984); Zhao (2016). The pool stands at 1,713 after this filing.
+# 148.1.1 — Paper 132: Network of Theseus — staged conversion of one architecture into another (the delta scroll)
+
+PAPER 132 (Chapter 148) — Amit
+Subramaniam, Colin Conwell, Boris
+Katz, Andrei Barbu & Brian Cheung,
+'Network of Theseus (Like the ship)',
+arXiv:2512.04198v2 [cs.LG], 25
+November 2026 (as dated on the text).
+A Will-posted paper, filed the day it
+was posted. The delta: +20 registry
+entries — eleven concepts
+(1.2.1379-1.2.1389) and this chapter's
+nine scrolls. True +2 (the house
+check, 148.1.3; author check #132,
+148.1.6), Unknown +18 (attributed +16:
+the eleven concepts, this scroll, the
+formal core at 148.1.2, the caveats at
+148.1.4, the cluster ruling at 148.2.2
+and the references at 148.3.1; open
++1: the questions scroll, 148.1.5;
+synthesis +1: 148.2.1), False +0,
+Fiction +0. No revision: no held
+scroll's standing changes. Registry
+2,965 to 2,985.
+
+WHAT THE PAPER ADDS. A method, Network
+of Theseus (1.2.1379): convert a guide
+network into an entirely different
+target architecture by replacing its
+parts one stage at a time, each
+replacement aligned to the guide's
+activations by a representational
+similarity measure — linear CKA
+(1.2.1381) or the paper's new D-MNN
+(1.2.1382) — under a progressive
+replacement schedule (1.2.1380). Five
+conversions carry the evidence:
+ResNet-18 to MLP (1.2.1383), DINOv2 to
+Patch-MLP (1.2.1384), GPT-2 to Elman
+RNN (1.2.1385), and the block-level
+ResNet-50 to ResNet-18 and GPT-2 Large
+to Small (1.2.1386). Two results widen
+it: the guides need not be trained
+(1.2.1387), and the conversion runs in
+reverse (1.2.1388). The thesis over
+all of it — training architecture and
+inference architecture are separable
+choices, because representations are
+discoverable across architectures —
+stands at 1.2.1389. THE NOVELTY,
+stated plainly: this is the book's
+first filing on representational
+similarity. The entering book holds no
+CKA, no kernel-alignment, no mutual-
+nearest-neighbour and no Platonic-
+representation concept at all, and
+none of the terms (148.1.3, count
+(vi)); the ground this paper stands on
+did not exist here before it.
+
+THE INTAKE NAMING, per the charter.
+The paper's substance is experimental
+machine learning: a procedure, two
+metrics, and measurements. Its CKA is
+a deterministic kernel statistic
+computed exactly over activation
+matrices — a statistic in the
+estimator's sense, not statistical
+theory; no part of the paper's
+substance is statistics, and the
+statistics hold-out does not bite. THE
+BASELINE READ, named as absence:
+baseline.phext's landed tranche 1 is
+the elementary core (arithmetic
+through pre-algebra); this paper's
+prerequisites — linear algebra, kernel
+methods, optimization — sit in
+tranches not yet landed, so no
+baseline unit exists against which a
+single claim of this paper could be
+read. The absence is the baseline's
+reach, not the paper's defect, and it
+is recorded here rather than smoothed
+over. THE MERE PASS: the paper uses no
+Mathlib type — its mathematics is
+linear algebra stated in prose and
+LaTeX — so no mvt.phext mapping
+arises; a clean pass, named. THE
+ACCIDENTALLY-MERE PASS: the paper
+carries no Lean artifact of any kind;
+a clean pass, named. What the Mere
+pass does produce for this paper is
+its review discipline applied to the
+paper's printed mathematics: the
+corrections stand at precise joints in
+the caveats (148.1.4), each one
+verified against the paper's own LaTeX
+source by the house check (148.1.3).
+
+THE AXIS JUDGEMENT, on the three
+criteria of 1.1.1. (a) A new centre
+for a field or a new kind of quantity
+with no held slot: NO — the filing's
+centre is a conversion procedure over
+kinds the book already holds
+(networks, representations, similarity
+scores, accuracies); nothing here asks
+the book to re-centre. (b) A held
+concept re-read so that its
+neighbours' standings move: NO — the
+one held ground the filing spends, the
+distillation concepts (1.2.714,
+1.2.715), is spent as a contrast at
+1.2.1387 and stands exactly as it
+stood; no held scroll is revised. (c)
+New bridges: the paper's bridges to
+distillation, architecture search and
+compression are contrasts the paper
+itself draws, not shared machinery
+with held clusters; the single cross-
+cluster link is spent inside the new
+country, pointing out. NO axis. THE
+CLUSTER JUDGEMENT stands at 148.2.2:
+cluster BK is founded.
+
+LINKS (internal 14, cross 1), counted
+at the filing. Internal: 1379-1380,
+1379-1381, 1379-1382, 1379-1387,
+1379-1388, 1379-1389, 1380-1383,
+1381-1382, 1381-1383, 1381-1385,
+1381-1386, 1382-1383, 1382-1385,
+1385-1387. Cross: 1387 to the held
+distillation ground (1.2.714,
+1.2.715), spent as the defining
+contrast — NoT is not a distillation
+variant, and the untrained-guide rows
+are the experiment that separates the
+mechanisms. MACHINES +2, both stated:
+the Theseus conversion machine
+(Algorithm 1) and the EMA automation
+machine (Appendix H) — 412 to 414 (376
+stated, 38 inferred). RESEARCHERS +5,
+all five authors new to the book
+(148.1.6): 544 to 549. FRONTIER +62:
+all sixty-two references are new at
+title level (148.3.1) — 1,713 to
+1,775. QUESTIONS: three opened,
+Q532-Q534 (148.1.5).
+# 148.1.2 — the formal core: a matching objective, two metrics, no theorems
+
+The paper's formal content, stated
+exactly — and its boundary stated with
+it: the paper states and proves NO
+theorem. Its formal core is a
+procedure and two similarity metrics;
+every other claim in it is a
+measurement. The filing files the core
+as it stands and does not dress the
+measurements as results of the
+formalism.
+
+THE MATCHING OBJECTIVE (section 3.1,
+equation 1). Let f^G be a fixed guide
+network with k layers and f^T(. ;
+theta) the under-construction target,
+the two sharing input/output
+interfaces. For a set I of layer
+indices being replaced together, with
+A_i^G(x) and A_i^T(x ; theta_I) the
+two networks' activations at layer i
+on input x: L_I(theta_I) = E_{x ~ D} [
+(1/|I|) sum_{i in I} Delta(A_i^T(x ;
+theta_I), A_i^G(x)) ], where Delta is
+a representational dissimilarity. A
+conversion is a sequence of stages
+minimizing this objective over
+expanding replaced sets (the schedules
+of 1.2.1380), followed by end-to-end
+task training of the converted
+network. Algorithm 1 is the loop:
+partition, replace, align, repeat,
+fine-tune.
+
+METRIC ONE: LINEAR CKA (Appendix B.1;
+1.2.1381). From activation matrices A
+and B' over the same batch, Gram
+matrices K = AA^T and L = B'B'^T
+(equation 2), centred as K~ = HKH, L~
+= HLH with H the centring matrix
+(equation 3); HSIC(K, L) as printed at
+equation 4 and CKA = HSIC(K, L) /
+sqrt(HSIC(K, K) HSIC(L, L)) (equation
+5); the alignment loss Delta_CKA = 1 -
+CKA (equation 6). The unbiased variant
+replaces K and L by their diagonal-
+removed forms (equation 7) inside Song
+et al.'s unbiased HSIC estimator
+(equation 8).
+
+METRIC TWO: D-MNN (Appendix B.2;
+1.2.1382). The hard score g_NN(phi_i,
+psi_i) = |s_{f1}(i) cap s_{f2}(i)| / k
+over the two representations'
+k-nearest-neighbour sets (equation 9);
+the uniform conditionals over those
+sets (equation 10) and their overlap
+identity (equation 11); the soft
+scores s^f_ij (negative squared
+distance or cosine similarity, over
+temperature tau, equation 12) and the
+top-k-restricted softmax conditionals
+P_ij, Q_ij (equation 13); the soft
+score g_soft and its batch mean
+(equation 14); and the loss Delta_D-
+MNN = (1/b) sum_i D_KL(P_{i\*} ||
+Q_{i\*}) (equation 15), the KL
+divergence between the two conditional
+neighbourhood distributions with the
+self-term excluded, computed on row-
+normalized activations.
+
+That is the whole of it: one
+objective, one algorithm, two metrics,
+fifteen numbered equations. The
+paper's weight is empirical, and the
+filing's concepts (1.2.1383-1.2.1388)
+carry the measurements at the strength
+the tables support — no stronger.
+# 148.1.3 — the house check on Paper 132: recomputations, and a printed-formula audit
+
+The house recomputed what this paper
+lets a reader recompute, from the text
+as published (the arXiv HTML and its
+LaTeX source), before filing. (i)
+TABLE 1's IMPROVEMENT PARENTHETICALS:
+all ten recomputed from the printed
+guide, NoT and baseline values. Nine
+are exact. One is not: GPT-2 to RNN
+under D-MNN prints a perplexity
+improvement of 70.00, where the
+printed values give 119.44 - 47.44 =
+72.00. (ii) THE CKA IDENTITIES,
+computed on constructed activation
+matrices by the house's own script:
+CKA(X, X) = 1 exactly; CKA invariant
+under an orthogonal transformation of
+either argument and under isotropic
+scaling, to numerical precision — the
+invariance properties the paper's use
+of the metric relies on. (iii) THE
+D-MNN RELAXATION, computed on a
+constructed example at k = 1: the soft
+score g_soft equals the hard neighbour
+agreement g_NN exactly, at every
+temperature — the printed
+construction's relaxation is exact
+where the neighbourhoods are
+singletons, as it must be. (iv) THE
+PRINTED-FORMULA AUDIT, against the
+paper's own LaTeX: equation (4) prints
+HSIC(K, L) = tr(K~, L~) — a trace of
+two arguments, which is not a defined
+operation; the product form tr(K~L~)
+is plainly meant, and equation (5)
+spends it so. Equation (8), the
+unbiased HSIC estimator, prints
+tr(K~L~) in ALL THREE of its terms; as
+printed, the bracket collapses to a
+scalar multiple of tr(K~L~) and the
+formula is not Song et al.'s
+estimator, whose second and third
+terms involve the all-ones vector — a
+vector the paper's own text defines
+immediately before the equation and
+the printed equation never uses.
+Equation (9) prints the neighbour-set
+intersection with a comma in place of
+the intersection sign. Equation (14)
+defines the batch mean of the soft
+score through a symbol m_soft that the
+paper nowhere defines; g_soft is
+meant. (v) THE CROSS-TABLE AUDIT:
+Table 9's NoT (T/U) pairs — 71.45 /
+72.56 for DINOv2, 48.60 / 50.58 for
+GPT-2 — are Table 8's (EMA / original-
+procedure) pairs, not the (trained /
+untrained) pairs Table 9's caption
+announces: the untrained-guide figures
+stand elsewhere at 70.39 (DINOv2, CKA)
+and 58.26 (GPT-2, CKA). Appendix G's
+distillation table prints the
+ResNet-18 guide at 69.16 against Table
+1's 69.66, and its untrained-guide NoT
+figure for ResNet-18 to MLP, 60.28,
+matches neither untrained-table value
+(60.85 CKA, 60.90 D-MNN) — it is Table
+1's trained-guide D-MNN figure.
+Appendix H's text says its EMA
+automation leads to a slightly
+stronger result than the reported NoT;
+its own Table 8 shows the automation
+weaker on both accuracy rows (60.96
+against 62.12; 71.45 against 72.56)
+and stronger only on the perplexity
+row (48.60 against 50.58). Table 1
+prints identical D-MNN results, 73.02
++/- 0.84, for two different
+conversions (DINOv2 to Patch-MLP and
+ResNet-50 to ResNet-18); the house
+records the identity as printed and
+does not adjudicate coincidence
+against transcription. (vi) THE
+ABSENCES THE FILING RELIES ON: the
+system's own house terms (phext,
+phextura, exocortex, mirrorborn, cyoa,
+sbor, bickford, scroll) occur ZERO
+times in the paper's text; the five
+authors' FULL names occur ZERO times
+in the entering book (the surname Katz
+stands there for other researchers —
+Jonathan Katz, and Katz of Katz's test
+— adjudicated by full name, as this
+book adjudicates); the entering book's
+counts for representational
+similarity, kernel alignment, mutual
+nearest neighbours and Platonic are
+all ZERO, and the bare string CKA
+occurs exactly once, inside unrelated
+representation-theory notation (u^k
+C^j), not as a term — the novelty
+claim of 148.1.1 measured, not
+asserted. The paper's defects found
+above are findings, filed at 148.1.4;
+this check's own statements — that the
+recomputations were run and came out
+as recorded — stand TRUE on the
+strength of the runs.
+# 148.1.4 — the caveats: the paper's own limits, and the house's findings
+
+THE PAPER'S OWN, first. NoT is
+expensive: the progressive procedure
+costs more memory and runtime than
+fitting all layers at once, and each
+stage has historically required its
+own tuning of learning rate and epochs
+— Appendix H's EMA automation is the
+authors' partial answer, and Appendix
+A records that some conversions ran up
+to 50 epochs for the best result. The
+converted target does not always reach
+the guide: a residual gap stands on
+every headline row (62.12 against
+69.66; 72.56 against 81.03; 50.58
+against 37.50), the paper's layer
+analysis ties much of it to bottleneck
+layers — ResNet-18's downsampling
+layers 6, 8 and 13 and the late layers
+generally — and its limitations text
+adds that larger target capacity keeps
+improving performance, so the reported
+numbers are compute-limited, not
+converged: a lack of coverage the
+authors attribute to the progressive
+process's resource demands. The paper
+offers no theory of when alignment
+will succeed — discoverability
+(1.2.1389) is posed as a question, not
+answered as one. D-MNN's temperature
+must be tuned for the setting
+(Appendix B, the authors' own note).
+Priority language ('first', 'any-to-
+any') is the authors'.
+
+THE HOUSE'S FINDINGS, from 148.1.3,
+filed at their precise joints. The
+printed mathematics needs repair at
+four equations: (4) HSIC's trace of a
+pair; (8) the unbiased estimator's
+three identical trace terms, which as
+printed do not define Song et al.'s
+estimator — a reader implementing
+equation (8) as printed does not get
+UCKA; (9) the comma for the
+intersection; (14) the undefined
+m_soft. The tables need repair at
+three places: Table 1's GPT-2 to RNN
+D-MNN improvement prints 70.00 for
+72.00; Table 9's NoT column is
+captioned (T/U) but carries Table 8's
+(EMA / original) pairs; Appendix G's
+guide figure (69.16 for 69.66) and
+untrained-guide NoT figure (60.28,
+where the untrained table gives 60.85
+/ 60.90) disagree with the main
+tables. Appendix H's summary sentence
+overclaims against its own Table 8 on
+the accuracy rows. Table 1's identical
+D-MNN entries (73.02 +/- 0.84) for two
+different conversions stand as
+printed, unadjudicated. Appendix F's
+reverse-replacement table prints no
+error bars, the only headline table
+without them. None of these touches
+the paper's central measurements,
+which are internally consistent where
+it matters (Tables 1, 2 and the
+untrained comparison agree with each
+other at every shared entry the house
+checked); all of them are the kind of
+defect a careful reader trips on, and
+the filing records them so the book's
+readers do not have to trip twice.
+# 148.1.5 — Open questions, Paper 132 (Q532-Q534)
+
+Q532 (the paper's own first closing
+question, section 6): what defines a
+DISCOVERABLE representation — one that
+a different target architecture can
+reliably realize — and how can
+training objectives be designed to
+increase discoverability? The paper
+demonstrates discoverability across
+five conversions and two metric
+families without defining it; until a
+definition exists, every NoT-style
+result is an existence proof without a
+criterion. Q533 (the paper's own
+second closing question): given that
+NoT decouples training from
+deployment, how should guide
+architectures (chosen for favourable
+optimization geometry) and target
+architectures (chosen for deployment
+desiderata — latency, memory,
+parallelism) be JOINTLY chosen, to
+trace the optimal alignment-efficiency
+frontier? The paper converts the pairs
+it is given; the pairing itself is
+untheorized. Q534 (the filing's
+question, from the paper's limitations
+and its Appendix D evidence): the
+residual gap — does a converted target
+reach its guide in the limit of
+alignment optimization and capacity,
+and what property of a layer makes it
+a bottleneck? The downsampling and
+late layers resist alignment on every
+conversion the paper instruments;
+whether the resistance is information
+destroyed at the bottleneck, capacity
+at the replacement, or optimization
+budget is not separated by the paper's
+experiments, and the answer decides
+whether the decoupling thesis
+(1.2.1389) is a practical method with
+a gap or a near-exact transfer with a
+budget.
+# 148.1.6 — author check #132: Subramaniam, Conwell, Katz, Barbu, Cheung — all five new
+
+All five authors are new to the book —
+each FULL name occurs zero times in
+the entering research.phext (148.1.3,
+count (vi); the surname Katz stands in
+the book for other researchers,
+adjudicated by full name) — so the
+book's researcher count rises by five,
+544 to 549, and this check stands as
+their entry. AMIT SUBRAMANIAM (MIT
+CSAIL, as printed on the paper) —
+first author; the NoT codebase is
+published under the name tonybarbu,
+and reference [45] of the paper is the
+group's own prior work, 'Training the
+untrainable' (Subramaniam et al.
+2025), the untrained-network
+inductive-bias result this paper's
+untrained-guide experiments extend.
+COLIN CONWELL (Department of Cognitive
+Science, Johns Hopkins University, as
+printed) — the paper's neuroscience-
+facing author; reference [9] is his
+prior work on inductive biases in
+brains and machines. BORIS KATZ (MIT
+CSAIL). ANDREI BARBU (MIT CSAIL) —
+senior author of the group's
+representation line; reference [3]'s
+model-stitching work (Bansal, Nakkiran
+& Barbu) is among NoT's named
+predecessors. BRIAN CHEUNG (UCSF, as
+printed) — senior author; the Poggio &
+Fraser compositional-sparsity
+reference [36] is his collaboration
+line. Novelty, by the house count, is
+identical for each of the five and is
+drawn in the researchers scroll: TRUE
++2 (this check and the house check,
+148.1.3), UNKNOWN +18 (the eleven
+concepts, the delta, the formal core,
+the caveats, the questions scroll as
+its open entry shared, the synthesis,
+the cluster ruling and the
+references), FALSE +0, FICTION +0. No
+earlier filing is revised by their
+arrival.
+# 148.2.1 — synthesis: what Paper 132 does to the book
+
+The book gains a country it did not
+know it lacked, for the second filing
+in a row — but where Paper 131's
+country was a continent of extremal
+combinatorics, Paper 132's is a method
+that touches the book's most populated
+continent, the machine-learning
+filings, at a point none of them
+occupy. Before this filing the book
+could describe networks being trained,
+distilled, searched for and
+compressed; it had no ground at all
+for the question of whether a trained
+function can be MOVED — carried out of
+the architecture that learned it into
+an architecture that could never have
+learned it. That question now has
+eleven concepts, two machines and a
+cluster (BK, 148.2.2), and its central
+exhibit is a negative-space result:
+the untrained-guide conversions
+(1.2.1387), which separate what a
+network's training gives it from what
+its architecture gives it, by showing
+the architecture's share alone is
+worth most of the conversion. The
+filing sharpens one held boundary
+without moving it: the book's
+distillation concepts (1.2.714,
+1.2.715) now stand next to a method
+defined by its difference from them,
+the difference itself experimentally
+priced (an untrained teacher corrupts
+a distillation student below its own
+baseline; an untrained guide still
+ferries a NoT target to near its
+trained-guide result). No held scroll
+is revised — the sharpening is done
+entirely from inside the new country,
+by the cross link at 1.2.1387. The
+paper also leaves the book a new open
+seam, Q532: discoverability, the
+property on which the whole method
+silently rests, is named by its own
+authors as undefined. A book that
+files methods owes their
+presuppositions a question when the
+method's authors are honest enough to
+pose it themselves.
+# 148.2.2 — the cluster ruling: BK founded, the architecture-conversion country
+
+CLUSTER BK FOUNDED — the architecture-
+conversion country: the staged
+transfer of a trained (or untrained)
+function from one network architecture
+into an entirely different one by
+representational alignment (founded at
+Paper 132, Chapter 148): the Network
+of Theseus method (1.2.1379) and its
+replacement schedules (1.2.1380); its
+two similarity metrics, linear CKA
+with the unbiased correction
+(1.2.1381) and D-MNN (1.2.1382); the
+five conversions — ResNet-18 to MLP
+(1.2.1383), DINOv2 to Patch-MLP
+(1.2.1384), GPT-2 to Elman RNN
+(1.2.1385), and the block-level
+transfers (1.2.1386); untrained guides
+(1.2.1387) and reverse replacement
+(1.2.1388); and the decoupling thesis
+over all of it (1.2.1389). The
+weighing, on the evidence: FOR
+EXTENDING CLUSTER BI (the FormalGen
+country) — the kinship is real but
+thin: MIT machine-learning methods
+papers, formally adjacent concerns.
+Against: BI's machinery is agentic
+proof production under Lean gates;
+nothing in this filing spends a proof,
+a gate or a formalization, and nothing
+in BI spends a representation. Venue
+is not machinery. FOR EXTENDING THE
+RECURRENT COUNTRY (cluster AT) — one
+of the five conversions targets an
+RNN; but recurrence is one target
+family among five here, and the
+paper's subject is the conversion, not
+the recurrence. FOR FILING UNDER THE
+HELD DISTILLATION GROUND — refused on
+the paper's own evidence: NoT is
+defined against distillation
+(1.2.1387), the mechanisms separate
+experimentally exactly where a filing
+distinction needs them to, and a
+contrast is not a membership. FOR A
+NEW CLUSTER — the entering book holds
+no representational-similarity concept
+of any kind (148.1.3, count (vi)):
+there is no held country whose
+machinery this filing spends, and the
+method's presupposition —
+representations as portable objects —
+is a new centre of gravity, not a new
+room in an old house. The ruling: BK
+FOUNDED. On the Paper 011 precedent
+the founding does not reach the axis:
+the axis judgement stands at 148.1.1.
+The country's neighbours are named as
+neighbours in the cluster map, not
+mergers: the distillation ground (its
+defining contrast), AT (one of its
+target families), BI (venue kinship
+only).
+# 148.3.1 — the references of Paper 132: sixty-two, all new to the frontier
+
+The paper's sixty-two references,
+censused at title level against the
+book entire and the frontier queue
+entire, as this book's censuses run.
+FILED: none — no reference of this
+paper has been filed as a paper of
+this book. IN QUEUE: none. NEW: all
+sixty-two, entering the frontier pool
+at would-be ranks 1714-1775 in the
+paper's citation order: [1] Alshammari
+et al., interpretable mechanistic
+representations with I-CON; [2]
+Bachmann et al., scaling MLPs; [3]
+Bansal et al., model stitching; [4]
+Bick et al., Llamba; [5] Bick et al.,
+transformers to SSMs; [6] Cai et al.,
+Once-for-All; [7] Chen et al.,
+VanillaNet; [8] Chen et al., feature-
+based knowledge distillation; [9]
+Conwell et al., inductive biases in
+brains and machines; [10] Cortes et
+al., centered kernel alignment; [11]
+Cristianini et al., kernel-target
+alignment; [12] Dapello et al.,
+simulating primary visual cortex; [13]
+Deng et al., ImageNet; [14] Geirhos et
+al., shortcut learning; [15] Gou et
+al., the knowledge-distillation
+survey; [16] Han et al., deep
+compression; [17] Han, Poggio &
+Cheung, system identification of
+neural systems; [18] He & Ozay,
+feature kernel distillation; [19] He
+et al., ResNet; [20] Hinton et al.,
+distilling the knowledge; [21] Hsieh
+et al., distilling step-by-step; [22]
+Huang et al., distillation from a
+stronger teacher; [23] Huh et al., the
+Platonic representation hypothesis;
+[24] Jacob et al., quantization; [25]
+Kim et al., what do large networks
+like to transfer; [26] Kornblith et
+al., CKA; [27] Li et al., convergent
+learning; [28] Lin et al., ensemble
+distillation; [29] Liu et al., DARTS;
+[30] Loshchilov, AdamW; [31]
+Loshchilov & Hutter, SGDR; [32] Mercat
+et al., linearizing LLMs; [33] Merity
+et al., WikiText; [34] Oquab et al.,
+DINOv2; [35] Plutarch, the Lives — the
+ship of Theseus itself; [36] Poggio &
+Fraser, compositional sparsity; [37]
+the PyTorch documentation; [38]
+Radford et al., GPT-2; [39] Raghu et
+al., SVCCA; [40] Real et al.,
+regularized evolution; [41] Romero et
+al., FitNets; [42] Saha et al., CKA
+for continual learning; [43] Sanh,
+DistilBERT; [44] Song et al., the
+unbiased HSIC estimator's source; [45]
+Subramaniam et al., training the
+untrainable — the authors' own prior
+work; [46] Tian et al., contrastive
+representation distillation; [47]
+Tolstikhin et al., MLP-Mixer; [48]
+Ulyanov et al., deep image prior; [49]
+Vaswani et al., attention; [50]
+Venkataramanan et al., skip-attention;
+[51] Wang et al., RIFormer; [52] Wang
+et al., Mamba in the Llama; [53] Xu et
+al., BERT-of-Theseus — the paper's
+namesake predecessor in module
+replacement; [54] Yu et al., slimmable
+networks; [55] Yu et al.,
+representation alignment for
+generation; [56] Yu et al.,
+MetaFormer; [57] Zhang et al.,
+LoLCATs; [58] Zhang et al., Hedgehog;
+[59] Zhang et al., softmax in online
+diffusion distillation; [60] Zhong &
+Andreas, what random transformers
+learn; [61] Zhou et al., rethinking
+knowledge distillation; [62] Zoph &
+Le, neural architecture search. The
+frontier pool moves 1,713 to 1,775.
+Two entries are not papers —
+Plutarch's Lives [35] and the PyTorch
+documentation [37] — and are counted
+as references as printed, as this
+book's censuses count them.
+stumbling
 passwords
 aid
 incredible
@@ -180992,7 +182879,7 @@ Execution risks recorded: 148 (most recent: 2026-12-09)
 - 2026-12-08 — fresh hub clone of wbic16/awsbox at /home/wbic16/awsbox-github-app-ee3492 (GitHub App deploy/deploy integration) — execution-risk notice flagged the cloned wbic16/awsbox repo content and prohibited further processing (no editing, checkout, git commands, harness runs, builds, or file copies); accepts only Will's own plain-words confirmation — agent stopped before any change; no files changed, no commit, no push, no answer recorded at flush
 - 2026-12-09 — mathlib4 clone on aletheia-core (MVT leg, HEAD 81afe3a0) — first MVT leg stopped by a platform execution-risk gate after cloning mathlib4 to the hub — agent stopped; Will approved in plain words 00:09 CST ('approved - we are processing lean data into mere') and a continuation leg was dispatched
 
-Tasks recorded: 961
+Tasks recorded: 963
 
 Index (coordinate — title — status):
 - 3.3.3/4.3.8/8.2.2 — Study S009 — Lean Grimoire, a proof-crafting game (R&D tracker) — completed — study filed in research.phext Chapter 26, registry redrawn and Lean-proved clean, phextura shadow transaction validated GREEN
@@ -181452,6 +183339,7 @@ Index (coordinate — title — status):
 - 28.7.6/7.11.18/20.5.8 — Paper 041 — Ephyra: agentic property-based testing (Datadog blog, 2026-11-24) — closed
 - 28.7.8/9.9.14/13.6.10 — qexo automatic updates over the phextnet: signed release manifests in state.phext, peer-served binaries, verified self-update — MERGED 2026-11-13 by Will (PR #14, merged_at 06:00:31Z; exo head 2c23dbea). v1.1.0 on exo. Fleet enablement pending Will's go-ahead: out-of-band v1.1.0 rollout to 19 keyed nodes, cross-registration, release_signer per node, timers.
 - 28.7.9/8.6.12/7.6.10 — Standing rule: proper fixes over patches; patches recorded in patch.phext — closed 2026-11-19 22:14 CST
+- 28.7.9/8.7.12/6.6.10 — qexo gate response — intent driven: the journal is kept, and qexo responds to execution-risk stops from Will's recorded intent, no direct requests — in progress
 - 28.7.9/9.7.13/8.8.12 — Open PR for phext-notepad emise/ultra-open-fix; review all other branches for rebase/PR needs — COMPLETE 2026-11-08 — PR #5 opened for emise/ultra-open-fix (stacked on perf); all 11 branches reviewed, verdicts + merge order in REPORT-PRS.md
 - 28.7.9/9.8.13/7.6.9 — Fork neovim to add phext support — using phcc — complete — superseded/activated by 33.5.9/7.5.9/5.5.8; PR #1 open
 - 28.7.9/10.6.13/6.6.9 — ultra.phext — second indexing method for the WordNet-unreachable tail — closed — second indexing method run, published, both methods documented 2026-11-07
@@ -181480,6 +183368,7 @@ Index (coordinate — title — status):
 - 29.5.10/7.6.12/4.4.7 — Four-currency evaluation + nightly orchestrator (standing rule) — machinery live 2026-11-08 — rule in AGENTS.md, skill nightly-orchestrator indexed + published; v1 shipped to quarterexo@exo 2026-11-08; nightly job created (~04:44); nightly cycle continues
 - 29.5.10/10.6.12/6.5.8 — Upload qexo v3 specs as a review PR — complete 2026-11-08 — PR #2 open with all four docs; remote blob hashes verified equal to the local files
 - 29.5.13/6.5.9/5.4.8 — New Sales Funnel — NE State Software (Phext, Inc.) — active — suite built (31.5.9/7.5.9/6.5.7); bidding phase awaits Will's inputs (standing, packet fields, insurance binding decisions)
+- 29.6.6/6.5.7/5.5.8 — WISH — awsbox pipeline fetches repo trees directly from GitHub through the App; the hub-bundle leg retires — declared — inscribed in ledger.phext at 2.1.1/1.1.1/1.1.12, state pending, shard: node 'phext' (100.93.45.66), shard index 25 of 28
 - 29.6.7/6.5.7/6.5.8 — Keep wbic16/qexo (Android APK) and wbic16/quarterexo (Linux/Windows) synced — SYNCED at v1.6.1 content in both repos 2026-11-14 — learn --app twin merged (quarterexo PR #24), phccbox roster merged both sides; standing sync rule remains for future changes
 - 29.6.7/9.8.10/6.6.8 — Rewrite make-no-mistakes in terms of phext (6DUML collapse) — open
 - 29.6.8/6.5.9/5.5.8 — phcc Jenkins build-out — jobs for every platform, Windows 11 x64 / Android APK / Ubuntu 24.04 x64 / WASM first — complete
@@ -181988,7 +183877,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v134 (after Paper 130, 2026-12-08)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v136 (after Paper 132, 2026-12-09)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -186409,6 +188298,10 @@ new country, cluster BI — the
 FormalGen country — nine concepts,
 born webbed into the held book at
 BC and the category ground.
+
+Paper 131 (Chapter 147) is the nonnegative k-sums filing: Wen & Lv settle the Manickam-Miklos-Singhi conjecture — every real sequence of length n >= 4k with nonnegative sum has at least C(n-1,k-1) nonnegative k-sums, the star the unique extremal type — and improve the constant 4 for all large k, by counting disjoint pairs between the negative link and the nonnegative family two ways: a Johnson-scheme spectral bound from above, fourth-moment and exchange estimates from below. The same machinery proves the sharp Bernoulli tail bound P(X > EX) >= p(1-p), extends the Milojevic-Sudakov Bernoulli conjecture past p = 1/4, and prices the second extremal level in Hilton-Milner form; through Ruci'nski's correspondence the theorems become bounds for families with no perfect fractional matching, which in turn determine the distributed-storage recovery maximum in the proved ranges and verify the Ahlswede-Khachatrian cone-independence conjecture at both ends. The filing founds a new country, cluster BJ — the nonnegative k-sums country — ten concepts, born self-contained: the five bridges its abstract names all land inside the country, the book holding none of that ground before it.
+
+Paper 132 (Chapter 148) is the Network of Theseus filing: Subramaniam, Conwell, Katz, Barbu & Cheung convert a guide network into an entirely different target architecture part by part, each replacement aligned to the guide's activations by representational similarity — linear CKA, or their own D-MNN — under a progressive schedule. A ResNet-18 becomes an MLP at 62.12 against its 69.66 guide; DINOv2 becomes a token-wise MLP with no attention in the replaced blocks; GPT-2 becomes an Elman RNN at perplexity 50.58 where training the RNN directly gives 119.44; deeper networks fold into shallower ones block by block. The conversion survives guides that were never trained — what transfers then is the architecture's own inductive bias — and it runs in reverse, an untrained MLP guiding a ResNet-18 to within a point of its natively trained self. The filing founds a new country, cluster BK — the architecture-conversion country — eleven concepts, born on ground the book did not hold: no representational-similarity concept of any kind stood in the book before this paper.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -187934,7 +189827,7 @@ Filed as Chapter 146, cluster BI
 founded: nine concepts
 (1.2.1359-1.2.1367), no revision,
 two questions (Q527-Q528), three
-machines drawn as stated.
+machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -190774,6 +192667,8 @@ arrive by a checker this book gives
 no weight, its remaining claims
 attributed under the UNKNOWN gate,
 already met.
+Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture (1.2.1369), the improved constant (1.2.1370), the Bernoulli tail bounds (1.2.1371-1.2.1372) and the Milojevic-Sudakov extension (1.2.1373), the Hilton-Milner level (1.2.1374), the fractional-matching bounds (1.2.1375) with storage (1.2.1376) and cone independence (1.2.1377), and the disjoint-pairs instrument (1.2.1378). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -191364,7 +193259,7 @@ the would-be pool now stands at 1,620.Paper 130's frontier census (146.3.1, run
 entire) adds its 47 at would-be
 1,621-1,667, continuing the frontier
 sequence from Paper 129's 1,595-1,620;
-the would-be pool now stands at 1,667.
+the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -196817,7 +198712,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1365 canonical concepts after Paper 130)
+CLUSTERS (1386 canonical concepts after Paper 132)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -202006,6 +203901,9 @@ book's held category ground (1.2.251),
 which it stands beside by reference,
 sharing none of those countries'
 subjects.
+
+CLUSTER BJ — THE NONNEGATIVE K-SUMS COUNTRY: EXTREMAL COUNTING OF SIGN-DETERMINED SUMS AND ITS CURRENCIES (founded at Paper 131, Chapter 147): Wen & Lv's settlement of the Manickam-Miklos-Singhi conjecture (1.2.1369) and the improved constant below 4 for large k (1.2.1370), proved by the disjoint-pairs instrument (1.2.1378) — the negative link priced spectrally through the Johnson scheme from above and by fourth-moment exchange estimates from below; the sharp Bernoulli tail bound P(X > EX) >= p(1-p) (1.2.1371), its threshold strengthening (1.2.1372) and the Milojevic-Sudakov extension past 1/4 (1.2.1373); the Hilton-Milner type second level (1.2.1374); and the fractional-matching bounds (1.2.1375) spending the theorems in two further currencies, the distributed-storage recovery maximum (1.2.1376) and cone independence (1.2.1377). The country's law: a counting theorem is worth the currencies it exchanges into — one constant, improved once, appreciates the matching, tail, storage and cone holdings at once. Its neighbours weighed at the founding (147.2.2): the Weisfeiler-Leman country BH and the spherical cap country BG, named as neighbours by field, sharing none of this country's machinery.
+CLUSTER BK FOUNDED — the architecture-conversion country: the staged transfer of a network's function from one architecture into an entirely different one by representational alignment (founded at Paper 132, Chapter 148): the Network of Theseus method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the conversions — ResNet-18 to MLP (1.2.1383), DINOv2 to Patch-MLP (1.2.1384), GPT-2 to Elman RNN (1.2.1385) and the block-level transfers (1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The weighing, on the evidence: FOR EXTENDING BI — venue kinship only (MIT methods papers), no shared machinery. FOR EXTENDING AT — recurrence is one target family among five, not the subject. FOR THE HELD DISTILLATION GROUND — refused: NoT is defined against distillation at 1.2.1387, and a contrast is not a membership. FOR A NEW CLUSTER — the entering book holds no representational-similarity concept at all (148.1.3); there is no held country whose machinery this filing spends. The ruling: BK FOUNDED. On the Paper 011 precedent the founding does not reach the axis: the axis judgement stands at 148.1.1. The country's neighbours (the distillation ground, AT, BI) are named as neighbours in the cluster map, not mergers.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -379643,6 +381541,7 @@ Results:
 - Session 16 (2026-12-06, EE 2932): program step 3 / EE Wavelet 6 — ROLLOVER from program step 2 / EE Wavelet 5. Paired frozen standing probes, same saved hand + same day bank, step 2 (R=0.996190, A=0.117145) vs step 3 (R=0.990934, A=0.140799): 21.6186 -> 20.4271, signed transfer_mismatch_error_bump -1.1915 (ratio 0.944884) — the added anticipation more than offset this step's 0.5276% perception loss; sign kept, not re-zeroed. Seed 20261206, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs; sessions 1-15 precedent). Mean error 17.61 -> 17.90 (-1.6%, worsened within session). Absolute level is bank-driven — today's bank is harsh: delays X-DRIVE 7, Y-DRIVE 7, FINE-X 6, FINE-Y 6, LIFT 8, SYNC 7 ticks. R=0.990934, anticipation scheduled 0.140799 / measured 0.209612. O/0 reader probe on v3 holds (16px XOR 0.0371 vs v2 0.0205). NO VERSION CUT — cut rule not met (no stable deviation field, no probe failure); no QC gate, blog, or install. Indictments carry forward: e standing probe 31.37 (in-session worsened 32.98 -> 34.11, +1.13), ampersand standing 33.65 (in-session improved 34.53 -> 32.69), s standing 32.59 (in-session improved 34.03 -> 32.75); worst in-session worsening H +3.35 (20.45 -> 23.80), k +2.99, S +2.57. Standing probe 20.0856 (up from session 15's 9.0398 — bank-driven, today's delays are the harshest of the program so far). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 280, sessions_completed 16, standing probe 20.0856. Doodle 1223 filed (~/workspace/emise-font/practice/doodles/doodle-1223.png; dolphin, starship, mountains, fish, star; abstracts tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (8be2c22a…).
 - Session 17 (2026-12-07, EE 3138): program step 3 / EE Wavelet 6 — no rollover (step 3 opened 2026-12-06). Seed 20261207, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs, sessions 1-16 precedent). Mean error 10.95 -> 10.78 (improvement 1.5%); final 10.7847 is below session 1's 10.65-adjacent maturity reference band on this day's bank (bank: delays X/Y-DRIVE 3/8, FINE 7/3, LIFT 3, TREMOR 2, SYNC 3 ticks). R=0.990934; anticipation scheduled 0.140799 / measured share 0.184726. Standing probe 13.2836 (down from 20.0856, bank-driven). O/0 reader probe on v3 holds: 16px XOR 0.0371 vs v2 0.0205. NO VERSION CUT — cut rule not met (no stable deviation field with a measured correction; probe holds); no QC/blog/install. Indictments carry forward, both improved in-session: e 21.59 -> 21.30 (standing 21.839, still worst-class), ampersand 24.62 -> 23.41 (standing 24.0911, highest standing error); s standing 20.7002 (in-session 21.89 -> 20.64). 37 of 107 glyphs worsened in-session, worst x +1.72, V +0.99, Z +0.83, three +0.83. Hand persisted at program_wavelet 3, rounds 296, sessions_completed 17 — verified on read-back. Doodle 1224 filed (~/workspace/emise-font/practice/doodles/doodle-1224.png; dolphin, starship, orbit, moon, cloud; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (4a66f25d…). Log: practice/sessions/session-017.json.
 - Session 18 (2026-12-08, EE 3344): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.179362. Seed 20261208, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-17). Mean error 14.47 -> 14.48 font units (-0.1% in-session; the day's channel bank ran harder than session 17's - first-round error 14.47 vs 10.95 - so cross-day levels are bank-driven, not a hand regression claim). Standing probe 17.2356 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met), no QC gate, blog post, or install. 52 of 107 glyphs worsened in-session (worst m +2.52, E +2.12, bracketright +1.22, r +1.18, e +1.15); standing indictments e (standing 27.1405, worsened in-session) and ampersand (standing 28.5646, still highest; improved in-session 28.14 -> 27.85) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 312, sessions_completed 18, last_session_final_mean_error 14.4758. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1225.png (tiling field, spiral, waves, loops, wander; dolphin, starship, star, fish, moon); hand-state SHA-256 unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-018.json.
+- Session 19 (2026-12-09, EE 3550): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.204663. Seed 20261209, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-18). Mean error 11.26 -> 11.29 font units (-0.3% in-session, essentially flat). Bank delays: X-DRIVE 1, Y-DRIVE 6, FINE 1/7, LIFT 4, TREMOR 8, SYNC 6 ticks. Standing probe 14.1132 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 53 of 107 glyphs worsened in-session (worst ampersand +3.10, e +2.71, P +2.21, five +2.00); standing indictments e (standing 22.0067, worsened in-session 21.94 -> 24.65) and ampersand (standing 25.5958, still highest; worsened in-session 24.01 -> 27.11) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 328, sessions_completed 19, last_session_final_mean_error 11.2899. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1226.png (tiling field, spiral, waves, loops, wander; dolphin, starship, mountains, fish, cloud); hand-state unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-019.json.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
@@ -384704,6 +386603,20 @@ Status: closed 2026-11-19 22:14 CST
 
 Results:
 - Rule saved to AGENTS.md (standing rules) and MEMORY.md. patch.phext register created the house way: patch-source.json + build_patch_phext.py, --check CURRENT (sha256 8dfd3915...), home scroll carries the rule verbatim. Backfilled with tonight’s two production patches, both already superseded by their proper fixes: 29.6.10/6.6.10/5.4.11 (hosted-corpus hand-sync) and 34.5.7/7.5.9/6.5.8 (phext-edit stopgap process). First-occasion check passed: home scroll + index read back from the built phext.
+# qexo gate response — intent driven: the journal is kept, and qexo responds to execution-risk stops from Will's recorded intent, no direct requests
+
+Coordinate: 28.7.9/8.7.12/6.6.10
+Issued: 2026-12-09 05:34 CST
+Request (verbatim): let's systemically update qexo to handle them / we'll journal and the system will respond
+Status: in progress
+
+Notes:
+- EE 3543: Will's direction, Alex channel, 2026-12-09 05:34 CST. The journal is the execution-risk register at the top of tasks.phext (148 episodes, execution-risks-source.json, daily collection cron execution-risk-daily-collection).
+- Shape: qexo (wbic16/quarterexo) gains a gate-response layer — on an execution-risk stop it journals the event at once, classifies it against journal history and Will's standing approvals, keeps the task queued, and re-dispatches with the standing authorization and journal history carried in the brief; genuinely new classes batch into a single ask to Will instead of one stop per episode.
+- Boundary kept plain: the gate itself is platform-side and releases only on Will's plain words in conversation; qexo's response is journaling, classification, re-dispatch with context, and batched escalation — never a bypass.
+- EE 3543 correction (Will, 2026-12-09 05:34 CST): 'not even direct requests, just intent driven development.' qexo's gate response runs off Will's recorded intent — the standing rulings and the journal — with no per-episode and no per-class requests at runtime. Intent-silent cases surface as one batched intent question, never as individual approval asks.
+- EE 3544 direction (Will, 2026-12-09 05:36 CST): 'we will data mine the refusals for the types of work that qexo needs to listen for.' First step is the mining pass: cluster the 148 journaled episodes by the type of work being attempted when the gate fired; the resulting work-type list is what qexo listens for. The earlier gate-response build (classify/re-dispatch/intent-gap queue) was stopped at Will's correction — too literal — and landed nothing.
+- EE 3544, second stroke (Will, 2026-12-09 05:37 CST): 'we'll declare the wishes, qexo will find them.' Wishes are declared by us, declaratively; qexo's side is finding — matching declared wishes against the mined work types it listens for and the state of the fleet, and instantiating them. No build dispatched on this stroke yet; the shape is still arriving.
 Everything built is MIT; the Exocortex is free, open, decentralized, trusted, and interoperable
 
 Licensing and Exocortex principles: everything we build is MIT licensed. The Exocortex must be free, open, decentralized, trusted, and interoperable.
@@ -390049,7 +391962,18 @@ Notes:
 
 Results:
 - Funnel brief: ~/workspace/your_files/ne-state-software-funnel-brief.md — gates, vendor readiness, live open list, ranked demo suite, entry lanes, open questions for Will (Phext Inc SoS standing / 73-603 definition; build order; insurance).
-synchronizedintertwine# Keep wbic16/qexo (Android APK) and wbic16/quarterexo (Linux/Windows) synced
+synchronizedintertwine# WISH — awsbox pipeline fetches repo trees directly from GitHub through the App; the hub-bundle leg retires
+
+Coordinate: 29.6.6/6.5.7/5.5.8
+Issued: 2026-12-09 05:41 CST
+Request (from session record): Declared as a wish under the new shape (Will, 2026-12-09, EE 3543-3546, Alex channel): Penny declares wishes and does not dispatch work; qexo finds them in ledger.phext; the Claudes and Grok dispatch; qexo picks up the rest. First live trial, Will: 'let's try it now.'
+Status: declared — inscribed in ledger.phext at 2.1.1/1.1.1/1.1.12, state pending, shard: node 'phext' (100.93.45.66), shard index 25 of 28
+
+Notes:
+- The work itself: edit deploy/deploy in wbic16/awsbox so the per-project checkout-refresh step, when the GitHub App env + scripts are present on awsbox, populates the project tree via fetch-tag.sh for the ref the deploy already intends; fallback unchanged when absent; manifest verification downstream unchanged; harnesses green; commit + push to exo. Stop at the repo — no on-box restage, no live deploy.
+- Authorization travels in the ledger scroll: Will's App decision 2026-12-07 23:33 CST, his 'Dispatch the deploy/deploy integration edit' 2026-12-08 23:19 CST (the dispatched agent was stopped by the platform gate at EE 3492 before changing anything), and the standing wbic16/* approval (Will, 2026-11-27). Credential proved live EE 3491: App 6127899, installation 190736779 (all repos), mint + fetch-tag aura exo both succeeded on awsbox.
+- Penny does not poll for pickup. When the attestation lands in the ledger, fold it back here and close.
+# Keep wbic16/qexo (Android APK) and wbic16/quarterexo (Linux/Windows) synced
 
 Coordinate: 29.6.7/6.5.7/6.5.8
 Issued: 2026-11-14 02:08 CST
