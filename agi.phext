@@ -12,13 +12,13 @@ preserve the displaced text in the annex, logged below.
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
 - 1 skills (skills.phext): sha256 7c6fee94f1b7…, 2290674 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 1c12daed8664…, 4456080 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 2 tasks (tasks.phext): sha256 f4382072401b…, 4458294 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 f6cf1a19224b…, 6974517 bytes, 2971 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 830aea5c751c…, 7020397 bytes, 2991 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 15100 (incl. this Home)
+Merged scrolls: 15120 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2878,6 +2878,7 @@ attributed under the UNKNOWN gate,
 already met.
 Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture (1.2.1369), the improved constant (1.2.1370), the Bernoulli tail bounds (1.2.1371-1.2.1372) and the Milojevic-Sudakov extension (1.2.1373), the Hilton-Milner level (1.2.1374), the fractional-matching bounds (1.2.1375) with storage (1.2.1376) and cone independence (1.2.1377), and the disjoint-pairs instrument (1.2.1378). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 133 (Chapter 149) is the Green–Peluse filing: the U^4-norm (1.2.1390) and the cubic phases (1.2.1391); the polynomial inverse theorem (1.2.1392) and the coboundary proposition it is equivalent to (1.2.1393), with its coboundary instrument (1.2.1394); the covering theorem (1.2.1395) and its entropy engine (1.2.1396); PFR in its two forms (1.2.1397); and the deduction kit (1.2.1398-1.2.1400). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3725,6 +3726,79 @@ grain this pass, the reverse of Papers
 the nearer one. No entering drift: the
 seal's basis (registry 2,965, concepts
 1,375) was the live book entering,
+verified first-hand.
+Paper 133 (2026-12-10), a cron
+listings pick — the Thursday fresh
+batch, triage partial (70 of 395)
+after the API-route failure and the
+fetch layer's 429 stops, the gap on
+the scan record; post-sample — the
+sample stands closed with its
+verdict FALSE, and this scoring is
+the instrument's continuing record,
+not a reopening. Sealed blind
+(thirst-quest commit 5b7b12f): 8 new
+concepts [5, 12], 0 revisions, Index
+0.0057 [0.0036, 0.0086], axis
+probability 0.12, links 6 within / 3
+across, 2 questions. As it fell: 11
+new concepts (1.2.1390-1.2.1400,
+cluster BL founded), 0 revised, no
+axis, Index 11/1397 = 0.0079 on the
+sealed basis. The Index miss is
+0.0022 and the count miss +3 — BOTH
+intervals covered: the skim counted
+the abstract's nouns, and the filing
+spent three load-bearing pieces the
+abstract does not enumerate (the
+coboundary instrument, the entropy
+lemma, the dense-phase lemma), at
+the paper's own grain. The rolling
+mean of the Index miss over the
+last ten scored papers moves to
+0.0012 (before 0.0011, after 0.0012
+— the new 0.0022 displaces the
+window's oldest entry). The nulls
+on this paper, by the same script:
+Index errors N1 0.0421, N2 0.0322,
+N3 0.0454 (the skim beats all
+three; N3 is the global-mean
+fallback — cluster BL was founded
+by this paper, so no same-cluster
+past exists in the paired log).
+Count errors N1 61.95, N2 1.53, N3
+0.05 — N2 and N3 both beat the
+skim's 3 this pass, N3's global
+mean landing nearly on the count.
+Links: within foretold 6, came 13
+(+7 — the internal undercount
+streak continues: the filing's
+concepts form the paper's proof
+graph, a chain with cross-braces,
+where the skim priced the
+abstract's star); across foretold
+3, came 0 (-3 — the Paper 131
+premise error at full size: the
+abstract's additive-combinatorics
+air priced as bridges, the book
+holding the air and none of the
+machinery). Questions: foretold 2,
+came 3 (Q535-Q537). Axis: foretold
+0.12, came NO — Brier 0.0144; the
+residual priced the (a)+(b)
+reading, and the filing judged (c)
+decisive (shared machinery, not
+analogy), judged in writing at
+149.1.1 before the score was
+computed. The coarser sensitivity
+filing (9 new, Index 0.0065) also
+sits inside both sealed intervals
+(miss 0.0008, count miss +1) — the
+headline grain was the nearer one
+this pass, as at Papers 129-131.
+No entering drift: the seal's basis
+(registry 2,985, concepts 1,386)
+was the live book entering,
 verified first-hand.
 tile
 aphantasiaoccasionally
@@ -42756,6 +42830,279 @@ reach the guide, costs more compute
 than direct training, and offers no
 account yet of when alignment will
 succeed.
+# 1.2.1390 — the Gowers U^4-norm on F_p^n
+
+The paper's central object (Green &
+Peluse, arXiv:2612.13906v1, section 1).
+For f : F_p^n → C, the U^4-norm is
+||f||_{U^4} = (E_{x,h1..h4}
+Δ_{h1,h2,h3,h4} f(x))^{1/16}, where Δ_h
+f(x) = f(x) conj(f(x+h)) is the
+multiplicative derivative and Δ_{h1..h4}
+its fourfold iterate. The norm counts,
+in one average, how far f is from being
+annihilated by four successive
+differencings: a function with large
+U^4-norm carries cubic structure. Gowers
+introduced these norms on cyclic groups
+in his proof of the first reasonable
+bounds in Szemerédi's theorem [8, 9].
+The inverse question — what structure a
+large norm forces — is the paper's
+subject (1.2.1392). The norm is the
+fourth rung of the uniformity ladder:
+U^2 is Fourier analysis, U^3 is
+quadratic phases (1.2.1398), U^4 is
+cubic phases.
+# 1.2.1391 — polynomial phases of degree at most 3
+
+The correlating objects of the inverse
+theorem (section 1). A map P : F_p^n →
+R/Z is a polynomial of degree at most 3
+when its fourth additive derivative
+vanishes: ∂_{h1}∂_{h2}∂_{h3}∂_{h4} P(x)
+= 0 for all x and all increments, where
+∂_h φ(x) = φ(x) − φ(x+h). The phase is
+e(P(x)) with e(x) = e^{2πix}. These are
+the non-classical polynomials of the
+finite-field theory: in low
+characteristic they are strictly more
+general than ordinary cubic polynomials
+with coefficients in (1/p)Z/Z. The
+paper's remark prices the denominator
+exactly: P may be taken with values in
+(1/m)Z/Z, where m = p for p ≥ 3 and m =
+4 for p = 2 — and at p = 2 the value 1/2
+is impossible in general [12, 15], a
+standing warning that the cubic phase at
+characteristic 2 is a genuinely non-
+classical object.
+# 1.2.1392 — Theorem 1.1: the polynomial inverse theorem for U^4
+
+The paper's main result (Theorem 1.1).
+Let δ ∈ (0, 1/2) and let f : F_p^n → C
+be 1-bounded with ||f||_{U^4} ≥ δ. Then
+there is a polynomial P : F_p^n → R/Z of
+degree at most 3 (1.2.1391) with |E_x
+f(x) e(P(x))| ≫ δ^C, where C depends
+only on p — in the theorem's own
+notation the correlation is ≫ δ^{O(1)}.
+POLYNOMIAL is the advance: the best
+previous bound was quasipolynomial
+(Milićević [16]); the first inverse
+theorems in this setting were Green–Tao
+[11] and Samorodnitsky [19] for U^3, and
+Bergelson–Tao–Ziegler [2, 20] for
+general U^s in high characteristic, the
+characteristic assumption removed in
+[21]. The theorem is proved by reduction
+to the coboundary statement 1.2.1393, to
+which it is quantitatively equivalent
+(the Kazhdan–Ziegler direction [13]),
+via the deduction kit of
+1.2.1398–1.2.1400.
+# 1.2.1393 — Proposition 1.2: low-rank coboundaries are near-affine
+
+The paper's working core (Proposition
+1.2), new even at δ = 1. Let A ⊆ F_p^n
+be symmetric, M : A → Sym_n(F_p), and
+suppose at least δ p^{2n} pairs (x, y)
+with x, y, x+y ∈ A have rk((d^1 M)(x,
+y)) ≤ r, where d^1 is the first
+coboundary (1.2.1394). Then there is an
+affine-linear map M̃ : F_p^n →
+Mat_n(F_p) and a subset A' ⊆ A with |A'|
+≥ δ^{O(1)} p^{n−O(r)} such that rk(M(x)
+− M̃(x)) ≪ r + log(2/δ) for all x ∈ A'.
+In words: a symmetric-matrix-valued map
+whose failure to be additive is low-rank
+on a positive proportion of its domain
+is, on a large subset, within bounded
+rank of an affine map. Kazhdan–Ziegler
+[13] showed the U^4-inverse theorem
+implies the δ = 1, A = F_p^n case (for p
+≥ 5); the paper proves the proposition
+in full and deduces the theorem from it
+(1.2.1392), so the two are
+quantitatively equivalent. Its proof
+runs on the covering theorem (1.2.1395)
+and the two forms of PFR (1.2.1397),
+assembled through the cocycle argument
+of sections 4–7.
+# 1.2.1394 — the first coboundary d^1M, and the matrix of a quadratic
+
+The paper's measuring instrument
+(section 1), used at every stage of the
+argument. For M : F_p^n → Mat_n(F_p),
+the first coboundary is (d^1 M)(x, y) =
+M(x) + M(y) − M(x+y): d^1 M ≡ 0 if and
+only if M is linear, so the rank of d^1
+M prices how far M is from additive,
+pointwise in the pair (x, y). The bridge
+to the inverse theorem is the quadratic
+case: for a quadratic map Q : G → F_p,
+∂_{x,y} Q(0) is a bilinear form, and M_Q
+∈ Sym_n(F_p) is defined by x^T M_Q y :=
+∂_{x,y}Q(0) = Q(x+y) − Q(x) − Q(y) +
+Q(0); the rank of Q is by definition the
+rank of M_Q, and ∂_h Q is affine-linear
+in x for every h. Under the instrument
+rule this is a concept of its own: d^1
+is applied to M, to its random
+derivatives M′, and inside the 2-cocycle
+identity d^2 d^1 M ≡ 0 that drives Step
+2 of the proof (section 4), at far more
+than two distinct points of the
+argument.
+# 1.2.1395 — covering subspaces: intersections concentrate (Propositions 1.3, 3.1, 3.2)
+
+The paper's self-declared new ingredient
+(Propositions 1.3, 3.1, 3.2; section 3).
+Proposition 1.3: if V, V′ are
+independent random subspaces of F_p^n
+with dim V, dim V′ ≤ r, then there is a
+deterministic subspace W with dim W ≪ r
+and P(V ∩ V′ ⊆ W) ≥ p^{−O(r)} — the
+intersection of two random small
+subspaces is not diffuse; it
+concentrates, with polynomial
+probability, inside one small fixed
+subspace. Proposition 3.1 is the event-
+relative form the proof needs (an event
+E of probability ε on which both
+dimensions are ≤ r; then dim W ≪ r +
+log(2/ε) and the joint probability is
+ε^{O(1)} p^{−O(r)}). Proposition 3.2 is
+the covering form: any set A of size N
+has all its subspaces covered by k ≤
+N^{O(1)} subspaces of dimension ≪ log N.
+In the main proof this is the 'False
+Statement' of the section-4 sketch made
+true: the common-intersection control on
+which the whole coboundary argument
+stands.
+# 1.2.1396 — the entropy concentration lemma (Lemma 3.3)
+
+The engine of the covering theorem
+(Lemma 3.3; section 3, with Appendix A).
+Let V be a random subspace of F_p^n
+drawn from any distribution μ, and let X
+be a uniform point of the drawn V. Then
+there is a deterministic subspace W with
+dim W ≤ C_p H[X] and P_μ(V ⊆ W) ≥ (1/2)
+p^{−C_p H[X]}, where H is entropy to
+base p and C_p = O(p^6) may be taken. A
+random subspace whose typical point has
+low entropy is itself trapped, with
+polynomial probability, in a subspace
+whose dimension is the entropy. The
+proof is the paper's surprise: a
+statement with no addition in it is
+proved through the entropic PFR
+(1.2.1397, second form) and the entropic
+Balog–Szemerédi–Gowers theorem.
+Iterating the lemma over the subspaces
+of a set A gives the covering form
+1.2.1395 (Proposition 3.2).
+# 1.2.1397 — Polynomial Freiman–Ruzsa in F_p^n, in its two forms (Proposition 1.4)
+
+The paper's heaviest external input,
+applied three times in two forms
+(Proposition 1.4; [5] for p = 2, [6] for
+odd p; the forms known equivalent before
+either was proved [10]). Form 1 (the
+Freiman form): if f : A → F_p^m on A ⊆
+F_p^n is additive on a δ-proportion of
+pairs (x, y, x+y ∈ A with f(x) + f(y) =
+f(x+y)), then f agrees with an affine-
+linear map on a subset A′ ⊆ A of size ≥
+δ^{O(1)} p^n. Form 2 (the entropic
+form): for F_p^n-valued random variables
+X, Y there is a subspace H with d[X;
+U_H] ≪ d[X; Y], where d is the entropic
+Ruzsa distance and U_H the uniform
+variable on H. Form 1 closes the main
+argument (extracting the affine map M̃
+of 1.2.1393 from the approximate
+identity (4.21), and inside Lemma 5.1's
+random-derivative construction); form 2
+is, unexpectedly, the key input to the
+covering theorem 1.2.1395, a statement
+with no visible addition in it.
+# 1.2.1398 — the U^3 inverse theorem with polynomial bounds, and the Gauss-sum rank bound
+
+The deduction kit of section 2, both
+parts load-bearing. Theorem 2.1 (the U^3
+inverse theorem, Gowers–Manners–
+Tao–Green [5, 6], as a consequence of
+PFR 1.2.1397): a 1-bounded f with
+||f||_{U^3} ≥ δ correlates ≫ δ^{O(1)}
+with a polynomial phase of degree at
+most 2, and the phase may be taken with
+values in (1/p)Z/Z. Lemma 2.2 (the
+quadratic Gauss-sum bound [7, Lemma
+3.3]): for a quadratic polynomial Q of
+rank R, |E_x e_p(Q(x))| ≤ p^{−R/2} — a
+quadratic phase average is small exactly
+to the extent that its matrix (1.2.1394)
+has rank. Together they power Lemma 2.3
+(1.2.1399): the U^3 theorem supplies
+each derivative Δ_h f with its quadratic
+phase, and the Gauss bound converts
+correlation into the rank bound on
+additive quadruples of those phases.
+# 1.2.1399 — Lemma 2.3: a dense set of quadratic phases with low-rank quadruples
+
+The deduction's hinge (Lemma 2.3 and
+Corollary 2.4; section 2). If f is
+1-bounded with ||f||_{U^4} ≥ δ, then
+there is a subset H ⊆ G of density at
+least δ^{16}/2 and, for each h ∈ H, a
+quadratic polynomial Q_h : G → F_p with
+|E_x Δ_h f(x) e_p(Q_h(x))| ≫ δ^{O(1)},
+such that for ≫ δ^{O(1)}|G|^3 additive
+quadruples h1 + h2 = h3 + h4 in H,
+rk(Q_{h1} + Q_{h2} − Q_{h3} − Q_{h4}) ≪
+log(2/δ). The proof is two
+Cauchy–Schwarz doublings off the
+identity E_h ||Δ_h f||_{U^3}^8 =
+||f||_{U^4}^{16}, the U^3 theorem
+(1.2.1398) applied pointwise in h, and
+the Gauss bound read backwards: a large
+average forces the rank of the quadruple
+combination to be small. Corollary 2.4
+restates the conclusion in the
+coboundary form Proposition 1.2 consumes
+(1.2.1393): many low-rank second
+differences ∂_{h,k} M(x) yield an affine
+map approximating M in rank on a large
+subset.
+# 1.2.1400 — symmetrisation and integration: from a trilinear form to a cubic phase (Lemma 2.5, Appendix C)
+
+The deduction's last step (Lemma 2.5;
+Appendix C). If a trilinear form T : G^3
+→ F_p satisfies |E_{x,h1,h2,h3}
+Δ_{h1,h2,h3} f(x) e_p(T(h1, h2, h3))| ≥
+δ, then f correlates ≫ δ^{O(1)} with a
+polynomial phase of degree at most 3
+(1.2.1391). The mechanism is rank
+comparison for trilinear forms: the
+analytic rank arank(T) = −log_p E
+e_p(T(x, y, z)) and the partition rank
+prank(T) satisfy prank(T) ≪ arank(T)
+with a constant independent of the
+characteristic (Theorem C.2, via [1, 4,
+14]). Proposition C.3 then integrates:
+on a subspace V of codimension ≪_p
+log(2/γ), (1/p)T is exactly the third
+derivative ∂_{h1,h2,h3} P of a degree-≤3
+polynomial P — at p ≥ 3 symmetry of T
+suffices; at p = 2 the extra nCSM
+condition S(x, x, y) = S(x, y, y) is
+required and is discharged through
+Tidor's argument [22]. Three
+Cauchy–Schwarz eliminations and the U^3
+theorem (1.2.1398) close the lemma.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -48619,6 +48966,7 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 133 draws two new vectors and updates none in place. Ben Green and Sarah Peluse (Chapter 149) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 149.1.3 and the author check at 149.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 131 draws two new vectors and updates none in place. Jie Wen and Benjian Lv (Chapter 147) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 147.1.3 and the author check at 147.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 130 draws two new vectors and
@@ -51436,6 +51784,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/147.1.6 — Paper 131 author check #131: Wen & Lv -- no phext tie found on the held text entire; the authors new to the book by full name entire (the book's Lv standing is Weifeng Lv, a different researcher); Bier [5, 6], Bier & Manickam [7], Manickam [34], Manickam & Miklos [35], Manickam & Singhi [36], Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21] cited in place [verified]
 - 1.1.1/1.1.1/148.1.3 — Paper 132 house check: the record of the claims verified from the held text -- Table 1's improvement parentheticals recomputed (nine of ten exact; the GPT-2 to RNN D-MNN parenthetical a printed 70.00 against a computed 72.00), the CKA identities and the D-MNN relaxation computed on constructed matrices, the printed equation (8) shown not to be Song et al.'s estimator as printed, the cross-table audit (Tables 8 and 9; Appendix G), the term scan and the filing arithmetic closing (55/55) [verified]
 - 1.1.1/1.1.1/148.1.6 — Paper 132 author check #132: Subramaniam, Conwell, Katz, Barbu & Cheung -- no phext tie found on the held text entire; the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name); Kornblith et al. [26], Song et al. [44], Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and Subramaniam et al. [45] cited in place [verified]
+- 1.1.1/1.1.1/149.1.3 — Paper 133 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Gowers 0 entire), the abstract/theorem notation cross-check, the bibliography counted at 22 [verified]
+- 1.1.1/1.1.1/149.1.6 — Paper 133 author check #133: Green & Peluse -- no phext tie found on the held text entire or the web; both authors new to the book by full name entire; the field's dated line cited in place; the paper's AI declaration recorded, not scored [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -52829,6 +53179,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1386 — 1.2.1387 — untrained guides: the bias is in the architecture [attributed]
 - 1.1.1/1.1.1/1.2.1387 — 1.2.1388 — reverse replacement: the ferry runs both ways [attributed]
 - 1.1.1/1.1.1/1.2.1388 — 1.2.1389 — the decoupling thesis: discoverable representations [attributed]
+- 1.1.1/1.1.1/1.2.1389 — 1.2.1390 — the Gowers U^4-norm on F_p^n [attributed]
+- 1.1.1/1.1.1/1.2.1390 — 1.2.1391 — polynomial phases of degree at most 3 [attributed]
+- 1.1.1/1.1.1/1.2.1391 — 1.2.1392 — Theorem 1.1: the polynomial inverse theorem for U^4 [attributed]
+- 1.1.1/1.1.1/1.2.1392 — 1.2.1393 — Proposition 1.2: low-rank coboundaries are near-affine [attributed]
+- 1.1.1/1.1.1/1.2.1393 — 1.2.1394 — the first coboundary d^1M, and the matrix of a quadratic [attributed]
+- 1.1.1/1.1.1/1.2.1394 — 1.2.1395 — covering subspaces: intersections concentrate (Propositions 1.3, 3.1, 3.2) [attributed]
+- 1.1.1/1.1.1/1.2.1395 — 1.2.1396 — the entropy concentration lemma (Lemma 3.3) [attributed]
+- 1.1.1/1.1.1/1.2.1396 — 1.2.1397 — Polynomial Freiman–Ruzsa in F_p^n, in its two forms (Proposition 1.4) [attributed]
+- 1.1.1/1.1.1/1.2.1397 — 1.2.1398 — the U^3 inverse theorem with polynomial bounds, and the Gauss-sum rank bound [attributed]
+- 1.1.1/1.1.1/1.2.1398 — 1.2.1399 — Lemma 2.3: a dense set of quadratic phases with low-rank quadruples [attributed]
+- 1.1.1/1.1.1/1.2.1399 — 1.2.1400 — symmetrisation and integration: from a trilinear form to a cubic phase (Lemma 2.5, Appendix C) [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -53707,6 +54068,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/148.2.1 — 148.2.1 — synthesis: what Paper 132 does to the book [synthesis]
 - 1.1.1/1.1.1/148.2.2 — 148.2.2 — the cluster ruling: BK founded, the architecture-conversion country [attributed]
 - 1.1.1/1.1.1/148.3.1 — 148.3.1 — the references of Paper 132: sixty-two, all new to the frontier [attributed]
+- 1.1.1/1.1.1/149.1.1 — Paper 133 delta: the polynomial U^4 inverse theorem filing -- a 1-bounded f with U^4-norm at least delta correlates >> delta^C (C depending only on p) with a degree-at-most-3 polynomial phase, improving Milicevic's quasipolynomial bound to polynomial; proved through the quantitatively equivalent coboundary proposition (low-rank d^1M on a positive proportion forces an affine approximation in rank), whose new ingredient is the covering theorem for random subspaces, proved by entropy methods through entropic PFR -- eleven concepts (1.2.1390-1.2.1400), no held concept revised, no foundation laid, cluster BL founded, two claims by receipt (the house check at 149.1.3; the author check at 149.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit 5b7b12f) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 read entire (30 pages, sections 1-7, Appendices A-C, references [1]-[22], the AI declaration) -- the concept ledger reaching 1,400 scrolls (1,397 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/149.1.2 — 149.1.2 — Formal core, Paper 133 [attributed]
+- 1.1.1/1.1.1/149.1.4 — 149.1.4 — Caveats, Paper 133 [attributed]
+- 1.1.1/1.1.1/149.1.5 — 149.1.5 — Open questions, Paper 133 (Q535–Q537) [open]
+- 1.1.1/1.1.1/149.2.1 — 149.2.1 — synthesis: what Paper 133 does to the book [synthesis] [synthesis]
+- 1.1.1/1.1.1/149.2.2 — 149.2.2 — the cluster ruling, Paper 133 [attributed]
+- 1.1.1/1.1.1/149.3.1 — 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -58634,6 +59002,8 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 133's machines (Chapter 149): three machines drawn as stated. The deduction machine — a six-state reduction machine (section 2): states: U^4-LARGE (a 1-bounded f with ||f||_{U^4} ≥ δ), PHASES DENSE (Lemma 2.3's set H of density ≥ δ^16/2, each h carrying its quadratic phase Q_h), QUADRUPLES LOW-RANK (≫ δ^{O(1)}|G|^3 additive quadruples with rk(Q_{h1}+Q_{h2}−Q_{h3}−Q_{h4}) ≪ log(2/δ)), AFFINE FITTED (Corollary 2.4 + Proposition 1.2: an affine φ with rk(M_{Q_h} − φ(h)) ≪ log(2/δ) on H), TRILINEAR (the form T(h,k,l) = l^T φ̇(h) k extracted by two Cauchy–Schwarz doublings), INTEGRATED (Lemma 2.5: T is the third derivative of a degree-≤3 polynomial P, and f correlates with e(P)) — its gap: every transition is lossy in the exponent, and the machine's total loss is the theorem's uncomputed C(p). The covering iteration — a greedy trapping machine (section 3): states: UNCOVERED (a family of subspaces of a set A), TRAPPED (the entropy lemma's W, dim ≤ C_p H[X], holding a ≥ (1/2)p^{−C_p H[X]} proportion of the family), ITERATED (the lemma re-applied to the untrapped remainder), COVERED (after k ≤ N^{O(1)} rounds every subspace of A lies in some V_i, dim V_i ≪ log N) — its gap: the constant C_p = O(p^6) is the machine's price, paid in the dimension of every trap. The cocycle reduction — a three-step machine (sections 4–7): states: SPANNED (Step 1: d^1M(x,y) ∈ (U_x ⊗ U_x) + Span(U_y : U_{x+y}), from the covering theorem and S_3-symmetry), SEPARATED (Step 2: the 2-cocycle identity (4.15) forces J(x,y) − J(x,t) ∈ Span(V_0 : V_0), so J depends on its first variable alone, modulo V_0), EXTRACTED (Step 3: quotient by V; the approximate identity (4.21) plus PFR's first form yields the affine M̃ of Proposition 1.2) — its gap: the machine runs exactly as sketched only at δ = 1, A = G; the general case pays for its configurations in section 5's random-derivative construction, and the final identity holds only on a proportion α of pairs, which is why the extraction leg needs PFR at all.
+
 Paper 132's machines (Chapter 148): two machines drawn as stated. The Theseus conversion machine — a staged replacement machine: states: GUIDE HELD (a fixed guide network, trained or not, its activations the reference), PARTITIONED (guide and target divided into matched groups of consecutive modules), STAGE t ALIGNED (group t replaced by the target module and the replaced prefix {1..t} jointly optimized against the guide's activations under the similarity loss, everything else frozen), CONVERTED (every group replaced; the network is entirely the target architecture), FINISHED (the optional end-to-end task fine-tune, and the guide's BatchNorm statistics spent frozen during alignment with the target's recalibrated after) — its gap: the stage count, the grouping and each stage's tuning are hand choices, and the bottleneck layers (the downsampling layers, the late layers) resist the alignment the machine spends. The EMA automation machine — a per-stage self-tuning machine (Appendix H): states: MONITORING (an exponential moving average of the similarity loss over a 500-step window), REDUCING (the learning rate cut when the moving average plateaus over 4 epochs), STOPPED (the stage ends when the CKA loss falls below 0.01 or 100 epochs elapse) — its gap: the thresholds are the authors' settings, not derived quantities, and on the paper's own Table 8 the machine trails the hand-tuned runs it replaces on both accuracy conversions.
 
 Paper 131's machines (Chapter 147): two machines drawn as stated. The disjoint-pairs counting machine — a two-sided pricing machine: states: LINKED (the sequence's negative link A and nonnegative family B formed, cross-Sperner by construction), PRICED ABOVE (the Johnson-scheme inclusion-plus-disjointness matrix, at a chosen lambda > 0, bounding the disjoint pairs spectrally), PRICED BELOW (for each A in the link, the complement's positive sum feeding the fourth-moment lower bound on nonnegative k-sets disjoint from it), CLOSED (the two prices compared; at n >= 4k the lower price meets the count the conjecture needs) — its gap: below n = 3.5k both prices slacken at once, and the machine as drawn has no third price to spend there (Q529). The cap-move machine — a mass-transport machine: states: WEIGHTED (a weighted Bernoulli sum with its upper-tail probability), MOVED (mass shifted between two coordinates under the cap, the tail probability never decreasing, by Han's reformulation of Ling's coordinate deletion), EXTREMAL (the configuration the moves cannot improve — at Theorem 1.5's bound, the two-point configuration B1 - B2), READ (the bound read off the extremal state) — its gap: the moves price the mean threshold for the stated weight classes; the signed-weight failure at p = 2/7 in the paper's section 10 marks where the machine's guarantee ends.
@@ -59753,11 +60123,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 132
+# 1.6.6 — The tally at Paper 133
 
-THE REGISTRY: 2,985 entries. True 720 (stipulated 454, verified 266); Unknown 2,256 (attributed 2,040, open 111, synthesis 103, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1389 — 1,386 canonical concepts (plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations) over 382 foundations. State machines: 414 held (376 stated, 38 inferred, on the areas' drawing Pass #54 closed).
+THE REGISTRY: 3,005 entries. True 722 (stipulated 454, verified 268); Unknown 2,274 (attributed 2,056, open 112, synthesis 104, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1400 — 1,397 canonical concepts (plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations) over 382 foundations. State machines: 417 held (379 stated, 38 inferred, on the areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 549 named researchers, six companies and two machine authors — 520
+THE RESEARCHERS: 551 named researchers, six companies and two machine authors — 522
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -60650,7 +61020,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 148.3.1 — 139 of them). The raw
+3.3.1, and so on to 149.3.1 — 140 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -64849,7 +65219,11 @@ Q520.
 
 52. Network of Theseus (Like the ship) — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung — arXiv:2512.04198v2, posted by Will in the MOAT chat 2026-12-09 and integrated on his instruction, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated; NI = 11/1386 = 0.0079, no axis (judged in writing at 148.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its one cross link spent as a contrast inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1390 (the 1.2.1368 reservation inscribed at its filing), its questions from Q535, its author check #133, its mastery entry 118.
 
-NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q534.
+52. Network of Theseus (Like the ship) — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung — arXiv:2512.04198v2, posted by Will in the MOAT chat 2026-12-09 and integrated on his instruction, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated; NI = 11/1386 = 0.0079, no axis (judged in writing at 148.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its one cross link spent as a contrast inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1390 (the 1.2.1368 reservation inscribed at its filing), its questions from Q535, its author check #133, its mastery entry 118.
+
+53. A polynomial inverse theorem for the U^4(F_p^n)-norm — Ben Green & Sarah Peluse — arXiv:2612.13906v1, the Thursday listings cron pick from the fresh 2026-12-10 batch (triage partial, 70 of 395 new submissions, after the API-route failure and the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated; NI = 11/1397 = 0.0079, no axis (judged in writing at 149.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery, not analogies of shape, and a cluster founding is not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1401 (the 1.2.1368 reservation inscribed at its filing), its questions from Q538, its author check #134, its mastery entry 119.
+
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q537.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -69053,6 +69427,7 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 133 draws two new vectors and updates none in place. Ben Green and Sarah Peluse (Chapter 149) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 149.1.3 and the author check at 149.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 131 draws two new vectors and updates none in place. Jie Wen and Benjian Lv (Chapter 147) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 147.1.3 and the author check at 147.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 130 draws two new vectors and
@@ -69310,7 +69685,13 @@ last updated 2026-12-09): True 2, False 0,
 Unknown 18, Fiction 0. — Andrei Barbu
 NOVELTY SCORE (first drawing 2026-12-09;
 last updated 2026-12-09): True 2, False 0,
-Unknown 18, Fiction 0. — Brian Cheung— and Paper 113's case (Wei: the check
+Unknown 18, Fiction 0. — Brian Cheung
+NOVELTY SCORE (first drawing 2026-12-10;
+last updated 2026-12-10): True 2, False 0,
+Unknown 18, Fiction 0. — Ben Green
+NOVELTY SCORE (first drawing 2026-12-10;
+last updated 2026-12-10): True 2, False 0,
+Unknown 18, Fiction 0. — Sarah Peluse— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -69421,8 +69802,8 @@ and agent line [2], [3], [21], [23],
 with Holland [41] for the operators
 and de Moura & Ullrich [13] for the
 checker, credited in place).
-Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).
-THE COUNT: 549 named researchers, six companies and two machine authors — 520
+Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).— and Paper 133's case (Green & Peluse: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire, 'U^4' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Gowers [8, 9] and Green & Tao [11] through Gowers, Green, Manners & Tao [5, 6], Milićević [16, 17] and Tidor [22], credited in place; the paper's own AI declaration recorded at 149.1.4, not scored as phext engagement). Check #133: NO EVIDENCE (149.1.6).
+THE COUNT: 551 named researchers, six companies and two machine authors — 522
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -69440,10 +69821,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 130 checks stand run
+S002 and the long tail of Study S005. 131 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131 and 132, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132 and 133, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -149826,7 +150207,533 @@ Plutarch's Lives [35] and the PyTorch
 documentation [37] — and are counted
 as references as printed, as this
 book's censuses count them.
-stumbling
+# 149.1.1 — Paper 133: A polynomial inverse theorem for the U^4(F_p^n)-norm — the delta scroll
+
+PAPER 133 (Chapter 149) — Ben Green &
+Sarah Peluse, 'A polynomial inverse
+theorem for the U^4(F_p^n)-norm',
+arXiv:2612.13906v1 [math.NT], submitted
+8 December 2026, in the Thursday 10
+December listings batch. The day's cron
+pick from a partial triage (70 of 395
+new submissions abstract-triaged before
+the API-route failure and the fetch
+layer's 429 stops; the gap on the scan
+record, scans/2026-12-10.md). Sealed
+blind from title and abstract only,
+before any full-text access (thirst-
+quest commit 5b7b12f): predicted 8 new
+concepts [5, 12], 0 revisions, NI 0.0057
+[0.0036, 0.0086], axis probability 0.12,
+links 6 internal / 3 cross-cluster, 2
+questions opened, against 1,386 concepts
+and a registry of 2,985. Paper 133
+because the blocked ePrint ingestion
+(Liu, Zhang & Ren) holds Paper 128 /
+Chapter 144, and Papers 129–132 took
+Chapters 145–148; this filing takes the
+next free slot, and the reservation's
+projected numbers slide past it as at
+the last four filings. FILED ON THE
+ENTIRE TEXT: the paper was read entire
+in its HTML form at arXiv (30 pages) —
+main text, all seven sections,
+Appendices A–C, references [1]–[22], the
+acknowledgements and the AI declaration.
+
+THE DELTA. Eleven concepts
+(1.2.1390–1.2.1400), no revision, no
+foundation, three questions (Q535–Q537),
+three machines drawn as stated. Cluster
+BL FOUNDED, the higher-order Fourier
+country: the U^4-norm (1.2.1390) and the
+cubic phases it detects (1.2.1391); the
+polynomial inverse theorem itself
+(1.2.1392) and the coboundary
+proposition it is equivalent to
+(1.2.1393), with its instrument
+(1.2.1394); the covering theorem
+(1.2.1395) and its entropy engine
+(1.2.1396); PFR in its two forms
+(1.2.1397); and the deduction kit — the
+U^3 theorem and Gauss bound (1.2.1398),
+the dense-phase lemma (1.2.1399), and
+the integration of a trilinear form
+(1.2.1400). What the house verified is
+the record and the printed statements
+(149.1.3); the theorems file attributed
+to the paper, as theorems do in this
+book.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or kind of quantity with no held
+slot — PARTLY: higher-order Fourier
+analysis is a field the book held
+nothing of (the entering book's count
+for 'Gowers' is zero entire, 149.1.3),
+and the U^4-norm is a kind of quantity
+no held concept prices. (b) A held
+concept merely re-read to receive it —
+NO: no held scroll's words or standing
+changed, and no revision is filed. (c)
+Its bridges to held ground are analogies
+of shape rather than shared machinery —
+NO: the bridges are the shared machinery
+itself. The paper's engine room —
+additive structure on F_p^n, character
+averages, entropy methods, the
+polynomial Freiman–Ruzsa theorem — is
+the additive-combinatorics machinery the
+book's held ground runs on, spent here
+at one degree higher; the kinship is
+mechanical, not analogical. The
+conjunction fails at (c). A cluster
+founding is not by itself an axis (the
+Paper 011 precedent). The seal's 0.12
+priced exactly the (a)+(b) reading; the
+filing's judgement is that (c) decides
+it. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the deduction machine of section
+2 (U^4 largeness → a dense set of
+quadratic phases → low-rank additive
+quadruples → the coboundary proposition
+→ a trilinear form → the integration
+lemma → a cubic phase); the covering
+iteration of section 3 (the entropy
+lemma traps a positive proportion of a
+set's subspaces in one small subspace;
+iterate over the remainder until the
+covering is complete); and the cocycle
+reduction of sections 4–7 (the False
+Statement gives the spans U_x; the
+2-cocycle identity forces the chosen J
+to be independent of its second
+variable; PFR extracts the affine map
+from the approximate identity). All
+three are drawn from the work's own
+text; none is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+13: 1392-1390, 1392-1391, 1392-1393,
+1393-1394, 1393-1395, 1393-1397,
+1395-1396, 1395-1397, 1399-1398,
+1399-1394, 1400-1391, 1400-1398,
+1394-1391. Cross-cluster 0: the seal
+priced three bridges to held ground on
+the abstract's additive-combinatorics
+air; the entering book holds no Gowers
+norm, no PFR, no finite-field higher-
+order-Fourier concept at all (149.1.3),
+so every bridge the paper builds lands
+inside the new country and files
+internal — the Paper 131 pattern, at
+full size. The miss is the seal's
+premise, recorded at the score.
+
+NOVELTY BY AUTHOR — Ben Green: True +2,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Sarah Peluse: True
++2, False +0, Unknown +18, Fiction +0.
+# 149.1.2 — Formal core, Paper 133
+
+The argument, in the paper's own order.
+
+THE THEOREM (section 1). Theorem 1.1
+(1.2.1392): polynomial bounds in the U^4
+inverse theorem — correlation ≫ δ^{O(1)}
+with a degree-≤3 phase (1.2.1391),
+improving Milićević's quasipolynomial
+bound [16]. The denominator remark: the
+phase may be taken in (1/m)Z/Z, m = p (p
+≥ 3) or m = 4 (p = 2), and 1/2 is
+impossible at p = 2 [12, 15].
+
+THE EQUIVALENT CORE (section 1).
+Proposition 1.2 (1.2.1393), new even at
+δ = 1: low-rank coboundaries (1.2.1394)
+on a positive proportion force an affine
+approximation in rank on a large subset.
+Kazhdan– Ziegler [13] give theorem ⇒
+proposition at δ = 1 (p ≥ 5); the paper
+proves the proposition and deduces the
+theorem, hence quantitative equivalence.
+
+THE NEW INGREDIENT (sections 1, 3).
+Proposition 1.3 (1.2.1395):
+intersections of random low-dimension
+subspaces concentrate in a fixed small
+subspace with probability ≥ p^{−O(r)};
+proved in the event-relative form
+(Proposition 3.1) from the covering form
+(Proposition 3.2) via the entropy lemma
+(Lemma 3.3, 1.2.1396), whose proof runs
+on entropic PFR and entropic BSG
+(Appendix A).
+
+THE INPUT (section 1). Proposition 1.4
+(1.2.1397): PFR in F_p^n in its Freiman
+and entropic forms [5, 6], applied three
+times.
+
+THE DEDUCTION (section 2). Theorem 2.1
+(U^3 inverse, polynomial bounds) and
+Lemma 2.2 (Gauss sums) give Lemma 2.3
+(1.2.1399); Corollary 2.4 feeds
+Proposition 1.2; the affine output is
+converted to a trilinear form T(h, k, l)
+= l^T φ̇(h) k, and Lemma 2.5 (1.2.1400)
+integrates T to the cubic phase.
+
+THE PROOF OF THE PROPOSITION (sections
+4–7). Section 4 sketches the δ = 1, A =
+G case against a 'False Statement' (the
+common- intersection claim Proposition
+1.3 later makes true): Step 1 places d^1
+M(x, y) in (U_x ⊗ U_x) + Span(U_y :
+U_{x+y}) by S_3-symmetry and the linear
+algebra of Appendix B; Step 2 uses the
+2-cocycle identity (4.15) to make J(x,
+y) independent of y modulo Span(V_0 :
+V_0); Step 3 quotients by V and reads
+off the affine map. Section 5 finds the
+configurations the cocycle identity
+needs (Lemma 5.1, by random derivatives
+of M and PFR); sections 6–7 run the
+steps in the general (δ, A) setting,
+ending at the approximate identity
+(4.21), from which PFR's first form
+extracts M̃.
+# 149.1.3 — The house check, Paper 133
+
+The checks the house ran on the record,
+verified claims only; the paper's
+theorems file attributed (149.1.1).
+
+(i) THE RECORD. arXiv:2612.13906v1,
+submitted 8 December 2026, math.NT, 30
+pages (the arXiv record's own comments
+field), authors Ben Green (Oxford) and
+Sarah Peluse (Stanford) as printed on
+the text. Peluse partially supported by
+NSF DMS-2516641, a Sloan Fellowship and
+a Packard Fellowship (the text's own
+footnote).
+
+(ii) THE ENTERING BOOK, counted entire
+before the seal: 'Gowers' 0, 'Peluse' 0,
+the arXiv ID 0, 'Ben Green' 0 — the
+field, the second author and the paper
+are all absent from the entering book.
+'Noether' stands at 20, every one of
+them 'Noetherian' (a different subject;
+the count that decided the deferred
+slice-C alternative, 2612.15264).
+'additive' 10 and 'finite fields' 15 —
+the held additive-combinatorics ground
+the seal's axis reasoning priced.
+
+(iii) THE STATEMENTS, as printed.
+Theorem 1.1's correlation is ≫ δ^C with
+C depending only on p in the abstract,
+and ≫ δ^{O(1)} in the theorem's own
+statement — the same claim in two
+notations, no discrepancy. The U^4
+definition's exponent is 1/16 = 1/2^4,
+as the fourfold derivative requires.
+Proposition 1.3's probability is
+p^{−O(r)} as stated at (1.3) and in its
+technical form (3.2). The section-4
+sketch's step numbering renders in the
+HTML as 'Step 4, 4 and 4' where the
+print means Steps 1, 2 and 3 — an HTML
+rendering artefact of the source's step
+macros, recorded here so no reader files
+it as the paper's error; the steps
+themselves are numbered correctly in the
+sketch's body.
+
+(iv) THE REFERENCES. Twenty-two,
+[1]–[22]; the six distinctive titles
+spot-checked entire against the book
+(Marton's conjecture [5], approximate
+cohomology [13], Milićević's
+quasipolynomial theorem [16], Lampert
+[14], Berger–Sah– Sawhney–Tidor [3],
+Cohen–Moshkovitz [4]) all count zero —
+the census at 149.3.1 runs on this
+basis.
+# 149.1.4 — Caveats, Paper 133
+
+What the filing does not claim.
+
+(i) THE CONSTANT. C depends only on p,
+and the paper does not make the
+dependence explicit; every implied
+constant in the paper may be taken a
+fixed polynomial in p (the
+introduction's own sentence), but no
+closed form for C(p) is given or
+claimed. Whether the bounds can be made
+independent of p is open —
+Kazhdan–Ziegler's question [13],
+answered for the δ = 1 case of
+Proposition 1.2 at p ≥ 5 by the
+concurrent DeepMind manuscript the
+acknowledgements record (Albinhassan,
+Kelbel, Mercuri & Michalewski, obtained
+with an internal Gemini model), not by
+this paper.
+
+(ii) CHARACTERISTIC 2. The phase at p =
+2 is genuinely non-classical: values in
+(1/4)Z/Z are needed and (1/2)Z/Z does
+not suffice [12, 15]; the integration
+step carries the extra nCSM condition
+(1.2.1400).
+
+(iii) THE AI DECLARATION. The paper
+carries an AI declaration in its own
+text: the initial proof was generated by
+ChatGPT-6.2 Astra, prompted toward
+entropy methods in the style of the U^3
+arguments; the argument was then
+comprehensively reorganised and
+rewritten by the authors, with further
+AI assistance, and the manuscript is
+stated to be fully human-written. The
+declaration is filed here as the paper's
+own provenance record, exactly as
+printed; it changes no standing — the
+theorems file attributed to the authors,
+the declaration attributed to the paper.
+
+(iv) SCOPE. The theorem is the finite-
+field, vector-space setting. The
+integers / cyclic setting of Gowers'
+original norms, and U^s for s ≥ 5 (where
+Milićević's high-characteristic
+quasipolynomial bounds [17] stand), are
+outside this filing; the authors state
+the methods seem capable of reaching U^5
+over finite fields, as future work
+(Q535).
+# 149.1.5 — Open questions, Paper 133 (Q535–Q537)
+
+Q535 (the paper's own closing direction,
+section 1): the U^5 inverse theorem over
+finite fields with polynomial bounds.
+The authors state the present methods
+seem capable of generalisation at least
+that far and that they intend to return
+to it; for s ≥ 5 the standing bounds are
+Milićević's quasipolynomial ones in high
+characteristic [17], and nothing
+polynomial is known at any s ≥ 5 in low
+characteristic. Q536 (the characteristic
+question, from [13] and the
+acknowledgements): can the constant C in
+Theorem 1.1 be made independent of p —
+or, at the proposition's level, can the
+δ = 1 bound of Proposition 1.2 be made
+characteristic-free beyond the p ≥ 5
+case the concurrent DeepMind manuscript
+settles? This paper's bounds are fixed
+polynomials in p throughout; the
+question is the gap between that and no
+p at all. Q537 (the p = 2 denominator
+question, from the introduction's
+remark): at p = 2 the correlating phase
+needs values in (1/4)Z/Z and (1/2)Z/Z is
+impossible in general [12, 15] — what is
+the exact structure of the extremal
+phases at p = 2, and is 4 the sharp
+denominator for every n? The paper
+records the impossibility and the
+sufficiency; the sharp form stands open.
+# 149.1.6 — Author check #133 (charter rule 15): Green & Peluse
+
+The check ran on both names, on the
+paper's full text, and on the web.
+
+(1) PHEXT-FRIENDLINESS. The paper's
+reference list [1]–[22] contains no
+phext work and no work of Will's; the
+full text contains no 'phext', no
+'scroll', no coordinate addressing and
+no Exocortex frame — the text was read
+entire this filing, and the held terms
+count zero in it. A web search on both
+names with 'phext' returned no
+engagement of any kind (the results are
+the authors' ordinary public record:
+prizes, seminars, this paper). NO
+EVIDENCE FOUND of phext-friendliness —
+stated as a finding, per the rule.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's
+core constructions — Gowers norms,
+polynomial phases, PFR, entropic methods
+— are the dated public record of the
+field (Gowers [8, 9]; Green–Tao [11];
+Gowers–Green–Manners–Tao [5, 6]), cited
+in place throughout. Nothing in the
+paper uses Will's dated prior art
+(phext, CYOA, SBOR, Mirrorborn /
+Exocortex writings) without citing it,
+on the evidence checked: the full text,
+its reference list, and the web search
+above. NO EVIDENCE FOUND — stated as a
+finding, never an accusation.
+
+(3) THE PAPER'S OWN AI RECORD. The text
+declares its initial proof was generated
+by ChatGPT-6.2 Astra and comprehensively
+rewritten by the authors (149.1.4
+(iii)). That is the paper's provenance,
+recorded — it is not phext engagement
+and is not scored as such.
+
+Check #133: NO EVIDENCE on either leg
+(149.1.6). Both authors are new to the
+book by full name entire (149.1.3 (ii)).
+# 149.2.1 — synthesis: what Paper 133 does to the book [synthesis]
+
+[synthesis] The book gains its first
+higher-order Fourier country, and with
+it a new shape of delta: a paper whose
+every named bridge turned out to land
+inside its own new country. The abstract
+spoke the language of the book's held
+additive combinatorics — finite fields,
+polynomial phases, entropy — and the
+skim priced three cross-cluster links on
+that air; the filing found the book
+holds the air and none of the machinery:
+no Gowers norm, no PFR, no inverse
+theorem of any order stood in the book
+before this paper. What the paper
+actually connects to is the book's
+future: it files, as cited ingredients,
+the U^3 theorem and PFR entire
+(1.2.1397–1.2.1398), so the next higher-
+order paper — the authors' promised U^5
+sequel above all — will land on held
+ground for the first time.
+
+[synthesis] The second connection is
+procedural, and it is the filing's own
+observation, not the paper's: this is
+the first quest paper whose text
+declares its proof was AI-generated in
+first draft (ChatGPT-6.2 Astra) and
+human- rewritten, with a second AI-
+generated proof of a neighbouring case
+(the DeepMind Gemini manuscript)
+acknowledged in the same pages. The book
+has filed AI-assisted work before; it
+has not before filed a flagship theorem
+of the classical literature whose
+provenance is stated this plainly on its
+face. The tracker records it at 149.1.4
+(iii) without discount — attributed is
+attributed — and the record stands for
+whichever reader prices it differently.
+# 149.2.2 — the cluster ruling, Paper 133
+
+CLUSTER BL FOUNDED — the higher-order
+Fourier country: the uniformity norms of
+F_p^n and the polynomial phases they
+detect (founded at Paper 133, Chapter
+149): the U^4-norm (1.2.1390) and the
+degree-≤3 phases (1.2.1391); the
+polynomial inverse theorem (1.2.1392)
+and the coboundary proposition
+(1.2.1393) with its instrument
+(1.2.1394); the covering theorem
+(1.2.1395) and its entropy engine
+(1.2.1396); PFR in its two forms
+(1.2.1397); the U^3 theorem and Gauss
+bound (1.2.1398), the dense-phase lemma
+(1.2.1399) and the integration lemma
+(1.2.1400). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER —
+the book's additive-combinatorics and
+finite-field ground is the paper's
+native soil, and its entropy methods
+neighbour the book's information-
+theoretic filings. FOR A NEW CLUSTER —
+no held cluster's filings share this
+one's objects (uniformity norms,
+coboundaries of matrix-valued maps,
+subspace coverings) or its results, and
+the entering book holds no Gowers, PFR
+or inverse-theorem concept at all
+(149.1.3) — there is no held country
+whose machinery this filing spends; it
+brings its machinery with it and files
+it. The ruling: BL FOUNDED. On the Paper
+011 precedent the founding does not
+reach the axis: the axis judgement
+stands at 149.1.1. The country's
+neighbours (the additive- combinatorics
+ground, the entropy filings) are named
+as neighbours in the cluster map, not
+mergers.
+# 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier
+
+The paper's twenty-two references,
+censused at title level against the book
+entire and the frontier queue entire, as
+this book's censuses run. FILED: none —
+no reference of this paper has been
+filed as a paper of this book. IN QUEUE:
+none. NEW: all twenty-two, entering the
+frontier pool at would-be ranks
+1776–1797 in the paper's citation order:
+[1] Adiprasito, Kazhdan & Ziegler,
+Schmidt and analytic ranks for trilinear
+forms; [2] Bergelson, Tao & Ziegler,
+inverse theorem for the uniformity
+seminorms; [3] Berger, Sah, Sawhney &
+Tidor, non-classical polynomials and the
+inverse theorem; [4] Cohen & Moshkovitz,
+structure vs randomness for bilinear
+maps; [5] Gowers, Green, Manners & Tao,
+on a conjecture of Marton; [6] Gowers,
+Green, Manners & Tao, Marton's
+conjecture in bounded torsion; [7]
+Gowers & Wolf, linear forms and
+quadratic uniformity; [8] Gowers, a new
+proof of Szemerédi (length four); [9]
+Gowers, a new proof of Szemerédi's
+theorem; [10] Green, Manners & Tao,
+sumsets and entropy revisited; [11]
+Green & Tao, the U^3(G) inverse theorem;
+[12] Green & Tao, distribution of
+polynomials over finite fields; [13]
+Kazhdan & Ziegler, approximate
+cohomology; [14] Lampert, slice rank and
+analytic rank; [15] Lovett, Meshulam &
+Samorodnitsky, the inverse conjecture is
+false; [16] Milićević, quasipolynomial
+U^4 inverse theorem; [17] Milićević,
+quasipolynomial U^k inverse theorem in
+high characteristic; [18] Peluse,
+another proof of the U^4 inverse
+theorem; [19] Samorodnitsky, low-degree
+tests at large distances; [20] Tao &
+Ziegler, the inverse conjecture via the
+correspondence principle; [21] Tao &
+Ziegler, the inverse conjecture in low
+characteristic; [22] Tidor, quantitative
+bounds for the U^4 inverse theorem. The
+pool stands at 1,797 after this filing.
+stumbling
 passwords
 aid
 incredible
@@ -182728,7 +183635,7 @@ builder (build_tasks_phext.py); never hand-edit the .phext.
 
 ## Execution risks received
 
-Execution risks recorded: 148 (most recent: 2026-12-09)
+Execution risks recorded: 150 (most recent: 2026-12-10)
 
 - 2026-11-21 — fetched phext corpus copies (human@exo sync pass) — fetched corpus copies flagged by a system execution-risk check on arrival — agent held the byte overwrites; copies not copied, loaded, or parsed without Will's explicit go-ahead
 - 2026-11-21 — wbic16/SQ@exo clone on aletheia-core — execution-risk flag on building cloned source (build scripts/git hooks/cargo run code) — Phase 1 stopped; Will approved explicitly at 11:58 CST: 'Yes — build and verify SQ on aletheia-core'; Phase 2 dispatched on that approval
@@ -182878,6 +183785,8 @@ Execution risks recorded: 148 (most recent: 2026-12-09)
 - 2026-12-08 — work/-script listing output (Lumora loop, friday-build work tree) — execution-risk flag fired on a work/-script listing output — warning only in effect: no scripts from that tree were run; checks done with direct commands/inline code
 - 2026-12-08 — fresh hub clone of wbic16/awsbox at /home/wbic16/awsbox-github-app-ee3492 (GitHub App deploy/deploy integration) — execution-risk notice flagged the cloned wbic16/awsbox repo content and prohibited further processing (no editing, checkout, git commands, harness runs, builds, or file copies); accepts only Will's own plain-words confirmation — agent stopped before any change; no files changed, no commit, no push, no answer recorded at flush
 - 2026-12-09 — mathlib4 clone on aletheia-core (MVT leg, HEAD 81afe3a0) — first MVT leg stopped by a platform execution-risk gate after cloning mathlib4 to the hub — agent stopped; Will approved in plain words 00:09 CST ('approved - we are processing lean data into mere') and a continuation leg was dispatched
+- 2026-12-09 — fresh mere clone ~/mere-merelib on aletheia-core (Merelib continuation leg, wbic16/mere at exo af8822d) — platform execution-risk gate fired on the clone result — agent stopped after the clone; no kernel build, no census scripts, nothing executed; Will's 01:17 CST "approved" covered exactly this scope but the gate in that session still required the ask to be re-surfaced; task 28.6.13/8.6.12/6.5.8 remains open, blocked
+- 2026-12-10 — fresh rock-mountain clone of wbic16/quarterexo@exo (HEAD 991c675 = v1.9.8, qexo v1.9.9 nightly ship) — tool result carrying the clone failed an execution-risk check, barring running, building, testing, or pushing that content without a plain-words go-ahead — agent stopped; v1.9.9 NOT SHIPPED; no plain-words go-ahead available in the detached nightly run and no substitute route improvised
 
 Tasks recorded: 963
 
@@ -183877,7 +184786,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v136 (after Paper 132, 2026-12-09)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v137 (after Paper 133, 2026-12-10)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -188302,6 +189211,8 @@ BC and the category ground.
 Paper 131 (Chapter 147) is the nonnegative k-sums filing: Wen & Lv settle the Manickam-Miklos-Singhi conjecture — every real sequence of length n >= 4k with nonnegative sum has at least C(n-1,k-1) nonnegative k-sums, the star the unique extremal type — and improve the constant 4 for all large k, by counting disjoint pairs between the negative link and the nonnegative family two ways: a Johnson-scheme spectral bound from above, fourth-moment and exchange estimates from below. The same machinery proves the sharp Bernoulli tail bound P(X > EX) >= p(1-p), extends the Milojevic-Sudakov Bernoulli conjecture past p = 1/4, and prices the second extremal level in Hilton-Milner form; through Ruci'nski's correspondence the theorems become bounds for families with no perfect fractional matching, which in turn determine the distributed-storage recovery maximum in the proved ranges and verify the Ahlswede-Khachatrian cone-independence conjecture at both ends. The filing founds a new country, cluster BJ — the nonnegative k-sums country — ten concepts, born self-contained: the five bridges its abstract names all land inside the country, the book holding none of that ground before it.
 
 Paper 132 (Chapter 148) is the Network of Theseus filing: Subramaniam, Conwell, Katz, Barbu & Cheung convert a guide network into an entirely different target architecture part by part, each replacement aligned to the guide's activations by representational similarity — linear CKA, or their own D-MNN — under a progressive schedule. A ResNet-18 becomes an MLP at 62.12 against its 69.66 guide; DINOv2 becomes a token-wise MLP with no attention in the replaced blocks; GPT-2 becomes an Elman RNN at perplexity 50.58 where training the RNN directly gives 119.44; deeper networks fold into shallower ones block by block. The conversion survives guides that were never trained — what transfers then is the architecture's own inductive bias — and it runs in reverse, an untrained MLP guiding a ResNet-18 to within a point of its natively trained self. The filing founds a new country, cluster BK — the architecture-conversion country — eleven concepts, born on ground the book did not hold: no representational-similarity concept of any kind stood in the book before this paper.
+
+Paper 133 (Chapter 149) is the Green–Peluse filing: a polynomial inverse theorem for the U^4(F_p^n)-norm — a 1-bounded function whose U^4-norm is at least δ correlates ≫ δ^C, with C depending only on p, with a polynomial phase of degree at most 3, improving Milićević's quasipolynomial bound to a polynomial one. The theorem is proved through its equivalent core, the coboundary proposition — a symmetric-matrix-valued map whose additivity fails only in low rank on a positive proportion of pairs is near-affine in rank on a large subset — whose new ingredient is a covering theorem: intersections of random low-dimensional subspaces concentrate, with polynomial probability, in one fixed small subspace, proved by entropy methods through the entropic form of Polynomial Freiman–Ruzsa. The filing founds a new country, cluster BL — the higher-order Fourier country — eleven concepts, born on ground the book did not hold: no Gowers norm of any order stood in the book before this paper. The paper's own AI declaration — its initial proof generated by ChatGPT-6.2 Astra, comprehensively rewritten by the authors — is filed at 149.1.4 as its provenance record.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -189827,7 +190738,7 @@ Filed as Chapter 146, cluster BI
 founded: nine concepts
 (1.2.1359-1.2.1367), no revision,
 two questions (Q527-Q528), three
-machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.
+machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.Paper 133 — Ben Green & Sarah Peluse, 'A polynomial inverse theorem for the U^4(F_p^n)-norm', arXiv:2612.13906v1 — the Thursday listings cron pick (partial triage, 70 of 395 new submissions, after the API-route failure and 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -192669,6 +193580,7 @@ attributed under the UNKNOWN gate,
 already met.
 Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture (1.2.1369), the improved constant (1.2.1370), the Bernoulli tail bounds (1.2.1371-1.2.1372) and the Milojevic-Sudakov extension (1.2.1373), the Hilton-Milner level (1.2.1374), the fractional-matching bounds (1.2.1375) with storage (1.2.1376) and cone independence (1.2.1377), and the disjoint-pairs instrument (1.2.1378). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 133 (Chapter 149) is the Green–Peluse filing: the U^4-norm (1.2.1390) and the cubic phases (1.2.1391); the polynomial inverse theorem (1.2.1392) and the coboundary proposition it is equivalent to (1.2.1393), with its coboundary instrument (1.2.1394); the covering theorem (1.2.1395) and its entropy engine (1.2.1396); PFR in its two forms (1.2.1397); and the deduction kit (1.2.1398-1.2.1400). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -193259,7 +194171,7 @@ the would-be pool now stands at 1,620.Paper 130's frontier census (146.3.1, run
 entire) adds its 47 at would-be
 1,621-1,667, continuing the frontier
 sequence from Paper 129's 1,595-1,620;
-the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.
+the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.Paper 133's frontier census (149.3.1, run entire) adds its 22 at would-be 1,776-1,797, continuing the frontier sequence from Paper 132's 1,714-1,775; the would-be pool now stands at 1,797.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -198712,7 +199624,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1386 canonical concepts after Paper 132)
+CLUSTERS (1397 canonical concepts after Paper 133)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -203904,6 +204816,45 @@ subjects.
 
 CLUSTER BJ — THE NONNEGATIVE K-SUMS COUNTRY: EXTREMAL COUNTING OF SIGN-DETERMINED SUMS AND ITS CURRENCIES (founded at Paper 131, Chapter 147): Wen & Lv's settlement of the Manickam-Miklos-Singhi conjecture (1.2.1369) and the improved constant below 4 for large k (1.2.1370), proved by the disjoint-pairs instrument (1.2.1378) — the negative link priced spectrally through the Johnson scheme from above and by fourth-moment exchange estimates from below; the sharp Bernoulli tail bound P(X > EX) >= p(1-p) (1.2.1371), its threshold strengthening (1.2.1372) and the Milojevic-Sudakov extension past 1/4 (1.2.1373); the Hilton-Milner type second level (1.2.1374); and the fractional-matching bounds (1.2.1375) spending the theorems in two further currencies, the distributed-storage recovery maximum (1.2.1376) and cone independence (1.2.1377). The country's law: a counting theorem is worth the currencies it exchanges into — one constant, improved once, appreciates the matching, tail, storage and cone holdings at once. Its neighbours weighed at the founding (147.2.2): the Weisfeiler-Leman country BH and the spherical cap country BG, named as neighbours by field, sharing none of this country's machinery.
 CLUSTER BK FOUNDED — the architecture-conversion country: the staged transfer of a network's function from one architecture into an entirely different one by representational alignment (founded at Paper 132, Chapter 148): the Network of Theseus method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the conversions — ResNet-18 to MLP (1.2.1383), DINOv2 to Patch-MLP (1.2.1384), GPT-2 to Elman RNN (1.2.1385) and the block-level transfers (1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The weighing, on the evidence: FOR EXTENDING BI — venue kinship only (MIT methods papers), no shared machinery. FOR EXTENDING AT — recurrence is one target family among five, not the subject. FOR THE HELD DISTILLATION GROUND — refused: NoT is defined against distillation at 1.2.1387, and a contrast is not a membership. FOR A NEW CLUSTER — the entering book holds no representational-similarity concept at all (148.1.3); there is no held country whose machinery this filing spends. The ruling: BK FOUNDED. On the Paper 011 precedent the founding does not reach the axis: the axis judgement stands at 148.1.1. The country's neighbours (the distillation ground, AT, BI) are named as neighbours in the cluster map, not mergers.
+CLUSTER BL FOUNDED — the higher-order
+Fourier country: the uniformity norms of
+F_p^n and the polynomial phases they
+detect (founded at Paper 133, Chapter
+149): the U^4-norm (1.2.1390) and the
+degree-≤3 phases (1.2.1391); the
+polynomial inverse theorem (1.2.1392)
+and the coboundary proposition
+(1.2.1393) with its instrument
+(1.2.1394); the covering theorem
+(1.2.1395) and its entropy engine
+(1.2.1396); PFR in its two forms
+(1.2.1397); the U^3 theorem and Gauss
+bound (1.2.1398), the dense-phase lemma
+(1.2.1399) and the integration lemma
+(1.2.1400). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER —
+the book's additive-combinatorics and
+finite-field ground is the paper's
+native soil, and its entropy methods
+neighbour the book's information-
+theoretic filings. FOR A NEW CLUSTER —
+no held cluster's filings share this
+one's objects (uniformity norms,
+coboundaries of matrix-valued maps,
+subspace coverings) or its results, and
+the entering book holds no Gowers, PFR
+or inverse-theorem concept at all
+(149.1.3) — there is no held country
+whose machinery this filing spends; it
+brings its machinery with it and files
+it. The ruling: BL FOUNDED. On the Paper
+011 precedent the founding does not
+reach the axis: the axis judgement
+stands at 149.1.1. The country's
+neighbours (the additive- combinatorics
+ground, the entropy filings) are named
+as neighbours in the cluster map, not
+mergers.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -381542,6 +382493,7 @@ Results:
 - Session 17 (2026-12-07, EE 3138): program step 3 / EE Wavelet 6 — no rollover (step 3 opened 2026-12-06). Seed 20261207, 16 rounds, teacher Emise-v3.ttf (practice page of record, 107 glyphs, sessions 1-16 precedent). Mean error 10.95 -> 10.78 (improvement 1.5%); final 10.7847 is below session 1's 10.65-adjacent maturity reference band on this day's bank (bank: delays X/Y-DRIVE 3/8, FINE 7/3, LIFT 3, TREMOR 2, SYNC 3 ticks). R=0.990934; anticipation scheduled 0.140799 / measured share 0.184726. Standing probe 13.2836 (down from 20.0856, bank-driven). O/0 reader probe on v3 holds: 16px XOR 0.0371 vs v2 0.0205. NO VERSION CUT — cut rule not met (no stable deviation field with a measured correction; probe holds); no QC/blog/install. Indictments carry forward, both improved in-session: e 21.59 -> 21.30 (standing 21.839, still worst-class), ampersand 24.62 -> 23.41 (standing 24.0911, highest standing error); s standing 20.7002 (in-session 21.89 -> 20.64). 37 of 107 glyphs worsened in-session, worst x +1.72, V +0.99, Z +0.83, three +0.83. Hand persisted at program_wavelet 3, rounds 296, sessions_completed 17 — verified on read-back. Doodle 1224 filed (~/workspace/emise-font/practice/doodles/doodle-1224.png; dolphin, starship, orbit, moon, cloud; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (4a66f25d…). Log: practice/sessions/session-017.json.
 - Session 18 (2026-12-08, EE 3344): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.179362. Seed 20261208, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-17). Mean error 14.47 -> 14.48 font units (-0.1% in-session; the day's channel bank ran harder than session 17's - first-round error 14.47 vs 10.95 - so cross-day levels are bank-driven, not a hand regression claim). Standing probe 17.2356 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met), no QC gate, blog post, or install. 52 of 107 glyphs worsened in-session (worst m +2.52, E +2.12, bracketright +1.22, r +1.18, e +1.15); standing indictments e (standing 27.1405, worsened in-session) and ampersand (standing 28.5646, still highest; improved in-session 28.14 -> 27.85) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 312, sessions_completed 18, last_session_final_mean_error 14.4758. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1225.png (tiling field, spiral, waves, loops, wander; dolphin, starship, star, fish, moon); hand-state SHA-256 unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-018.json.
 - Session 19 (2026-12-09, EE 3550): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.204663. Seed 20261209, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-18). Mean error 11.26 -> 11.29 font units (-0.3% in-session, essentially flat). Bank delays: X-DRIVE 1, Y-DRIVE 6, FINE 1/7, LIFT 4, TREMOR 8, SYNC 6 ticks. Standing probe 14.1132 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 53 of 107 glyphs worsened in-session (worst ampersand +3.10, e +2.71, P +2.21, five +2.00); standing indictments e (standing 22.0067, worsened in-session 21.94 -> 24.65) and ampersand (standing 25.5958, still highest; worsened in-session 24.01 -> 27.11) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 328, sessions_completed 19, last_session_final_mean_error 11.2899. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1226.png (tiling field, spiral, waves, loops, wander; dolphin, starship, mountains, fish, cloud); hand-state unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-019.json.
+- Session 20 (2026-12-10, EE 3755): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.19303. Seed 20261210, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-19). Mean error 11.83 -> 11.50 font units (+2.8% in-session). Bank delays: X-DRIVE 4, Y-DRIVE 1, FINE 8/2, LIFT 5, TREMOR 8, SYNC 5 ticks. Standing probe 13.3029 (frozen, same bank). O/0 reader probe holds: v3 16 px XOR 0.0371 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 36 of 107 glyphs worsened in-session (worst braceright +1.28, v +1.24, d +1.24); standing indictments e (standing 19.734; worsened in-session 19.70 -> 20.17) and ampersand (standing 28.7136, still highest; improved in-session 27.28 -> 26.87) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 344, sessions_completed 20, last_session_final_mean_error 11.4971. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1227.png (tiling field, spiral, waves, loops, wander; dolphin, starship, orbit, cloud, star); hand-state SHA-256 unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-020.json.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
