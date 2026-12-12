@@ -42,14 +42,14 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.2.1/1.4.1/1.1.2  exo_safeguard_live_state_files  skill.yaml  2695 bytes  sha256:62ce92c419773e0fd4330338af90a11cd8858e1561f21cf3d507ee74092283cb
 1.2.1/1.5.1/1.1.1  exo_review_pr_composition  SKILL.md  3060 bytes  sha256:f0ec87c4805b032e8ab041eedb351d8feafe97e4c8e50eab9a96d85f9086263a
 1.2.1/1.5.1/1.1.2  exo_review_pr_composition  skill.yaml  2047 bytes  sha256:4076ec05d6186b89d9349c86371eb3b4715351322d1fe33c63db71930a3db638
-1.2.1/1.6.1/1.1.1  exo_verify_against_live_surface  SKILL.md  5357 bytes  sha256:0794515859f549329fd6cdca66300aa6104f2872c201dc30bc83793c0fdc0348
-1.2.1/1.6.1/1.1.2  exo_verify_against_live_surface  skill.yaml  2427 bytes  sha256:101936a6efe709604b3bdf03d36e5ab6fb51c5b2706c03c2c2835d28a80ea532
+1.2.1/1.6.1/1.1.1  exo_verify_against_live_surface  SKILL.md  7485 bytes  sha256:8d59fdfc0aeda6ac0c5819f5d0df0074aae15024d999d073ad068cf5f16753d3
+1.2.1/1.6.1/1.1.2  exo_verify_against_live_surface  skill.yaml  2609 bytes  sha256:8c06eb72d489a8c788993485b6ffd1c6ca3bfdb12b6029ee2cc7dcd475268c9d
 1.2.1/1.7.1/1.1.1  exo_recover_failed_job_outputs  SKILL.md  2525 bytes  sha256:9b969f6c9e66ef6426d6d725c22835b6ae4364cbd901ca8a90c1720a4ac0b960
 1.2.1/1.7.1/1.1.2  exo_recover_failed_job_outputs  skill.yaml  1155 bytes  sha256:4d785e086473471ceb7c4ecfdf768e41aac19fa22471478670f891f19797de4e
 1.2.1/1.8.1/1.1.1  exo_phext_dependency_audit  SKILL.md  8380 bytes  sha256:89260802c6a5ac9348df14ebaac478d9b530fa7acbfd401f3eb1dbb38fdca49e
 1.2.1/1.8.1/1.1.2  exo_phext_dependency_audit  skill.yaml  639 bytes  sha256:dba07b6ef128e5bde0c5a5b5706416d553cffe2c0278b77a00f43f783a6437e5
 1.2.1/1.9.1/1.1.1  exo_audit_validator_coverage  SKILL.md  2315 bytes  sha256:94b8b3207bcb2c84827a1bc70a2d3e6b1daf1141b3a22a3c108cd326883b0e1b
-1.2.1/1.9.1/1.1.2  exo_audit_validator_coverage  skill.yaml  1685 bytes  sha256:58eb87559242e799fab8c17a101128ccc1ba4cd770f76a897d849aaee78ac892
+1.2.1/1.9.1/1.1.2  exo_audit_validator_coverage  skill.yaml  1507 bytes  sha256:14272c6471640a7c187477d7f612f35458ccf00240a8f249afcc89dc9219ec48
 1.2.1/1.10.1/1.1.1  exo_day_one_to_today  SKILL.md  5022 bytes  sha256:d11b9e76812b6f1e606de69d597eb7e1094da611fda89ea098c962ef289748ed
 1.2.1/1.10.1/1.1.2  exo_day_one_to_today  skill.yaml  531 bytes  sha256:bafb4e3ef8990742317cf8a8da763b3701056a09e455d086d9c89c254a3425d5
 1.2.1/1.11.1/1.1.1  exo_regress_own_behavior_first  SKILL.md  3181 bytes  sha256:1e7e59f8dd11ee2bb132d4e5a23d032d3bcf44bd2c4a03d1fbcb048c5988e9b2
@@ -2450,6 +2450,30 @@ skill_improvement:
 
 - Mark the claim unverified and keep working other routes when no surface can settle it, rather than presenting it as fact.
 
+## Map the spec to the checks
+
+- List every stated requirement, precondition, limit and failure case from the spec, the brief or the user correction before you read the validator result.
+
+- Map each item to the exact check, test or code path that enforces it, and mark any item with no enforcing check as uncovered rather than assumed.
+
+- Include boundary and off-center cases in the map, not only the happy path, such as era bands, size limits, power curves, entry points away from the center and operations run without their usual surrounding context.
+
+- Build one small failing case for each uncovered item and run it against the current validator or build, so the gap is shown by a result and not by opinion.
+
+- Check preconditions the happy path supplies silently, such as a package or session context, by exercising the entry point directly without that context.
+
+- Record each probe with its input, its expected rejection or handling and what actually happened, and keep the probe when it can become a regression check.
+
+- Test the probe itself before trusting what it reports, because a probe that cannot tell a passing case from a failing case proves nothing.
+
+- Run the probe against a known passing case and a known failing case, and treat a probe that reports the same result for both as broken until it separates them.
+
+- Report coverage as covered, weakly covered and uncovered counts against the spec list, and never present a passing validator or suite as proof for items it does not check.
+
+- Add the missing check or test for each confirmed gap before calling the work done, or name the gap plainly as still owed with its failing probe attached.
+
+- Rerun the full validator or suite after adding checks, and confirm the new checks fail on the old behavior and pass on the fixed behavior.
+
 ## Recover the dated record after compaction
 
 - Treat any claim that survives only in a compacted summary as unverified, because compaction flattens timestamps and can turn a newly created tool or a recent correction into a long standing fact.
@@ -2484,7 +2508,7 @@ skill_improvement:
 
 - Name any enablement, migration or redeploy step that remains instead of reporting the work as done without it.
 
-## Reproduce quantified results
+## Reproduce quantified results and report the probe
 
 - Write down the exact quantified claim, the artifact it came from and where it would be used, and hold external use while verification is open.
 
@@ -2495,8 +2519,6 @@ skill_improvement:
 - Run a no-change control, a mutation control through a separate route, and a scale control when the claim depends on size, and investigate a failed control as a defect rather than averaging it away.
 
 - Report the reproduced number with the controls run and the artifact hashes measured, and withdraw a shared claim in the same channel when reproduction contradicts it.
-
-## Report the probe
 
 - State the claim, the probe you ran, what it returned and the time you ran it whenever you report a blocker, a completion, a waiting item or a number.
 
@@ -2521,9 +2543,13 @@ skill_improvement:
 - Prefer a harmless read or a dry run as the probe when the full operation would publish, send or spend.
 
 - Shrink a quantified claim to what you reproduced when the full headline number cannot be reproduced, rather than sharing the larger number with a warning.
+
+- Prefer a short spec to check map written before any fix, because fixes made without the map tend to cover only the gap that was noticed first.
+
+- Prefer one direct entry point probe over a broad rerun when a precondition is in doubt, because the direct probe isolates whether the context or the operation is at fault.
 name: exo_verify_against_live_surface
 title: Verify Against the Live Surface
-description: Verify waiting items, blocker and completion claims, and quantified results against their live surface or primary artifacts before presenting them.
+description: Verify waiting items, blocker and completion claims, quantified results, and validator or test suite passes against their live surface, primary artifacts, and the spec before presenting them.
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
@@ -2541,15 +2567,21 @@ skill_improvement:
   - assistant-msg-4cac55a5
   - assistant-msg-b6bf1f3e
   - assistant-msg-03260ef0
+  - 6979cf5f
+  - 6061fd9b
+  - a7f6eef3
+  - 81204ff2
+  - 10fbc7f5
+  - 29b46f09
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: During the window, every waiting item presented, every blocker or completion claim, and every quantified result reported carries a same-session live-surface or primary-artifact check with its probe recorded, and none is corrected by the user as already resolved, already accessible, still disabled, measured from a wrong artifact, or narrated from a compacted summary against the dated record.
+    success_criterion: During the window, every waiting item presented, every blocker or completion claim, and every quantified result reported carries a same-session live-surface or primary-artifact check with its probe recorded, and at least half of audited validators or test suites produce a spec to check map before a pass is trusted, and no audited pass is later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named.
     window_days: 30
   needs_review: false
-  rationale: 'Consolidation is triggered with exactly 10 active learned skills. Three of them share one mechanism, probing the deciding surface before claiming status: validate_waiting_items (register prose presented SBOR as unmerged, corrected in message:449ccace-9030-4ff8-ab36-e2be6e979156), verify_blocker_and_completion_claims (a 403 wrongly claimed as a token blocker, 2dfd6f06 corrected by 0dfecfed), and verify_quantified_results (a headline figure measured from a zero byte store, d501ca3a and assistant-msg-48ff1b76). This run adds the same mechanism in a new form: phdoc was narrated as running green for weeks from a compacted summary (assistant-msg-f123c2e9, corrected by 3ecd8947, admitted in assistant-msg-4cac55a5), and rfcbox category errors and a false SQ API conclusion came from answering from summary memory (assistant-msg-b6bf1f3e, corrected in assistant-msg-03260ef0). The merged skill preserves all three original methods as sections and adds the dated-record recovery section those new cases require, retiring the three superseded skills in this same batch.'
-  review_after: 2026-12-23T23:55:21.450615+00:00
-  reviewed_at: 2026-11-23T23:55:21.450615+00:00
-  run_id: sirun_4b8cfb9fae104bf7bd179ad37f194c3f
+  rationale: 'Eleven active learned skills trigger consolidation. exo_verify_against_live_surface and exo_audit_validator_coverage share one mechanism: a pass or a claim is not proof until the deciding check is named, run live, and shown able to fail. The verify evidence shows register prose presenting SBOR as unmerged (message:449ccace-9030-4ff8-ab36-e2be6e979156), a 403 claimed as a token blocker (2dfd6f06, corrected by 0dfecfed), a headline measured from a zero byte store (d501ca3a), and phdoc narrated green from a compacted summary (assistant-msg-f123c2e9, corrected by 3ecd8947). The validator evidence shows a tech tree validator passing DAG checks while era bands and the power curve stayed unenforced (6979cf5f), a mootable path failing on an unchecked precondition (6061fd9b, a7f6eef3), and portal tests covering only dead center entry (81204ff2, 10fbc7f5, 29b46f09). The merged skill keeps both methods as sections and adds probe self-validation, and this batch retires the validator skill it supersedes, taking the active learned count from eleven to ten.'
+  review_after: 2027-01-11T02:32:35.126256+00:00
+  reviewed_at: 2026-12-12T02:32:35.126256+00:00
+  run_id: sirun_4a9ea079be424bbcbf0abe0ad2e7314e
 # Recover Failed Job Outputs
 
 ## Verify what actually landed
@@ -2726,7 +2758,7 @@ category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
   managed: true
-  status: active
+  status: retired
   evidence_handles:
   - 6979cf5f
   - 6061fd9b
@@ -2736,13 +2768,13 @@ skill_improvement:
   - 29b46f09
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, at least half of audited validators or test suites produce a spec to check map before a pass is trusted, and no audited pass is later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named in the report.
-    window_days: 21
+    success_criterion: The merged exo_verify_against_live_surface carries the retired skill's spec to check map method, and during the window at least half of audited validators or test suites produce a spec to check map before a pass is trusted, with no audited pass later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named.
+    window_days: 30
   needs_review: false
-  rationale: Evidence shows the same failure shape three times. A tech tree validator passed its DAG checks while era bands and the power curve in the spec were unenforced (6979cf5f). A mootable Restore path and direct import failed because a package context precondition was never checked by the passing path (6061fd9b, a7f6eef3). Portal tests covered only dead center entry and missed off center behavior until a later demo fixed it (81204ff2, 10fbc7f5, 29b46f09). Existing managed skills cover live surface verification, stall monitoring and failed job recovery, and they are still inside their measurement windows, but none maps a spec to its enforcing checks. This skill adds that distinct step.
-  review_after: 2026-12-17T23:15:44.674432+00:00
-  reviewed_at: 2026-11-26T23:15:44.674432+00:00
-  run_id: sirun_712ace5884134398848cf1cf48f8d134
+  rationale: 'Retirement half of the learned_skill_consolidation batch: exo_audit_validator_coverage is superseded by the merged exo_verify_against_live_surface, which preserves its full method as the Map the spec to the checks section plus probe self-validation. Its evidence (6979cf5f, 6061fd9b, a7f6eef3, 81204ff2, 10fbc7f5, 29b46f09) is carried into the merged skill. Retiring it takes the active learned count from eleven to ten.'
+  review_after: 2027-01-11T02:32:35.126256+00:00
+  reviewed_at: 2026-12-12T02:32:35.126256+00:00
+  run_id: sirun_4a9ea079be424bbcbf0abe0ad2e7314e
 ---
 name: exo_day_one_to_today
 description: Answer "how did we get from day 1 to today?" in one step — anchor both ends in the durable record, diff the artifacts directly, classify the diff (behavior / instrument / commentary), read the scored ledger for the calibration delta, verify today's state live, and answer as a delta. Use when Will asks whether the current thing differs from the original or the peak, whether prediction has improved, or how a long-running program got from its start to now.

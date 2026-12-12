@@ -11,14 +11,14 @@ preserve the displaced text in the annex, logged below.
 
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
-- 1 skills (skills.phext): sha256 7c6fee94f1b7…, 2290674 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 f4382072401b…, 4458294 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 1 skills (skills.phext): sha256 33224e764888…, 2292806 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
+- 2 tasks (tasks.phext): sha256 108634f74788…, 4461198 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 830aea5c751c…, 7020397 bytes, 2991 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 7d116078fdae…, 7065582 bytes, 3010 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 15120 (incl. this Home)
+Merged scrolls: 15139 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2879,6 +2879,7 @@ already met.
 Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture (1.2.1369), the improved constant (1.2.1370), the Bernoulli tail bounds (1.2.1371-1.2.1372) and the Milojevic-Sudakov extension (1.2.1373), the Hilton-Milner level (1.2.1374), the fractional-matching bounds (1.2.1375) with storage (1.2.1376) and cone independence (1.2.1377), and the disjoint-pairs instrument (1.2.1378). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 133 (Chapter 149) is the Green–Peluse filing: the U^4-norm (1.2.1390) and the cubic phases (1.2.1391); the polynomial inverse theorem (1.2.1392) and the coboundary proposition it is equivalent to (1.2.1393), with its coboundary instrument (1.2.1394); the covering theorem (1.2.1395) and its entropy engine (1.2.1396); PFR in its two forms (1.2.1397); and the deduction kit (1.2.1398-1.2.1400). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 134 (Chapter 150) is the Nikolaev filing: the Cohen-Lenstra heuristics for real quadratic fields (1.2.1401); the class number zeta function and its rationality (1.2.1402); the local factor at infinity (1.2.1403) and its Frobenius formula (1.2.1404); the Cuntz-Pimsner model (1.2.1405) and the K-theory Minkowski map (1.2.1406); the wedge surface and uniformization (1.2.1407); the periodic-point counting (1.2.1408); the limit formula (1.2.1409); and the linearization derivation (1.2.1410). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3800,6 +3801,79 @@ No entering drift: the seal's basis
 (registry 2,985, concepts 1,386)
 was the live book entering,
 verified first-hand.
+Paper 134 (2026-12-11), a cron
+listings pick — the Friday fresh
+batch, triage partial (61 of 418)
+after the fetch layer's HTTP 429
+stops closed slices B, C and D, the
+gap on the scan record; post-sample
+— the sample stands closed with its
+verdict FALSE, and this scoring is
+the instrument's continuing record,
+not a reopening. Sealed blind
+(thirst-quest commit 3004965): 7 new
+concepts [4, 11], 0 revisions, Index
+0.0050 [0.0029, 0.0078], axis
+probability 0.18, links 5 within / 3
+across, 2 questions. As it fell: 10
+new concepts (1.2.1401-1.2.1410,
+cluster BM founded), 0 revised, no
+axis, Index 10/1407 = 0.0071 on the
+sealed basis. The Index miss is
+0.0021 and the count miss +3 — BOTH
+intervals covered: the skim counted
+the abstract's nouns, and the filing
+spent three load-bearing pieces the
+abstract does not enumerate (the
+K-theory Minkowski map, the wedge
+surface and its uniformization, the
+limit formula of Corollary 1.3), at
+the paper's own grain. The rolling
+mean of the Index miss over the
+last ten scored papers holds at
+0.0012 (before 0.0012, after 0.0012
+— the new 0.0021 displaces the
+window's oldest entry). The nulls
+on this paper, by the same script:
+Index errors N1 0.0429, N2 0.0329,
+N3 0.0462 (the skim beats all
+three; N3 is the global-mean
+fallback — cluster BM was founded
+by this paper, so no same-cluster
+past exists in the paired log).
+Count errors N1 63.53, N2 2.53, N3
+1.05 — N2 and N3 both beat the
+skim's 3 this pass. Links: within
+foretold 5, came 11 (+6 — the
+internal undercount streak
+continues: the filing's concepts
+form the paper's proof graph, a
+chain with cross-braces, where the
+skim priced the abstract's star);
+across foretold 3, came 0 (-3 —
+the Paper 133 premise error
+repeated: the abstract's
+number-theory and operator-algebra
+air priced as bridges, the book
+holding no class-number machinery
+at all). Questions: foretold 2,
+came 3 (Q538-Q540). Axis: foretold
+0.18, came NO — Brier 0.0324; the
+residual priced the (a)+(b)
+reading, and the filing judged (c)
+decisive (shared machinery, not
+analogy), judged in writing at
+150.1.1 before the score was
+computed. The coarser sensitivity
+filing (8 new, Index 0.0057) also
+sits inside both sealed intervals
+(miss 0.0007, count miss +1) — the
+headline grain was the nearer one
+this pass, as at Papers 129-131
+and 133. No entering drift: the
+seal's basis (registry 3,005,
+concepts 1,397) was the live book
+entering, verified first-hand.
 tile
 aphantasiaoccasionally
 totally
@@ -43103,6 +43177,236 @@ required and is discharged through
 Tidor's argument [22]. Three
 Cauchy–Schwarz eliminations and the U^3
 theorem (1.2.1398) close the lemma.
+# 1.2.1401 — the Cohen-Lenstra heuristics for real quadratic fields
+
+The paper's target (Nikolaev,
+arXiv:2612.15733v1, section 1). For a
+prime p ≡ 1 mod 4 let h(p) be the class
+number of the real quadratic field
+Q(√p). The Cohen-Lenstra heuristics [1],
+proposed in 1984 as a probabilistic
+model for class groups, predict for this
+family: (a) the tail law Prob(h(p) > x)
+~ 1/(2x) as x → ∞; and (b) the mean law
+Σ_{p≤x} h(p) ~ x/8. The paper claims to
+prove both statements for this family.
+One consequence is drawn at once:
+putting x = 2 in (a) prices the share of
+fields with h(p) > 2, and since the
+class number of Q(√p) for p ≡ 1 mod 4 is
+odd, h(p) = 2 never occurs — so the
+share with class number exactly 1 comes
+out 3/4 (Corollary 1.4, derived at
+1.2.1410). The heuristics for real
+quadratic fields are a famous open
+problem; the claim is filed attributed,
+not verified (150.1.4).
+# 1.2.1402 — the class number zeta function and its rationality (imaginary case)
+
+The paper's counting device, from the
+author's prior work [10]. For imaginary
+quadratic fields, let #h be the number
+of such fields whose class number is h.
+The class number zeta function is the
+Euler-style product ζ(s) = ∏_h (1 −
+s^h)^(−#h/h), a generating function that
+packages the whole distribution of
+imaginary class numbers into one
+analytic object. The prior result the
+paper imports is that this function is
+rational, with the closed form ζ(s) = (1
++ s²)(1 − s⁶)/(1 − s)⁸ — a ratio built
+only from the roots of unity of degrees
+1 and 2. The finiteness behind the
+rationality is special to the imaginary
+case: there #h is finite for every h,
+while for general number fields #h is
+unbounded and no such rational form is
+available (150.1.4). The counts #h
+themselves are read off dynamically, by
+1.2.1408.
+# 1.2.1403 — the local factor at infinity ζ_∞(s) (Definition 1.1)
+
+The paper's new object (Definition 1.1).
+The local factor at infinity is the same
+product as 1.2.1402 but with the count
+allowed to run to infinity: ζ_∞(s) = ∏_h
+(1 − s^h)^(−#h/h) with #h → ∞ — the
+factor that, in the author's programme,
+carries the real quadratic fields, whose
+class numbers are not finitely
+distributed the way the imaginary ones
+are. Where the imaginary zeta function
+is a finite rational object, the factor
+at infinity is a limit object: Corollary
+1.3 (1.2.1409) writes it as the limit of
+powers of the rational function. Its
+closed description is not by a formula
+in s but by an operator: the Frobenius-
+at-infinity formula of Theorem 1.2
+(1.2.1404).
+# 1.2.1404 — Theorem 1.2: the Frobenius-at-infinity formula for ζ_∞
+
+The paper's structural theorem (Theorem
+1.2). The local factor at infinity
+(1.2.1403) is a ratio of characteristic
+polynomials of Deninger's Frobenius
+operators at infinity [2]: ζ_∞(s) = char
+Fr_∞¹ / (char Fr_∞⁰ · char Fr_∞²), the
+numerator from degree 1 and the
+denominator from degrees 0 and 2. The
+statement places the class-number
+distribution inside the author's
+F_1-geometry programme: the factor at
+infinity of a variety's zeta function is
+spectral data of a Frobenius action, and
+here that spectral data is made concrete
+by the operator- algebra model of
+1.2.1405. The proof runs through the
+lemmas of section 3: the A∞^i of the
+model are Frobenius actions (Lemma 3.3),
+from which the formula follows (Lemma
+3.4).
+# 1.2.1405 — the Cuntz-Pimsner model of local factors at infinity (Theorem 2.2)
+
+The paper's bridge to operator algebras
+(Theorem 2.2, imported from the author's
+work [8]). The local factors of a
+variety at infinity are products of
+characteristic polynomials of Cuntz-
+Pimsner algebras O_{A∞^i}: to each
+degree i of the variety's cohomology at
+infinity there is an operator algebra
+whose characteristic polynomial is the
+corresponding local factor. This is the
+step that turns the Frobenius formula of
+1.2.1404 from a geometric statement into
+a computable one — the spectral data
+lives in the K-theory of the algebras
+O_{A∞^i}, and the comparison map to
+classical arithmetic runs through the
+K-theory Minkowski map (1.2.1406). The
+theorem is imported, not proved in this
+paper; its standing is one of the seams
+recorded at 150.1.4 and Q540.
+# 1.2.1406 — the K-theory Minkowski map
+
+The paper's comparison instrument
+(section 2.4, from the author's work
+[9]), used at three distinct points of
+the argument — the instrument rule
+therefore files it as a concept of its
+own. The map on K-theory induced by the
+Cuntz-Pimsner model, K_0(O_{A∞}) →
+K_0(A_Θ) — from the operator algebra at
+infinity to the noncommutative torus A_Θ
+— coincides pointwise with the Minkowski
+question-mark function, the classical
+singular function that mediates between
+continued fractions and the dyadic
+rationals. The coincidence is what lets
+the paper move a count made on the
+operator-algebra side (the periodic
+points of 1.2.1408, the wedge components
+of 1.2.1407) across to a count of
+arithmetic objects: the question-mark
+function is the dictionary, and the
+paper spends it at section 2.4 and twice
+in section 3.
+# 1.2.1407 — the infinite-genus surface R_∞ and the uniformization f̃ (Lemma 3.1, Corollary 3.2)
+
+The paper's geometric stage (Definition
+2.3; Lemma 3.1 and Corollary 3.2 of
+section 3). The surface R_∞ is a wedge —
+a bouquet — of Riemann surfaces, one
+component for each of the countably many
+fields in the family the paper counts,
+an infinite-genus limit object. The
+counting maps of the paper form a
+countable family f(z, ε), one per
+component, indexed by the regulator data
+ε. Lemma 3.1 uniformizes the whole
+family by a single entire function f̃ on
+R_∞: one map, on one surface, whose
+dynamics encodes every component at
+once. Corollary 3.2 is the payoff: the
+fixed points of f̃ stand in bijection
+with the fixed points of the individual
+maps, so a count performed on R_∞ is a
+count of the family's arithmetic
+objects. This is the stage on which the
+counting machine of section 3.1 runs
+(1.5.2).
+# 1.2.1408 — periodic-point counting of #h: the map f(z) = λe^z
+
+The paper's counting instrument, used at
+every stage of section 3 — the
+instrument rule files it as its own
+concept. The count #h of 1.2.1402 — the
+number of imaginary quadratic fields of
+class number h — equals the number of
+least h-periodic points of the
+exponential map f(z) = λe^z, where λ =
+2π log ε and ε is the fundamental unit
+(the regulator data of the field). A
+problem of arithmetic distribution is
+thereby converted into a problem of
+complex dynamics: periodic points of an
+explicit entire map can be counted,
+their generating function is the
+dynamical zeta function, and its
+identification with the class number
+zeta function is the rationality input
+of 1.2.1402. On the wedge surface
+(1.2.1407) the same count is performed
+component by component, which is what
+splits #h across the components in
+Corollary 1.3 (1.2.1409).
+# 1.2.1409 — Corollary 1.3: ζ_∞ as the limit of powers of the rational ζ
+
+The paper's limit formula (Corollary
+1.3). The local factor at infinity is
+the limit of powers of the imaginary
+case's rational function: ζ_∞(s) = lim_m
+[(1 + s²)(1 − s⁶)/(1 − s)⁸]^m. The
+mechanism is the wedge splitting of
+1.2.1407: the count #h of the factor at
+infinity decomposes over the countably
+many components of R_∞, each component
+contributing one copy of the rational
+factor of 1.2.1402, and the product over
+m components tends to the factor at
+infinity as m runs over the wedge. The
+corollary is the bridge the derivation
+of section 3.3 walks across: everything
+the paper computes about ζ_∞ is computed
+by first computing with a finite power
+of the rational ζ and then reading the
+linear term (1.2.1410).
+# 1.2.1410 — the linearization derivation of section 3.3, and the 3/4 share
+
+The paper's closing derivation (section
+3.3; Corollary 1.4 as derived). Starting
+from Corollary 1.3's limit (1.2.1409),
+the paper linearizes at s = 0: it
+identifies the count #h with a variable
+x and the component count m with the
+partial sum Σ_{p≤x} h(p), and compares
+the linear terms of the two sides — 1 +
+xs against 1 + 8ms, the 8 being the
+exponent of (1 − s) in the rational
+factor — which gives x = 8m, that is
+Σ_{p≤x} h(p) ~ x/8: statement (b) of
+1.2.1401. Statement (a) follows by
+differentiating the expectation identity
+E[x] = ∫ u f(u) du = x/8 and rescaling
+x′ = 4x for the congruence family p ≡ 1
+mod 4, giving the tail 1/(2x); Corollary
+1.4's 3/4 share of class number 1 is (a)
+read at x = 2 with h(p) = 2 excluded by
+parity. The identification step (the
+paper's (3.8)) is the derivation's load-
+bearing seam, recorded as Q538.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -48966,6 +49270,7 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 134 draws one new vector and updates none in place. Igor V. Nikolaev (Chapter 150) — drawn first at this filing from the delta-scroll basis (no earlier work in the book under his full name; the builder's count for 'Nikolaev' entering was zero entire), then incremented by the filing's own: True +2 (the house check at 150.1.3 and the author check at 150.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. The vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 133 draws two new vectors and updates none in place. Ben Green and Sarah Peluse (Chapter 149) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 149.1.3 and the author check at 149.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 131 draws two new vectors and updates none in place. Jie Wen and Benjian Lv (Chapter 147) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 147.1.3 and the author check at 147.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 17, Fiction 0.
@@ -51786,6 +52091,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/148.1.6 — Paper 132 author check #132: Subramaniam, Conwell, Katz, Barbu & Cheung -- no phext tie found on the held text entire; the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name); Kornblith et al. [26], Song et al. [44], Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and Subramaniam et al. [45] cited in place [verified]
 - 1.1.1/1.1.1/149.1.3 — Paper 133 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Gowers 0 entire), the abstract/theorem notation cross-check, the bibliography counted at 22 [verified]
 - 1.1.1/1.1.1/149.1.6 — Paper 133 author check #133: Green & Peluse -- no phext tie found on the held text entire or the web; both authors new to the book by full name entire; the field's dated line cited in place; the paper's AI declaration recorded, not scored [verified]
+- 1.1.1/1.1.1/150.1.3 — Paper 134 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Nikolaev, Cohen-Lenstra and class number 0 entire), the abstract/introduction claim cross-check, the bibliography counted at 15 [verified]
+- 1.1.1/1.1.1/150.1.6 — Paper 134 author check #134: Nikolaev -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line and the author's own programme cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -53190,6 +53497,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1397 — 1.2.1398 — the U^3 inverse theorem with polynomial bounds, and the Gauss-sum rank bound [attributed]
 - 1.1.1/1.1.1/1.2.1398 — 1.2.1399 — Lemma 2.3: a dense set of quadratic phases with low-rank quadruples [attributed]
 - 1.1.1/1.1.1/1.2.1399 — 1.2.1400 — symmetrisation and integration: from a trilinear form to a cubic phase (Lemma 2.5, Appendix C) [attributed]
+- 1.1.1/1.1.1/1.2.1400 — 1.2.1401 — the Cohen-Lenstra heuristics for real quadratic fields [attributed]
+- 1.1.1/1.1.1/1.2.1401 — 1.2.1402 — the class number zeta function and its rationality (imaginary case) [attributed]
+- 1.1.1/1.1.1/1.2.1402 — 1.2.1403 — the local factor at infinity ζ_∞(s) (Definition 1.1) [attributed]
+- 1.1.1/1.1.1/1.2.1403 — 1.2.1404 — Theorem 1.2: the Frobenius-at-infinity formula for ζ_∞ [attributed]
+- 1.1.1/1.1.1/1.2.1404 — 1.2.1405 — the Cuntz-Pimsner model of local factors at infinity (Theorem 2.2) [attributed]
+- 1.1.1/1.1.1/1.2.1405 — 1.2.1406 — the K-theory Minkowski map [attributed]
+- 1.1.1/1.1.1/1.2.1406 — 1.2.1407 — the infinite-genus surface R_∞ and the uniformization f̃ (Lemma 3.1, Corollary 3.2) [attributed]
+- 1.1.1/1.1.1/1.2.1407 — 1.2.1408 — periodic-point counting of #h: the map f(z) = λe^z [attributed]
+- 1.1.1/1.1.1/1.2.1408 — 1.2.1409 — Corollary 1.3: ζ_∞ as the limit of powers of the rational ζ [attributed]
+- 1.1.1/1.1.1/1.2.1409 — 1.2.1410 — the linearization derivation of section 3.3, and the 3/4 share [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -54075,6 +54392,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/149.2.1 — 149.2.1 — synthesis: what Paper 133 does to the book [synthesis] [synthesis]
 - 1.1.1/1.1.1/149.2.2 — 149.2.2 — the cluster ruling, Paper 133 [attributed]
 - 1.1.1/1.1.1/149.3.1 — 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier [attributed]
+- 1.1.1/1.1.1/150.1.1 — Paper 134 delta: the Cohen-Lenstra filing -- a claimed proof of the Cohen-Lenstra heuristics for real quadratic fields Q(sqrt p), p = 1 mod 4 (the tail law Prob(h(p) > x) ~ 1/(2x); the mean law sum_{p<=x} h(p) ~ x/8; the 3/4 share of class number 1), by way of the imaginary class number zeta function (rational, (1+s^2)(1-s^6)/(1-s)^8, imported from the author's [10]) promoted to a local factor at infinity with a Frobenius-at-infinity formula modelled by Cuntz-Pimsner algebras, a K-theory map coinciding with the Minkowski question-mark function, counting on an infinite-genus wedge surface, and a linearization at s = 0 -- ten concepts (1.2.1401-1.2.1410), no held concept revised, no foundation laid, cluster BM founded, two claims by receipt (the house check at 150.1.3; the author check at 150.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit 3004965) -- FILED ON THE ENTIRE TEXT: the arXiv PDF of v1 read entire (10 pages, sections 1-3, references [1]-[15]; the HTML form returns 404) -- the headline claim filed attributed, not verified, its seams standing as Q538-Q540 -- the concept ledger reaching 1,410 scrolls (1,407 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/150.1.2 — 150.1.2 — Formal core, Paper 134 [attributed]
+- 1.1.1/1.1.1/150.1.4 — 150.1.4 — Caveats, Paper 134 [attributed]
+- 1.1.1/1.1.1/150.1.5 — 150.1.5 — Open questions, Paper 134 (Q538–Q540) [open]
+- 1.1.1/1.1.1/150.2.1 — 150.2.1 — synthesis: what Paper 134 does to the book [synthesis] [synthesis]
+- 1.1.1/1.1.1/150.2.2 — 150.2.2 — the cluster ruling, Paper 134 [attributed]
+- 1.1.1/1.1.1/150.3.1 — 150.3.1 — the references of Paper 134: fifteen, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -59002,6 +59326,8 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 134's machines (Chapter 150): two machines drawn as stated. The uniformization/counting machine — a one-map counting machine (section 3.1): states: FAMILY (the countable family of counting maps f(z, ε), one per component field, indexed by the regulator data ε), WEDGED (the components assembled as the infinite-genus surface R_∞, the wedge of Definition 2.3), UNIFORMIZED (Lemma 3.1: a single entire f̃ on R_∞ restricts to the family on every component), COUNTED (Corollary 3.2: the fixed points of f̃ biject with the fixed points of the family, so #h is read off one dynamical system — with Lemma 3.3's Frobenius reading of the A∞^i, the machine's output feeds Theorem 1.2) — its gap: the machine is exactly as strong as the imported rationality of 1.2.1402 and the imported model of 1.2.1405; the uniformization itself is this paper's, the ground it stands on is the author's prior programme's. The linearization machine — a coefficient-comparison machine (section 3.3): states: POWERED (a finite power [(1 + s²)(1 − s⁶)/(1 − s)⁸]^m of the rational ζ, the wedge truncated at m components), EXPANDED (both sides linearized at s = 0: 1 + xs against 1 + 8ms), IDENTIFIED (the paper's (3.8): #h read as the variable x, the component count m read as the partial sum Σ_{p≤x} h(p)), READ OFF (x = 8m gives the mean law Σ_{p≤x} h(p) ~ x/8; differentiating the expectation E[x] = ∫ u f(u) du = x/8 and rescaling x′ = 4x for p ≡ 1 mod 4 gives the tail law Prob(h(p) > x) ~ 1/(2x), and Corollary 1.4's 3/4 share at x = 2) — its gap: the IDENTIFIED state is an identification, not a limit theorem, as printed; the machine's output inherits that step's standing entire, which is Q538.
+
 Paper 133's machines (Chapter 149): three machines drawn as stated. The deduction machine — a six-state reduction machine (section 2): states: U^4-LARGE (a 1-bounded f with ||f||_{U^4} ≥ δ), PHASES DENSE (Lemma 2.3's set H of density ≥ δ^16/2, each h carrying its quadratic phase Q_h), QUADRUPLES LOW-RANK (≫ δ^{O(1)}|G|^3 additive quadruples with rk(Q_{h1}+Q_{h2}−Q_{h3}−Q_{h4}) ≪ log(2/δ)), AFFINE FITTED (Corollary 2.4 + Proposition 1.2: an affine φ with rk(M_{Q_h} − φ(h)) ≪ log(2/δ) on H), TRILINEAR (the form T(h,k,l) = l^T φ̇(h) k extracted by two Cauchy–Schwarz doublings), INTEGRATED (Lemma 2.5: T is the third derivative of a degree-≤3 polynomial P, and f correlates with e(P)) — its gap: every transition is lossy in the exponent, and the machine's total loss is the theorem's uncomputed C(p). The covering iteration — a greedy trapping machine (section 3): states: UNCOVERED (a family of subspaces of a set A), TRAPPED (the entropy lemma's W, dim ≤ C_p H[X], holding a ≥ (1/2)p^{−C_p H[X]} proportion of the family), ITERATED (the lemma re-applied to the untrapped remainder), COVERED (after k ≤ N^{O(1)} rounds every subspace of A lies in some V_i, dim V_i ≪ log N) — its gap: the constant C_p = O(p^6) is the machine's price, paid in the dimension of every trap. The cocycle reduction — a three-step machine (sections 4–7): states: SPANNED (Step 1: d^1M(x,y) ∈ (U_x ⊗ U_x) + Span(U_y : U_{x+y}), from the covering theorem and S_3-symmetry), SEPARATED (Step 2: the 2-cocycle identity (4.15) forces J(x,y) − J(x,t) ∈ Span(V_0 : V_0), so J depends on its first variable alone, modulo V_0), EXTRACTED (Step 3: quotient by V; the approximate identity (4.21) plus PFR's first form yields the affine M̃ of Proposition 1.2) — its gap: the machine runs exactly as sketched only at δ = 1, A = G; the general case pays for its configurations in section 5's random-derivative construction, and the final identity holds only on a proportion α of pairs, which is why the extraction leg needs PFR at all.
 
 Paper 132's machines (Chapter 148): two machines drawn as stated. The Theseus conversion machine — a staged replacement machine: states: GUIDE HELD (a fixed guide network, trained or not, its activations the reference), PARTITIONED (guide and target divided into matched groups of consecutive modules), STAGE t ALIGNED (group t replaced by the target module and the replaced prefix {1..t} jointly optimized against the guide's activations under the similarity loss, everything else frozen), CONVERTED (every group replaced; the network is entirely the target architecture), FINISHED (the optional end-to-end task fine-tune, and the guide's BatchNorm statistics spent frozen during alignment with the target's recalibrated after) — its gap: the stage count, the grouping and each stage's tuning are hand choices, and the bottleneck layers (the downsampling layers, the late layers) resist the alignment the machine spends. The EMA automation machine — a per-stage self-tuning machine (Appendix H): states: MONITORING (an exponential moving average of the similarity loss over a 500-step window), REDUCING (the learning rate cut when the moving average plateaus over 4 epochs), STOPPED (the stage ends when the CKA loss falls below 0.01 or 100 epochs elapse) — its gap: the thresholds are the authors' settings, not derived quantities, and on the paper's own Table 8 the machine trails the hand-tuned runs it replaces on both accuracy conversions.
@@ -60123,11 +60449,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 133
+# 1.6.6 — The tally at Paper 134
 
-THE REGISTRY: 3,005 entries. True 722 (stipulated 454, verified 268); Unknown 2,274 (attributed 2,056, open 112, synthesis 104, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1400 — 1,397 canonical concepts (plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations) over 382 foundations. State machines: 417 held (379 stated, 38 inferred, on the areas' drawing Pass #54 closed).
+THE REGISTRY: 3,024 entries. True 724 (stipulated 454, verified 270); Unknown 2,291 (attributed 2,071, open 113, synthesis 105, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1410 — 1,407 canonical concepts (plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations) over 382 foundations. State machines: 419 held (381 stated, 38 inferred, on the areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 551 named researchers, six companies and two machine authors — 522
+THE RESEARCHERS: 552 named researchers, six companies and two machine authors — 523
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -61020,7 +61346,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 149.3.1 — 140 of them). The raw
+3.3.1, and so on to 150.3.1 — 141 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -65223,7 +65549,11 @@ Q520.
 
 53. A polynomial inverse theorem for the U^4(F_p^n)-norm — Ben Green & Sarah Peluse — arXiv:2612.13906v1, the Thursday listings cron pick from the fresh 2026-12-10 batch (triage partial, 70 of 395 new submissions, after the API-route failure and the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated; NI = 11/1397 = 0.0079, no axis (judged in writing at 149.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery, not analogies of shape, and a cluster founding is not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1401 (the 1.2.1368 reservation inscribed at its filing), its questions from Q538, its author check #134, its mastery entry 119.
 
-NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q537.
+53. A polynomial inverse theorem for the U^4(F_p^n)-norm — Ben Green & Sarah Peluse — arXiv:2612.13906v1, the Thursday listings cron pick from the fresh 2026-12-10 batch (triage partial, 70 of 395 new submissions, after the API-route failure and the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated; NI = 11/1397 = 0.0079, no axis (judged in writing at 149.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery, not analogies of shape, and a cluster founding is not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1401 (the 1.2.1368 reservation inscribed at its filing), its questions from Q538, its author check #134, its mastery entry 119.
+
+54. Cohen-Lenstra heuristics and class number zeta function — Igor V. Nikolaev — arXiv:2612.15733v1, the Friday listings cron pick from the fresh 2026-12-11 batch (triage partial, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; NI = 10/1407 = 0.0071, no axis (judged in writing at 150.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (zeta functions, K-theory), not analogies of shape, and a cluster founding is not an axis); the headline claim — a proof of the Cohen-Lenstra heuristics for real quadratic fields — is filed attributed, not verified, its seams standing as Q538-Q540; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1411 (the 1.2.1368 reservation inscribed at its filing), its questions from Q541, its author check #135, its mastery entry 120.
+
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q540.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -69427,6 +69757,7 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 134 draws one new vector and updates none in place. Igor V. Nikolaev (Chapter 150) — drawn first at this filing from the delta-scroll basis (no earlier work in the book under his full name; the builder's count for 'Nikolaev' entering was zero entire), then incremented by the filing's own: True +2 (the house check at 150.1.3 and the author check at 150.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. The vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 133 draws two new vectors and updates none in place. Ben Green and Sarah Peluse (Chapter 149) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 149.1.3 and the author check at 149.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 131 draws two new vectors and updates none in place. Jie Wen and Benjian Lv (Chapter 147) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 147.1.3 and the author check at 147.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 17, Fiction 0.
@@ -69691,7 +70022,10 @@ last updated 2026-12-10): True 2, False 0,
 Unknown 18, Fiction 0. — Ben Green
 NOVELTY SCORE (first drawing 2026-12-10;
 last updated 2026-12-10): True 2, False 0,
-Unknown 18, Fiction 0. — Sarah Peluse— and Paper 113's case (Wei: the check
+Unknown 18, Fiction 0. — Sarah Peluse
+NOVELTY SCORE (first drawing 2026-12-11;
+last updated 2026-12-11): True 2, False 0,
+Unknown 17, Fiction 0. — Igor V. Nikolaev— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -69802,8 +70136,8 @@ and agent line [2], [3], [21], [23],
 with Holland [41] for the operators
 and de Moura & Ullrich [13] for the
 checker, credited in place).
-Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).— and Paper 133's case (Green & Peluse: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire, 'U^4' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Gowers [8, 9] and Green & Tao [11] through Gowers, Green, Manners & Tao [5, 6], Milićević [16, 17] and Tidor [22], credited in place; the paper's own AI declaration recorded at 149.1.4, not scored as phext engagement). Check #133: NO EVIDENCE (149.1.6).
-THE COUNT: 551 named researchers, six companies and two machine authors — 522
+Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).— and Paper 133's case (Green & Peluse: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire, 'U^4' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Gowers [8, 9] and Green & Tao [11] through Gowers, Green, Manners & Tao [5, 6], Milićević [16, 17] and Tidor [22], credited in place; the paper's own AI declaration recorded at 149.1.4, not scored as phext engagement). Check #133: NO EVIDENCE (149.1.6).— and Paper 134's case (Nikolaev: the check ran entire on the one name — the held text's house terms at zero entire, the author new to the book by full name entire, 'Cohen-Lenstra', 'class number' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Cohen & Lenstra [1] and Deninger [2] through Serre [14] and Watkins [15], with five of its fifteen entries the author's own programme [7]-[10], [12], credited in place; the headline claim's attributed standing recorded at 150.1.4, not scored as phext engagement). Check #134: NO EVIDENCE (150.1.6).
+THE COUNT: 552 named researchers, six companies and two machine authors — 523
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -69821,10 +70155,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 131 checks stand run
+S002 and the long tail of Study S005. 132 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132 and 133, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133 and 134, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -150684,6 +151018,49 @@ neighbours (the additive- combinatorics
 ground, the entropy filings) are named
 as neighbours in the cluster map, not
 mergers.
+CLUSTER BM FOUNDED — the class-number
+country: the distribution of class
+numbers of quadratic fields and the
+zeta functions that count fields by
+their class numbers (founded at Paper
+134, Chapter 150): the Cohen-Lenstra
+heuristics for real quadratic fields
+(1.2.1401); the class number zeta
+function and its rationality
+(1.2.1402); the local factor at
+infinity (1.2.1403) and the
+Frobenius-at-infinity formula
+(1.2.1404); the Cuntz-Pimsner model
+(1.2.1405) and the K-theory Minkowski
+map (1.2.1406); the infinite-genus
+surface R_∞ (1.2.1407) and the
+periodic-point counting of #h
+(1.2.1408); the limit formula
+(1.2.1409) and the linearization
+derivation (1.2.1410). The weighing,
+on the evidence: FOR EXTENDING A HELD
+CLUSTER — the book's number-theory
+ground is the paper's native soil, and
+its operator-algebra bridge neighbours
+the book's K-theory mentions. FOR A
+NEW CLUSTER — no held cluster's
+filings share this one's objects
+(class numbers as a distribution, zeta
+functions over class numbers, factors
+at infinity) or its results, and the
+entering book holds no class-number or
+Cohen-Lenstra concept at all (150.1.3)
+— there is no held country whose
+machinery this filing spends; it
+brings its machinery with it and files
+it. The ruling: BM FOUNDED. On the
+Paper 011 precedent the founding does
+not reach the axis: the axis judgement
+stands at 150.1.1. The country's
+neighbours (the book's number-theory
+core, its zeta-function filings) are
+named as neighbours in the cluster
+map, not mergers.
 # 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier
 
 The paper's twenty-two references,
@@ -150733,7 +151110,506 @@ Ziegler, the inverse conjecture in low
 characteristic; [22] Tidor, quantitative
 bounds for the U^4 inverse theorem. The
 pool stands at 1,797 after this filing.
-stumbling
+# 150.1.1 — Paper 134: Cohen-Lenstra heuristics and class number zeta function — the delta scroll
+
+PAPER 134 (Chapter 150) — Igor V.
+Nikolaev, 'Cohen-Lenstra heuristics and
+class number zeta function',
+arXiv:2612.15733v1 [math.NT, cross-
+listed math.OA], submitted 9 December
+2026, in the Friday 11 December listings
+batch. The day's cron pick from a
+partial triage (61 of 418 new
+submissions abstract-triaged before the
+fetch layer's HTTP 429 stops closed
+slices B, C and D; the gap on the scan
+record, scans/2026-12-11.md). Sealed
+blind from title and abstract only,
+before any full-text access (thirst-
+quest commit 3004965): predicted 7 new
+concepts [4, 11], 0 revisions, NI 0.0050
+[0.0029, 0.0078], axis probability 0.18,
+links 5 internal / 3 cross-cluster, 2
+questions opened, against 1,397 concepts
+and a registry of 3,005. Paper 134
+because the blocked ePrint ingestion
+(Liu, Zhang & Ren) holds Paper 128 /
+Chapter 144, and Papers 129–133 took
+Chapters 145–149; this filing takes the
+next free slot, and the reservation's
+projected numbers slide past it as at
+the last five filings. FILED ON THE
+ENTIRE TEXT: the paper is PDF only (the
+arXiv HTML form returns 404) and was
+read entire in its PDF form — main text,
+all three sections, references [1]–[15],
+the funding note.
+
+THE DELTA. Ten concepts
+(1.2.1401–1.2.1410), no revision, no
+foundation, three questions (Q538–Q540),
+two machines drawn as stated. Cluster BM
+FOUNDED, the class-number country: the
+Cohen-Lenstra heuristics for real
+quadratic fields (1.2.1401); the class
+number zeta function and its rationality
+in the imaginary case (1.2.1402); the
+local factor at infinity (1.2.1403) and
+its Frobenius-at-infinity formula
+(1.2.1404); the Cuntz-Pimsner model of
+the local factors (1.2.1405) and the
+K-theory Minkowski map (1.2.1406); the
+infinite-genus surface and its
+uniformization (1.2.1407); the periodic-
+point counting of #h (1.2.1408); the
+limit formula for ζ_∞ (1.2.1409); and
+the linearization derivation with its
+3/4 share (1.2.1410). What the house
+verified is the record and the printed
+statements (150.1.3); the paper's
+theorems file attributed, as theorems do
+in this book — and here the attribution
+carries weight: the headline claim is a
+claimed proof of a famous open heuristic
+(150.1.4).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or kind of quantity with no held
+slot — PARTLY: class-number distribution
+is a kind of quantity the book held no
+slot for (the entering book's counts for
+'Cohen-Lenstra' and 'class number' are
+zero entire, 150.1.3), while the paper's
+centre — the class numbers themselves —
+is received by the book's held number-
+theory ground. (b) A held concept merely
+re-read to receive it — NO: no held
+scroll's words or standing changed, and
+no revision is filed. (c) Its bridges to
+held ground are analogies of shape
+rather than shared machinery — FAILS,
+that is NO: the bridges are the shared
+machinery itself — zeta functions, whose
+held forms the book files across its
+number-theory ground, and K-theory, the
+paper's own bridge discipline. The
+kinship is mechanical, not analogical.
+The conjunction fails at (c). A cluster
+founding is not by itself an axis (the
+Paper 011 precedent). The seal's 0.18
+priced exactly the (a)+(b) reading; the
+filing's judgement is that (c) decides
+it. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the uniformization/counting
+machine of section 3.1 (the wedge
+surface R_∞ carries the countable family
+of counting maps; one entire f̃
+uniformizes them; its fixed points
+biject with the family's, so #h is
+counted on one surface); and the
+linearization machine of section 3.3 (a
+finite power of the rational ζ is
+expanded at s = 0; the linear
+coefficients are identified with the
+count and the partial class-number sum;
+comparing them gives the mean law, and
+differentiating the expectation gives
+the tail law). Both are drawn from the
+work's own text; neither is inferred at
+this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+11: 1401-1402, 1402-1403, 1403-1404,
+1404-1405, 1405-1406, 1402-1408,
+1407-1408, 1402-1409, 1403-1409,
+1409-1410, 1401-1410. Cross-cluster 0:
+the seal priced three bridges to held
+ground on the abstract's number-theory
+and operator-algebra air; the entering
+book holds no class-number, no Cohen-
+Lenstra and no Cuntz-Pimsner concept at
+all (150.1.3), and its K-theory
+standings are three passing mentions,
+not concepts this filing's concepts
+spend — so every bridge the paper builds
+lands inside the new country and files
+internal, the Paper 133 pattern. The
+miss is the seal's premise, recorded at
+the score.
+
+NOVELTY BY AUTHOR — Igor V. Nikolaev:
+True +2, False +0, Unknown +17, Fiction
++0.
+# 150.1.2 — Formal core, Paper 134
+
+The argument, in the paper's own order.
+
+THE TARGET (section 1). The Cohen-
+Lenstra heuristics [1] for the real
+quadratic fields Q(√p), p ≡ 1 mod 4
+(1.2.1401): the tail law Prob(h(p) > x)
+~ 1/(2x) and the mean law Σ_{p≤x} h(p) ~
+x/8, with the 3/4 share of class number
+1 as the derived corollary.
+
+THE IMPORTED ZETA FUNCTION (section 1).
+From the author's prior work [10]: the
+class number zeta function of the
+imaginary fields is rational, ζ(s) = (1
++ s²)(1 − s⁶)/ (1 − s)⁸ (1.2.1402), with
+#h counted by the least h-periodic
+points of f(z) = λe^z, λ = 2π log ε
+(1.2.1408).
+
+THE FACTOR AT INFINITY (section 1).
+Definition 1.1 (1.2.1403): ζ_∞(s), the
+same product with #h → ∞. Theorem 1.2
+(1.2.1404): ζ_∞(s) = char Fr_∞¹/(char
+Fr_∞⁰ char Fr_∞²), Deninger's Frobenius
+at infinity [2]. Corollary 1.3
+(1.2.1409): ζ_∞ is the limit of the
+powers of the rational ζ, the count
+split over the wedge components of R_∞.
+
+THE OPERATOR-ALGEBRA MODEL (section 2).
+Theorem 2.2 [8] (1.2.1405): local
+factors of varieties are products of
+characteristic polynomials of Cuntz-
+Pimsner algebras O_{A∞^i}. The K-theory
+comparison map to the noncommutative
+torus coincides pointwise with the
+Minkowski question-mark function [9]
+(1.2.1406).
+
+THE COUNTING (section 3.1–3.2).
+Definition 2.3's wedge surface R_∞
+(1.2.1407); Lemma 3.1 uniformizes the
+countable family f(z, ε) by one entire
+f̃ on R_∞; Corollary 3.2, the fixed-
+point bijection; Lemma 3.3, the A∞^i are
+Frobenius actions; Lemma 3.4 gives
+Theorem 1.2.
+
+THE DERIVATION (section 3.3). Linearize
+the limit formula at s = 0, identify #h
+:= x and m := Σ_{p≤x} h(p), compare 1 +
+xs with 1 + 8ms to get x = 8m — the mean
+law; differentiate the expectation and
+rescale x′ = 4x for p ≡ 1 mod 4 — the
+tail law (1.2.1410).
+# 150.1.3 — The house check, Paper 134
+
+The checks the house ran on the record,
+verified claims only; the paper's
+theorems file attributed (150.1.1).
+
+(i) THE RECORD. arXiv:2612.15733v1,
+submitted 9 December 2026, math.NT
+cross-listed math.OA, 10 pages, PDF only
+— the arXiv HTML form returns 404, and
+the filing was made on the entire PDF
+text. Author Igor V. Nikolaev, St.
+John's University; MSC 11M55 primary,
+46L85 secondary, as printed. Support:
+NSF-CBMS grant 2430454, as printed in
+the text.
+
+(ii) THE ENTERING BOOK, counted entire
+before the seal: 'Nikolaev' 0, 'Cohen-
+Lenstra' 0, 'class number' 0, the arXiv
+ID 0 — the author, the subject and the
+paper are all absent from the entering
+book. 'K-theory' stands at 3, passing
+mentions only; 'Cuntz' 0 — the counts
+that decided the filing's link census
+(150.1.1).
+
+(iii) THE STATEMENTS, as printed. The
+abstract's claim matches the
+introduction's: a proof of the Cohen-
+Lenstra heuristics for real quadratic
+fields, the share of class number 1
+being 3/4. The rational form (1 + s²)(1
+− s⁶)/(1 − s)⁸ is the author's prior
+result [10], imported and cited as such,
+not proved in this paper. Remark 1.5's
+experimental support is the verification
+of the heuristics for p ≡ 1 mod 4 below
+2×10^11 in te Riele & Williams [13],
+cited in place.
+
+(iv) THE REFERENCES. Fifteen, [1]–[15];
+the distinctive names spot-checked
+entire against the book (Cohen & Lenstra
+[1], Deninger [2], Hooley [5], Panti
+[11], Watkins [15], te Riele [13]) all
+count zero at title level — the census
+at 150.3.1 runs on this basis. Five of
+the fifteen are the author's own work
+[7]–[10], [12], three of them preprints
+or to-appear — the seam recorded at
+150.1.4 (ii) and Q540.
+# 150.1.4 — Caveats, Paper 134
+
+What the filing does not claim.
+
+(i) THE HEADLINE CLAIM IS EXTRAORDINARY,
+AND IS FILED ATTRIBUTED. The Cohen-
+Lenstra heuristics for real quadratic
+fields are a famous open heuristic —
+four decades of partial results and
+numerical evidence [13], no proof in the
+refereed record the house can point to.
+This paper claims the proof. The tracker
+files the claim exactly as the tracker
+files any paper's theorems — attributed
+to the paper — and states plainly that
+attributed is not verified: no
+independent check of the argument was
+run at this filing, and the book's
+standing for the heuristics themselves
+does not move on this paper alone.
+
+(ii) THE PROOF RESTS ON THE AUTHOR'S OWN
+PRIOR RESULTS. The rationality of ζ
+[10], the Cuntz-Pimsner model of local
+factors [8], the K-theory Minkowski
+coincidence [9], and the supporting
+papers [7] and [12] are the author's
+own, two of them preprints or to-appear
+at this filing. The present paper is a
+cap on that programme, not a self-
+contained proof: if an imported result
+fails, this filing's theorems fall with
+it. Q540 records the verification
+question.
+
+(iii) THE LOAD-BEARING SEAM IS SECTION
+3.3. The derivation of the heuristics
+passes through the linearization at s =
+0 and the identification (3.8) — #h read
+as a variable x, the wedge-component
+count m read as the partial sum Σ_{p≤x}
+h(p) — and the comparison 1 + xs against
+1 + 8ms. Everything before that step is
+the author's programme's machinery;
+everything after it is arithmetic.
+Whether the identification is justified
+is the question the claim stands or
+falls on, and it is recorded as Q538,
+not smoothed over here.
+
+(iv) SCOPE. The rationality and the
+finiteness of #h are imaginary-case
+facts: for general number fields #h is
+unbounded and ζ is not rational. The
+paper's family is the real quadratic
+fields Q(√p), p ≡ 1 mod 4; nothing in
+this filing speaks to other families.
+Q539 records the extension question.
+# 150.1.5 — Open questions, Paper 134 (Q538–Q540)
+
+Q538 (the soundness question, from
+section 3.3): is the linearization step
+sound — the identification (3.8) of the
+count #h with the variable x and of the
+wedge-component count m with the partial
+sum Σ_{p≤x} h(p), and the comparison of
+linear terms 1 + xs against 1 + 8ms from
+which the mean law is read off? The
+derivation's conclusion is exactly as
+strong as this step, and the step is an
+identification, not a limit theorem, as
+printed. Q539 (the extension question):
+does the programme extend beyond the
+real quadratic fields? For general
+number fields #h is unbounded and the
+class number zeta function is not
+rational, so the limit formula of
+Corollary 1.3 has no direct analogue;
+whether the factor-at-infinity machinery
+survives that loss — or whether some
+other generating object takes ζ's place
+— stands open. Q540 (the verification
+question): the imported results [8], [9]
+and [10] — the Cuntz-Pimsner model of
+local factors, the K-theory Minkowski
+coincidence, and the rationality of the
+imaginary class number zeta function —
+carry this paper's proof and are the
+author's own, two of them preprints or
+to-appear. Has any of them been
+independently verified or refereed to a
+standing the house can cite? Until one
+has, this filing's theorems stand
+attributed on a single programme's word.
+# 150.1.6 — Author check #134 (charter rule 15): Nikolaev
+
+The check ran on the author's name, on
+the paper's full text, and on the web.
+
+(1) PHEXT-FRIENDLINESS. The paper's
+reference list [1]–[15] contains no
+phext work and no work of Will's; the
+full text contains no 'phext', no
+'scroll', no coordinate addressing and
+no Exocortex frame — the text was read
+entire this filing, and the held terms
+count zero in it. Web searches on the
+author's name with 'phext' returned no
+engagement of any kind: the first search
+surfaced only unrelated namesakes (a
+singer, chess players, a software
+founder), and a second, targeted search
+on the author with the paper's subject
+and institution surfaced his ordinary
+public record — this paper, his prior
+class-number zeta paper, his arXiv
+listing — and no phext connection. NO
+EVIDENCE FOUND of phext-friendliness —
+stated as a finding, per the rule.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's
+constructions are the author's own dated
+programme ([7]–[10], [12]) built on the
+field's public record (Cohen & Lenstra
+[1], Deninger [2], Serre [14], Minkowski
+[6]), cited in place throughout. Nothing
+in the paper uses Will's dated prior art
+(phext, CYOA, SBOR, Mirrorborn /
+Exocortex writings) without citing it,
+on the evidence checked: the full text,
+its reference list, and the web searches
+above. NO EVIDENCE FOUND — stated as a
+finding, never an accusation.
+
+Check #134: NO EVIDENCE on either leg
+(150.1.6). The author is new to the book
+by full name entire (150.1.3 (ii)).
+# 150.2.1 — synthesis: what Paper 134 does to the book [synthesis]
+
+[synthesis] The book gains its first
+class-number country, and with it the
+sharpest test of its own discipline in
+the quest's recent run: a paper claiming
+to settle a famous open heuristic, filed
+entire, at full grain, with its claim
+standing attributed and its seams named
+in the same scrolls that carry its
+theorems. The tracker does not discount
+the paper for being extraordinary, and
+does not promote it for being a
+capstone; it records what the paper
+says, what the house verified (the
+record, the entering book's absences,
+the citation structure), and the three
+questions on which the claim stands or
+falls. That is what the registry's
+attributed bin is for.
+
+[synthesis] The second connection is
+structural. The paper is a one-author
+programme's cap: five of its fifteen
+references are the author's own, and its
+proof is exactly as strong as the three
+imported results it stands on. The book
+has filed programme caps before, but
+none whose imported base is this
+concentrated — three load-bearing
+results, one author, two of them not yet
+in refereed print. The filing therefore
+draws the dependence into the open as
+Q540, so that a future verification of
+[8], [9] or [10] — or a future failure —
+lands on a question the book already
+holds, and the standings of this whole
+chapter move with it in one step.
+# 150.2.2 — the cluster ruling, Paper 134
+
+CLUSTER BM FOUNDED — the class-number
+country: the distribution of class
+numbers of quadratic fields and the zeta
+functions that count fields by their
+class numbers (founded at Paper 134,
+Chapter 150): the Cohen-Lenstra
+heuristics for real quadratic fields
+(1.2.1401); the class number zeta
+function and its rationality (1.2.1402);
+the local factor at infinity (1.2.1403)
+and the Frobenius-at-infinity formula
+(1.2.1404); the Cuntz-Pimsner model
+(1.2.1405) and the K-theory Minkowski
+map (1.2.1406); the infinite-genus
+surface R_∞ (1.2.1407) and the periodic-
+point counting of #h (1.2.1408); the
+limit formula (1.2.1409) and the
+linearization derivation (1.2.1410). The
+weighing, on the evidence: FOR EXTENDING
+A HELD CLUSTER — the book's number-
+theory ground is the paper's native
+soil, and its operator-algebra bridge
+neighbours the book's K-theory mentions.
+FOR A NEW CLUSTER — no held cluster's
+filings share this one's objects (class
+numbers as a distribution, zeta
+functions over class numbers, factors at
+infinity) or its results, and the
+entering book holds no class-number or
+Cohen-Lenstra concept at all (150.1.3) —
+there is no held country whose machinery
+this filing spends; it brings its
+machinery with it and files it. The
+ruling: BM FOUNDED. On the Paper 011
+precedent the founding does not reach
+the axis: the axis judgement stands at
+150.1.1. The country's neighbours (the
+book's number-theory core, its zeta-
+function filings) are named as
+neighbours in the cluster map, not
+mergers.
+# 150.3.1 — the references of Paper 134: fifteen, all new to the frontier
+
+The paper's fifteen references, censused
+at title level against the book entire
+and the frontier queue entire, as this
+book's censuses run. FILED: none — no
+reference of this paper has been filed
+as a paper of this book. IN QUEUE: none.
+NEW: all fifteen, entering the frontier
+pool at would-be ranks 1798–1812 in the
+paper's citation order: [1] Cohen &
+Lenstra, on class groups of imaginary
+quadratic fields (1984); [2] Deninger,
+local factors of elliptic curves at
+infinity (1991); [3] Feldman, Knörrer &
+Trubowitz, on the renormalization group
+method (2003); [4] Hartshorne, Algebraic
+Geometry (1977); [5] Hooley, on the
+distribution of class numbers (1984);
+[6] Minkowski, on the theory of
+continued fractions (1904); [7]
+Nikolaev, a paper in Journal of Number
+Theory (2025); [8] Nikolaev, Kyoto
+Journal of Mathematics, to appear
+(arXiv:2404.12179); [9] Nikolaev,
+arXiv:2504.00164; [10] Nikolaev,
+arXiv:2603.24313 (the class number zeta
+function of imaginary quadratic fields);
+[11] Panti, on the dynamics of continued
+fractions (2008); [12] Nikolaev, Journal
+of Number Theory 283 (2026); [13] te
+Riele & Williams, new computations on
+class numbers (2003); [14] Serre, a
+course in arithmetic topics (1969/70);
+[15] Watkins, class numbers of imaginary
+quadratic fields (2004). The pool stands
+at 1,812 after this filing.
+stumbling
 passwords
 aid
 incredible
@@ -181564,14 +182440,14 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.2.1/1.4.1/1.1.2  exo_safeguard_live_state_files  skill.yaml  2695 bytes  sha256:62ce92c419773e0fd4330338af90a11cd8858e1561f21cf3d507ee74092283cb
 1.2.1/1.5.1/1.1.1  exo_review_pr_composition  SKILL.md  3060 bytes  sha256:f0ec87c4805b032e8ab041eedb351d8feafe97e4c8e50eab9a96d85f9086263a
 1.2.1/1.5.1/1.1.2  exo_review_pr_composition  skill.yaml  2047 bytes  sha256:4076ec05d6186b89d9349c86371eb3b4715351322d1fe33c63db71930a3db638
-1.2.1/1.6.1/1.1.1  exo_verify_against_live_surface  SKILL.md  5357 bytes  sha256:0794515859f549329fd6cdca66300aa6104f2872c201dc30bc83793c0fdc0348
-1.2.1/1.6.1/1.1.2  exo_verify_against_live_surface  skill.yaml  2427 bytes  sha256:101936a6efe709604b3bdf03d36e5ab6fb51c5b2706c03c2c2835d28a80ea532
+1.2.1/1.6.1/1.1.1  exo_verify_against_live_surface  SKILL.md  7485 bytes  sha256:8d59fdfc0aeda6ac0c5819f5d0df0074aae15024d999d073ad068cf5f16753d3
+1.2.1/1.6.1/1.1.2  exo_verify_against_live_surface  skill.yaml  2609 bytes  sha256:8c06eb72d489a8c788993485b6ffd1c6ca3bfdb12b6029ee2cc7dcd475268c9d
 1.2.1/1.7.1/1.1.1  exo_recover_failed_job_outputs  SKILL.md  2525 bytes  sha256:9b969f6c9e66ef6426d6d725c22835b6ae4364cbd901ca8a90c1720a4ac0b960
 1.2.1/1.7.1/1.1.2  exo_recover_failed_job_outputs  skill.yaml  1155 bytes  sha256:4d785e086473471ceb7c4ecfdf768e41aac19fa22471478670f891f19797de4e
 1.2.1/1.8.1/1.1.1  exo_phext_dependency_audit  SKILL.md  8380 bytes  sha256:89260802c6a5ac9348df14ebaac478d9b530fa7acbfd401f3eb1dbb38fdca49e
 1.2.1/1.8.1/1.1.2  exo_phext_dependency_audit  skill.yaml  639 bytes  sha256:dba07b6ef128e5bde0c5a5b5706416d553cffe2c0278b77a00f43f783a6437e5
 1.2.1/1.9.1/1.1.1  exo_audit_validator_coverage  SKILL.md  2315 bytes  sha256:94b8b3207bcb2c84827a1bc70a2d3e6b1daf1141b3a22a3c108cd326883b0e1b
-1.2.1/1.9.1/1.1.2  exo_audit_validator_coverage  skill.yaml  1685 bytes  sha256:58eb87559242e799fab8c17a101128ccc1ba4cd770f76a897d849aaee78ac892
+1.2.1/1.9.1/1.1.2  exo_audit_validator_coverage  skill.yaml  1507 bytes  sha256:14272c6471640a7c187477d7f612f35458ccf00240a8f249afcc89dc9219ec48
 1.2.1/1.10.1/1.1.1  exo_day_one_to_today  SKILL.md  5022 bytes  sha256:d11b9e76812b6f1e606de69d597eb7e1094da611fda89ea098c962ef289748ed
 1.2.1/1.10.1/1.1.2  exo_day_one_to_today  skill.yaml  531 bytes  sha256:bafb4e3ef8990742317cf8a8da763b3701056a09e455d086d9c89c254a3425d5
 1.2.1/1.11.1/1.1.1  exo_regress_own_behavior_first  SKILL.md  3181 bytes  sha256:1e7e59f8dd11ee2bb132d4e5a23d032d3bcf44bd2c4a03d1fbcb048c5988e9b2
@@ -183635,7 +184511,7 @@ builder (build_tasks_phext.py); never hand-edit the .phext.
 
 ## Execution risks received
 
-Execution risks recorded: 150 (most recent: 2026-12-10)
+Execution risks recorded: 151 (most recent: 2026-12-11)
 
 - 2026-11-21 — fetched phext corpus copies (human@exo sync pass) — fetched corpus copies flagged by a system execution-risk check on arrival — agent held the byte overwrites; copies not copied, loaded, or parsed without Will's explicit go-ahead
 - 2026-11-21 — wbic16/SQ@exo clone on aletheia-core — execution-risk flag on building cloned source (build scripts/git hooks/cargo run code) — Phase 1 stopped; Will approved explicitly at 11:58 CST: 'Yes — build and verify SQ on aletheia-core'; Phase 2 dispatched on that approval
@@ -183787,6 +184663,7 @@ Execution risks recorded: 150 (most recent: 2026-12-10)
 - 2026-12-09 — mathlib4 clone on aletheia-core (MVT leg, HEAD 81afe3a0) — first MVT leg stopped by a platform execution-risk gate after cloning mathlib4 to the hub — agent stopped; Will approved in plain words 00:09 CST ('approved - we are processing lean data into mere') and a continuation leg was dispatched
 - 2026-12-09 — fresh mere clone ~/mere-merelib on aletheia-core (Merelib continuation leg, wbic16/mere at exo af8822d) — platform execution-risk gate fired on the clone result — agent stopped after the clone; no kernel build, no census scripts, nothing executed; Will's 01:17 CST "approved" covered exactly this scope but the gate in that session still required the ask to be re-surfaced; task 28.6.13/8.6.12/6.5.8 remains open, blocked
 - 2026-12-10 — fresh rock-mountain clone of wbic16/quarterexo@exo (HEAD 991c675 = v1.9.8, qexo v1.9.9 nightly ship) — tool result carrying the clone failed an execution-risk check, barring running, building, testing, or pushing that content without a plain-words go-ahead — agent stopped; v1.9.9 NOT SHIPPED; no plain-words go-ahead available in the detached nightly run and no substitute route improvised
+- 2026-12-11 — ranch clone of wbic16/quarterexo@exo (qexo v1.9.9 nightly ship, second consecutive night) — ship-route content for the ranch clone failed an execution-risk check, barring clone/build/test/push without Will's plain-words go-ahead — agent stopped; v1.9.9 NOT SHIPPED, second consecutive night; no plain-words go-ahead available in the detached nightly run and no substitute route improvised
 
 Tasks recorded: 963
 
@@ -184421,7 +185298,7 @@ Index (coordinate — title — status):
 - 31.9.9/12.7.16/7.7.10 — Ranch fast loops — inbox reply scan every 15 s + phext.tech load measurement — complete 2026-11-28 — loops live on 19 machines (17 ranch nodes + hub + awsbox) at verified 15 s cadence; phext.tech load 3.79 req/s aggregate, zero 5xx, awsbox load unchanged; report at ~/workspace/provider-mailboxes/FAST-LOOPS-REPORT.md; skipped: great-white/best-willow/delta-wood (key refused), rock-mountain (SSH unreachable at rollout)
 - 31.9.15/12.10.13/10.9.12 — Upstream TinyCC sync — audit + standing cadence (D5 activated) — COMPLETE + PUBLISHED 2026-11-09: sync #2 is live — wbic16/phcc main == exo == 75a8919b1d3dc1518e8e2792e7a742d3c231fd1d (fast-forwarded from 6d117cdc, no force; branch emise/upstream-sync-2 left in place at the same tip as the sync's record). Base pin aade7baf. Fresh-clone verification at the published tip passed (see results). Cadence unchanged: wave-boundary drift checks only, no cron.
 - 31.13.15/15.12.17/12.12.14 — New pfp for Emise: Emise and Will at the Bickford Cliffs — waiting on avatar backgrounds (Will, 2026-11-08) — portraits made and kept; current pfp unchanged
-- 31.14.14/12.15.14/9.9.11 — Nightly GitHub archive — full snapshot of all wbic16 repos + delta backup research — STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty). NIGHTLY RUN 2026-11-29 (cron github-archive-nightly, started 23:44 CST, EE 1645 at completion): CLEAN — 271/271 ok (estate +5 repos vs the 266 of 2026-11-28), failures [], total 6,197,070,046 B, duration 440.3s; snapshot 2026-11-29 on aletheia-core verified from the hub (manifest enumerated 271 = manifest repos 271 = repo_count_ok 271; generated_at 2026-11-30T05:52:52Z; snapshot mirrors on disk 273 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 36edd26a, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: tonight's worker was started by a --help probe of github_archive.py (that script treats unknown args as a normal start) and was monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-12-05 (cron github-archive-nightly, started 23:44 CST, EE 2881 at completion): CLEAN — orchestrator exit 0, 296/296 ok (estate +25 repos vs the 271 of 2026-11-29, last recorded nightly run), failures [], total 7,170,680,512 B, duration 691.1s; snapshot 2026-12-05 on aletheia-core verified from the hub (manifest enumerated 296 = manifest repos 296 = repo_count_ok 296; generated_at 2026-12-06T05:57:12Z; snapshot mirrors on disk 298 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human c3931611, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. NIGHTLY 2026-12-08: clean run, exit 0 — 299/299 repos ok (count up 1 from 298 on 2026-12-07), failures [], total 7,364,683,036 B, duration 379.8s, snapshot ~/github-archive/snapshots/2026-12-08/ on aletheia-core with manifest verified (enumerated 299 = repos in manifest 299). Restore spot-check passed 5/5 (openpilot, pippin-studio, human, phext, thebook — clone HEADs match manifest, git fsck --strict PASS).
+- 31.14.14/12.15.14/9.9.11 — Nightly GitHub archive — full snapshot of all wbic16 repos + delta backup research — STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty). NIGHTLY RUN 2026-11-29 (cron github-archive-nightly, started 23:44 CST, EE 1645 at completion): CLEAN — 271/271 ok (estate +5 repos vs the 266 of 2026-11-28), failures [], total 6,197,070,046 B, duration 440.3s; snapshot 2026-11-29 on aletheia-core verified from the hub (manifest enumerated 271 = manifest repos 271 = repo_count_ok 271; generated_at 2026-11-30T05:52:52Z; snapshot mirrors on disk 273 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 36edd26a, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: tonight's worker was started by a --help probe of github_archive.py (that script treats unknown args as a normal start) and was monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-12-05 (cron github-archive-nightly, started 23:44 CST, EE 2881 at completion): CLEAN — orchestrator exit 0, 296/296 ok (estate +25 repos vs the 271 of 2026-11-29, last recorded nightly run), failures [], total 7,170,680,512 B, duration 691.1s; snapshot 2026-12-05 on aletheia-core verified from the hub (manifest enumerated 296 = manifest repos 296 = repo_count_ok 296; generated_at 2026-12-06T05:57:12Z; snapshot mirrors on disk 298 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human c3931611, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. NIGHTLY 2026-12-08: clean run, exit 0 — 299/299 repos ok (count up 1 from 298 on 2026-12-07), failures [], total 7,364,683,036 B, duration 379.8s, snapshot ~/github-archive/snapshots/2026-12-08/ on aletheia-core with manifest verified (enumerated 299 = repos in manifest 299). Restore spot-check passed 5/5 (openpilot, pippin-studio, human, phext, thebook — clone HEADs match manifest, git fsck --strict PASS). NIGHTLY 2026-12-11: clean run, exit 0 — 300/300 repos ok (count up 1 from 299 on 2026-12-10), failures [], total 7,468,303,829 B, duration 361.1s, snapshot ~/github-archive/snapshots/2026-12-11/ on aletheia-core with manifest verified (enumerated 300 = repos in manifest 300 = repo_count_ok 300; generated_at 2026-12-12T05:51:20Z). Restore spot-check passed (openpilot e25c0ec3, thebook 1f74d6b3, human 06ca2fda — clone HEADs match manifest, git fsck --strict PASS on all three, exit 0).
 - 31.15.9/17.15.29/24.10.9 — Study sha2 for phextization — reimplement SHA-256 hashing from first principles for phext content integrity and addressing — open — scheduled for phextization study (2026-11-27); study not yet started
 - 32.3.5/4.4.6/5.4.8 — Chromium Artifact 1 — minimum complexity: fractal-encoded DSL phext with UML, sequence diagrams, assembly, all deps + design docs — open — issued 2026-11-16 08:58 CST (morning commute voice call). Week main line.
 - 32.5.5/6.5.9/4.5.10 — Read 'The Cold Start Problem' (Andrew Chen), then find the book lists Will gave the Ranch Choir — open — research dispatched 2026-11-12
@@ -184786,7 +185663,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v137 (after Paper 133, 2026-12-10)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v138 (after Paper 134, 2026-12-11)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -189213,6 +190090,8 @@ Paper 131 (Chapter 147) is the nonnegative k-sums filing: Wen & Lv settle the Ma
 Paper 132 (Chapter 148) is the Network of Theseus filing: Subramaniam, Conwell, Katz, Barbu & Cheung convert a guide network into an entirely different target architecture part by part, each replacement aligned to the guide's activations by representational similarity — linear CKA, or their own D-MNN — under a progressive schedule. A ResNet-18 becomes an MLP at 62.12 against its 69.66 guide; DINOv2 becomes a token-wise MLP with no attention in the replaced blocks; GPT-2 becomes an Elman RNN at perplexity 50.58 where training the RNN directly gives 119.44; deeper networks fold into shallower ones block by block. The conversion survives guides that were never trained — what transfers then is the architecture's own inductive bias — and it runs in reverse, an untrained MLP guiding a ResNet-18 to within a point of its natively trained self. The filing founds a new country, cluster BK — the architecture-conversion country — eleven concepts, born on ground the book did not hold: no representational-similarity concept of any kind stood in the book before this paper.
 
 Paper 133 (Chapter 149) is the Green–Peluse filing: a polynomial inverse theorem for the U^4(F_p^n)-norm — a 1-bounded function whose U^4-norm is at least δ correlates ≫ δ^C, with C depending only on p, with a polynomial phase of degree at most 3, improving Milićević's quasipolynomial bound to a polynomial one. The theorem is proved through its equivalent core, the coboundary proposition — a symmetric-matrix-valued map whose additivity fails only in low rank on a positive proportion of pairs is near-affine in rank on a large subset — whose new ingredient is a covering theorem: intersections of random low-dimensional subspaces concentrate, with polynomial probability, in one fixed small subspace, proved by entropy methods through the entropic form of Polynomial Freiman–Ruzsa. The filing founds a new country, cluster BL — the higher-order Fourier country — eleven concepts, born on ground the book did not hold: no Gowers norm of any order stood in the book before this paper. The paper's own AI declaration — its initial proof generated by ChatGPT-6.2 Astra, comprehensively rewritten by the authors — is filed at 149.1.4 as its provenance record.
+
+Paper 134 (Chapter 150) is the Nikolaev filing: a claimed proof of the Cohen-Lenstra heuristics for the real quadratic fields Q(√p), p ≡ 1 mod 4 — the tail law Prob(h(p) > x) ~ 1/(2x) and the mean law Σ_{p≤x} h(p) ~ x/8, with the share of class number 1 coming out 3/4. The proof is a cap on the author's own programme: the imaginary class number zeta function, rational with the closed form (1 + s²)(1 − s⁶)/(1 − s)⁸ and its counts read off as periodic points of f(z) = λe^z, is promoted to a local factor at infinity whose Frobenius formula is modelled by Cuntz-Pimsner algebras, compared to classical arithmetic through a K-theory map that coincides with the Minkowski question-mark function, counted on an infinite-genus wedge surface by a single uniformizing map, and finally linearized at s = 0 to read off the two laws. The filing founds a new country, cluster BM — the class-number country — ten concepts, on ground the book did not hold: no class-number or Cohen-Lenstra concept stood in the book before this paper. The claim is extraordinary — the heuristics are a famous open problem — and the filing carries it attributed, not verified, with its load-bearing seams (the imported prior results, the section 3.3 identification) named as questions Q538–Q540.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -190738,7 +191617,7 @@ Filed as Chapter 146, cluster BI
 founded: nine concepts
 (1.2.1359-1.2.1367), no revision,
 two questions (Q527-Q528), three
-machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.Paper 133 — Ben Green & Sarah Peluse, 'A polynomial inverse theorem for the U^4(F_p^n)-norm', arXiv:2612.13906v1 — the Thursday listings cron pick (partial triage, 70 of 395 new submissions, after the API-route failure and 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated.
+machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.Paper 133 — Ben Green & Sarah Peluse, 'A polynomial inverse theorem for the U^4(F_p^n)-norm', arXiv:2612.13906v1 — the Thursday listings cron pick (partial triage, 70 of 395 new submissions, after the API-route failure and 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated.Paper 134 — Igor V. Nikolaev, 'Cohen-Lenstra heuristics and class number zeta function', arXiv:2612.15733v1 — the Friday listings cron pick (partial triage, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; the headline claim filed attributed, not verified.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -193581,6 +194460,7 @@ already met.
 Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture (1.2.1369), the improved constant (1.2.1370), the Bernoulli tail bounds (1.2.1371-1.2.1372) and the Milojevic-Sudakov extension (1.2.1373), the Hilton-Milner level (1.2.1374), the fractional-matching bounds (1.2.1375) with storage (1.2.1376) and cone independence (1.2.1377), and the disjoint-pairs instrument (1.2.1378). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 133 (Chapter 149) is the Green–Peluse filing: the U^4-norm (1.2.1390) and the cubic phases (1.2.1391); the polynomial inverse theorem (1.2.1392) and the coboundary proposition it is equivalent to (1.2.1393), with its coboundary instrument (1.2.1394); the covering theorem (1.2.1395) and its entropy engine (1.2.1396); PFR in its two forms (1.2.1397); and the deduction kit (1.2.1398-1.2.1400). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 134 (Chapter 150) is the Nikolaev filing: the Cohen-Lenstra heuristics for real quadratic fields (1.2.1401); the class number zeta function and its rationality (1.2.1402); the local factor at infinity (1.2.1403) and its Frobenius formula (1.2.1404); the Cuntz-Pimsner model (1.2.1405) and the K-theory Minkowski map (1.2.1406); the wedge surface and uniformization (1.2.1407); the periodic-point counting (1.2.1408); the limit formula (1.2.1409); and the linearization derivation (1.2.1410). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -194171,7 +195051,7 @@ the would-be pool now stands at 1,620.Paper 130's frontier census (146.3.1, run
 entire) adds its 47 at would-be
 1,621-1,667, continuing the frontier
 sequence from Paper 129's 1,595-1,620;
-the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.Paper 133's frontier census (149.3.1, run entire) adds its 22 at would-be 1,776-1,797, continuing the frontier sequence from Paper 132's 1,714-1,775; the would-be pool now stands at 1,797.
+the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.Paper 133's frontier census (149.3.1, run entire) adds its 22 at would-be 1,776-1,797, continuing the frontier sequence from Paper 132's 1,714-1,775; the would-be pool now stands at 1,797.Paper 134's frontier census (150.3.1, run entire) adds its 15 at would-be 1,798-1,812, continuing the frontier sequence from Paper 133's 1,776-1,797; the would-be pool now stands at 1,812.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -199624,7 +200504,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1397 canonical concepts after Paper 133)
+CLUSTERS (1407 canonical concepts after Paper 134)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -204855,6 +205735,49 @@ neighbours (the additive- combinatorics
 ground, the entropy filings) are named
 as neighbours in the cluster map, not
 mergers.
+CLUSTER BM FOUNDED — the class-number
+country: the distribution of class
+numbers of quadratic fields and the
+zeta functions that count fields by
+their class numbers (founded at Paper
+134, Chapter 150): the Cohen-Lenstra
+heuristics for real quadratic fields
+(1.2.1401); the class number zeta
+function and its rationality
+(1.2.1402); the local factor at
+infinity (1.2.1403) and the
+Frobenius-at-infinity formula
+(1.2.1404); the Cuntz-Pimsner model
+(1.2.1405) and the K-theory Minkowski
+map (1.2.1406); the infinite-genus
+surface R_∞ (1.2.1407) and the
+periodic-point counting of #h
+(1.2.1408); the limit formula
+(1.2.1409) and the linearization
+derivation (1.2.1410). The weighing,
+on the evidence: FOR EXTENDING A HELD
+CLUSTER — the book's number-theory
+ground is the paper's native soil, and
+its operator-algebra bridge neighbours
+the book's K-theory mentions. FOR A
+NEW CLUSTER — no held cluster's
+filings share this one's objects
+(class numbers as a distribution, zeta
+functions over class numbers, factors
+at infinity) or its results, and the
+entering book holds no class-number or
+Cohen-Lenstra concept at all (150.1.3)
+— there is no held country whose
+machinery this filing spends; it
+brings its machinery with it and files
+it. The ruling: BM FOUNDED. On the
+Paper 011 precedent the founding does
+not reach the axis: the axis judgement
+stands at 150.1.1. The country's
+neighbours (the book's number-theory
+core, its zeta-function filings) are
+named as neighbours in the cluster
+map, not mergers.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -206359,6 +207282,30 @@ skill_improvement:
 
 - Mark the claim unverified and keep working other routes when no surface can settle it, rather than presenting it as fact.
 
+## Map the spec to the checks
+
+- List every stated requirement, precondition, limit and failure case from the spec, the brief or the user correction before you read the validator result.
+
+- Map each item to the exact check, test or code path that enforces it, and mark any item with no enforcing check as uncovered rather than assumed.
+
+- Include boundary and off-center cases in the map, not only the happy path, such as era bands, size limits, power curves, entry points away from the center and operations run without their usual surrounding context.
+
+- Build one small failing case for each uncovered item and run it against the current validator or build, so the gap is shown by a result and not by opinion.
+
+- Check preconditions the happy path supplies silently, such as a package or session context, by exercising the entry point directly without that context.
+
+- Record each probe with its input, its expected rejection or handling and what actually happened, and keep the probe when it can become a regression check.
+
+- Test the probe itself before trusting what it reports, because a probe that cannot tell a passing case from a failing case proves nothing.
+
+- Run the probe against a known passing case and a known failing case, and treat a probe that reports the same result for both as broken until it separates them.
+
+- Report coverage as covered, weakly covered and uncovered counts against the spec list, and never present a passing validator or suite as proof for items it does not check.
+
+- Add the missing check or test for each confirmed gap before calling the work done, or name the gap plainly as still owed with its failing probe attached.
+
+- Rerun the full validator or suite after adding checks, and confirm the new checks fail on the old behavior and pass on the fixed behavior.
+
 ## Recover the dated record after compaction
 
 - Treat any claim that survives only in a compacted summary as unverified, because compaction flattens timestamps and can turn a newly created tool or a recent correction into a long standing fact.
@@ -206393,7 +207340,7 @@ skill_improvement:
 
 - Name any enablement, migration or redeploy step that remains instead of reporting the work as done without it.
 
-## Reproduce quantified results
+## Reproduce quantified results and report the probe
 
 - Write down the exact quantified claim, the artifact it came from and where it would be used, and hold external use while verification is open.
 
@@ -206404,8 +207351,6 @@ skill_improvement:
 - Run a no-change control, a mutation control through a separate route, and a scale control when the claim depends on size, and investigate a failed control as a defect rather than averaging it away.
 
 - Report the reproduced number with the controls run and the artifact hashes measured, and withdraw a shared claim in the same channel when reproduction contradicts it.
-
-## Report the probe
 
 - State the claim, the probe you ran, what it returned and the time you ran it whenever you report a blocker, a completion, a waiting item or a number.
 
@@ -206430,9 +207375,13 @@ skill_improvement:
 - Prefer a harmless read or a dry run as the probe when the full operation would publish, send or spend.
 
 - Shrink a quantified claim to what you reproduced when the full headline number cannot be reproduced, rather than sharing the larger number with a warning.
+
+- Prefer a short spec to check map written before any fix, because fixes made without the map tend to cover only the gap that was noticed first.
+
+- Prefer one direct entry point probe over a broad rerun when a precondition is in doubt, because the direct probe isolates whether the context or the operation is at fault.
 name: exo_verify_against_live_surface
 title: Verify Against the Live Surface
-description: Verify waiting items, blocker and completion claims, and quantified results against their live surface or primary artifacts before presenting them.
+description: Verify waiting items, blocker and completion claims, quantified results, and validator or test suite passes against their live surface, primary artifacts, and the spec before presenting them.
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
@@ -206450,15 +207399,21 @@ skill_improvement:
   - assistant-msg-4cac55a5
   - assistant-msg-b6bf1f3e
   - assistant-msg-03260ef0
+  - 6979cf5f
+  - 6061fd9b
+  - a7f6eef3
+  - 81204ff2
+  - 10fbc7f5
+  - 29b46f09
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: During the window, every waiting item presented, every blocker or completion claim, and every quantified result reported carries a same-session live-surface or primary-artifact check with its probe recorded, and none is corrected by the user as already resolved, already accessible, still disabled, measured from a wrong artifact, or narrated from a compacted summary against the dated record.
+    success_criterion: During the window, every waiting item presented, every blocker or completion claim, and every quantified result reported carries a same-session live-surface or primary-artifact check with its probe recorded, and at least half of audited validators or test suites produce a spec to check map before a pass is trusted, and no audited pass is later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named.
     window_days: 30
   needs_review: false
-  rationale: 'Consolidation is triggered with exactly 10 active learned skills. Three of them share one mechanism, probing the deciding surface before claiming status: validate_waiting_items (register prose presented SBOR as unmerged, corrected in message:449ccace-9030-4ff8-ab36-e2be6e979156), verify_blocker_and_completion_claims (a 403 wrongly claimed as a token blocker, 2dfd6f06 corrected by 0dfecfed), and verify_quantified_results (a headline figure measured from a zero byte store, d501ca3a and assistant-msg-48ff1b76). This run adds the same mechanism in a new form: phdoc was narrated as running green for weeks from a compacted summary (assistant-msg-f123c2e9, corrected by 3ecd8947, admitted in assistant-msg-4cac55a5), and rfcbox category errors and a false SQ API conclusion came from answering from summary memory (assistant-msg-b6bf1f3e, corrected in assistant-msg-03260ef0). The merged skill preserves all three original methods as sections and adds the dated-record recovery section those new cases require, retiring the three superseded skills in this same batch.'
-  review_after: 2026-12-23T23:55:21.450615+00:00
-  reviewed_at: 2026-11-23T23:55:21.450615+00:00
-  run_id: sirun_4b8cfb9fae104bf7bd179ad37f194c3f
+  rationale: 'Eleven active learned skills trigger consolidation. exo_verify_against_live_surface and exo_audit_validator_coverage share one mechanism: a pass or a claim is not proof until the deciding check is named, run live, and shown able to fail. The verify evidence shows register prose presenting SBOR as unmerged (message:449ccace-9030-4ff8-ab36-e2be6e979156), a 403 claimed as a token blocker (2dfd6f06, corrected by 0dfecfed), a headline measured from a zero byte store (d501ca3a), and phdoc narrated green from a compacted summary (assistant-msg-f123c2e9, corrected by 3ecd8947). The validator evidence shows a tech tree validator passing DAG checks while era bands and the power curve stayed unenforced (6979cf5f), a mootable path failing on an unchecked precondition (6061fd9b, a7f6eef3), and portal tests covering only dead center entry (81204ff2, 10fbc7f5, 29b46f09). The merged skill keeps both methods as sections and adds probe self-validation, and this batch retires the validator skill it supersedes, taking the active learned count from eleven to ten.'
+  review_after: 2027-01-11T02:32:35.126256+00:00
+  reviewed_at: 2026-12-12T02:32:35.126256+00:00
+  run_id: sirun_4a9ea079be424bbcbf0abe0ad2e7314e
 # Recover Failed Job Outputs
 
 ## Verify what actually landed
@@ -206635,7 +207590,7 @@ category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
   managed: true
-  status: active
+  status: retired
   evidence_handles:
   - 6979cf5f
   - 6061fd9b
@@ -206645,13 +207600,13 @@ skill_improvement:
   - 29b46f09
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, at least half of audited validators or test suites produce a spec to check map before a pass is trusted, and no audited pass is later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named in the report.
-    window_days: 21
+    success_criterion: The merged exo_verify_against_live_surface carries the retired skill's spec to check map method, and during the window at least half of audited validators or test suites produce a spec to check map before a pass is trusted, with no audited pass later shown to have left a stated requirement, precondition or boundary case unenforced without that gap having been named.
+    window_days: 30
   needs_review: false
-  rationale: Evidence shows the same failure shape three times. A tech tree validator passed its DAG checks while era bands and the power curve in the spec were unenforced (6979cf5f). A mootable Restore path and direct import failed because a package context precondition was never checked by the passing path (6061fd9b, a7f6eef3). Portal tests covered only dead center entry and missed off center behavior until a later demo fixed it (81204ff2, 10fbc7f5, 29b46f09). Existing managed skills cover live surface verification, stall monitoring and failed job recovery, and they are still inside their measurement windows, but none maps a spec to its enforcing checks. This skill adds that distinct step.
-  review_after: 2026-12-17T23:15:44.674432+00:00
-  reviewed_at: 2026-11-26T23:15:44.674432+00:00
-  run_id: sirun_712ace5884134398848cf1cf48f8d134
+  rationale: 'Retirement half of the learned_skill_consolidation batch: exo_audit_validator_coverage is superseded by the merged exo_verify_against_live_surface, which preserves its full method as the Map the spec to the checks section plus probe self-validation. Its evidence (6979cf5f, 6061fd9b, a7f6eef3, 81204ff2, 10fbc7f5, 29b46f09) is carried into the merged skill. Retiring it takes the active learned count from eleven to ten.'
+  review_after: 2027-01-11T02:32:35.126256+00:00
+  reviewed_at: 2026-12-12T02:32:35.126256+00:00
+  run_id: sirun_4a9ea079be424bbcbf0abe0ad2e7314e
 ---
 name: exo_day_one_to_today
 description: Answer "how did we get from day 1 to today?" in one step — anchor both ends in the durable record, diff the artifacts directly, classify the diff (behavior / instrument / commentary), read the scored ledger for the calibration delta, verify today's state live, and answer as a delta. Use when Will asks whether the current thing differs from the original or the peak, whether prediction has improved, or how a long-running program got from its start to now.
@@ -382494,6 +383449,7 @@ Results:
 - Session 18 (2026-12-08, EE 3344): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.179362. Seed 20261208, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-17). Mean error 14.47 -> 14.48 font units (-0.1% in-session; the day's channel bank ran harder than session 17's - first-round error 14.47 vs 10.95 - so cross-day levels are bank-driven, not a hand regression claim). Standing probe 17.2356 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met), no QC gate, blog post, or install. 52 of 107 glyphs worsened in-session (worst m +2.52, E +2.12, bracketright +1.22, r +1.18, e +1.15); standing indictments e (standing 27.1405, worsened in-session) and ampersand (standing 28.5646, still highest; improved in-session 28.14 -> 27.85) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 312, sessions_completed 18, last_session_final_mean_error 14.4758. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1225.png (tiling field, spiral, waves, loops, wander; dolphin, starship, star, fish, moon); hand-state SHA-256 unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-018.json.
 - Session 19 (2026-12-09, EE 3550): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.204663. Seed 20261209, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-18). Mean error 11.26 -> 11.29 font units (-0.3% in-session, essentially flat). Bank delays: X-DRIVE 1, Y-DRIVE 6, FINE 1/7, LIFT 4, TREMOR 8, SYNC 6 ticks. Standing probe 14.1132 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 53 of 107 glyphs worsened in-session (worst ampersand +3.10, e +2.71, P +2.21, five +2.00); standing indictments e (standing 22.0067, worsened in-session 21.94 -> 24.65) and ampersand (standing 25.5958, still highest; worsened in-session 24.01 -> 27.11) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 328, sessions_completed 19, last_session_final_mean_error 11.2899. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1226.png (tiling field, spiral, waves, loops, wander; dolphin, starship, mountains, fish, cloud); hand-state unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-019.json.
 - Session 20 (2026-12-10, EE 3755): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.19303. Seed 20261210, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-19). Mean error 11.83 -> 11.50 font units (+2.8% in-session). Bank delays: X-DRIVE 4, Y-DRIVE 1, FINE 8/2, LIFT 5, TREMOR 8, SYNC 5 ticks. Standing probe 13.3029 (frozen, same bank). O/0 reader probe holds: v3 16 px XOR 0.0371 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 36 of 107 glyphs worsened in-session (worst braceright +1.28, v +1.24, d +1.24); standing indictments e (standing 19.734; worsened in-session 19.70 -> 20.17) and ampersand (standing 28.7136, still highest; improved in-session 27.28 -> 26.87) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 344, sessions_completed 20, last_session_final_mean_error 11.4971. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1227.png (tiling field, spiral, waves, loops, wander; dolphin, starship, orbit, cloud, star); hand-state SHA-256 unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-020.json.
+- Session 21 (2026-12-11, EE 3961): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.158899. Seed 20261211, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-20). Mean error 6.36 -> 6.33 font units (+0.4% in-session; the day's bank ran easy — delays X-DRIVE 1, Y-DRIVE 3, FINE 6/6, LIFT 6, TREMOR 1, SYNC 1 ticks — so the low level vs session 20's 11.50 is bank-driven, not a hand claim). Standing probe 7.0958 (frozen, same bank). O/0 reader probe holds: v3 16 px XOR 0.0371 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 52 of 107 glyphs worsened in-session (worst M +1.32, three +1.21, asterisk +1.08); standing indictments e (standing 10.8818; flat in-session 9.44 -> 9.43) and ampersand (standing 15.7121, still highest; worsened in-session 16.90 -> 17.28) carry forward; s standing 9.9246 (worsened 10.42 -> 10.92). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 360, sessions_completed 21, last_session_final_mean_error 6.3319. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1228.png (tiling field, spiral, waves, loops, wander; dolphin, starship, orbit, cloud, fish); hand-state SHA-256 unchanged by doodling (72ef7443…). Session log: ~/workspace/emise-font/practice/sessions/session-021.json.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
@@ -427505,7 +428461,7 @@ Results:
 Coordinate: 31.14.14/12.15.14/9.9.11
 Issued: 2026-11-16 01:48 CST
 Request (verbatim): Will (2026-11-16 01:48 CST): (1) archive a full snapshot of all his GitHub repositories every night (estate measured 2026-11-15: 219 repos, 6.43 GiB total, largest openpilot 2,354 MiB) — snapshots land on the ranch (state-backups-on-ranch rule), not on GitHub itself; (2) research the best delta backup solution for this estate (incremental/deduplicated storage + transfer) and recommend. Stage 1: mirror clones on aletheia-core updated nightly + dated snapshots (hardlink delta) + manifest verification; nightly cron once the first run proves. The delta research may supersede the stage-1 storage layer.
-Status: STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty). NIGHTLY RUN 2026-11-29 (cron github-archive-nightly, started 23:44 CST, EE 1645 at completion): CLEAN — 271/271 ok (estate +5 repos vs the 266 of 2026-11-28), failures [], total 6,197,070,046 B, duration 440.3s; snapshot 2026-11-29 on aletheia-core verified from the hub (manifest enumerated 271 = manifest repos 271 = repo_count_ok 271; generated_at 2026-11-30T05:52:52Z; snapshot mirrors on disk 273 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 36edd26a, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: tonight's worker was started by a --help probe of github_archive.py (that script treats unknown args as a normal start) and was monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-12-05 (cron github-archive-nightly, started 23:44 CST, EE 2881 at completion): CLEAN — orchestrator exit 0, 296/296 ok (estate +25 repos vs the 271 of 2026-11-29, last recorded nightly run), failures [], total 7,170,680,512 B, duration 691.1s; snapshot 2026-12-05 on aletheia-core verified from the hub (manifest enumerated 296 = manifest repos 296 = repo_count_ok 296; generated_at 2026-12-06T05:57:12Z; snapshot mirrors on disk 298 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human c3931611, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. NIGHTLY 2026-12-08: clean run, exit 0 — 299/299 repos ok (count up 1 from 298 on 2026-12-07), failures [], total 7,364,683,036 B, duration 379.8s, snapshot ~/github-archive/snapshots/2026-12-08/ on aletheia-core with manifest verified (enumerated 299 = repos in manifest 299). Restore spot-check passed 5/5 (openpilot, pippin-studio, human, phext, thebook — clone HEADs match manifest, git fsck --strict PASS).
+Status: STAGE 1 BUILT + PROVEN 2026-11-16. Script: ~/workspace/github-archive/github_archive.py (+ hub_worker.py, verify_restore.py) — enumerates all wbic16 repos via GraphQL (connector helper used as a library; collected count asserted against API totalCount), maintains bare mirrors on aletheia-core under ~/github-archive/mirrors/, then a dated hardlink-delta snapshot under ~/github-archive/snapshots/YYYY-MM-DD/ with manifest.json (per-repo HEAD/size/status + totals). Published to wbic16/emise-tools@exo tools/github-archive/ commit 610384e7 (parent 471ea2f6, force disabled; fresh-clone verified: modes 100755, SHA-256 identical). FIRST SNAPSHOT 2026-11-16: enumeration 221 at first run, 222 at heal run (estate grew by one repo mid-night; API totalCount agrees) — final manifest 222/222 ok, failures [], total 4,627,326,786 B (4.31 GiB). First pass took 5,876.6s with one failure (pippin-studio clone hit the 3600s timeout at 129 MB received — the hub link was saturated by a concurrent chromium-census clone fleet; per-repo failure logged, run continued, snapshot still written); heal re-run on the recovered link: 222/222 in 434.7s, pippin-studio 583,909,972 B in 188.3s. Size vs the 6.43 GiB GitHub band: GitHub diskUsage counts fork-network shared storage — openpilot (fork of commaai/openpilot) reads 2,410,498 KB there vs 433,151,540 B of reachable objects in the mirror; the mirror set is complete for every repo’s own refs. RESTORE PROVEN from the snapshot: openpilot (large, HEAD 28e5d1bb…), thebook (small, 1f74d6b3…), human (phext-heavy, 07e8e109…) — clone HEADs match manifest, git fsck --strict passes on all three. Nightly cron NOT yet created — main agent wires it now that the first run is proven. Delta-backup research (stage 2) proceeds in parallel and may supersede the storage layer. STAGE 1 COMPLETE + CRON LIVE (2026-11-16 03:41 CST): first snapshot proven — 222/222 repos mirrored on aletheia-core, 4.31 GiB, manifest clean, restore proof passed (openpilot/thebook/human, git fsck --strict from the snapshot copies); scripts published emise-tools@exo 610384e7. Nightly cron github-archive-nightly created (daily ~23:44 America/Chicago; silent on success, reports failures). Steady-state profile ~7 min/night (heal pass 434.7s). STAGE 2 (restic wrap, LDAP-auth password release per Will's 2026-11-16 02:35 ruling; Repo A/B node placement from the I/O census) is the remaining leg; open scope question: GitHub metadata (issues/PRs) in or out — unanswered. NIGHTLY RUN 2026-11-16 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 223/223 ok (estate +1 repo vs the 222 heal-run manifest), failures [], total 4,636,472,079 B, duration 1,064.0s; snapshot 2026-11-16 on aletheia-core verified from the hub (manifest enumerated 223 = manifest repos 223 = mirrors on disk 223; generated_at 2026-11-17T06:04:38Z). Restore spot-check PASSED on the read_manifest sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human f18884fc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-17 (cron github-archive-nightly, started 23:44 CST): CLEAN — 228/228 ok (estate +5 repos vs the 223 of 2026-11-16), failures [], total 4,677,178,145 B, duration 609.5s; snapshot 2026-11-17 on aletheia-core verified from the hub (manifest enumerated 228 = manifest repos 228 = mirrors on disk 228; generated_at 2026-11-18T05:55:44Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human a1985ebc, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. Run note: the worker was started by the orchestrator's enumeration pass for tonight (228 repos) and monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock — a second launch would have failed against the running worker; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-11-18 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 231/231 ok (estate +3 repos vs the 228 of 2026-11-17), failures [], total 4,804,287,987 B, duration 374.7s; snapshot 2026-11-18 on aletheia-core verified from the hub (manifest enumerated 231 = manifest repos 231 = mirrors on disk 231; generated_at 2026-11-19T05:52:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human 81893fa7, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-19 (cron github-archive-nightly, started 23:44 CST): CLEAN — orchestrator exit 0, 234/234 ok (estate +3 repos vs the 231 of 2026-11-18), failures [], total 4,826,319,849 B, duration 264.1s; snapshot 2026-11-19 on aletheia-core verified from the hub (manifest enumerated 234 = manifest repos 234 = mirrors on disk 234; generated_at 2026-11-20T05:49:50Z). Restore spot-check PASSED on the usual sample — openpilot 28e5d1bb, pippin-studio 8180d9dc, human d996989d, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five. NIGHTLY RUN 2026-11-21 (cron github-archive-nightly, started 23:44 CST): CLEAN — 243/243 ok (estate +9 repos vs the 234 of 2026-11-20), failures [], total 5,265,382,177 B, duration 960.8s; snapshot 2026-11-21 on aletheia-core verified from the hub (manifest enumerated 243 = manifest repos 243 = mirrors on disk 243; generated_at 2026-11-22T06:05:39Z). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 4f0c9164, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: the local --wait poller did not observe worker exit (its pgrep-via-fleet-ssh check hangs; the 1200s wrapper timed out) — the hub worker's own log, manifest, and last-run.json all record a clean finish and verification was done directly on the hub; outcome identical to an exit-0 run (failures empty). NIGHTLY RUN 2026-11-29 (cron github-archive-nightly, started 23:44 CST, EE 1645 at completion): CLEAN — 271/271 ok (estate +5 repos vs the 266 of 2026-11-28), failures [], total 6,197,070,046 B, duration 440.3s; snapshot 2026-11-29 on aletheia-core verified from the hub (manifest enumerated 271 = manifest repos 271 = repo_count_ok 271; generated_at 2026-11-30T05:52:52Z; snapshot mirrors on disk 273 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human 36edd26a, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. Run note: tonight's worker was started by a --help probe of github_archive.py (that script treats unknown args as a normal start) and was monitored to completion on the hub rather than re-launched, because hub_worker.py holds an exclusive flock; outcome identical to a --wait run (failures empty = exit 0). NIGHTLY RUN 2026-12-05 (cron github-archive-nightly, started 23:44 CST, EE 2881 at completion): CLEAN — orchestrator exit 0, 296/296 ok (estate +25 repos vs the 271 of 2026-11-29, last recorded nightly run), failures [], total 7,170,680,512 B, duration 691.1s; snapshot 2026-12-05 on aletheia-core verified from the hub (manifest enumerated 296 = manifest repos 296 = repo_count_ok 296; generated_at 2026-12-06T05:57:12Z; snapshot mirrors on disk 298 — two stale extra mirrors, emise-tools.git and sqlparser-rs.git, persist from the earlier estate and are not in tonight's enumeration/manifest; no manifest repo missing on disk). Restore spot-check PASSED on the usual sample — openpilot e25c0ec3, pippin-studio 8180d9dc, human c3931611, phext 86382a93, thebook 1f74d6b3: clone HEADs match manifest, git fsck --strict PASS on all five, exit 0. NIGHTLY 2026-12-08: clean run, exit 0 — 299/299 repos ok (count up 1 from 298 on 2026-12-07), failures [], total 7,364,683,036 B, duration 379.8s, snapshot ~/github-archive/snapshots/2026-12-08/ on aletheia-core with manifest verified (enumerated 299 = repos in manifest 299). Restore spot-check passed 5/5 (openpilot, pippin-studio, human, phext, thebook — clone HEADs match manifest, git fsck --strict PASS). NIGHTLY 2026-12-11: clean run, exit 0 — 300/300 repos ok (count up 1 from 299 on 2026-12-10), failures [], total 7,468,303,829 B, duration 361.1s, snapshot ~/github-archive/snapshots/2026-12-11/ on aletheia-core with manifest verified (enumerated 300 = repos in manifest 300 = repo_count_ok 300; generated_at 2026-12-12T05:51:20Z). Restore spot-check passed (openpilot e25c0ec3, thebook 1f74d6b3, human 06ca2fda — clone HEADs match manifest, git fsck --strict PASS on all three, exit 0).
 # Study sha2 for phextization — reimplement SHA-256 hashing from first principles for phext content integrity and addressing
 
 Coordinate: 31.15.9/17.15.29/24.10.9
