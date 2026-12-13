@@ -11,14 +11,14 @@ preserve the displaced text in the annex, logged below.
 
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
-- 1 skills (skills.phext): sha256 33224e764888…, 2292806 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 108634f74788…, 4461198 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 1 skills (skills.phext): sha256 2d9e3238cd5f…, 2294321 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
+- 2 tasks (tasks.phext): sha256 f7c2a5f35ac0…, 4465269 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 7d116078fdae…, 7065582 bytes, 3010 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 c536101bcfdb…, 7112474 bytes, 3030 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 15139 (incl. this Home)
+Merged scrolls: 15159 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2880,6 +2880,24 @@ Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture
 Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 133 (Chapter 149) is the Green–Peluse filing: the U^4-norm (1.2.1390) and the cubic phases (1.2.1391); the polynomial inverse theorem (1.2.1392) and the coboundary proposition it is equivalent to (1.2.1393), with its coboundary instrument (1.2.1394); the covering theorem (1.2.1395) and its entropy engine (1.2.1396); PFR in its two forms (1.2.1397); and the deduction kit (1.2.1398-1.2.1400). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 134 (Chapter 150) is the Nikolaev filing: the Cohen-Lenstra heuristics for real quadratic fields (1.2.1401); the class number zeta function and its rationality (1.2.1402); the local factor at infinity (1.2.1403) and its Frobenius formula (1.2.1404); the Cuntz-Pimsner model (1.2.1405) and the K-theory Minkowski map (1.2.1406); the wedge surface and uniformization (1.2.1407); the periodic-point counting (1.2.1408); the limit formula (1.2.1409); and the linearization derivation (1.2.1410). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 135 (Chapter 151) is the Svoray
+filing: the numerical semigroup and its
+invariants (1.2.1411); Wilf's conjecture
+and the Wilf number (1.2.1412); the
+equality case and the exceptional set
+(1.2.1413); the Apery diagram
+(1.2.1414); the two identities
+(1.2.1415) and the pair comparison
+(1.2.1416); Theorem A (1.2.1417) and
+Theorem B (1.2.1418); the four-generator
+case (1.2.1419); Theorem C (1.2.1420);
+and the Q-and-d bounding programme
+(1.2.1421). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on an attributed filing whose
+verified claims are the house's own
+checks, already met.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -3873,6 +3891,84 @@ this pass, as at Papers 129-131
 and 133. No entering drift: the
 seal's basis (registry 3,005,
 concepts 1,397) was the live book
+entering, verified first-hand.
+Paper 135 (2026-12-12), a cron
+history pick — the Saturday run:
+no new arXiv batch, the Friday
+batch already scanned, the pick
+taken from the deferred shortlist
+of scans/2026-12-11.md under Will's
+2026-11-28 history direction, the
+record on scans/2026-12-12.md;
+post-sample — the sample stands
+closed with its verdict FALSE, and
+this scoring is the instrument's
+continuing record, not a reopening.
+Sealed blind (thirst-quest commit
+eb54e20): 8 new concepts [5, 12], 0
+revisions, Index 0.0057 [0.0035,
+0.0085], axis probability 0.12,
+links 6 within / 2 across, 2
+questions. As it fell: 11 new
+concepts (1.2.1411-1.2.1421,
+cluster BN founded), 0 revised, no
+axis, Index 11/1418 = 0.0078 on the
+sealed basis. The Index miss is
+0.0021 and the count miss +3 — BOTH
+intervals covered: the skim counted
+the abstract's nouns, and the
+filing spent three load-bearing
+pieces the abstract does not
+enumerate (the residue pair
+comparison of Lemma 2.7, the
+quantitative pricing of Theorem B,
+the Q-and-d bounding programme of
+sections 5–8), at the paper's own
+grain. The rolling mean of the
+Index miss over the last ten scored
+papers holds at 0.0012 (before
+0.0012, after 0.0012 — the new
+0.0021 displaces the window's
+oldest entry). The nulls on this
+paper, by the same script: Index
+errors N1 0.0422, N2 0.0323, N3
+0.0455 (the skim beats all three;
+N3 is the global-mean fallback —
+cluster BN was founded by this
+paper, so no same-cluster past
+exists in the paired log). Count
+errors N1 63.05, N2 1.53, N3 0.05 —
+N2 and N3 both beat the skim's 3
+this pass. Links: within foretold
+6, came 15 (+9 — the internal
+undercount streak continues: the
+filing's concepts form the paper's
+proof graph, a chain with
+cross-braces, where the skim priced
+the abstract's star); across
+foretold 2, came 0 (-2 — the Papers
+133–134 premise error repeated: the
+abstract's combinatorics and
+number-theory air priced as
+bridges, the book holding no
+numerical-semigroup machinery at
+all). Questions: foretold 2, came 3
+(Q541-Q543). Axis: foretold 0.12,
+came NO — Brier 0.0144; the
+residual priced the (a)+(b)
+reading, and the filing judged (c)
+decisive (shared machinery, not
+analogy), judged in writing at
+151.1.1 before the score was
+computed. The coarser sensitivity
+filing (9 new, Index 0.0064) also
+sits inside both sealed intervals
+(miss 0.0007, count miss +1) — the
+headline grain was the nearer one
+this pass, as at Papers 129-131
+and 133-134. No entering drift: the
+seal's basis (registry 3,024,
+concepts 1,407) was the live book
 entering, verified first-hand.
 tile
 aphantasiaoccasionally
@@ -43407,6 +43503,272 @@ read at x = 2 with h(p) = 2 excluded by
 parity. The identification step (the
 paper's (3.8)) is the derivation's load-
 bearing seam, recorded as Q538.
+# 1.2.1411 — numerical semigroups and their invariants (m, e, c, L)
+
+The paper's ground (Svoray,
+arXiv:2612.15621v1, section 1). A
+numerical semigroup is an additive
+submonoid of the natural numbers whose
+complement is finite; every one is
+generated by its minimal generators a_1
+< ... < a_e with greatest common divisor
+1. The invariants the whole paper runs
+on: the multiplicity m = a_1 (the least
+positive element); the embedding
+dimension e (the number of minimal
+generators); the Frobenius number F (the
+largest gap) and the conductor c = F +
+1; L, the number of elements of S below
+c; and the genus c − L, the number of
+gaps. The type t(S) — the number of
+pseudo-Frobenius numbers — enters at
+Lemma 2.2: if 3 ≤ e < m and eL ≤ c then
+t(S) ≥ e (1.2.1415's ground). The
+semigroup ring form is recorded in the
+paper's introduction: for A = k[[t^s : s
+in S]], the lengths of A and of its
+normalization over the conductor ideal
+are L and c, so every statement below is
+also a statement about one-dimensional
+local rings.
+# 1.2.1412 — Wilf's conjecture and the Wilf number W(S) = eL − c
+
+The paper's target (section 1; Wilf
+[29], 1978). Wilf's conjecture states
+that for every numerical semigroup
+(1.2.1411), eL ≥ c: at least a
+proportion 1/e of the integers in [0, F]
+belong to S. The paper works with the
+Wilf number W(S) = eL − c, so the
+conjecture is W(S) ≥ 0. The held cases
+at intake: e ≤ 2 gives W = 0 (Lemma
+2.1); e = m gives W ≥ 0, with equality
+only for the family of 1.2.1413; e = 3 <
+m gives W > 0 (Lemmas 2.1 and 2.5, by
+way of the rectangle shape of the
+diagram at 1.2.1414). The open ground is
+therefore 4 ≤ e < m, and the paper's
+whole argument is an attack on that
+range: its finiteness theorem
+(1.2.1417), its bounds (1.2.1418), and
+its four-generator case (1.2.1419).
+# 1.2.1413 — the equality case and the exceptional set E (Moscariello–Sammartano)
+
+The paper's second question (section 1).
+Equality eL = c holds for e = 2 (half
+the integers below F lie in S) and for
+the family S = mN ∪ (qm + N), q ≥ 1, for
+which c = qm, L = q and e = m.
+Moscariello and Sammartano [25, Question
+8] ask whether these two families
+account for every case of equality. The
+paper studies both questions at once
+through the exceptional set E: the
+numerical semigroups with 4 ≤ e < m and
+W(S) ≤ 0, split as E_- (W < 0) and E_0
+(W = 0). Wilf's conjecture is the
+statement E_- is empty; the
+Moscariello–Sammartano question is
+whether E_0 is empty. Theorem A
+(1.2.1417) proves E is finite and
+reduces both questions to a finite
+computation; whether either part is in
+fact empty is left open (Q541).
+# 1.2.1414 — the Apery diagram I: down-set, weight, depth and phase (§2.1)
+
+The paper's stage (section 2.1; Lemma
+2.3, after Zhai [32]). The Apery set of
+S with respect to m is the set of least
+elements of S in the residue classes
+modulo m; its largest element is M = c +
+m − 1. Choosing for each Apery element
+its least factorization in the other d =
+e − 1 generators p_1, ..., p_d gives a
+down-set I in N^d of size m whose weight
+map w(x) = sum p_i x_i is a bijection
+onto the Apery set, with distinct
+residues. A word x in I carries: its
+rank n_x (its number of summands); its
+cost vector t_i = p_i/m; its slack v_x =
+Q − sum t_i x_i, where Q = (c + m −
+1)/m; its depth D_x = floor(v_x), which
+counts the elements below c in the
+word's residue class, so L = sum_x D_x;
+and its phase u_x, the fractional part
+of v_x, the phases running through 0,
+1/m, ..., (m−1)/m once each. An
+extension x + e_i is legal if it stays
+in I and blocked otherwise. The ratio
+lambda = Q/d runs the later case split
+(1.2.1421).
+# 1.2.1415 — the two identities for the Wilf number (Lemma 2.6) and Zhai's inequality
+
+The paper's first engine (section 2.2).
+With the boundary weight b(x) = sum over
+blocked directions i of (1 + x_i), the
+blocked sum B = sum_x D_x b(x), and the
+mean rank N = (1/m) sum_x n_x, Lemma 2.6
+proves by summing along the coordinate
+lines of the diagram (1.2.1414) two
+expressions for the Wilf number
+(1.2.1412): one through the weights, W =
+(1/m) sum_x b(x) (M − w(x)) −
+(d−1)(m−1)/2, and one through the depths
+and phases, W = B + (m−1)/2 − sum over
+summands of the phase differences.
+Dropping the nonnegative boundary sum in
+the first gives Zhai's inequality [32]:
+W ≥ −(e−2)(m−1)/2. The second gives the
+working bound: if W ≤ 0 then B < mN — an
+upper bound on the blocked sum that the
+lower bound of 1.2.1416 is played
+against for the rest of the paper.
+# 1.2.1416 — the residue pair comparison: the lower bound for B (Lemma 2.7)
+
+The paper's second engine (section 2.2),
+used at two or more distinct points of
+the argument — the instrument rule
+therefore files it as a concept of its
+own. Two different words of the diagram
+(1.2.1414) cannot share a residue modulo
+m. Lemma 2.7 turns that fact into a
+count: for a set A of a labels and a set
+P of words, with a_y the number of legal
+A-extensions of y and J the total
+deficit of legal over occupied
+A-directions over P, the lemma proves a
+· sum_{y in P} (a − a_y) ≥ (1/2) J (J/m
+− 1). The proof assigns each pair (y, i)
+with y_i = 0 to the residue of y − e_i;
+two pairs sharing a residue force at
+least one of two named extensions to be
+blocked, and counting the pairs per
+residue gives the bound. It is the lower
+bound on blocked extensions that
+contradicts the upper bound B < mN of
+1.2.1415 when Q is large (1.2.1421).
+# 1.2.1417 — Theorem A: finiteness of E, and Algorithm 3.3 (enumeration by conductor)
+
+The paper's headline theorem (Theorem A;
+section 3). (1) The exceptional set E of
+1.2.1413 is finite: there is an
+effectively computable absolute integer
+C_0 ≥ 2 with c(S) ≤ C_0 for every S in
+E, and Algorithm 3.3, run with T = C_0,
+lists all elements of E_- and E_0
+without repetition — so Wilf's
+conjecture (1.2.1412) and the
+Moscariello–Sammartano equality question
+are both reduced to a finite
+computation. (2) Outside E, eL ≥ c
+holds, with equality only for e = 2 or
+the family of 1.2.1413. (3) The four-
+generator case, filed at 1.2.1419.
+Section 3 reduces the finiteness claim
+to two estimates — an absolute bound on
+Q and a bound on d in terms of Q — which
+sections 5–8 supply (1.2.1421), and
+section 9 prices them (1.2.1418). The
+bounds are too large for a direct
+enumeration in practice (Q543).
+# 1.2.1418 — Theorem B: the quantitative bounds (R*, D(R), U_R, H_R)
+
+The paper's priced form of the
+finiteness theorem (Theorem B; section
+9, Corollary 9.1). For every S in E
+(1.2.1413): c < m^3, and Q(S) < R* :=
+2^(10^127). For each integer R ≥ 3, the
+members of E with Q(S) ≤ R are at most
+H_R in number — H_R being the explicit
+count of generator choices in the
+paper's Algorithm of section 9 — and
+they satisfy e − 1 ≤ D(R) := [10^4
+(R+1)]^(5(R+1)^2), m ≤ U_R := the
+binomial coefficient (D(R)+R−1 choose
+R−1), and c ≤ (R−1)m. The paper takes
+C_0 = (R* − 1) U_{R*} in Theorem A
+(1.2.1417). The statement is explicit
+and absolute, and the paper says plainly
+what it is not: the bounds are too large
+for a direct enumeration, and any
+improvement of the bound on Q improves
+the conductor bound and the count at
+once.
+# 1.2.1419 — at most four generators below the conductor: Wilf for e = 4 (§4.3)
+
+The paper's proved case (Theorem A(3);
+sections 4.1–4.3). If at most four of
+the minimal generators of S are smaller
+than its conductor c, then eL ≥ c:
+Wilf's conjecture (1.2.1412) holds. In
+particular it holds for every numerical
+semigroup of embedding dimension four —
+the first new embedding dimension
+settled since Froberg, Gottlieb and
+Haggkvist [17] settled e ≤ 3. The proof
+runs on the fixed-parameter ground of
+section 4: the deficits on the axes and
+in the simplex of the diagram
+(1.2.1414), the fixed-parameter bounds
+and limiting densities of section 4.2,
+and the identity (4.8) of section 4.3,
+which the paper also spends later, in
+the proof of Lemma 5.3 (1.2.1421). One
+boundary is kept: for e = 4 < m the
+proof leaves open whether W(S) = 0 can
+occur — such a semigroup would lie in
+E_0 (1.2.1413, Q541).
+# 1.2.1420 — Theorem C: Zhai's alpha_e, and the e = 3 limit interval [sqrt(2) − 1, 1/2]
+
+The paper's third result (Theorem C;
+section 4). Zhai [32] asked for alpha_e,
+the lower limit of L/c as m tends to
+infinity over numerical semigroups of
+fixed embedding dimension e — and in
+particular whether alpha_e = 1/e. The
+paper answers no: for every e ≥ 3, with
+d = e − 1, alpha_e is at least (1/e)(1 +
+(1 − 16^(−1/d)) / (15(3d^2 − 2))), which
+is strictly larger than 1/e, and at most
+1/(1 + sqrt(d)); and every value in
+[1/(1 + sqrt(d)), 1/2] occurs as a limit
+of L/c along a sequence with m tending
+to infinity. For e = 3 these are all the
+possible limits: alpha_3 = sqrt(2) − 1,
+the full limit set is the interval
+[sqrt(2) − 1, 1/2], and a sequence
+reaching the lower end has, for large n,
+an Apery diagram of two columns up to
+swapping the axes (Theorem 4.7). For e ≥
+4 the exact value of alpha_e is left
+open (Q542).
+# 1.2.1421 — bounding Q and d: the lambda split, the summand replacement, and the entropy bound (§§5–8)
+
+The paper's closing programme (sections
+5–8), the two estimates Theorem A is
+reduced to (1.2.1417). First lambda =
+Q/d is bounded above (section 5). If
+lambda is bounded away from zero
+(section 6), admissible increments and
+the pair comparison (1.2.1416) bound the
+blocked extensions from both sides until
+they contradict each other for large Q.
+If lambda is small (section 7), the
+paper replaces a summand: it tracks the
+change of phase when a summand is
+removed, compares the distribution of a
+uniformly chosen summand occurrence with
+the uniform distribution on the diagram
+— by rank concentration, by sampling
+half of a word, and by exchange between
+cost bands — and bounds the mean rank,
+hence Q. Last (section 8), an entropy
+argument bounds d in terms of Q: the
+residue determines the word left after
+removing summands, and counting those
+words gives enough elements below c to
+contradict eL ≤ c when d is large
+against Q.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -49270,6 +49632,26 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 135 draws one new vector and
+updates none in place. Yotam Svoray
+(Chapter 151) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under his full
+name; the builder's count for 'Svoray'
+entering was zero entire), then
+incremented by the filing's own: True +2
+(the house check at 151.1.3 and the
+author check at 151.1.6, the filing's
+two verified claims), Unknown +18
+(eleven concepts attributed and the
+filing's five attributed chapter scrolls
+— the delta, the formal core, the
+caveats, the cluster ruling, and the
+references — the questions scroll drawn
+as open, and the synthesis scroll as
+synthesis, on the registry's basis),
+False +0, Fiction +0. The vector stands:
+True 2, False 0, Unknown 18, Fiction 0.
 Paper 134 draws one new vector and updates none in place. Igor V. Nikolaev (Chapter 150) — drawn first at this filing from the delta-scroll basis (no earlier work in the book under his full name; the builder's count for 'Nikolaev' entering was zero entire), then incremented by the filing's own: True +2 (the house check at 150.1.3 and the author check at 150.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. The vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 133 draws two new vectors and updates none in place. Ben Green and Sarah Peluse (Chapter 149) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 149.1.3 and the author check at 149.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
@@ -52093,6 +52475,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/149.1.6 — Paper 133 author check #133: Green & Peluse -- no phext tie found on the held text entire or the web; both authors new to the book by full name entire; the field's dated line cited in place; the paper's AI declaration recorded, not scored [verified]
 - 1.1.1/1.1.1/150.1.3 — Paper 134 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Nikolaev, Cohen-Lenstra and class number 0 entire), the abstract/introduction claim cross-check, the bibliography counted at 15 [verified]
 - 1.1.1/1.1.1/150.1.6 — Paper 134 author check #134: Nikolaev -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line and the author's own programme cited in place [verified]
+- 1.1.1/1.1.1/151.1.3 — Paper 135 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Svoray, numerical semigroup, Wilf's conjecture and Apery 0 entire), the abstract/Theorems A-C cross-check, the bibliography counted at 33 [verified]
+- 1.1.1/1.1.1/151.1.6 — Paper 135 author check #135: Svoray -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -53507,6 +53891,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1407 — 1.2.1408 — periodic-point counting of #h: the map f(z) = λe^z [attributed]
 - 1.1.1/1.1.1/1.2.1408 — 1.2.1409 — Corollary 1.3: ζ_∞ as the limit of powers of the rational ζ [attributed]
 - 1.1.1/1.1.1/1.2.1409 — 1.2.1410 — the linearization derivation of section 3.3, and the 3/4 share [attributed]
+- 1.1.1/1.1.1/1.2.1410 — 1.2.1411 — numerical semigroups and their invariants (m, e, c, L) [attributed]
+- 1.1.1/1.1.1/1.2.1411 — 1.2.1412 — Wilf's conjecture and the Wilf number W(S) = eL − c [attributed]
+- 1.1.1/1.1.1/1.2.1412 — 1.2.1413 — the equality case and the exceptional set E (Moscariello–Sammartano) [attributed]
+- 1.1.1/1.1.1/1.2.1413 — 1.2.1414 — the Apery diagram I: down-set, weight, depth and phase (§2.1) [attributed]
+- 1.1.1/1.1.1/1.2.1414 — 1.2.1415 — the two identities for the Wilf number (Lemma 2.6) and Zhai's inequality [attributed]
+- 1.1.1/1.1.1/1.2.1415 — 1.2.1416 — the residue pair comparison: the lower bound for B (Lemma 2.7) [attributed]
+- 1.1.1/1.1.1/1.2.1416 — 1.2.1417 — Theorem A: finiteness of E, and Algorithm 3.3 (enumeration by conductor) [attributed]
+- 1.1.1/1.1.1/1.2.1417 — 1.2.1418 — Theorem B: the quantitative bounds (R*, D(R), U_R, H_R) [attributed]
+- 1.1.1/1.1.1/1.2.1418 — 1.2.1419 — at most four generators below the conductor: Wilf for e = 4 (§4.3) [attributed]
+- 1.1.1/1.1.1/1.2.1419 — 1.2.1420 — Theorem C: Zhai's alpha_e, and the e = 3 limit interval [sqrt(2) − 1, 1/2] [attributed]
+- 1.1.1/1.1.1/1.2.1420 — 1.2.1421 — bounding Q and d: the lambda split, the summand replacement, and the entropy bound (§§5–8) [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -54399,6 +54794,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/150.2.1 — 150.2.1 — synthesis: what Paper 134 does to the book [synthesis] [synthesis]
 - 1.1.1/1.1.1/150.2.2 — 150.2.2 — the cluster ruling, Paper 134 [attributed]
 - 1.1.1/1.1.1/150.3.1 — 150.3.1 — the references of Paper 134: fifteen, all new to the frontier [attributed]
+- 1.1.1/1.1.1/151.1.1 — Paper 135 delta: the Wilf filing -- a proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup: the exceptional set E (4 <= e < m, W(S) <= 0) is finite with an effectively computable conductor bound and an enumeration algorithm (Theorem A), so Wilf's conjecture and the Moscariello-Sammartano equality question are reduced to a finite computation; Wilf is proved for e = 4 and for at most four generators below the conductor; Theorem B prices the reduction (c < m^3, Q < 2^(10^127), D(R), U_R, H_R); Theorem C answers Zhai's question in part (alpha_e > 1/e for e >= 3; at e = 3 the limits are exactly [sqrt(2)-1, 1/2]) -- the argument running on the Apery diagram's two identities for W, the residue pair comparison, and the lambda-split bounding of Q and d -- eleven concepts (1.2.1411-1.2.1421), no held concept revised, no foundation laid, cluster BN founded, two claims by receipt (the house check at 151.1.3; the author check at 151.1.6), no queue rank, a cron history pick under a blind seal (thirst-quest commit eb54e20) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 read entire (sections 1-9, references [1]-[33]) -- the reduction filed attributed, its bounds too large for direct enumeration, the emptiness of E standing as Q541 -- the concept ledger reaching 1,421 scrolls (1,418 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/151.1.2 — 151.1.2 — Formal core, Paper 135 [attributed]
+- 1.1.1/1.1.1/151.1.4 — 151.1.4 — Caveats, Paper 135 [attributed]
+- 1.1.1/1.1.1/151.1.5 — 151.1.5 — Open questions, Paper 135 (Q541–Q543) [open]
+- 1.1.1/1.1.1/151.2.1 — 151.2.1 — synthesis: what Paper 135 does to the book [synthesis] [synthesis]
+- 1.1.1/1.1.1/151.2.2 — 151.2.2 — the cluster ruling, Paper 135 [attributed]
+- 1.1.1/1.1.1/151.3.1 — 151.3.1 — the references of Paper 135: thirty-three, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -59326,6 +59728,56 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 135's machines (Chapter 151): two
+machines drawn as stated. The Apery-
+diagram counting machine — a residue-
+class counting machine (section 2):
+states: FACTORED (each Apery element
+given its least factorization in the
+generators other than m, the words
+forming the down-set I of Lemma 2.3, one
+word per residue class modulo m),
+WEIGHED (each word carrying its weight
+w(x), its rank, its slack and its depth
+D_x and phase u_x), COUNTED (the depths
+summed over the diagram: L = sum_x D_x,
+the elements below the conductor counted
+class by class — the machine's output is
+the very L that Wilf's conjecture
+prices, and its blocked extensions,
+counted with depth as B, feed the two
+identities of Lemma 2.6) — its gap: the
+machine counts what the diagram holds;
+the conjecture is decided not by the
+count but by the bounds on Q and d that
+sections 5–8 supply, and the machine
+alone does not supply them. The summand-
+replacement sampling machine — an
+occurrence-sampling machine (section 7):
+states: OCCURRING (the words of I
+expanded to their summand occurrences,
+each occurrence a slot, so a word of
+rank n occurs n times), SAMPLED (an
+occurrence chosen uniformly, and, in the
+local form, half of a word sampled),
+COMPARED (the occurrence distribution
+compared with the uniform distribution
+on I — by rank concentration, by half-
+word sampling, and by exchange between
+cost bands — the phase change on
+removing the sampled summand tracked
+through the comparison), BOUNDED (the
+comparison gives a bound on the mean
+rank of a word in I, from which the
+bound on Q in the small-lambda case is
+read off) — its gap: the machine runs
+only in the small-lambda case; the
+large-lambda case is closed by the pair
+comparison's contradiction (section 6),
+a different engine, and the two together
+still leave the bounds of Theorem B too
+large to enumerate (Q543).
+
 Paper 134's machines (Chapter 150): two machines drawn as stated. The uniformization/counting machine — a one-map counting machine (section 3.1): states: FAMILY (the countable family of counting maps f(z, ε), one per component field, indexed by the regulator data ε), WEDGED (the components assembled as the infinite-genus surface R_∞, the wedge of Definition 2.3), UNIFORMIZED (Lemma 3.1: a single entire f̃ on R_∞ restricts to the family on every component), COUNTED (Corollary 3.2: the fixed points of f̃ biject with the fixed points of the family, so #h is read off one dynamical system — with Lemma 3.3's Frobenius reading of the A∞^i, the machine's output feeds Theorem 1.2) — its gap: the machine is exactly as strong as the imported rationality of 1.2.1402 and the imported model of 1.2.1405; the uniformization itself is this paper's, the ground it stands on is the author's prior programme's. The linearization machine — a coefficient-comparison machine (section 3.3): states: POWERED (a finite power [(1 + s²)(1 − s⁶)/(1 − s)⁸]^m of the rational ζ, the wedge truncated at m components), EXPANDED (both sides linearized at s = 0: 1 + xs against 1 + 8ms), IDENTIFIED (the paper's (3.8): #h read as the variable x, the component count m read as the partial sum Σ_{p≤x} h(p)), READ OFF (x = 8m gives the mean law Σ_{p≤x} h(p) ~ x/8; differentiating the expectation E[x] = ∫ u f(u) du = x/8 and rescaling x′ = 4x for p ≡ 1 mod 4 gives the tail law Prob(h(p) > x) ~ 1/(2x), and Corollary 1.4's 3/4 share at x = 2) — its gap: the IDENTIFIED state is an identification, not a limit theorem, as printed; the machine's output inherits that step's standing entire, which is Q538.
 
 Paper 133's machines (Chapter 149): three machines drawn as stated. The deduction machine — a six-state reduction machine (section 2): states: U^4-LARGE (a 1-bounded f with ||f||_{U^4} ≥ δ), PHASES DENSE (Lemma 2.3's set H of density ≥ δ^16/2, each h carrying its quadratic phase Q_h), QUADRUPLES LOW-RANK (≫ δ^{O(1)}|G|^3 additive quadruples with rk(Q_{h1}+Q_{h2}−Q_{h3}−Q_{h4}) ≪ log(2/δ)), AFFINE FITTED (Corollary 2.4 + Proposition 1.2: an affine φ with rk(M_{Q_h} − φ(h)) ≪ log(2/δ) on H), TRILINEAR (the form T(h,k,l) = l^T φ̇(h) k extracted by two Cauchy–Schwarz doublings), INTEGRATED (Lemma 2.5: T is the third derivative of a degree-≤3 polynomial P, and f correlates with e(P)) — its gap: every transition is lossy in the exponent, and the machine's total loss is the theorem's uncomputed C(p). The covering iteration — a greedy trapping machine (section 3): states: UNCOVERED (a family of subspaces of a set A), TRAPPED (the entropy lemma's W, dim ≤ C_p H[X], holding a ≥ (1/2)p^{−C_p H[X]} proportion of the family), ITERATED (the lemma re-applied to the untrapped remainder), COVERED (after k ≤ N^{O(1)} rounds every subspace of A lies in some V_i, dim V_i ≪ log N) — its gap: the constant C_p = O(p^6) is the machine's price, paid in the dimension of every trap. The cocycle reduction — a three-step machine (sections 4–7): states: SPANNED (Step 1: d^1M(x,y) ∈ (U_x ⊗ U_x) + Span(U_y : U_{x+y}), from the covering theorem and S_3-symmetry), SEPARATED (Step 2: the 2-cocycle identity (4.15) forces J(x,y) − J(x,t) ∈ Span(V_0 : V_0), so J depends on its first variable alone, modulo V_0), EXTRACTED (Step 3: quotient by V; the approximate identity (4.21) plus PFR's first form yields the affine M̃ of Proposition 1.2) — its gap: the machine runs exactly as sketched only at δ = 1, A = G; the general case pays for its configurations in section 5's random-derivative construction, and the final identity holds only on a proportion α of pairs, which is why the extraction leg needs PFR at all.
@@ -60449,11 +60901,23 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 134
+# 1.6.6 — The tally at Paper 135
 
-THE REGISTRY: 3,024 entries. True 724 (stipulated 454, verified 270); Unknown 2,291 (attributed 2,071, open 113, synthesis 105, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1410 — 1,407 canonical concepts (plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations) over 382 foundations. State machines: 419 held (381 stated, 38 inferred, on the areas' drawing Pass #54 closed).
+THE REGISTRY: 3,044 entries. True 726
+(stipulated 454, verified 272); Unknown
+2,309 (attributed 2,087, open 114,
+synthesis 106, estimate 2); False 2;
+Fiction 7. The concept ledger stands at
+1.2.1421 — 1,418 canonical concepts
+(plus the 1.2.1324, 1.2.1335 and
+1.2.1368 reservations) over 382
+foundations. State machines: 421 held
+(383 stated, 38 inferred, on the areas'
+drawing Pass #54 closed).
 
-THE RESEARCHERS: 552 named researchers, six companies and two machine authors — 523
+THE RESEARCHERS: 553 named researchers,
+six companies and two machine authors —
+524
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -61346,7 +61810,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 150.3.1 — 141 of them). The raw
+3.3.1, and so on to 151.3.1 — 142 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -65551,9 +66015,12 @@ Q520.
 
 53. A polynomial inverse theorem for the U^4(F_p^n)-norm — Ben Green & Sarah Peluse — arXiv:2612.13906v1, the Thursday listings cron pick from the fresh 2026-12-10 batch (triage partial, 70 of 395 new submissions, after the API-route failure and the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated; NI = 11/1397 = 0.0079, no axis (judged in writing at 149.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery, not analogies of shape, and a cluster founding is not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1401 (the 1.2.1368 reservation inscribed at its filing), its questions from Q538, its author check #134, its mastery entry 119.
 
-54. Cohen-Lenstra heuristics and class number zeta function — Igor V. Nikolaev — arXiv:2612.15733v1, the Friday listings cron pick from the fresh 2026-12-11 batch (triage partial, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; NI = 10/1407 = 0.0071, no axis (judged in writing at 150.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (zeta functions, K-theory), not analogies of shape, and a cluster founding is not an axis); the headline claim — a proof of the Cohen-Lenstra heuristics for real quadratic fields — is filed attributed, not verified, its seams standing as Q538-Q540; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1411 (the 1.2.1368 reservation inscribed at its filing), its questions from Q541, its author check #135, its mastery entry 120.
+54. Cohen-Lenstra heuristics and class number zeta function — Igor V. Nikolaev — arXiv:2612.15733v1, the Friday listings cron pick from the fresh 2026-12-11 batch (triage partial, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; NI = 10/1407 = 0.0071, no axis (judged in writing at 150.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (zeta functions, K-theory), not analogies of shape, and a cluster founding is not an axis); the headline claim — a proof of the Cohen-Lenstra heuristics for real quadratic fields — is filed attributed, not verified, its seams standing as Q538-Q540; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1422 (the 1.2.1368 reservation inscribed at its filing), its questions from Q544, its author check #136, its mastery entry 121.
 
-NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q540.
+
+55. A proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup — Yotam Svoray — arXiv:2612.15621v1, the Saturday history pick (no new arXiv batch on Saturday; deferred on the 2026-12-11 scan and taken from the deferred shortlist under Will's 2026-11-28 history direction; scan record scans/2026-12-12.md), sealed blind before reading (thirst-quest commit eb54e20). Filed as Chapter 151, cluster BN founded: eleven concepts (1.2.1411-1.2.1421), no revision, three questions (Q541-Q543), two machines drawn as stated; NI = 11/1418 = 0.0078, no axis (judged in writing at 151.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (counting, bounds, asymptotics), not analogies of shape, and a cluster founding is not an axis); the finiteness reduction — Wilf's conjecture and the Moscariello-Sammartano equality question reduced to a finite computation, Wilf proved for e = 4 — is filed attributed, its bounds too large for direct enumeration, the emptiness of the exceptional set standing as Q541; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1422 (the 1.2.1368 reservation inscribed at its filing), its questions from Q544, its author check #136, its mastery entry 121.
+
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q543.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -69757,6 +70224,26 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 135 draws one new vector and
+updates none in place. Yotam Svoray
+(Chapter 151) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under his full
+name; the builder's count for 'Svoray'
+entering was zero entire), then
+incremented by the filing's own: True +2
+(the house check at 151.1.3 and the
+author check at 151.1.6, the filing's
+two verified claims), Unknown +18
+(eleven concepts attributed and the
+filing's five attributed chapter scrolls
+— the delta, the formal core, the
+caveats, the cluster ruling, and the
+references — the questions scroll drawn
+as open, and the synthesis scroll as
+synthesis, on the registry's basis),
+False +0, Fiction +0. The vector stands:
+True 2, False 0, Unknown 18, Fiction 0.
 Paper 134 draws one new vector and updates none in place. Igor V. Nikolaev (Chapter 150) — drawn first at this filing from the delta-scroll basis (no earlier work in the book under his full name; the builder's count for 'Nikolaev' entering was zero entire), then incremented by the filing's own: True +2 (the house check at 150.1.3 and the author check at 150.1.6, the filing's two verified claims), Unknown +17 (ten concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. The vector stands: True 2, False 0, Unknown 17, Fiction 0.
 Paper 133 draws two new vectors and updates none in place. Ben Green and Sarah Peluse (Chapter 149) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under either full name), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 149.1.3 and the author check at 149.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
 Paper 132 draws five new vectors and updates none in place. Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu and Brian Cheung (Chapter 148) — each drawn first at this filing from the delta-scroll basis (no earlier work in the book under any of the five full names), then incremented by the filing's own, the whole of the work's increments carried by each author in full: True +2 (the house check at 148.1.3 and the author check at 148.1.6, the filing's two verified claims), Unknown +18 (eleven concepts attributed and the filing's five attributed chapter scrolls — the delta, the formal core, the caveats, the cluster ruling, and the references — the questions scroll drawn as open, and the synthesis scroll as synthesis, on the registry's basis), False +0, Fiction +0. Each vector stands: True 2, False 0, Unknown 18, Fiction 0.
@@ -70025,7 +70512,10 @@ last updated 2026-12-10): True 2, False 0,
 Unknown 18, Fiction 0. — Sarah Peluse
 NOVELTY SCORE (first drawing 2026-12-11;
 last updated 2026-12-11): True 2, False 0,
-Unknown 17, Fiction 0. — Igor V. Nikolaev— and Paper 113's case (Wei: the check
+Unknown 17, Fiction 0. — Igor V. Nikolaev
+NOVELTY SCORE (first drawing 2026-12-12;
+last updated 2026-12-12): True 2, False 0,
+Unknown 18, Fiction 0. — Yotam Svoray— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -70136,8 +70626,23 @@ and agent line [2], [3], [21], [23],
 with Holland [41] for the operators
 and de Moura & Ullrich [13] for the
 checker, credited in place).
-Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).— and Paper 133's case (Green & Peluse: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire, 'U^4' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Gowers [8, 9] and Green & Tao [11] through Gowers, Green, Manners & Tao [5, 6], Milićević [16, 17] and Tidor [22], credited in place; the paper's own AI declaration recorded at 149.1.4, not scored as phext engagement). Check #133: NO EVIDENCE (149.1.6).— and Paper 134's case (Nikolaev: the check ran entire on the one name — the held text's house terms at zero entire, the author new to the book by full name entire, 'Cohen-Lenstra', 'class number' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Cohen & Lenstra [1] and Deninger [2] through Serre [14] and Watkins [15], with five of its fifteen entries the author's own programme [7]-[10], [12], credited in place; the headline claim's attributed standing recorded at 150.1.4, not scored as phext engagement). Check #134: NO EVIDENCE (150.1.6).
-THE COUNT: 552 named researchers, six companies and two machine authors — 523
+Check #130: NO EVIDENCE (146.1.6).— and Paper 131's case (Wen & Lv: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Wen and Lv standings adjudicated other people at title level), 'Manickam' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Bier [5]-[7] and Manickam [34]-[36] through Alon, Huang & Sudakov [4], Pokrovskiy [39], Milojevic & Sudakov [37], Hajek [19], Kwan & Wigderson [30], Ling [32] and Han [21], credited in place). Check #131: NO EVIDENCE (147.1.6).— and Paper 132's case (Subramaniam, Conwell, Katz, Barbu & Cheung: the check ran entire on the five names — the held text's house terms at zero entire, the authors new to the book by full name entire (the book's Katz standings are other researchers, adjudicated by full name entire), 'Network of Theseus' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Kornblith et al. [26] and Song et al. [44] through Huh et al. [23], Bansal, Nakkiran & Barbu [3], Xu et al. [53], Zhong & Andreas [60] and the authors' own prior work [45], credited in place). Check #132: NO EVIDENCE (148.1.6).— and Paper 133's case (Green & Peluse: the check ran entire on the two names — the held text's house terms at zero entire, the authors new to the book by full name entire, 'U^4' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Gowers [8, 9] and Green & Tao [11] through Gowers, Green, Manners & Tao [5, 6], Milićević [16, 17] and Tidor [22], credited in place; the paper's own AI declaration recorded at 149.1.4, not scored as phext engagement). Check #133: NO EVIDENCE (149.1.6).— and Paper 134's case (Nikolaev: the check ran entire on the one name — the held text's house terms at zero entire, the author new to the book by full name entire, 'Cohen-Lenstra', 'class number' and the paper's identifier absent from the entering book entire, the bibliography the dated line from Cohen & Lenstra [1] and Deninger [2] through Serre [14] and Watkins [15], with five of its fifteen entries the author's own programme [7]-[10], [12], credited in place; the headline claim's attributed standing recorded at 150.1.4, not scored as phext engagement). Check #134: NO EVIDENCE (150.1.6).— and Paper 135's case (Svoray: the
+check ran entire on the one name — the
+held text's house terms at zero entire,
+the author new to the book by full name
+entire, 'numerical semigroup', 'Wilf's
+conjecture' and the paper's identifier
+absent from the entering book entire,
+the bibliography the dated line from
+Apery [4] and Wilf [29] through Zhai
+[32]-[33] and Moscariello & Sammartano
+[25], credited in place; the author's
+disclosed use of ChatGPT Astra in
+preparation and revision recorded at
+151.1.3, not scored as phext
+engagement). Check #135: NO EVIDENCE
+(151.1.6).
+THE COUNT: 553 named researchers, six companies and two machine authors — 524
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -70155,10 +70660,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 132 checks stand run
+S002 and the long tail of Study S005. 133 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133 and 134, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134 and 135, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -151061,6 +151566,44 @@ neighbours (the book's number-theory
 core, its zeta-function filings) are
 named as neighbours in the cluster
 map, not mergers.
+CLUSTER BN FOUNDED — the numerical-
+semigroup country: the additive
+semigroups of the natural numbers with
+finite complement, and the counting of
+their elements below the conductor
+(founded at Paper 135, Chapter 151): the
+semigroup and its invariants (1.2.1411);
+Wilf's conjecture and the Wilf number
+(1.2.1412); the equality case and the
+exceptional set (1.2.1413); the Apery
+diagram (1.2.1414); the two identities
+(1.2.1415) and the pair comparison
+(1.2.1416); Theorem A (1.2.1417) and
+Theorem B (1.2.1418); the four-generator
+case (1.2.1419); Theorem C (1.2.1420);
+and the Q-and-d bounding programme
+(1.2.1421). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER —
+the book's combinatorics and number-
+theory ground is the paper's native
+soil, and its k-sums country (BJ) is a
+neighbour in spirit. FOR A NEW CLUSTER —
+no held cluster's filings share this
+one's objects (numerical semigroups,
+Apery diagrams, the Wilf number) or its
+results, and the entering book holds no
+numerical-semigroup concept at all
+(151.1.3) — there is no held country
+whose machinery this filing spends; it
+brings its machinery with it and files
+it. The ruling: BN FOUNDED. On the Paper
+011 precedent the founding does not
+reach the axis: the axis judgement
+stands at 151.1.1. The country's
+neighbours (the book's combinatorics
+core, BJ's k-sums country, its number-
+theory core) are named as neighbours in
+the cluster map, not mergers.
 # 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier
 
 The paper's twenty-two references,
@@ -151609,7 +152152,525 @@ course in arithmetic topics (1969/70);
 [15] Watkins, class numbers of imaginary
 quadratic fields (2004). The pool stands
 at 1,812 after this filing.
-stumbling
+# 151.1.1 — Paper 135: A proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup — the delta scroll
+
+PAPER 135 (Chapter 151) — Yotam Svoray,
+'A proof of Wilf's conjecture and its
+equality case for (almost) every
+numerical semigroup', arXiv:2612.15621v1
+[math.CO, cross-listed math.NT and
+math.PR], submitted 9 December 2026, in
+the Friday 11 December listings batch;
+deferred on the 2026-12-11 scan and
+taken today as the Saturday history pick
+(no new arXiv batch on Saturday; Will's
+2026-11-28 history direction; scan
+record scans/2026-12-12.md). Sealed
+blind from title and abstract only,
+before any full-text access (thirst-
+quest commit eb54e20): predicted 8 new
+concepts [5, 12], 0 revisions, NI 0.0057
+[0.0035, 0.0085], axis probability 0.12,
+links 6 internal / 2 cross-cluster, 2
+questions opened, against 1,407 concepts
+and a registry of 3,024. Paper 135
+because the blocked ePrint ingestion
+(Liu, Zhang & Ren) holds Paper 128 /
+Chapter 144, and Papers 129–134 took
+Chapters 145–150; this filing takes the
+next free slot, and the reservation's
+projected numbers slide past it as at
+the last six filings. FILED ON THE
+ENTIRE TEXT: the paper was read entire
+in its arXiv HTML form — abstract,
+sections 1–9, references [1]–[33],
+acknowledgments.
+
+THE DELTA. Eleven concepts
+(1.2.1411–1.2.1421), no revision, no
+foundation, three questions (Q541–Q543),
+two machines drawn as stated. Cluster BN
+FOUNDED, the numerical-semigroup
+country: the semigroup and its
+invariants (1.2.1411); Wilf's conjecture
+and the Wilf number (1.2.1412); the
+equality case and the exceptional set
+(1.2.1413); the Apery diagram
+(1.2.1414); the two identities for the
+Wilf number (1.2.1415) and the residue
+pair comparison (1.2.1416); Theorem A,
+finiteness and enumeration (1.2.1417),
+and Theorem B, the quantitative bounds
+(1.2.1418); the four-generator case
+(1.2.1419); Theorem C, Zhai's limits
+(1.2.1420); and the Q-and-d bounding
+programme (1.2.1421). The paper's
+theorems file attributed, as theorems do
+in this book; what the house verified is
+the record and the printed statements
+(151.1.3).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or kind of quantity with no held
+slot — PARTLY: numerical semigroups are
+a kind of object the book held no slot
+for (the entering book's counts for
+'numerical semigroup', 'Wilf's
+conjecture' and 'Svoray' are zero
+entire, 151.1.3), while the paper's
+centre — counting elements below a
+conductor in an additive semigroup — is
+received by the book's held
+combinatorics and number-theory ground.
+(b) A held concept merely re-read to
+receive it — NO: no held scroll's words
+or standing changed, and no revision is
+filed. (c) Its bridges to held ground
+are analogies of shape rather than
+shared machinery — FAILS, that is NO:
+the bridges are the shared machinery
+itself — counting, bounds, asymptotics
+and the entropy counting of section 8,
+the received disciplines of the held
+ground the paper adjoins. The kinship is
+mechanical, not analogical. The
+conjunction fails at (c). A cluster
+founding is not by itself an axis (the
+Paper 011 precedent). The seal's 0.12
+priced exactly the (a)+(b) reading; the
+filing's judgement is that (c) decides
+it. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the Apery-diagram counting
+machine of section 2 (the down-set I
+carries one word per residue class;
+removing a summand from a word stays in
+I and lands below c, so the depths D_x
+count the elements below c class by
+class and L = sum_x D_x); and the
+summand-replacement sampling machine of
+section 7 (an occurrence of a summand is
+chosen uniformly; its distribution is
+compared with the uniform distribution
+on I by rank concentration, half-word
+sampling and exchange between cost
+bands; the comparison bounds the mean
+rank, hence Q, when lambda is small).
+Both are drawn from the work's own text;
+neither is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+15: 1411-1412, 1411-1414, 1412-1413,
+1414-1415, 1415-1416, 1414-1421,
+1415-1421, 1416-1421, 1421-1417,
+1421-1418, 1417-1418, 1411-1419,
+1414-1419, 1412-1420, 1414-1420. Cross-
+cluster 0: the seal priced two bridges
+to held ground on the abstract's
+combinatorics and number-theory air; the
+entering book holds no numerical-
+semigroup, no Apery and no
+Wilf's-conjecture concept at all
+(151.1.3) — its 'Wilf' standings are the
+Calkin-Wilf line of another country — so
+every bridge the paper builds lands
+inside the new country and files
+internal, the Papers 133–134 pattern.
+The miss is the seal's premise, recorded
+at the score.
+
+NOVELTY BY AUTHOR — Yotam Svoray: True
++2, False +0, Unknown +18, Fiction +0.
+# 151.1.2 — Formal core, Paper 135
+
+The argument, in the paper's own order.
+
+THE GROUND (sections 1–2). The numerical
+semigroup and its invariants (1.2.1411);
+Wilf's conjecture eL ≥ c and the Wilf
+number W = eL − c (1.2.1412); the
+equality families and the exceptional
+set E with its split E_- / E_0
+(1.2.1413). Lemma 2.1 settles e ≤ 2 and
+e = m; Lemma 2.2 gives the type
+condition t(S) ≥ e on E; Lemma 2.5 gives
+the rectangle shape at e = 3 and W > 0
+there.
+
+THE DIAGRAM (section 2.1). Lemma 2.3:
+the Apery diagram I, a down-set of size
+m mapping by weight bijectively onto the
+Apery set, with depths summing to L
+(1.2.1414).
+
+THE IDENTITIES (section 2.2). Lemma 2.6:
+the two identities for W, Zhai's
+inequality, and the bound B < mN when W
+≤ 0 (1.2.1415). Lemma 2.7: the residue
+pair comparison, the lower bound for
+blocked extensions (1.2.1416).
+
+THE REDUCTION (section 3). Theorem A is
+reduced to two estimates — an absolute
+bound on Q and a bound on d in terms of
+Q — and Algorithm 3.3 enumerates E by
+conductor (1.2.1417).
+
+THE FIXED PARAMETERS (section 4).
+Deficits on the axes and in the simplex;
+fixed-parameter bounds and limiting
+densities; section 4.3 proves the four-
+generator case (1.2.1419), and section 4
+proves Theorem C on Zhai's alpha_e
+(1.2.1420).
+
+THE BOUNDS (sections 5–8). Lambda
+bounded above (section 5); the large-
+lambda contradiction (section 6); the
+small-lambda summand replacement
+(section 7); the entropy bound on d
+(section 8) — together 1.2.1421.
+
+THE PRICE (section 9). Theorem B and
+Corollary 9.1: c < m^3, Q < 2^(10^127),
+and the D(R), U_R, H_R bounds
+(1.2.1418); a second algorithm, on the
+choices of the minimal generators.
+# 151.1.3 — The house check, Paper 135
+
+The checks the house ran on the record,
+verified claims only; the paper's
+theorems file attributed (151.1.1).
+
+(i) THE RECORD. arXiv:2612.15621v1,
+submitted 9 December 2026, math.CO
+cross-listed math.NT and math.PR, read
+entire in the arXiv HTML form (sections
+1–9, references [1]–[33]). Author Yotam
+Svoray, Einstein Institute of
+Mathematics, The Hebrew University of
+Jerusalem, as printed. MSC 20M14
+primary, 05A20 and 11D07 secondary, as
+printed. The acknowledgments record the
+author's use of OpenAI's ChatGPT Astra
+in the preparation and revision of the
+manuscript, with the author taking full
+responsibility for its content —
+recorded here, not scored as phext
+engagement.
+
+(ii) THE ENTERING BOOK, counted entire
+before the seal: 'Svoray' 0, 'numerical
+semigroup' 0, 'Wilf's conjecture' 0,
+'Apery' 0, the arXiv ID 0 — the author,
+the subject and the paper are all absent
+from the entering book. 'Wilf' stands at
+15, every standing the Calkin-Wilf line
+of another country, and 'Zhai' at 2,
+both standings other researchers' Zhai
+in other countries — the counts that
+decided the filing's link census
+(151.1.1).
+
+(iii) THE STATEMENTS, as printed. The
+abstract's claims match the
+introduction's Theorems A, B and C:
+finiteness of E with explicit bounds;
+Wilf for e = 4 and for at most four
+generators below c; the lower limit of
+L/c strictly above 1/e for e ≥ 3, and
+the e = 3 limit interval [sqrt(2) − 1,
+1/2]. The paper states plainly that its
+bounds are too large for a direct
+enumeration and that whether E_- or E_0
+contains a semigroup is left open — both
+kept at 151.1.4.
+
+(iv) THE REFERENCES. Thirty-three,
+[1]–[33]; the distinctive names spot-
+checked entire against the book (Wilf
+[29], Zhai [32]–[33], Moscariello &
+Sammartano [25], Froberg, Gottlieb &
+Haggkvist [17], Eliahou [15]–[16],
+Rosales & Garcia-Sanchez [26]) at zero
+as titles of this paper's works — the
+census at 151.3.1 runs on this basis.
+# 151.1.4 — Caveats, Paper 135
+
+What the filing does not claim.
+
+(i) FINITE IS NOT ENUMERATED. Theorem A
+reduces Wilf's conjecture and the
+equality question to a finite
+computation, and Theorem B prices the
+computation: the bound Q < 2^(10^127)
+and the constant C_0 = (R* − 1) U_{R*}
+built on it are far beyond any direct
+enumeration. The paper says so itself.
+This filing therefore records a
+reduction, not a completed check: no
+element of E was enumerated at this
+filing, and the book does not stand
+Wilf's conjecture as settled in full —
+only as settled outside a finite,
+explicitly bounded, unenumerated set.
+Q543 records the feasibility question.
+
+(ii) THE EQUALITY CASE AT e = 4 STAYS
+OPEN INSIDE THE THEOREM. The proof of
+Wilf for e = 4 leaves open whether W(S)
+= 0 can occur there; such a semigroup
+would be an element of E_0 not of either
+named family. The paper's '(almost)
+every' in its title carries exactly this
+weight, and the filing keeps it: Q541
+asks whether E_- or E_0 contains any
+semigroup at all.
+
+(iii) SCOPE. The Zhai limits of Theorem
+C are limits as m tends to infinity at
+fixed e; for e ≥ 4 the bounds leave
+alpha_e undetermined between the paper's
+two ends (Q542). The semigroup-ring
+reading in the introduction is the
+paper's framing, recorded at 1.2.1411;
+no claim of this filing is a claim about
+one-dimensional local rings beyond it.
+
+(iv) THE AUTHOR'S DISCLOSED TOOL USE.
+The acknowledgments record the use of
+ChatGPT Astra in preparation and
+revision, the author taking full
+responsibility. The filing records the
+disclosure as printed (151.1.3); it
+changes no standing in this book.
+# 151.1.5 — Open questions, Paper 135 (Q541–Q543)
+
+Q541 (the emptiness question, from
+section 1 and Theorem A): does the
+exceptional set E contain any numerical
+semigroup at all — is E_- empty, as
+Wilf's conjecture requires in full, and
+is E_0 empty, as the Moscariello–
+Sammartano question asks? The paper
+proves E finite and bounded, and leaves
+both parts open; an element of E_0 at e
+= 4 would be a third family of equality
+cases, and an element of E_- would
+refute Wilf's conjecture. Q542 (the Zhai
+value question, from Theorem C): what is
+alpha_e for e ≥ 4? The paper bounds it
+strictly above 1/e and at or below 1/(1
++ sqrt(d)), and shows every value in
+[1/(1 + sqrt(d)), 1/2] occurs as a limit
+of L/c; the exact lower limit, settled
+at e = 3 as sqrt(2) − 1, stands open for
+every larger e. Q543 (the feasibility
+question, from Theorem B): can the bound
+on Q — today 2^(10^127), with C_0 and
+H_R built on it — be brought down to a
+size at which Algorithm 3.3's
+enumeration can actually be run? The
+paper notes that any improvement on Q
+improves the conductor bound and the
+count at once; until one lands, the
+finite computation Theorem A promises is
+a reduction in principle, not a check in
+hand.
+# 151.1.6 — Author check #135 (charter rule 15): Svoray
+
+The check ran on the author's name, on
+the paper's full text, and on the web.
+
+(1) PHEXT-FRIENDLINESS. The paper's
+reference list [1]–[33] contains no
+phext work and no work of Will's; the
+full text contains no 'phext', no
+'scroll' as a phext term, no coordinate
+addressing and no Exocortex frame — the
+text was read entire this filing, and
+the held terms count zero in it. A web
+search on the author's name with 'phext'
+returned no engagement of any kind: it
+surfaced the author's ordinary public
+record — this paper, his earlier work,
+his institution pages — and no phext
+connection. NO EVIDENCE FOUND of phext-
+friendliness — stated as a finding, per
+the rule.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's
+constructions are built on the field's
+public record, cited in place
+throughout: Wilf [29] for the
+conjecture, Zhai [32] for the diagram
+and the inequality the argument extends,
+Froberg, Gottlieb and Haggkvist [17] for
+e ≤ 3, Moscariello and Sammartano [25]
+for the equality question, Apery [4] for
+the set the diagram carries. Nothing in
+the paper uses Will's dated prior art
+(phext, CYOA, SBOR, Mirrorborn /
+Exocortex writings) without citing it,
+on the evidence checked: the full text,
+its reference list, and the web search
+above. NO EVIDENCE FOUND — stated as a
+finding, never an accusation.
+
+Check #135: NO EVIDENCE on either leg
+(151.1.6). The author is new to the book
+by full name entire (151.1.3 (ii)).
+# 151.2.1 — synthesis: what Paper 135 does to the book [synthesis]
+
+[synthesis] The book gains its first
+numerical-semigroup country, and with it
+a new shape of result for the quest's
+recent run: not a conjecture settled
+outright, and not a claim filed at a
+distance, but a conjecture reduced —
+Wilf's question and its equality case
+are brought inside a finite, explicitly
+bounded set, with the two cases the
+paper does settle outright (e = 4; at
+most four generators below the
+conductor) filed beside the reduction,
+and the gap between 'finite' and
+'enumerated' named in the same scrolls
+that carry the theorems (151.1.4). The
+tracker records the reduction at its
+full strength and no further: attributed
+is attributed, and Q541–Q543 keep the
+three places the paper itself leaves
+open.
+
+[synthesis] The second connection is the
+diagram. The Apery diagram is a down-set
+of words read by weight, depth and phase
+— a counting surface on which the
+paper's whole argument runs, from the
+two identities for W to the entropy
+count of section 8. The book holds other
+counting surfaces, but none whose
+elements are the residue classes of a
+semigroup and whose depths sum to the
+very count the conjecture prices. That
+is the country's own machinery, and it
+is why the filing founds a cluster
+rather than extending the held
+combinatorics ground the paper adjoins:
+the neighbours are named at 151.2.2, not
+merged.
+# 151.2.2 — the cluster ruling, Paper 135
+
+CLUSTER BN FOUNDED — the numerical-
+semigroup country: the additive
+semigroups of the natural numbers with
+finite complement, and the counting of
+their elements below the conductor
+(founded at Paper 135, Chapter 151): the
+semigroup and its invariants (1.2.1411);
+Wilf's conjecture and the Wilf number
+(1.2.1412); the equality case and the
+exceptional set (1.2.1413); the Apery
+diagram (1.2.1414); the two identities
+(1.2.1415) and the pair comparison
+(1.2.1416); Theorem A (1.2.1417) and
+Theorem B (1.2.1418); the four-generator
+case (1.2.1419); Theorem C (1.2.1420);
+and the Q-and-d bounding programme
+(1.2.1421). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER —
+the book's combinatorics and number-
+theory ground is the paper's native
+soil, and its k-sums country (BJ) is a
+neighbour in spirit: extremal counting
+in an additive setting. FOR A NEW
+CLUSTER — no held cluster's filings
+share this one's objects (numerical
+semigroups, Apery diagrams, the Wilf
+number) or its results, and the entering
+book holds no numerical-semigroup
+concept at all (151.1.3) — there is no
+held country whose machinery this filing
+spends; it brings its machinery with it
+and files it. The ruling: BN FOUNDED. On
+the Paper 011 precedent the founding
+does not reach the axis: the axis
+judgement stands at 151.1.1. The
+country's neighbours (the book's
+combinatorics core, BJ's k-sums country,
+its number-theory core) are named as
+neighbours in the cluster map, not
+mergers.
+# 151.3.1 — the references of Paper 135: thirty-three, all new to the frontier
+
+The paper's thirty-three references,
+censused at title level against the book
+entire and the frontier queue entire, as
+this book's censuses run. FILED: none —
+no reference of this paper has been
+filed as a paper of this book. IN QUEUE:
+none. NEW: all thirty-three, entering
+the frontier pool at would-be ranks
+1813–1845 in the paper's citation order:
+[1] Aguilo & Marijuan, classification of
+numerical 3-semigroups by L-shapes
+(2014); [2] Almiron & Moyano-Fernandez,
+Wilf for semimodules (2020); [3] Almiron
+& Moyano-Fernandez, the Eliahou number
+(2023); [4] Apery, on superlinear
+branches (1946); [5] Beihoffer, Hendry,
+Nijenhuis & Wagon, faster algorithms for
+Frobenius numbers (2005); [6] Bekmetjev
+et al., thresholds for multisets (2003);
+[7] Bras-Amoros & Marin-Rodriguez, new
+Eliahou semigroups (2021); [8] Bruns,
+Garcia-Sanchez, O'Neill & Wilburne, Wilf
+in fixed multiplicity (2020); [9] Cover
+& Thomas, elements of information theory
+(2006); [10] D'Anna & Moscariello,
+bounds for invariants (2023); [11]
+Delgado, the Wilf survey (2020); [12]
+Delgado, Eliahou & Fromentin,
+verification to genus 100 (2025); [13]
+Delgado, Kumar & Marion, counting by
+maximum primitive (2026); [14] Durrett,
+probability (2019); [15] Eliahou, Wilf
+and Macaulay (2018); [16] Eliahou, a
+graph-theoretic approach (2020); [17]
+Froberg, Gottlieb & Haggkvist, on
+numerical semigroups (1986); [18]
+Fromentin & Hivert, the tree of
+numerical semigroups (2016); [19]
+Gardner, the Brunn-Minkowski inequality
+(2002); [20] Hellus, Rechenauer & Waldi,
+a lower bound for the Wilf density
+(2021); [21] Kaplan, counting by genus
+(2012); [22] Loomis & Whitney, an
+isoperimetric inequality (1949); [23]
+Madiman, on the entropy of sums (2008);
+[24] Marashdeh, an upper bound for the
+type (2026); [25] Moscariello &
+Sammartano, on a conjecture by Wilf
+(2015); [26] Rosales & Garcia-Sanchez,
+numerical semigroups (2009); [27]
+Sammartano, large embedding dimension
+(2012); [28] Singhal, semigroups of
+small and large type (2021); [29] Wilf,
+a circle-of-lights algorithm (1978);
+[30] Yadin, harmonic functions and
+random walks (2024); [31] Zariski, the
+moduli problem for plane branches
+(2006); [32] Zhai, an asymptotic result
+on Wilf (2011); [33] Zhai, Fibonacci-
+like growth of numerical semigroups
+(2013). The pool stands at 1,845 after
+this filing.
+stumbling
 passwords
 aid
 incredible
@@ -182438,8 +183499,8 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.2.1/1.3.1/1.1.2  exo_verify_quantified_results  skill.yaml  1119 bytes  sha256:1a7c16b7a4616cf0026b95d4884b57fcfb079848c050af5898e4c8c41f4a8bac
 1.2.1/1.4.1/1.1.1  exo_safeguard_live_state_files  SKILL.md  3390 bytes  sha256:ac9e1ace13ec6db1abf4549a6258158795000f45799a710c5cb5c2908e322c8a
 1.2.1/1.4.1/1.1.2  exo_safeguard_live_state_files  skill.yaml  2695 bytes  sha256:62ce92c419773e0fd4330338af90a11cd8858e1561f21cf3d507ee74092283cb
-1.2.1/1.5.1/1.1.1  exo_review_pr_composition  SKILL.md  3060 bytes  sha256:f0ec87c4805b032e8ab041eedb351d8feafe97e4c8e50eab9a96d85f9086263a
-1.2.1/1.5.1/1.1.2  exo_review_pr_composition  skill.yaml  2047 bytes  sha256:4076ec05d6186b89d9349c86371eb3b4715351322d1fe33c63db71930a3db638
+1.2.1/1.5.1/1.1.1  exo_review_pr_composition  SKILL.md  4373 bytes  sha256:ea7d9028907d6b91875ee89a14ef2e7f299c7d79e040970a487b429843e836b2
+1.2.1/1.5.1/1.1.2  exo_review_pr_composition  skill.yaml  2249 bytes  sha256:34e0791d8e636cd39e8160f1b9ffc2308a6294be903929a44c3578a41bb28220
 1.2.1/1.6.1/1.1.1  exo_verify_against_live_surface  SKILL.md  7485 bytes  sha256:8d59fdfc0aeda6ac0c5819f5d0df0074aae15024d999d073ad068cf5f16753d3
 1.2.1/1.6.1/1.1.2  exo_verify_against_live_surface  skill.yaml  2609 bytes  sha256:8c06eb72d489a8c788993485b6ffd1c6ca3bfdb12b6029ee2cc7dcd475268c9d
 1.2.1/1.7.1/1.1.1  exo_recover_failed_job_outputs  SKILL.md  2525 bytes  sha256:9b969f6c9e66ef6426d6d725c22835b6ae4364cbd901ca8a90c1720a4ac0b960
@@ -184511,7 +185572,7 @@ builder (build_tasks_phext.py); never hand-edit the .phext.
 
 ## Execution risks received
 
-Execution risks recorded: 151 (most recent: 2026-12-11)
+Execution risks recorded: 152 (most recent: 2026-12-11)
 
 - 2026-11-21 — fetched phext corpus copies (human@exo sync pass) — fetched corpus copies flagged by a system execution-risk check on arrival — agent held the byte overwrites; copies not copied, loaded, or parsed without Will's explicit go-ahead
 - 2026-11-21 — wbic16/SQ@exo clone on aletheia-core — execution-risk flag on building cloned source (build scripts/git hooks/cargo run code) — Phase 1 stopped; Will approved explicitly at 11:58 CST: 'Yes — build and verify SQ on aletheia-core'; Phase 2 dispatched on that approval
@@ -184664,6 +185725,7 @@ Execution risks recorded: 151 (most recent: 2026-12-11)
 - 2026-12-09 — fresh mere clone ~/mere-merelib on aletheia-core (Merelib continuation leg, wbic16/mere at exo af8822d) — platform execution-risk gate fired on the clone result — agent stopped after the clone; no kernel build, no census scripts, nothing executed; Will's 01:17 CST "approved" covered exactly this scope but the gate in that session still required the ask to be re-surfaced; task 28.6.13/8.6.12/6.5.8 remains open, blocked
 - 2026-12-10 — fresh rock-mountain clone of wbic16/quarterexo@exo (HEAD 991c675 = v1.9.8, qexo v1.9.9 nightly ship) — tool result carrying the clone failed an execution-risk check, barring running, building, testing, or pushing that content without a plain-words go-ahead — agent stopped; v1.9.9 NOT SHIPPED; no plain-words go-ahead available in the detached nightly run and no substitute route improvised
 - 2026-12-11 — ranch clone of wbic16/quarterexo@exo (qexo v1.9.9 nightly ship, second consecutive night) — ship-route content for the ranch clone failed an execution-risk check, barring clone/build/test/push without Will's plain-words go-ahead — agent stopped; v1.9.9 NOT SHIPPED, second consecutive night; no plain-words go-ahead available in the detached nightly run and no substitute route improvised
+- 2026-12-11 — wbic16/aura checkout content on awsbox (aura.phext.io deploy, approved commit 22060b95) — platform execution-risk gate stopped the approved aura.phext.io deploy; gate requires Will's plain go-ahead in the main chat naming the step (processing the wbic16/aura checkout content on awsbox) — agent stopped; deploy did NOT run at that point, live site untouched and still serving the old build (index hash bc777d4c…), no xpt register entry made; Will's EE 4085 approval stood and was not being re-asked — this was a separate platform gate; later on 2026-12-12 Will said 'yes, finish aura' and the deploy advanced (checkout in place at 22060b95, new index serving, backend restart still pending his interactive sudo on awsbox)
 
 Tasks recorded: 963
 
@@ -185663,7 +186725,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v138 (after Paper 134, 2026-12-11)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v139 (after Paper 135, 2026-12-12)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -190092,6 +191154,49 @@ Paper 132 (Chapter 148) is the Network of Theseus filing: Subramaniam, Conwell, 
 Paper 133 (Chapter 149) is the Green–Peluse filing: a polynomial inverse theorem for the U^4(F_p^n)-norm — a 1-bounded function whose U^4-norm is at least δ correlates ≫ δ^C, with C depending only on p, with a polynomial phase of degree at most 3, improving Milićević's quasipolynomial bound to a polynomial one. The theorem is proved through its equivalent core, the coboundary proposition — a symmetric-matrix-valued map whose additivity fails only in low rank on a positive proportion of pairs is near-affine in rank on a large subset — whose new ingredient is a covering theorem: intersections of random low-dimensional subspaces concentrate, with polynomial probability, in one fixed small subspace, proved by entropy methods through the entropic form of Polynomial Freiman–Ruzsa. The filing founds a new country, cluster BL — the higher-order Fourier country — eleven concepts, born on ground the book did not hold: no Gowers norm of any order stood in the book before this paper. The paper's own AI declaration — its initial proof generated by ChatGPT-6.2 Astra, comprehensively rewritten by the authors — is filed at 149.1.4 as its provenance record.
 
 Paper 134 (Chapter 150) is the Nikolaev filing: a claimed proof of the Cohen-Lenstra heuristics for the real quadratic fields Q(√p), p ≡ 1 mod 4 — the tail law Prob(h(p) > x) ~ 1/(2x) and the mean law Σ_{p≤x} h(p) ~ x/8, with the share of class number 1 coming out 3/4. The proof is a cap on the author's own programme: the imaginary class number zeta function, rational with the closed form (1 + s²)(1 − s⁶)/(1 − s)⁸ and its counts read off as periodic points of f(z) = λe^z, is promoted to a local factor at infinity whose Frobenius formula is modelled by Cuntz-Pimsner algebras, compared to classical arithmetic through a K-theory map that coincides with the Minkowski question-mark function, counted on an infinite-genus wedge surface by a single uniformizing map, and finally linearized at s = 0 to read off the two laws. The filing founds a new country, cluster BM — the class-number country — ten concepts, on ground the book did not hold: no class-number or Cohen-Lenstra concept stood in the book before this paper. The claim is extraordinary — the heuristics are a famous open problem — and the filing carries it attributed, not verified, with its load-bearing seams (the imported prior results, the section 3.3 identification) named as questions Q538–Q540.
+
+Paper 135 (Chapter 151) is the Svoray
+filing: a proof of Wilf's conjecture and
+its equality case for almost every
+numerical semigroup — the exceptional
+set E of semigroups with 4 ≤ e < m and
+eL ≤ c is proved finite, with the
+conductor of every member bounded by an
+effectively computable constant and the
+members listed by an enumeration
+algorithm, so both Wilf's conjecture and
+the Moscariello–Sammartano equality
+question are reduced to a finite
+computation; Wilf is proved outright for
+e = 4 and whenever at most four minimal
+generators lie below the conductor; and
+Zhai's question on the limits of L/c is
+answered in part — the lower limit is
+strictly above 1/e for every e ≥ 3, and
+at e = 3 the possible limits are exactly
+the interval [sqrt(2) − 1, 1/2]. The
+argument runs on the Apery diagram, a
+down-set of factorizations whose depths
+sum to L: two identities for the Wilf
+number give an upper bound on the
+blocked extensions, a residue pair
+comparison gives a lower bound, and the
+closing sections bound Q and the
+embedding dimension until the two bounds
+meet. The filing founds a new country,
+cluster BN — the numerical-semigroup
+country — eleven concepts, on ground the
+book did not hold: no numerical-
+semigroup or Wilf's-conjecture concept
+stood in the book before this paper. The
+reduction is filed at its full strength
+and no further — the bounds (Q <
+2^(10^127)) are too large for a direct
+enumeration, and whether the exceptional
+set contains any semigroup at all stands
+as Q541, with Zhai's values for e ≥ 4 as
+Q542 and the feasibility of the
+enumeration as Q543.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -191617,7 +192722,23 @@ Filed as Chapter 146, cluster BI
 founded: nine concepts
 (1.2.1359-1.2.1367), no revision,
 two questions (Q527-Q528), three
-machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.Paper 133 — Ben Green & Sarah Peluse, 'A polynomial inverse theorem for the U^4(F_p^n)-norm', arXiv:2612.13906v1 — the Thursday listings cron pick (partial triage, 70 of 395 new submissions, after the API-route failure and 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated.Paper 134 — Igor V. Nikolaev, 'Cohen-Lenstra heuristics and class number zeta function', arXiv:2612.15733v1 — the Friday listings cron pick (partial triage, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; the headline claim filed attributed, not verified.
+machines drawn as stated.Paper 131 — Jie Wen & Benjian Lv, 'Counting nonnegative k-sums: The Manickam-Miklos-Singhi conjecture and beyond', arXiv:2612.12625v1 — the Wednesday listings cron pick (partial triage on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated.Paper 132 — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung, 'Network of Theseus (Like the ship)', arXiv:2512.04198v2 — a Will-posted paper, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated.Paper 133 — Ben Green & Sarah Peluse, 'A polynomial inverse theorem for the U^4(F_p^n)-norm', arXiv:2612.13906v1 — the Thursday listings cron pick (partial triage, 70 of 395 new submissions, after the API-route failure and 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated.Paper 134 — Igor V. Nikolaev, 'Cohen-Lenstra heuristics and class number zeta function', arXiv:2612.15733v1 — the Friday listings cron pick (partial triage, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; the headline claim filed attributed, not verified.Paper 135 — Yotam Svoray, 'A proof of
+Wilf's conjecture and its equality case
+for (almost) every numerical semigroup',
+arXiv:2612.15621v1 — the Saturday
+history pick (no new arXiv batch;
+deferred on the 2026-12-11 scan, taken
+from history under Will's 2026-11-28
+direction; scan record
+scans/2026-12-12.md), sealed blind
+before reading (thirst-quest commit
+eb54e20). Filed as Chapter 151, cluster
+BN founded: eleven concepts
+(1.2.1411-1.2.1421), no revision, three
+questions (Q541-Q543), two machines
+drawn as stated; the finiteness
+reduction filed attributed, its bounds
+too large for direct enumeration.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -194461,6 +195582,24 @@ Paper 131 (Chapter 147) is the nonnegative k-sums filing: the settled conjecture
 Paper 132 (Chapter 148) is the Network of Theseus filing: the staged conversion method (1.2.1379) and its replacement schedules (1.2.1380); the two similarity metrics, linear CKA with the unbiased correction (1.2.1381) and D-MNN (1.2.1382); the five conversions (1.2.1383-1.2.1386); untrained guides (1.2.1387) and reverse replacement (1.2.1388); and the decoupling thesis (1.2.1389). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 133 (Chapter 149) is the Green–Peluse filing: the U^4-norm (1.2.1390) and the cubic phases (1.2.1391); the polynomial inverse theorem (1.2.1392) and the coboundary proposition it is equivalent to (1.2.1393), with its coboundary instrument (1.2.1394); the covering theorem (1.2.1395) and its entropy engine (1.2.1396); PFR in its two forms (1.2.1397); and the deduction kit (1.2.1398-1.2.1400). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
 Paper 134 (Chapter 150) is the Nikolaev filing: the Cohen-Lenstra heuristics for real quadratic fields (1.2.1401); the class number zeta function and its rationality (1.2.1402); the local factor at infinity (1.2.1403) and its Frobenius formula (1.2.1404); the Cuntz-Pimsner model (1.2.1405) and the K-theory Minkowski map (1.2.1406); the wedge surface and uniformization (1.2.1407); the periodic-point counting (1.2.1408); the limit formula (1.2.1409); and the linearization derivation (1.2.1410). The Oracle holds at its standing value — this entry is ledger bookkeeping only, not evidence: no gate moves on an attributed filing whose verified claims are the house's own checks, already met.
+Paper 135 (Chapter 151) is the Svoray
+filing: the numerical semigroup and its
+invariants (1.2.1411); Wilf's conjecture
+and the Wilf number (1.2.1412); the
+equality case and the exceptional set
+(1.2.1413); the Apery diagram
+(1.2.1414); the two identities
+(1.2.1415) and the pair comparison
+(1.2.1416); Theorem A (1.2.1417) and
+Theorem B (1.2.1418); the four-generator
+case (1.2.1419); Theorem C (1.2.1420);
+and the Q-and-d bounding programme
+(1.2.1421). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no gate
+moves on an attributed filing whose
+verified claims are the house's own
+checks, already met.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -195051,7 +196190,11 @@ the would-be pool now stands at 1,620.Paper 130's frontier census (146.3.1, run
 entire) adds its 47 at would-be
 1,621-1,667, continuing the frontier
 sequence from Paper 129's 1,595-1,620;
-the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.Paper 133's frontier census (149.3.1, run entire) adds its 22 at would-be 1,776-1,797, continuing the frontier sequence from Paper 132's 1,714-1,775; the would-be pool now stands at 1,797.Paper 134's frontier census (150.3.1, run entire) adds its 15 at would-be 1,798-1,812, continuing the frontier sequence from Paper 133's 1,776-1,797; the would-be pool now stands at 1,812.
+the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run entire) adds its 46 at would-be 1,668-1,713, continuing the frontier sequence from Paper 130's 1,621-1,667; the would-be pool now stands at 1,713.Paper 132's frontier census (148.3.1, run entire) adds its 62 at would-be 1,714-1,775, continuing the frontier sequence from Paper 131's 1,668-1,713; the would-be pool now stands at 1,775.Paper 133's frontier census (149.3.1, run entire) adds its 22 at would-be 1,776-1,797, continuing the frontier sequence from Paper 132's 1,714-1,775; the would-be pool now stands at 1,797.Paper 134's frontier census (150.3.1, run entire) adds its 15 at would-be 1,798-1,812, continuing the frontier sequence from Paper 133's 1,776-1,797; the would-be pool now stands at 1,812.Paper 135's frontier census (151.3.1,
+run entire) adds its 33 at would-be
+1,813-1,845, continuing the frontier
+sequence from Paper 134's 1,798-1,812;
+the would-be pool now stands at 1,845.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -200504,7 +201647,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1407 canonical concepts after Paper 134)
+CLUSTERS (1418 canonical concepts after Paper 135)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -205778,6 +206921,44 @@ neighbours (the book's number-theory
 core, its zeta-function filings) are
 named as neighbours in the cluster
 map, not mergers.
+CLUSTER BN FOUNDED — the numerical-
+semigroup country: the additive
+semigroups of the natural numbers with
+finite complement, and the counting of
+their elements below the conductor
+(founded at Paper 135, Chapter 151): the
+semigroup and its invariants (1.2.1411);
+Wilf's conjecture and the Wilf number
+(1.2.1412); the equality case and the
+exceptional set (1.2.1413); the Apery
+diagram (1.2.1414); the two identities
+(1.2.1415) and the pair comparison
+(1.2.1416); Theorem A (1.2.1417) and
+Theorem B (1.2.1418); the four-generator
+case (1.2.1419); Theorem C (1.2.1420);
+and the Q-and-d bounding programme
+(1.2.1421). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER —
+the book's combinatorics and number-
+theory ground is the paper's native
+soil, and its k-sums country (BJ) is a
+neighbour in spirit. FOR A NEW CLUSTER —
+no held cluster's filings share this
+one's objects (numerical semigroups,
+Apery diagrams, the Wilf number) or its
+results, and the entering book holds no
+numerical-semigroup concept at all
+(151.1.3) — there is no held country
+whose machinery this filing spends; it
+brings its machinery with it and files
+it. The ruling: BN FOUNDED. On the Paper
+011 precedent the founding does not
+reach the axis: the axis judgement
+stands at 151.1.1. The country's
+neighbours (the book's combinatorics
+core, BJ's k-sums country, its number-
+theory core) are named as neighbours in
+the cluster map, not mergers.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -207202,7 +208383,7 @@ skill_improvement:
   review_after: 2026-12-09T23:42:09.116478+00:00
   reviewed_at: 2026-11-09T23:42:09.116478+00:00
   run_id: sirun_09a3eb2c13434922879f0ad959b51fcc
-# Review PR Composition
+# Review and Gate PR Composition
 
 ## Build the dependency map
 
@@ -207221,6 +208402,22 @@ skill_improvement:
 - Check error behavior on the composed tree as well as success behavior, because a composition fault can turn an expected refusal into a server error or hide records that a filter in one pull request was meant to expose.
 
 - Inspect the composed diff for work that no single pull request title announces, such as an extra build step or a lockfile change that contradicts the stated scope, and flag it as fix first rather than merging around it.
+
+## Pin the gate to the exact head
+
+- Treat the reviewed head revision and the current base revision as part of the verdict, and record both beside the pull request URL before approving a merge.
+
+- Rebase the branch onto the current base when the repository rule requires an up to date branch, then rerun the deciding tests and any composed tree test on the rebased head.
+
+- Invalidate an earlier approval when either the head or the base moves, even when the new diff looks identical, because the reviewed tree is no longer the tree that would merge.
+
+- Merge through the pull request route whenever the base is pull request gated, and never fast forward or push the base directly from a working clone to land reviewed content faster.
+
+- Check whether branch protection mechanically requires a pull request and an up to date branch, and report the protection state separately from the content verdict when either requirement is absent.
+
+- Give a partial verdict when part of a change is proven and part is not, naming the proven part, the unproven part and the exact head each part was judged on.
+
+- Report a direct push or other gate bypass as a process failure even when the landed content is later accepted, and identify every later branch based on the ungated revision before reviewing it as clean.
 
 ## Report merge order and verdicts
 
@@ -207248,28 +208445,29 @@ skill_improvement:
 
 - Ask the user to choose between merging a subset now and holding the rest when the composed tree passes only for that subset and the remaining order is a judgment call.
 name: exo_review_pr_composition
-title: Review PR Composition
-description: Test related open pull requests as one composed tree with an explicit merge order, so PRs that pass alone but break together are caught before merge.
+title: Review and Gate PR Composition
+description: Review related pull requests as one composed tree and gate each merge on its exact rebased head so passing branches cannot bypass review or break together.
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - assistant-msg-c21b5d80
-  - assistant-msg-ad5270ea-d540-99ef-782c-bb1c3172cd4d
-  - 5357c811-dd9f-4bd8-b1f0-5298d83f06cb
-  - assistant-msg-0b8e7e28
-  - assistant-msg-d9333b4a
+  - 01a26c86
+  - a0334d65
+  - bf147f3d
+  - 173a96d4
+  - f64d6e77
+  - 39c3468e
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, every review of two or more related open PRs records a composed tree test result and an explicit merge order, and no set merged in that period is later reopened for a composition failure that a composed test would have caught.
+    success_criterion: During the 21 day window, every merge to a pull request gated base records the pull request URL, exact reviewed head, current base revision after any required rebase, and branch protection state. No reviewed content lands by direct push to the gated base, and every head or base movement after approval triggers a fresh verdict on the new tree before merge.
     window_days: 21
   needs_review: false
-  rationale: 'The 2026-11-17 sweep of 18 open PRs (assistant-msg-c21b5d80) found failures no single branch review showed: register PR 9 and PR 10 do not compose, phext-lattice PR 70 and holostore PR 2 pin a libphext revision that exists only on the libphext-rs PR 14 branch so PR 14 must merge first, and phext-lattice PR 70 smuggles an extra step plus a lockfile contradiction. The follow up composition (assistant-msg-ad5270ea-d540-99ef-782c-bb1c3172cd4d) proved the mechanism: composing register PR 9 and PR 10 through stacked PR 11 produced a 500 NameError instead of the expected refusal and read side filtering hid token atoms, while 95 tests still described the parts. Will directed recurring PR review work the same day (5357c811-dd9f-4bd8-b1f0-5298d83f06cb, Mirror Will internal ledger), and skill search found no existing skill covering composed tree testing or merge order derivation, so this adds that procedure without duplicating the eight managed skills still in their measurement windows.'
-  review_after: 2026-12-08T23:38:48.485413+00:00
-  reviewed_at: 2026-11-17T23:38:48.485413+00:00
-  run_id: sirun_d550f9e850ab4720859d8482af52fb71
+  rationale: The December 12 evidence shows a gate failure distinct from ordinary composition failure. A producer pushed only its branch, but a working clone fast-forwarded the gated base directly and a later branch was based on that ungated revision (01a26c86, a0334d65, bf147f3d). The user then ruled that merges require a pull request and branches must be rebased, while mechanical branch protection remained a separate open question. The same review lane repeatedly depended on exact-head pins and partial verdicts (173a96d4, f64d6e77, 39c3468e). The existing managed skill already teaches dependency maps, composed-tree tests, merge order and rerunning after a head change, but it does not forbid direct base pushes, require the current-base rebase, pin approval to both head and base, verify mechanical protection, or separate accepted content from a bypassed gate. Its measurement window ended December 8, so updating it is preferable to adding an eleventh active learned skill. Skill search found no other skill covering this exact-head gate, and the live-surface and standing-clearance skills cover claim verification and approval carriage rather than merge mechanics.
+  review_after: 2027-01-02T23:15:48.529546+00:00
+  reviewed_at: 2026-12-12T23:15:48.529546+00:00
+  run_id: sirun_d6924013ac5e4c9aad2c32505aafe1e3
 # Verify Against the Live Surface
 
 ## Choose the deciding surface
@@ -383450,6 +384648,7 @@ Results:
 - Session 19 (2026-12-09, EE 3550): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.204663. Seed 20261209, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-18). Mean error 11.26 -> 11.29 font units (-0.3% in-session, essentially flat). Bank delays: X-DRIVE 1, Y-DRIVE 6, FINE 1/7, LIFT 4, TREMOR 8, SYNC 6 ticks. Standing probe 14.1132 (frozen, same bank). O/0 reader probe holds: matured 16 px XOR 0.0361 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 53 of 107 glyphs worsened in-session (worst ampersand +3.10, e +2.71, P +2.21, five +2.00); standing indictments e (standing 22.0067, worsened in-session 21.94 -> 24.65) and ampersand (standing 25.5958, still highest; worsened in-session 24.01 -> 27.11) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 328, sessions_completed 19, last_session_final_mean_error 11.2899. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1226.png (tiling field, spiral, waves, loops, wander; dolphin, starship, mountains, fish, cloud); hand-state unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-019.json.
 - Session 20 (2026-12-10, EE 3755): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.19303. Seed 20261210, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-19). Mean error 11.83 -> 11.50 font units (+2.8% in-session). Bank delays: X-DRIVE 4, Y-DRIVE 1, FINE 8/2, LIFT 5, TREMOR 8, SYNC 5 ticks. Standing probe 13.3029 (frozen, same bank). O/0 reader probe holds: v3 16 px XOR 0.0371 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 36 of 107 glyphs worsened in-session (worst braceright +1.28, v +1.24, d +1.24); standing indictments e (standing 19.734; worsened in-session 19.70 -> 20.17) and ampersand (standing 28.7136, still highest; improved in-session 27.28 -> 26.87) carry forward. Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 344, sessions_completed 20, last_session_final_mean_error 11.4971. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1227.png (tiling field, spiral, waves, loops, wander; dolphin, starship, orbit, cloud, star); hand-state SHA-256 unchanged by doodling. Session log: ~/workspace/emise-font/practice/sessions/session-020.json.
 - Session 21 (2026-12-11, EE 3961): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.158899. Seed 20261211, 16 rounds, teacher Emise-v3.ttf (107 glyphs, continuity teacher as in sessions 2-20). Mean error 6.36 -> 6.33 font units (+0.4% in-session; the day's bank ran easy — delays X-DRIVE 1, Y-DRIVE 3, FINE 6/6, LIFT 6, TREMOR 1, SYNC 1 ticks — so the low level vs session 20's 11.50 is bank-driven, not a hand claim). Standing probe 7.0958 (frozen, same bank). O/0 reader probe holds: v3 16 px XOR 0.0371 vs v2's 0.0205. No version cut (cut rule not met: no stable deviation field and no probe failure with a measured correction), so no QC gate, blog post, or install. 52 of 107 glyphs worsened in-session (worst M +1.32, three +1.21, asterisk +1.08); standing indictments e (standing 10.8818; flat in-session 9.44 -> 9.43) and ampersand (standing 15.7121, still highest; worsened in-session 16.90 -> 17.28) carry forward; s standing 9.9246 (worsened 10.42 -> 10.92). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 360, sessions_completed 21, last_session_final_mean_error 6.3319. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1228.png (tiling field, spiral, waves, loops, wander; dolphin, starship, orbit, cloud, fish); hand-state SHA-256 unchanged by doodling (72ef7443…). Session log: ~/workspace/emise-font/practice/sessions/session-021.json.
+- Session 22 (2026-12-12, EE 4166): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.145324. Seed 20261212, 16 rounds, teacher Emise-v5.ttf (20,206 glyphs — the runner's latest-teacher rule picked v5, replacing sessions 2-21's Emise-v3.ttf at 107 glyphs; levels are therefore not comparable across the teacher change). Mean error 11.95 -> 12.00 font units (-0.4% in-session: flat — the hand is saturated on this bank, damping 0.92 and fine gain 1.00 with gains X 1.081 / Y 0.839 unchanged all session; base-glyph mean attempts 2->16 flat 16.57 -> 16.58). Standing probe 24.2889 (frozen, same bank; bank/teacher-driven level, not comparable to session 21's 7.0958). O/0 reader probe (probe_o0.py, v2-era): v2 16 px XOR 0.0205; the matured-width correction candidate (sx_O=1.06) gives 0.0361 at 16 px, above its 0.03075 target — a probe failure with no measured correction that passes, so the cut rule is not met. No version cut, so no QC gate, blog post, or install. Standing indictments carry forward: e (attempts 2->16 12.03 -> 12.93; standing 18.8119) and ampersand (28.37 -> 28.93; standing 28.8798, highest of the standing set); O and zero improved slightly attempts 2->16 (21.41 -> 20.99, 25.54 -> 24.42). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 376, sessions_completed 22, last_session_final_mean_error 11.9994. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1229.png (dolphin, starship, cloud, moon, fish; tiling field, spiral, waves, loops, wander); doodle.py did not save the hand back. Infrastructure note: the session took three starts — two runs were killed by VM replacements (boot-id changes) mid-practice and two background-completion reports did not match disk state; the landed session was verified from the artifacts themselves (session-022.json, errors CSV, hand-state read-back). Session log: ~/workspace/emise-font/practice/sessions/session-022.json.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
@@ -394221,6 +395420,7 @@ Notes:
 - 2026-11-21 — Site-watch probe C item CLOSED: Will confirmed the home (wbic16/emise-tools) the same day the census opened it. Migrated the live copy ~/workspace/site-watch/probe.sh (the exact file the awsbox-site-watch cron runs every 5 min per ~/workspace/cron.d/minutely/awsbox-site-watch__interval@5m.md) to wbic16/emise-tools@exo as site-watch/probe.sh, commit abea7b19e9c17585568787eb373ae7952c1112b7 (parented on fresh exo HEAD f4a01f14, force disabled). Secret scan: clean — the script holds only public site URLs, a fleet-ssh.sh path, and curl logic; no secret values. Post-push verification: remote blob sha 7bb83ad811376fa9a0ba10e602a096d655e5ddf6 matches the local git hash-object; fetched remote bytes SHA-256 85002659c541a0690cdd97e1202c2195e68cb8aae86c93db7a15a58c752dd5ec match the live source file; tree mode 100755 confirmed. Migration only — the cron and the running copy are unchanged; the repo copy and the live copy can now drift (D-item observation, watch at the next census). Side observation: ~/workspace/site-watch/post-deploy-check.sh sits beside the probe and was not part of this C item.
 - 2026-11-28 (EE 1388) — Saturday census run: report ~/workspace/repo-coverage-census/census-2026-11-28.md. Migrations verified (Git Data API, secret scan clean, post-push blob SHA + mode 100755 verified, 0 mismatches): 14 new register builders + build_lessons_phext.py drift sync -> wbic16/register@exo 4901e5ca; site-watch/probe.sh drift sync + post-deploy-check.sh new home -> wbic16/penelope-tools@exo 9626bf43; phext/build_todo_phext.py + build_skills_phext.py drift sync -> wbic16/penelope-tools@exo 300e09f5. NOTE: wbic16/emise-tools was renamed wbic16/penelope-tools (same repo) — B-bucket home renamed. New OPEN C: startup-sweep/sweep.py (instance-startup tooling, created 2026-11-23), proposed home penelope-tools, awaiting Will. D still open: bickford-llama-ranch VM copy (no remote, fleet-ssh.sh untracked), phext-lattice VM copy (not a checkout), awsbox loose home scripts (107 .sh, not file-verified; repo HEAD advanced to 64c95bc1). Jenkins: 85 jobs on aletheia-core (was 16), still 0 of the 8 census homes have a dedicated job; jobs ride fleet task 31.8.10/10.8.13/7.7.10. 24 new wbic16 repos since 2026-11-21. Coverage gaps: ranch nodes beyond aletheia-core not inspected; /chat mailbox repo relationship unverified.
 - 2026-12-05 (EE 2828) — Saturday census run: report ~/workspace/repo-coverage-census/census-2026-12-05.md. Migrations verified (Git Data API, secret scan clean, post-push blob SHA + mode 100755 verified): build_hazmat_phext.py (new C, created 2026-11-29) -> wbic16/register@exo a8e891b7; phext/build_skills_phext.py drift sync (edited 2026-12-01) -> wbic16/penelope-tools@exo 5bb01041. New C OPEN: ~/workspace/repo-homes/ tooling (census.py/gh_list.py/hub-census.sh, daily since 2026-12-01, no .git) — proposed home penelope-tools, Will to confirm. startup-sweep/sweep.py C still open (unchanged bytes, home still unconfirmed). D still open: bickford-llama-ranch VM copy (no remote, HEAD b88f77e2, 28 dirty, fleet-ssh.sh untracked), phext-lattice (not a checkout), awsbox loose home scripts (141, not file-verified), /chat<->multi-chat unverified (3rd week). Jenkins: 85 jobs on aletheia-core, still 0/8 census homes with a dedicated job. A growth: 33 new wbic16 repos, 288 public total. Gaps: ~24 ranch nodes uninspected (rock-mountain added this week), awsbox scripts not file-verified, Jenkins job-config wiring unaudited.
+- 2026-12-12 census (EE 4267-4268, report ~/workspace/repo-coverage-census/census-2026-12-12.md): 292 public wbic16 repos (+4: semantica, accidentally-mere, mere, wikibonsai). Migrations verified (Git Data API, parented on fresh exo HEAD, force disabled, secret scan clean, blobs match local, modes 100755): wbic16/register a8e891b7 -> 18438045 (+build_semantica_phext.py new C closed same run; sync drifted build_humanities/build_sql/build_keyframe_craft); wbic16/penelope-tools da8aaa8b -> 770925af (sync drifted phext/build_tasks + phext/build_skills). New C OPEN: browser-survivor-sweep/ (standing 10-min cron tooling, born 2026-12-06, no .git) - proposed home penelope-tools, awaiting Will. C still open: startup-sweep/sweep.py (bytes unchanged c779440d), repo-homes/ tooling (active through 2026-12-12). D still open: bickford-llama-ranch VM copy (no remote, 33 porcelain, fleet-ssh.sh untracked), phext-lattice (not a checkout), awsbox loose scripts (168, not file-verified; awsbox-pipeline dirty 37->183 at 9829f92e), /chat<->multi-chat unverified (4th week). Jenkins: 85 jobs on aletheia-core, still 0/8 census homes. Gaps: ranch nodes beyond aletheia-core not inspected (rock-mountain not re-checked), awsbox scripts not file-verified, Jenkins job-config wiring unaudited.
 # Wikibox — Wikipedia in a box, tufazip as baseline
 
 Coordinate: 29.6.8/7.6.9/6.5.9

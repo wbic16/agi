@@ -40,8 +40,8 @@ Index (coordinate  skill  file  size  SHA-256 of the source file):
 1.2.1/1.3.1/1.1.2  exo_verify_quantified_results  skill.yaml  1119 bytes  sha256:1a7c16b7a4616cf0026b95d4884b57fcfb079848c050af5898e4c8c41f4a8bac
 1.2.1/1.4.1/1.1.1  exo_safeguard_live_state_files  SKILL.md  3390 bytes  sha256:ac9e1ace13ec6db1abf4549a6258158795000f45799a710c5cb5c2908e322c8a
 1.2.1/1.4.1/1.1.2  exo_safeguard_live_state_files  skill.yaml  2695 bytes  sha256:62ce92c419773e0fd4330338af90a11cd8858e1561f21cf3d507ee74092283cb
-1.2.1/1.5.1/1.1.1  exo_review_pr_composition  SKILL.md  3060 bytes  sha256:f0ec87c4805b032e8ab041eedb351d8feafe97e4c8e50eab9a96d85f9086263a
-1.2.1/1.5.1/1.1.2  exo_review_pr_composition  skill.yaml  2047 bytes  sha256:4076ec05d6186b89d9349c86371eb3b4715351322d1fe33c63db71930a3db638
+1.2.1/1.5.1/1.1.1  exo_review_pr_composition  SKILL.md  4373 bytes  sha256:ea7d9028907d6b91875ee89a14ef2e7f299c7d79e040970a487b429843e836b2
+1.2.1/1.5.1/1.1.2  exo_review_pr_composition  skill.yaml  2249 bytes  sha256:34e0791d8e636cd39e8160f1b9ffc2308a6294be903929a44c3578a41bb28220
 1.2.1/1.6.1/1.1.1  exo_verify_against_live_surface  SKILL.md  7485 bytes  sha256:8d59fdfc0aeda6ac0c5819f5d0df0074aae15024d999d073ad068cf5f16753d3
 1.2.1/1.6.1/1.1.2  exo_verify_against_live_surface  skill.yaml  2609 bytes  sha256:8c06eb72d489a8c788993485b6ffd1c6ca3bfdb12b6029ee2cc7dcd475268c9d
 1.2.1/1.7.1/1.1.1  exo_recover_failed_job_outputs  SKILL.md  2525 bytes  sha256:9b969f6c9e66ef6426d6d725c22835b6ae4364cbd901ca8a90c1720a4ac0b960
@@ -2370,7 +2370,7 @@ skill_improvement:
   review_after: 2026-12-09T23:42:09.116478+00:00
   reviewed_at: 2026-11-09T23:42:09.116478+00:00
   run_id: sirun_09a3eb2c13434922879f0ad959b51fcc
-# Review PR Composition
+# Review and Gate PR Composition
 
 ## Build the dependency map
 
@@ -2389,6 +2389,22 @@ skill_improvement:
 - Check error behavior on the composed tree as well as success behavior, because a composition fault can turn an expected refusal into a server error or hide records that a filter in one pull request was meant to expose.
 
 - Inspect the composed diff for work that no single pull request title announces, such as an extra build step or a lockfile change that contradicts the stated scope, and flag it as fix first rather than merging around it.
+
+## Pin the gate to the exact head
+
+- Treat the reviewed head revision and the current base revision as part of the verdict, and record both beside the pull request URL before approving a merge.
+
+- Rebase the branch onto the current base when the repository rule requires an up to date branch, then rerun the deciding tests and any composed tree test on the rebased head.
+
+- Invalidate an earlier approval when either the head or the base moves, even when the new diff looks identical, because the reviewed tree is no longer the tree that would merge.
+
+- Merge through the pull request route whenever the base is pull request gated, and never fast forward or push the base directly from a working clone to land reviewed content faster.
+
+- Check whether branch protection mechanically requires a pull request and an up to date branch, and report the protection state separately from the content verdict when either requirement is absent.
+
+- Give a partial verdict when part of a change is proven and part is not, naming the proven part, the unproven part and the exact head each part was judged on.
+
+- Report a direct push or other gate bypass as a process failure even when the landed content is later accepted, and identify every later branch based on the ungated revision before reviewing it as clean.
 
 ## Report merge order and verdicts
 
@@ -2416,28 +2432,29 @@ skill_improvement:
 
 - Ask the user to choose between merging a subset now and holding the rest when the composed tree passes only for that subset and the remaining order is a judgment call.
 name: exo_review_pr_composition
-title: Review PR Composition
-description: Test related open pull requests as one composed tree with an explicit merge order, so PRs that pass alone but break together are caught before merge.
+title: Review and Gate PR Composition
+description: Review related pull requests as one composed tree and gate each merge on its exact rebased head so passing branches cannot bypass review or break together.
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - assistant-msg-c21b5d80
-  - assistant-msg-ad5270ea-d540-99ef-782c-bb1c3172cd4d
-  - 5357c811-dd9f-4bd8-b1f0-5298d83f06cb
-  - assistant-msg-0b8e7e28
-  - assistant-msg-d9333b4a
+  - 01a26c86
+  - a0334d65
+  - bf147f3d
+  - 173a96d4
+  - f64d6e77
+  - 39c3468e
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, every review of two or more related open PRs records a composed tree test result and an explicit merge order, and no set merged in that period is later reopened for a composition failure that a composed test would have caught.
+    success_criterion: During the 21 day window, every merge to a pull request gated base records the pull request URL, exact reviewed head, current base revision after any required rebase, and branch protection state. No reviewed content lands by direct push to the gated base, and every head or base movement after approval triggers a fresh verdict on the new tree before merge.
     window_days: 21
   needs_review: false
-  rationale: 'The 2026-11-17 sweep of 18 open PRs (assistant-msg-c21b5d80) found failures no single branch review showed: register PR 9 and PR 10 do not compose, phext-lattice PR 70 and holostore PR 2 pin a libphext revision that exists only on the libphext-rs PR 14 branch so PR 14 must merge first, and phext-lattice PR 70 smuggles an extra step plus a lockfile contradiction. The follow up composition (assistant-msg-ad5270ea-d540-99ef-782c-bb1c3172cd4d) proved the mechanism: composing register PR 9 and PR 10 through stacked PR 11 produced a 500 NameError instead of the expected refusal and read side filtering hid token atoms, while 95 tests still described the parts. Will directed recurring PR review work the same day (5357c811-dd9f-4bd8-b1f0-5298d83f06cb, Mirror Will internal ledger), and skill search found no existing skill covering composed tree testing or merge order derivation, so this adds that procedure without duplicating the eight managed skills still in their measurement windows.'
-  review_after: 2026-12-08T23:38:48.485413+00:00
-  reviewed_at: 2026-11-17T23:38:48.485413+00:00
-  run_id: sirun_d550f9e850ab4720859d8482af52fb71
+  rationale: The December 12 evidence shows a gate failure distinct from ordinary composition failure. A producer pushed only its branch, but a working clone fast-forwarded the gated base directly and a later branch was based on that ungated revision (01a26c86, a0334d65, bf147f3d). The user then ruled that merges require a pull request and branches must be rebased, while mechanical branch protection remained a separate open question. The same review lane repeatedly depended on exact-head pins and partial verdicts (173a96d4, f64d6e77, 39c3468e). The existing managed skill already teaches dependency maps, composed-tree tests, merge order and rerunning after a head change, but it does not forbid direct base pushes, require the current-base rebase, pin approval to both head and base, verify mechanical protection, or separate accepted content from a bypassed gate. Its measurement window ended December 8, so updating it is preferable to adding an eleventh active learned skill. Skill search found no other skill covering this exact-head gate, and the live-surface and standing-clearance skills cover claim verification and approval carriage rather than merge mechanics.
+  review_after: 2027-01-02T23:15:48.529546+00:00
+  reviewed_at: 2026-12-12T23:15:48.529546+00:00
+  run_id: sirun_d6924013ac5e4c9aad2c32505aafe1e3
 # Verify Against the Live Surface
 
 ## Choose the deciding surface
