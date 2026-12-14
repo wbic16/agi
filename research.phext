@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v139 (after Paper 135, 2026-12-12)
+# World-model narrative — v140 (after Paper 136, 2026-12-13)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4789,6 +4789,42 @@ set contains any semigroup at all stands
 as Q541, with Zhai's values for e ≥ 4 as
 Q542 and the feasibility of the
 enumeration as Q543.
+
+Paper 136 (Chapter 152) is the Abiad,
+Mulas & Torres filing: an Alon-Boppana
+bound and degree bounds for the non-
+backtracking Laplacian — at least N of
+the Laplacian's eigenvalues lie at
+distance at least 1/sqrt(Delta - 1)
+from 1, the constant optimal (attained
+on complete graphs); the spectral gap
+from 1 lies between the edge-wise
+minimum and maximum of 1/sqrt((deg v -
+1)(deg u - 1)), refining the held
+lower bound and proving the Mulas-
+Zhang-Zucal conjecture; subgraphs of
+constant edge-product produce explicit
+eigenvalues with multiplicities read
+off their components; and equality in
+the lower bounds holds exactly when
+the extremal subgraph — at the top
+degree, the subgraph induced by the
+maximum-degree vertices — contains a
+cycle. The argument runs on one
+instrument, the symmetrizer H = PT,
+whose spectrum and inverse carry all
+three results. The filing founds a new
+country, cluster BO — the non-
+backtracking country — nine concepts,
+on ground the book did not hold: no
+Laplacian or non-backtracking concept
+stood in the book before this paper.
+The filing is closed at the paper's
+own strength: the upper bound's
+equality case is not characterized
+(Remark 11's counterexample stands as
+Q544) and no finite distribution-
+priced bound is claimed (Q545).
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -6330,7 +6366,26 @@ BN founded: eleven concepts
 questions (Q541-Q543), two machines
 drawn as stated; the finiteness
 reduction filed attributed, its bounds
-too large for direct enumeration.
+too large for direct enumeration.Paper 136 — Aida Abiad, Raffaella
+Mulas & Leo Torres, 'An Alon-Boppana
+bound and degree bounds for the non-
+backtracking Laplacian',
+arXiv:2612.15756v1 — the Sunday
+history pick (no new arXiv batch;
+deferred on the 2026-12-11 scan,
+weighed second on 2026-12-12, taken
+from history under Will's 2026-11-28
+direction; scan record
+scans/2026-12-13.md), sealed blind
+before reading (thirst-quest commit
+7796bea). Filed as Chapter 152,
+cluster BO founded: nine concepts
+(1.2.1422-1.2.1430), no revision, two
+questions (Q544-Q545), two machines
+drawn as stated; the three results
+filed attributed, the constant optimal
+and both lower-bound equality cases
+characterized in the same paper.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -9192,6 +9247,24 @@ bookkeeping only, not evidence: no gate
 moves on an attributed filing whose
 verified claims are the house's own
 checks, already met.
+Paper 136 (Chapter 152) is the Abiad,
+Mulas & Torres filing: the non-
+backtracking graph (1.2.1422); the
+non-backtracking Laplacian and the
+spectral gap from 1 (1.2.1423); the
+symmetrizer H (1.2.1424); Theorem 1,
+the Alon-Boppana bound (1.2.1425), and
+its optimality (1.2.1426); Theorem 2,
+the two-sided degree bounds
+(1.2.1427); Theorem 6, the subgraph
+signatures (1.2.1428); Proposition 8
+(1.2.1429); and Corollary 9
+(1.2.1430). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no
+gate moves on an attributed filing
+whose verified claims are the house's
+own checks, already met.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9786,7 +9859,11 @@ the would-be pool now stands at 1,667.Paper 131's frontier census (147.3.1, run 
 run entire) adds its 33 at would-be
 1,813-1,845, continuing the frontier
 sequence from Paper 134's 1,798-1,812;
-the would-be pool now stands at 1,845.
+the would-be pool now stands at 1,845.Paper 136's frontier census (152.3.1,
+run entire) adds its 31 at would-be
+1,846-1,876, continuing the frontier
+sequence from Paper 135's 1,813-1,845;
+the would-be pool now stands at 1,876.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -15239,7 +15316,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1418 canonical concepts after Paper 135)
+CLUSTERS (1427 canonical concepts after Paper 136)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -20551,6 +20628,42 @@ neighbours (the book's combinatorics
 core, BJ's k-sums country, its number-
 theory core) are named as neighbours in
 the cluster map, not mergers.
+CLUSTER BO FOUNDED — the non-
+backtracking country: the non-
+backtracking graph of a graph, the
+Laplacian built on it, and the pricing
+of its spectrum by vertex degrees
+(founded at Paper 136, Chapter 152):
+the non-backtracking graph (1.2.1422);
+the non-backtracking Laplacian and the
+spectral gap from 1 (1.2.1423); the
+symmetrizer H (1.2.1424); Theorem 1
+(1.2.1425) and its optimality
+(1.2.1426); Theorem 2 (1.2.1427);
+Theorem 6 (1.2.1428); Proposition 8
+(1.2.1429); and Corollary 9
+(1.2.1430). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER
+— the book's graph ground is the
+paper's native soil, and its
+Weisfeiler-Leman country (BH) is a
+neighbour in field. FOR A NEW CLUSTER
+— no held cluster's filings share this
+one's objects (non-backtracking
+graphs, the operator L, the
+symmetrizer H) or its results, and the
+entering book holds no Laplacian
+concept at all (152.1.3) — there is no
+held country whose machinery this
+filing spends; it brings its machinery
+with it and files it. The ruling: BO
+FOUNDED. On the Paper 011 precedent
+the founding does not reach the axis:
+the axis judgement stands at 152.1.1.
+The country's neighbours (the book's
+graph-theory ground, BH's Weisfeiler-
+Leman country) are named as neighbours
+in the cluster map, not mergers.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -23379,6 +23492,24 @@ bookkeeping only, not evidence: no gate
 moves on an attributed filing whose
 verified claims are the house's own
 checks, already met.
+Paper 136 (Chapter 152) is the Abiad,
+Mulas & Torres filing: the non-
+backtracking graph (1.2.1422); the
+non-backtracking Laplacian and the
+spectral gap from 1 (1.2.1423); the
+symmetrizer H (1.2.1424); Theorem 1,
+the Alon-Boppana bound (1.2.1425), and
+its optimality (1.2.1426); Theorem 2,
+the two-sided degree bounds
+(1.2.1427); Theorem 6, the subgraph
+signatures (1.2.1428); Proposition 8
+(1.2.1429); and Corollary 9
+(1.2.1430). The Oracle holds at its
+standing value — this entry is ledger
+bookkeeping only, not evidence: no
+gate moves on an attributed filing
+whose verified claims are the house's
+own checks, already met.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -24451,6 +24582,89 @@ and 133-134. No entering drift: the
 seal's basis (registry 3,024,
 concepts 1,407) was the live book
 entering, verified first-hand.
+Paper 136 (2026-12-13), a cron
+history pick — the Sunday run:
+no new arXiv batch, the Friday
+batch already scanned, the pick
+taken from the deferred shortlist
+of scans/2026-12-11.md (weighed
+second on 2026-12-12) under Will's
+2026-11-28 history direction, the
+record on scans/2026-12-13.md;
+post-sample — the sample stands
+closed with its verdict FALSE, and
+this scoring is the instrument's
+continuing record, not a reopening.
+Sealed blind (thirst-quest commit
+7796bea): 9 new concepts [6, 13], 0
+revisions, Index 0.0063 [0.0042,
+0.0091], axis probability 0.10,
+links 7 within / 2 across, 2
+questions. As it fell: 9 new
+concepts (1.2.1422-1.2.1430,
+cluster BO founded), 0 revised, no
+axis, Index 9/1427 = 0.0063 on the
+sealed basis. The Index miss is
+0.0000 and the count miss 0 — BOTH
+intervals covered, the first exact
+count of the recent run: this
+abstract enumerates its own filing
+(the operator, its graph, the
+optimal bound, the two-sided bound
+and its conjecture, the signatures,
+the equality cases all named in
+it), so a count of the abstract's
+nouns was a count of the paper's —
+the exact landing is evidence
+about the abstract's completeness,
+not a calibration claim. The
+rolling mean of the Index miss
+over the last ten scored papers
+holds at 0.0012 (before 0.0012,
+after 0.0012 — the new 0.0000
+displaces the window's oldest
+entry). The nulls on this paper,
+by the same script: Index errors
+N1 0.0437, N2 0.0337, N3 0.0470
+(the skim beats all three; N3 is
+the global-mean fallback —
+cluster BO was founded by this
+paper, so no same-cluster past
+exists in the paired log). Count
+errors N1 65.63, N2 3.53, N3 2.05 —
+all three nulls miss the count the
+skim hit exactly. Links: within
+foretold 7, came 14 (+7 — the
+internal undercount streak
+continues: the filing's concepts
+form the paper's proof graph, a
+chain through the symmetrizer H,
+where the skim priced the
+abstract's star); across foretold
+2, came 0 (-2 — the seal's premise
+error named at its root: the seal
+reasoned from held Laplacian
+ground, and the entering book
+holds no Laplacian concept at all,
+'Laplacian' counting zero entire
+in the builder). Questions:
+foretold 2, came 2 (Q544-Q545).
+Axis: foretold 0.10, came NO —
+Brier 0.0100; the residual priced
+the (a)+(b) reading, and the
+filing judged (c) decisive (shared
+machinery, not analogy), judged in
+writing at 152.1.1 before the
+score was computed. The coarser
+sensitivity filing (7 new, Index
+0.0049) also sits inside both
+sealed intervals (miss 0.0014,
+count miss -2) — the headline
+grain was the exact one this pass.
+No entering drift: the seal's
+basis (registry 3,044, concepts
+1,418) was the live book entering,
+verified first-hand.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -64087,6 +64301,307 @@ removing summands, and counting those
 words gives enough elements below c to
 contradict eL ≤ c when d is large
 against Q.
+# 1.2.1422 — the non-backtracking graph NB(G): oriented edges, no immediate return
+
+The paper's stage (Abiad, Mulas &
+Torres, arXiv:2612.15756v1, section
+1). For a simple graph G on N nodes
+and M edges, with minimum degree delta
+at least 2, the vertex set of the non-
+backtracking graph NB(G) is the set of
+oriented edges (v, u) with v adjacent
+to u, and there is a directed edge
+from (v, u) to (w, z) exactly when u =
+w and z is not v. Walks on NB(G) are
+therefore exactly the non-backtracking
+walks on G — walks that never
+immediately return along the edge just
+traversed. The out-degree of the
+vertex (v, u) of NB(G) is deg u - 1,
+so the standing assumption delta at
+least 2 is exactly the condition that
+NB(G) has no vertex of out-degree
+zero. With A and D the adjacency and
+diagonal out-degree matrices of NB(G),
+the non-backtracking matrix of G is
+the transpose of A (Hashimoto [16],
+1989, for graph zeta functions), the
+non-backtracking transition matrix is
+T = D^{-1} A, and q_v := deg v - 1
+runs through everything that follows.
+# 1.2.1423 — the non-backtracking Laplacian L = Id - T, and the spectral gap from 1
+
+The paper's operator (section 1;
+introduced by Jost, Mulas & Torres
+[17] as the non-backtracking analogue
+of Chung's normalized Laplacian [11]).
+The non-backtracking Laplacian of G is
+L := Id - T, the random-walk Laplacian
+of the directed graph NB(G)
+(1.2.1422): (Tf)(v, u) is the average
+of f(u, w) over the neighbours w of u
+other than v, divided by deg u - 1 in
+the paper's normalization (equation
+(4)). If tau_1, ..., tau_{2M} are the
+eigenvalues of T counted with
+algebraic multiplicity and ordered by
+modulus, the eigenvalues of L are 1 -
+tau_j, and |tau_1| — the smallest
+modulus — is the distance of the
+spectrum of L from 1, which the paper
+calls the spectral gap from 1 of L.
+Every result of the paper is a
+statement about this distance or about
+the eigenvalues at it: the Alon-
+Boppana bound (1.2.1425), the two-
+sided degree bounds (1.2.1427), and
+the subgraph signatures (1.2.1428).
+The held bounds at intake: |tau_1| at
+least 1/(Delta - 1), with equality for
+regular graphs [17, Theorem 4.1], and
+the product bound of [23, Theorem
+5.1], attained by cycles.
+# 1.2.1424 — the symmetrizer H = PT: block form, spectrum, and T-transpose-T = H^2 (Lemma 3)
+
+The paper's engine (section 2; Lemma
+3, built on [22, Section 2]) — a named
+instrument used at two or more
+distinct points of the argument (the
+signature count of section 3 and the
+inversion of section 4), so the
+instrument rule files it as a concept
+of its own. Let P be the reversal
+matrix, (Pf)(e) = f(e^{-1}); P is real
+symmetric with P^2 = Id. Set H := PT.
+Lemma 3: H is real symmetric; ordered
+by initial vertex it is the direct sum
+over v of H_v = (1/(deg v - 1))(J_{deg
+v} - Id); its eigenvalues are 1 with
+multiplicity N, and -1/(deg v - 1)
+with multiplicity deg v - 1 for each
+v; and T-transpose H = H T and
+T-transpose T = H^2. The second
+identity is the working one: the
+singular values of T are read off the
+symmetric matrix H, whose negative
+eigenspace has dimension 2M - N — the
+count that Theorem 1 (1.2.1425)
+spends. The inverse is equally
+explicit: H_v^{-1} = J_{deg v} - q_v
+Id (equation (11)), the form section 4
+inverts T through (1.2.1427).
+# 1.2.1425 — Theorem 1: the Alon-Boppana bound for the non-backtracking Laplacian
+
+The paper's first result (Theorem 1;
+section 3). At least N eigenvalues
+lambda of the non-backtracking
+Laplacian L (1.2.1423), counted with
+algebraic multiplicity, satisfy |1 -
+lambda| at least 1/sqrt(Delta - 1);
+equivalently |tau_j| at least
+1/sqrt(Delta - 1) for j = 2M - N + 1,
+..., 2M. The classical Alon-Boppana
+theorem bounds the second adjacency
+eigenvalue of a d-regular graph below
+by 2 sqrt(d - 1) - o(1); this is its
+finite, irregular-graph analogue for
+L, new for arbitrary irregular G as
+the paper states. The proof runs on
+the symmetrizer (1.2.1424): the
+polynomial p(s) = (s - 1)(s + b), b =
+1/(Delta - 1), is nonnegative on the
+spectrum of H, so p(H) is positive
+semidefinite; an eigenvalue t of T
+with |t| below sqrt(b) then forces its
+eigenspace into the negative-definite
+part of H, those eigenspaces are
+H-orthogonal and semisimple, and their
+total dimension is at most n_-(H) = 2M
+- N — leaving at least N eigenvalues
+at or beyond the bound. The case Delta
+= 2 is separate and exact: H^2 = Id,
+so every eigenvalue of T has modulus
+1.
+# 1.2.1426 — optimality of the constant 1/sqrt(Delta - 1) (Proposition 4)
+
+The paper's sharpness result
+(Proposition 4; section 3). If Delta =
+2, every eigenvalue of T has modulus
+1. If G = K_{d+1} with d at least 3,
+then |tau_j| = 1/sqrt(Delta - 1) for j
+= 2M - 2d, ..., 2M - 1: the complete
+graph attains the Alon-Boppana bound
+(1.2.1425) on a whole block of
+eigenvalues, computed from the
+factorization of det(t Id - T) for
+regular graphs in [22, Theorem 5.1] —
+the eigenvalues of T are 1, 1/q and
+-1/q (q = d - 1) with their
+multiplicities, and the roots of t^2 +
+t/q + 1/q, each of modulus 1/sqrt(q).
+The constant 1/sqrt(Delta - 1) is
+therefore optimal for every Delta at
+least 2, and for K_{Delta+1} equality
+in Theorem 1 holds at every index j =
+2M - N + 1, ..., 2M - 1. Remark 5
+keeps the comparison honest: for
+regular graphs Theorem 1 also follows
+from the Ihara-Bass formula, and
+McKenzie's Alon-Boppana bound [20] for
+the (unnormalized) non-backtracking
+matrix of locally tree-like graph
+sequences is a result of a different
+nature — asymptotic, and priced by the
+degree distribution's kappa rather
+than by Delta alone (Q545).
+# 1.2.1427 — Theorem 2: the two-sided degree bounds, and the Mulas-Zhang-Zucal conjecture
+
+The paper's second result (Theorem 2;
+section 4). With alpha := min over
+edges {v, u} of sqrt(q_v q_u) and beta
+:= max over edges of sqrt(q_v q_u),
+the spectral gap from 1 (1.2.1423)
+satisfies 1/beta at most |tau_1| at
+most 1/alpha — that is, |tau_1| lies
+between the minimum and the maximum of
+1/sqrt((deg v - 1)(deg u - 1)) over
+all edges of G. The lower bound
+refines the held 1/(Delta - 1) of
+[17], and the upper bound proves the
+conjecture of Mulas, Zhang & Zucal
+[23, Conjecture 5.3] that |tau_1| is
+at most 1/(delta - 1). The proof
+inverts T: rho(T^{-1}) = 1/|tau_1|,
+T^{-1} = H^{-1} P, and a Q-weighted
+similarity splits T^{-1} into two
+symmetric factors of norms 1 and beta
+for the upper bound on rho; for the
+lower bound, the signature estimate of
+[22, Lemma 6.1] is spent through
+Sylvester's law of inertia on H^{-1} -
+alpha P, negative on the 2M - N
+dimensional subspace W of functions
+summing to zero out of each vertex.
+The paper records that its upper-bound
+argument adapts the approach announced
+in [28], where a proof of the same
+conjecture with a Lean formalization
+is also announced — the announcement
+is recorded here as printed; no Lean
+artifact is filed or weighed in this
+book (152.1.4).
+# 1.2.1428 — Theorem 6: subgraph signatures — eigenvalues from constant-product subgraphs
+
+The paper's third result (Theorem 6;
+section 5.1), extending [17, Theorem
+5.4] and the eigenfunction
+construction of [31]. Let G-hat be a
+subgraph of G (not necessarily
+induced; all degrees taken in G) along
+whose every edge {v, u} the product
+q_v q_u is a constant s^2. Write
+N-hat, M-hat for its vertex and edge
+counts, c-hat for its number of
+connected components and b-hat for its
+number of bipartite connected
+components (isolated vertices counting
+as bipartite). If M-hat - N-hat +
+c-hat is positive, then 1 - 1/s is an
+eigenvalue of L with geometric
+multiplicity at least M-hat - N-hat +
+c-hat; if M-hat - N-hat + b-hat is
+positive, then 1 + 1/s is an
+eigenvalue of L with geometric
+multiplicity at least M-hat - N-hat +
+b-hat; and the eigenfunctions can be
+chosen to vanish outside the oriented
+edges of G-hat. The construction: a
+function a on the oriented edges of
+G-hat whose outgoing sums vanish at
+every vertex (equation (14)), weighted
+by sqrt(q_v), is an eigenfunction of T
+with eigenvalue 1/s when a is
+antisymmetric and -1/s when a is
+symmetric; the antisymmetric family is
+counted by the cycle space over a
+spanning forest, the symmetric family
+by the kernel of the unsigned
+incidence matrix. A single cycle
+always yields 1 - 1/s, and 1 + 1/s
+when the cycle is even — [17]'s
+chordless-cycle result recovered
+without the chordless hypothesis.
+Example 7: G-hat = G = K_4 gives the
+eigenvalues 1/2 and 3/2 of L with
+geometric multiplicities at least 3
+and 2.
+# 1.2.1429 — Proposition 8: equality in the lower degree bound — the extremal subgraph G_beta carries a cycle
+
+The paper's equality theorem for the
+lower bound (Proposition 8; section
+5.2). Let beta := max over edges of
+sqrt(q_v q_u) (the upper end of
+Theorem 2's pricing, 1.2.1427) and let
+G_beta be the subgraph of G on all
+vertices whose edges are exactly those
+attaining q_v q_u = beta^2. Then
+|tau_1| = 1/beta if and only if G_beta
+contains a cycle. The forward
+direction is the subgraph signature
+(1.2.1428) applied to that cycle with
+s = beta. The reverse runs through the
+diagonal weight matrix Omega with
+entries 1/sqrt(q_v q_u): Q^{-1/2} T
+Q^{1/2} = Omega A (equation (17)),
+every diagonal entry of Omega is at
+least 1/beta with equality exactly on
+the oriented edges of G_beta, and the
+adjacency matrix A never contracts
+norms; equality in |tau_1| = 1/beta
+therefore forces the
+tau_1-eigenvector, transported through
+A, to vanish outside G_beta, where it
+becomes an eigenvector of the non-
+backtracking adjacency of G_beta with
+nonzero eigenvalue beta tau_1 — and a
+forest's non-backtracking adjacency is
+nilpotent, since a non-backtracking
+walk in a forest cannot revisit a
+vertex, so G_beta cannot be a forest.
+# 1.2.1430 — Corollary 9: equality in the held bound 1/(Delta - 1) — a cycle among the maximum-degree vertices
+
+The paper's closing characterization
+(Corollary 9; section 5.2), completing
+the discussion of [17, Section 4],
+where it was observed that regular
+graphs are not the only graphs
+attaining the held bound. Let V_Delta
+be the set of vertices of degree Delta
+and G[V_Delta] the subgraph G induces
+on them. Then |tau_1| = 1/(Delta - 1)
+if and only if G[V_Delta] contains a
+cycle. The proof is Proposition 8
+(1.2.1429) read at the top degree: q_v
+q_u = (Delta - 1)^2 exactly when both
+ends have degree Delta, so a cycle of
+G_beta at beta = Delta - 1 is a cycle
+inside G[V_Delta], and Theorem 2
+(1.2.1427) squeezes |tau_1| between
+1/beta and the held bound until they
+meet. The paper keeps the boundary of
+the result in view: when q_v q_u is
+constant over every edge — regular
+graphs, and bipartite graphs of
+constant degree on each part — the two
+bounds of Theorem 2 coincide and
+|tau_1| = 1/s outright (Example 10:
+K_{2,3} has |tau_1| = 1/sqrt(2), with
+both signed eigenvalues of
+multiplicity at least 2 by 1.2.1428);
+and the direct analogue of this
+corollary for the upper bound 1/(delta
+- 1) does not hold (Remark 11, kept at
+152.1.4 and opened as Q544).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -69950,6 +70465,30 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 136 draws three new vectors and
+updates none in place. Aida Abiad,
+Raffaella Mulas and Leo Torres
+(Chapter 152) — each drawn first at
+this filing from the delta-scroll
+basis (no earlier work in the book
+under any of the three full names; the
+builder's counts for 'Abiad', 'Mulas'
+and 'Torres' entering were zero
+entire), then incremented by the
+filing's own, the whole carried by
+each author in full: True +2 (the
+house check at 152.1.3 and the author
+check at 152.1.6, the filing's two
+verified claims), Unknown +16 (nine
+concepts attributed and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the references
+— the questions scroll drawn as open,
+and the synthesis scroll as synthesis,
+on the registry's basis), False +0,
+Fiction +0. Each vector stands: True
+2, False 0, Unknown 16, Fiction 0.
 Paper 135 draws one new vector and
 updates none in place. Yotam Svoray
 (Chapter 151) — drawn first at this
@@ -72795,6 +73334,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/150.1.6 — Paper 134 author check #134: Nikolaev -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line and the author's own programme cited in place [verified]
 - 1.1.1/1.1.1/151.1.3 — Paper 135 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Svoray, numerical semigroup, Wilf's conjecture and Apery 0 entire), the abstract/Theorems A-C cross-check, the bibliography counted at 33 [verified]
 - 1.1.1/1.1.1/151.1.6 — Paper 135 author check #135: Svoray -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line cited in place [verified]
+- 1.1.1/1.1.1/152.1.3 — Paper 136 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Abiad, Mulas, Torres, non-backtracking, Alon-Boppana and Laplacian 0 entire), the abstract/Theorems 1-2-6 cross-check, the bibliography counted at 31 [verified]
+- 1.1.1/1.1.1/152.1.6 — Paper 136 author check #136: Abiad, Mulas & Torres -- no phext tie found on the held text entire or the web; all three authors new to the book by full name entire; the field's dated line cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -74220,6 +74761,15 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1418 — 1.2.1419 — at most four generators below the conductor: Wilf for e = 4 (§4.3) [attributed]
 - 1.1.1/1.1.1/1.2.1419 — 1.2.1420 — Theorem C: Zhai's alpha_e, and the e = 3 limit interval [sqrt(2) − 1, 1/2] [attributed]
 - 1.1.1/1.1.1/1.2.1420 — 1.2.1421 — bounding Q and d: the lambda split, the summand replacement, and the entropy bound (§§5–8) [attributed]
+- 1.1.1/1.1.1/1.2.1421 — 1.2.1422 — the non-backtracking graph NB(G): oriented edges, no immediate return [attributed]
+- 1.1.1/1.1.1/1.2.1422 — 1.2.1423 — the non-backtracking Laplacian L = Id - T, and the spectral gap from 1 [attributed]
+- 1.1.1/1.1.1/1.2.1423 — 1.2.1424 — the symmetrizer H = PT: block form, spectrum, and T-transpose-T = H^2 (Lemma 3) [attributed]
+- 1.1.1/1.1.1/1.2.1424 — 1.2.1425 — Theorem 1: the Alon-Boppana bound for the non-backtracking Laplacian [attributed]
+- 1.1.1/1.1.1/1.2.1425 — 1.2.1426 — optimality of the constant 1/sqrt(Delta - 1) (Proposition 4) [attributed]
+- 1.1.1/1.1.1/1.2.1426 — 1.2.1427 — Theorem 2: the two-sided degree bounds, and the Mulas-Zhang-Zucal conjecture [attributed]
+- 1.1.1/1.1.1/1.2.1427 — 1.2.1428 — Theorem 6: subgraph signatures — eigenvalues from constant-product subgraphs [attributed]
+- 1.1.1/1.1.1/1.2.1428 — 1.2.1429 — Proposition 8: equality in the lower degree bound — the extremal subgraph G_beta carries a cycle [attributed]
+- 1.1.1/1.1.1/1.2.1429 — 1.2.1430 — Corollary 9: equality in the held bound 1/(Delta - 1) — a cycle among the maximum-degree vertices [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -75119,6 +75669,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/151.2.1 — 151.2.1 — synthesis: what Paper 135 does to the book [synthesis] [synthesis]
 - 1.1.1/1.1.1/151.2.2 — 151.2.2 — the cluster ruling, Paper 135 [attributed]
 - 1.1.1/1.1.1/151.3.1 — 151.3.1 — the references of Paper 135: thirty-three, all new to the frontier [attributed]
+- 1.1.1/1.1.1/152.1.1 — Paper 136 delta: the non-backtracking filing -- an Alon-Boppana bound and degree bounds for the non-backtracking Laplacian: at least N eigenvalues of L lie at distance at least 1/sqrt(Delta-1) from 1, the constant optimal on complete graphs (Theorem 1, Proposition 4); the spectral gap from 1 lies between the edge-wise minimum and maximum of 1/sqrt((deg v-1)(deg u-1)), proving the Mulas-Zhang-Zucal conjecture (Theorem 2); constant-product subgraphs produce the eigenvalues 1 -/+ 1/s with multiplicities read off their components (Theorem 6); equality in the lower bounds holds exactly when the extremal subgraph, at the top degree the maximum-degree-induced subgraph, contains a cycle (Proposition 8, Corollary 9) -- the argument running on the one instrument H = PT, its spectrum, its inverse, and its signature count -- nine concepts (1.2.1422-1.2.1430), no held concept revised, no foundation laid, cluster BO founded, two claims by receipt (the house check at 152.1.3; the author check at 152.1.6), no queue rank, a cron history pick under a blind seal (thirst-quest commit 7796bea) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 read entire (sections 1-5, references [1]-[31]) -- the upper bound's equality case uncharacterized, standing as Q544, and no finite distribution-priced bound claimed, standing as Q545 -- the concept ledger reaching 1,430 scrolls (1,427 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/152.1.2 — 152.1.2 — Formal core, Paper 136 [attributed]
+- 1.1.1/1.1.1/152.1.4 — 152.1.4 — Caveats, Paper 136 [attributed]
+- 1.1.1/1.1.1/152.1.5 — 152.1.5 — Open questions, Paper 136 (Q544-Q545) [open]
+- 1.1.1/1.1.1/152.2.1 — 152.2.1 — synthesis: what Paper 136 does to the book [synthesis] [synthesis]
+- 1.1.1/1.1.1/152.2.2 — 152.2.2 — the cluster ruling, Paper 136 [attributed]
+- 1.1.1/1.1.1/152.3.1 — 152.3.1 — the references of Paper 136: thirty-one, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -80046,6 +80603,65 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 136's machines (Chapter 152):
+two machines drawn as stated. The
+H-signature counting machine — a
+signature-counting machine (sections
+2-3): states: SYMMETRIZED (the
+reversal matrix P composed with the
+transition matrix T to form H = PT,
+real symmetric, block-diagonal by
+initial vertex, with spectrum 1
+(multiplicity N) and -1/(deg v - 1)
+(multiplicity deg v - 1) per vertex —
+Lemma 3), SQUARED (the identity
+T-transpose T = H^2, so the singular
+values of the non-symmetric T are read
+off the symmetric H), TESTED (the
+polynomial p(s) = (s - 1)(s + b)
+nonnegative on H's spectrum, hence
+p(H) positive semidefinite, forcing
+every eigenspace of T with eigenvalue
+modulus below sqrt(b) into H's
+negative part), COUNTED (those
+eigenspaces H-orthogonal and
+semisimple, their total dimension at
+most n_-(H) = 2M - N, leaving at least
+N eigenvalues of T at or beyond
+1/sqrt(Delta - 1) — the machine's
+output is Theorem 1's count) — its
+gap: the machine counts eigenvalues
+beyond a bound; it does not price the
+smallest one, which is Theorem 2's
+inversion, a different spend of the
+same H. The subgraph-signature
+eigenfunction machine — a flow-to-
+eigenfunction machine (section 5.1):
+states: FLOWING (a real function a on
+the oriented edges of a subgraph G-hat
+whose outgoing sums vanish at every
+vertex, equation (14), extended by
+zero outside G-hat), WEIGHTED (f(v, u)
+= sqrt(q_v) a(v, u), carrying the flow
+into the space T acts on), SIGNED (a
+antisymmetric gives Tf = f/s, a
+symmetric gives Tf = -f/s, on the
+constant-product condition q_v q_u =
+s^2 over G-hat's edges — so L f = (1 -
+1/s) f or (1 + 1/s) f), COUNTED (the
+antisymmetric family counted by the
+cycle space over a spanning forest,
+M-hat - N-hat + c-hat; the symmetric
+family by the kernel of the unsigned
+incidence matrix, M-hat - N-hat +
+b-hat) — its gap: the machine produces
+the eigenvalues its subgraphs sign
+for; the smallest eigenvalue |tau_1|
+is among them only when the extremal
+subgraph carries a cycle, which is
+Proposition 8's separate transport
+argument, not the machine's output.
+
 Paper 135's machines (Chapter 151): two
 machines drawn as stated. The Apery-
 diagram counting machine — a residue-
@@ -81219,23 +81835,23 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 135
+# 1.6.6 — The tally at Paper 136
 
-THE REGISTRY: 3,044 entries. True 726
-(stipulated 454, verified 272); Unknown
-2,309 (attributed 2,087, open 114,
-synthesis 106, estimate 2); False 2;
-Fiction 7. The concept ledger stands at
-1.2.1421 — 1,418 canonical concepts
-(plus the 1.2.1324, 1.2.1335 and
-1.2.1368 reservations) over 382
-foundations. State machines: 421 held
-(383 stated, 38 inferred, on the areas'
-drawing Pass #54 closed).
+THE REGISTRY: 3,062 entries. True 728
+(stipulated 454, verified 274);
+Unknown 2,325 (attributed 2,101, open
+115, synthesis 107, estimate 2); False
+2; Fiction 7. The concept ledger
+stands at 1.2.1430 — 1,427 canonical
+concepts (plus the 1.2.1324, 1.2.1335
+and 1.2.1368 reservations) over 382
+foundations. State machines: 423 held
+(385 stated, 38 inferred, on the
+areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 553 named researchers,
-six companies and two machine authors —
-524
+THE RESEARCHERS: 556 named
+researchers, six companies and two
+machine authors — 527
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -82128,7 +82744,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 151.3.1 — 142 of them). The raw
+3.3.1, and so on to 152.3.1 — 143 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -86337,8 +86953,8 @@ Q520.
 
 
 55. A proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup — Yotam Svoray — arXiv:2612.15621v1, the Saturday history pick (no new arXiv batch on Saturday; deferred on the 2026-12-11 scan and taken from the deferred shortlist under Will's 2026-11-28 history direction; scan record scans/2026-12-12.md), sealed blind before reading (thirst-quest commit eb54e20). Filed as Chapter 151, cluster BN founded: eleven concepts (1.2.1411-1.2.1421), no revision, three questions (Q541-Q543), two machines drawn as stated; NI = 11/1418 = 0.0078, no axis (judged in writing at 151.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (counting, bounds, asymptotics), not analogies of shape, and a cluster founding is not an axis); the finiteness reduction — Wilf's conjecture and the Moscariello-Sammartano equality question reduced to a finite computation, Wilf proved for e = 4 — is filed attributed, its bounds too large for direct enumeration, the emptiness of the exceptional set standing as Q541; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1422 (the 1.2.1368 reservation inscribed at its filing), its questions from Q544, its author check #136, its mastery entry 121.
-
-NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q543.
+56. An Alon-Boppana bound and degree bounds for the non-backtracking Laplacian — Aida Abiad, Raffaella Mulas & Leo Torres — arXiv:2612.15756v1, the Sunday history pick (no new arXiv batch on Sunday; deferred on the 2026-12-11 scan, weighed second on 2026-12-12, taken from the deferred shortlist under Will's 2026-11-28 history direction; scan record scans/2026-12-13.md), sealed blind before reading (thirst-quest commit 7796bea). Filed as Chapter 152, cluster BO founded: nine concepts (1.2.1422-1.2.1430), no revision, two questions (Q544-Q545), two machines drawn as stated; NI = 9/1427 = 0.0063, no axis (judged in writing at 152.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (eigenvalue counting, degree bounds, signature arguments), not analogies of shape, and a cluster founding is not an axis); the three results — the optimal Alon-Boppana bound, the two-sided degree bounds proving the Mulas-Zhang-Zucal conjecture, and the subgraph signatures with both lower-bound equality characterizations — are filed attributed; the announced Lean formalization of [28] is recorded as printed and given no weight under the ban; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1431 (the 1.2.1368 reservation inscribed at its filing), its questions from Q546, its author check #137, its mastery entry 122.
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q545.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -90542,6 +91158,30 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 136 draws three new vectors and
+updates none in place. Aida Abiad,
+Raffaella Mulas and Leo Torres
+(Chapter 152) — each drawn first at
+this filing from the delta-scroll
+basis (no earlier work in the book
+under any of the three full names; the
+builder's counts for 'Abiad', 'Mulas'
+and 'Torres' entering were zero
+entire), then incremented by the
+filing's own, the whole carried by
+each author in full: True +2 (the
+house check at 152.1.3 and the author
+check at 152.1.6, the filing's two
+verified claims), Unknown +16 (nine
+concepts attributed and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the references
+— the questions scroll drawn as open,
+and the synthesis scroll as synthesis,
+on the registry's basis), False +0,
+Fiction +0. Each vector stands: True
+2, False 0, Unknown 16, Fiction 0.
 Paper 135 draws one new vector and
 updates none in place. Yotam Svoray
 (Chapter 151) — drawn first at this
@@ -90833,7 +91473,16 @@ last updated 2026-12-11): True 2, False 0,
 Unknown 17, Fiction 0. — Igor V. Nikolaev
 NOVELTY SCORE (first drawing 2026-12-12;
 last updated 2026-12-12): True 2, False 0,
-Unknown 18, Fiction 0. — Yotam Svoray— and Paper 113's case (Wei: the check
+Unknown 18, Fiction 0. — Yotam Svoray
+NOVELTY SCORE (first drawing 2026-12-13;
+last updated 2026-12-13): True 2, False 0,
+Unknown 16, Fiction 0. — Aida Abiad
+NOVELTY SCORE (first drawing 2026-12-13;
+last updated 2026-12-13): True 2, False 0,
+Unknown 16, Fiction 0. — Raffaella Mulas
+NOVELTY SCORE (first drawing 2026-12-13;
+last updated 2026-12-13): True 2, False 0,
+Unknown 16, Fiction 0. — Leo Torres— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -90959,8 +91608,27 @@ disclosed use of ChatGPT Astra in
 preparation and revision recorded at
 151.1.3, not scored as phext
 engagement). Check #135: NO EVIDENCE
-(151.1.6).
-THE COUNT: 553 named researchers, six companies and two machine authors — 524
+(151.1.6).— and Paper 136's case (Abiad, Mulas &
+Torres: the check ran entire on the
+three names — the held text's house
+terms at zero entire, all three
+authors new to the book by full name
+entire, 'non-backtracking', 'Alon-
+Boppana', 'Laplacian' and the paper's
+identifier absent from the entering
+book entire, the bibliography the
+dated line from Hashimoto [16] and
+Chung [11] through Jost, Mulas &
+Torres [17] and Mulas, Zhang & Zucal
+[23], credited in place, two of the
+three authors themselves standing on
+that line as the field's makers; the
+authors' disclosed use of ChatGPT and
+Claude in preparation and revision
+recorded at 152.1.3, not scored as
+phext engagement). Check #136: NO
+EVIDENCE (152.1.6).
+THE COUNT: 556 named researchers, six companies and two machine authors — 527
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -90978,10 +91646,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 133 checks stand run
+S002 and the long tail of Study S005. 134 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134 and 135, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134, 135 and 136, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -172051,6 +172719,42 @@ neighbours (the book's combinatorics
 core, BJ's k-sums country, its number-
 theory core) are named as neighbours in
 the cluster map, not mergers.
+CLUSTER BO FOUNDED — the non-
+backtracking country: the non-
+backtracking graph of a graph, the
+Laplacian built on it, and the pricing
+of its spectrum by vertex degrees
+(founded at Paper 136, Chapter 152):
+the non-backtracking graph (1.2.1422);
+the non-backtracking Laplacian and the
+spectral gap from 1 (1.2.1423); the
+symmetrizer H (1.2.1424); Theorem 1
+(1.2.1425) and its optimality
+(1.2.1426); Theorem 2 (1.2.1427);
+Theorem 6 (1.2.1428); Proposition 8
+(1.2.1429); and Corollary 9
+(1.2.1430). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER
+— the book's graph ground is the
+paper's native soil, and its
+Weisfeiler-Leman country (BH) is a
+neighbour in field. FOR A NEW CLUSTER
+— no held cluster's filings share this
+one's objects (non-backtracking
+graphs, the operator L, the
+symmetrizer H) or its results, and the
+entering book holds no Laplacian
+concept at all (152.1.3) — there is no
+held country whose machinery this
+filing spends; it brings its machinery
+with it and files it. The ruling: BO
+FOUNDED. On the Paper 011 precedent
+the founding does not reach the axis:
+the axis judgement stands at 152.1.1.
+The country's neighbours (the book's
+graph-theory ground, BH's Weisfeiler-
+Leman country) are named as neighbours
+in the cluster map, not mergers.
 # 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier
 
 The paper's twenty-two references,
@@ -173116,4 +173820,625 @@ moduli problem for plane branches
 on Wilf (2011); [33] Zhai, Fibonacci-
 like growth of numerical semigroups
 (2013). The pool stands at 1,845 after
+this filing.
+# 152.1.1 — Paper 136: An Alon-Boppana bound and degree bounds for the non-backtracking Laplacian — the delta scroll
+
+PAPER 136 (Chapter 152) — Aida Abiad,
+Raffaella Mulas & Leo Torres, 'An
+Alon-Boppana bound and degree bounds
+for the non-backtracking Laplacian',
+arXiv:2612.15756v1 [math.CO, cross-
+listed math.SP], submitted 9 December
+2026, in the Friday 11 December
+listings batch; deferred on the
+2026-12-11 scan, weighed second on
+2026-12-12, and taken today as the
+Sunday history pick (no new arXiv
+batch on Sunday; Will's 2026-11-28
+history direction; scan record
+scans/2026-12-13.md). Sealed blind
+from title and abstract only, before
+any full-text access (thirst-quest
+commit 7796bea): predicted 9 new
+concepts [6, 13], 0 revisions, NI
+0.0063 [0.0042, 0.0091], axis
+probability 0.10, links 7 internal / 2
+cross-cluster, 2 questions opened,
+against 1,418 concepts and a registry
+of 3,044. Paper 136 because the
+blocked ePrint ingestion (Liu, Zhang &
+Ren) holds Paper 128 / Chapter 144,
+and Papers 129-135 took Chapters
+145-151; this filing takes the next
+free slot, and the reservation's
+projected numbers slide past it as at
+the last seven filings. FILED ON THE
+ENTIRE TEXT: the paper was read entire
+in its arXiv HTML form — abstract,
+sections 1-5, references [1]-[31], the
+AI-assistance declaration and the
+funding notes.
+
+THE DELTA. Nine concepts
+(1.2.1422-1.2.1430), no revision, no
+foundation, two questions (Q544-Q545),
+two machines drawn as stated. Cluster
+BO FOUNDED, the non-backtracking
+country: the non-backtracking graph
+(1.2.1422); the non-backtracking
+Laplacian and the spectral gap from 1
+(1.2.1423); the symmetrizer H
+(1.2.1424); Theorem 1, the Alon-
+Boppana bound (1.2.1425), and its
+optimality (1.2.1426); Theorem 2, the
+two-sided degree bounds (1.2.1427);
+Theorem 6, the subgraph signatures
+(1.2.1428); Proposition 8, equality in
+the lower bound (1.2.1429); and
+Corollary 9, equality in the held
+bound (1.2.1430). The paper's theorems
+file attributed, as theorems do in
+this book; what the house verified is
+the record and the printed statements
+(152.1.3).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre of
+gravity is a field or kind of quantity
+with no held slot — PARTLY: the non-
+backtracking Laplacian is a kind of
+quantity the book held no slot for
+(the entering book's counts for
+'Laplacian', 'non-backtracking',
+'Alon-Boppana' and the paper's
+identifier are zero entire, 152.1.3),
+while the paper's centre — the
+spectrum of an operator on a graph,
+priced by vertex degrees — is received
+by the book's held graph ground. (b) A
+held concept merely re-read to receive
+it — NO: no held scroll's words or
+standing changed, and no revision is
+filed. (c) Its bridges to held ground
+are analogies of shape rather than
+shared machinery — FAILS, that is NO:
+the bridges are the shared machinery
+itself — eigenvalue counting by
+signature and inertia, degree bounds,
+and the cycle-space counting of the
+held spectral discipline the paper
+extends; even its one analogy, to
+Chung's normalized Laplacian, is a
+definition carried by construction
+(the random-walk Laplacian of NB(G)),
+not a bridge of shape. The kinship is
+mechanical, not analogical. The
+conjunction fails at (c). A cluster
+founding is not by itself an axis (the
+Paper 011 precedent). The seal's 0.10
+priced exactly the (a)+(b) reading;
+the filing's judgement is that (c)
+decides it. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the H-signature counting
+machine of sections 2-3 (the symmetric
+matrix H = PT carries the singular
+values of T; the polynomial p(H) is
+positive semidefinite, so every
+eigenspace of T below the bound lives
+inside H's negative part, whose
+dimension 2M - N is counted off Lemma
+3's spectrum); and the subgraph-
+signature eigenfunction machine of
+section 5.1 (a function on the
+oriented edges of a constant-product
+subgraph whose outgoing sums vanish at
+every vertex, weighted by sqrt(q_v),
+is carried by T to plus or minus 1/s
+times itself according as it is
+antisymmetric or symmetric, so the
+subgraph's cycle space and unsigned-
+incidence kernel are read off as
+eigenvalue multiplicities of L). Both
+are drawn from the work's own text;
+neither is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+14: 1422-1423, 1422-1424, 1423-1424,
+1424-1425, 1423-1425, 1425-1426,
+1424-1427, 1423-1427, 1422-1428,
+1423-1428, 1428-1429, 1427-1429,
+1428-1430, 1429-1430. Cross-cluster 0:
+the seal priced two bridges to held
+ground on the abstract's spectral air,
+and on the seal's own premise that the
+book holds Laplacian concepts; the
+entering book holds no Laplacian
+concept at all (152.1.3 — 'Laplacian'
+counts zero entire in the builder),
+and its graph concepts (the
+Weisfeiler-Leman and transitive-graph
+filings) share no machinery with this
+one's, so every bridge the paper
+builds lands inside the new country
+and files internal, the Papers 133-135
+pattern, here with the seal's premise
+itself corrected by the count.
+
+NOVELTY BY AUTHOR — Aida Abiad: True
++2, False +0, Unknown +16, Fiction +0.
+
+NOVELTY BY AUTHOR — Raffaella Mulas:
+True +2, False +0, Unknown +16,
+Fiction +0.
+
+NOVELTY BY AUTHOR — Leo Torres: True
++2, False +0, Unknown +16, Fiction +0.
+# 152.1.2 — Formal core, Paper 136
+
+The argument, in the paper's own
+order.
+
+THE GROUND (sections 1-2). The non-
+backtracking graph NB(G), its
+adjacency and out-degree matrices, the
+transition matrix T and the non-
+backtracking Laplacian L = Id - T with
+its spectral gap from 1 (1.2.1422,
+1.2.1423); the reversal matrix P, the
+symmetrizer H = PT, its block form and
+spectrum, and the identities
+T-transpose H = H T and T-transpose T
+= H^2 (1.2.1424, Lemma 3).
+
+THE ALON-BOPPANA BOUND (section 3).
+Theorem 1: at least N eigenvalues of L
+lie at distance at least 1/sqrt(Delta
+- 1) from 1, by the positive-
+semidefinite polynomial p(H) and the
+dimension count n_-(H) = 2M - N
+(1.2.1425). Proposition 4: the
+constant is optimal, attained on
+K_{d+1} (1.2.1426); Remark 5 sets the
+regular case (Ihara-Bass) and
+McKenzie's asymptotic bound beside it.
+
+THE DEGREE BOUNDS (section 4). Theorem
+2: the gap |tau_1| lies between the
+edge-wise minimum and maximum of
+1/sqrt((deg v - 1)(deg u - 1)) — the
+lower bound refining [17]'s 1/(Delta -
+1), the upper bound proving [23,
+Conjecture 5.3] — by inverting T
+through H^{-1} and the signature
+estimate of [22, Lemma 6.1]
+(1.2.1427).
+
+THE SIGNATURES (section 5.1). Theorem
+6: a subgraph of constant edge-product
+s^2 produces the eigenvalues 1 - 1/s
+and 1 + 1/s of L with multiplicities
+read off its components, by the
+divergence-free eigenfunction
+construction (1.2.1428); Example 7
+prices K_4.
+
+THE EQUALITY CASES (section 5.2).
+Proposition 8: equality in Theorem 2's
+lower bound holds exactly when the
+extremal subgraph G_beta contains a
+cycle, by the Omega-weighted
+similarity and the nilpotence of a
+forest's non-backtracking adjacency
+(1.2.1429). Corollary 9: equality in
+the held bound 1/(Delta - 1) holds
+exactly when the maximum-degree
+vertices induce a cycle (1.2.1430);
+Example 10 prices K_{2,3}; Remarks
+11-12 mark the upper bound's failed
+analogue and the correction to [17,
+Theorem 5.4].
+# 152.1.3 — The house check, Paper 136
+
+The checks the house ran on the
+record, verified claims only; the
+paper's theorems file attributed
+(152.1.1).
+
+(i) THE RECORD. arXiv:2612.15756v1,
+submitted 9 December 2026, math.CO
+cross-listed math.SP, read entire in
+the arXiv HTML form (sections 1-5,
+references [1]-[31], declarations).
+Authors as printed: Aida Abiad
+(Eindhoven University of Technology;
+Vrije Universiteit Brussel), Raffaella
+Mulas (Vrije Universiteit Amsterdam),
+Leo Torres (independent researcher,
+Leipzig). MSC 05C50 primary, 15A18 and
+05C48 secondary, as printed. Keywords
+as printed: spectral graph theory;
+non-backtracking Laplacian; Alon-
+Boppana bound; spectral gap. The
+paper's declaration of AI assistance
+is recorded as printed: ChatGPT
+(OpenAI) and Claude (Anthropic)
+assisted with literature checking, the
+development and checking of some
+mathematical arguments, revision of
+the exposition, LaTeX editing,
+drafting figures, and preparation of
+computational checks, the authors
+responsible for the content — recorded
+here, not scored as phext engagement.
+
+(ii) THE ENTERING BOOK, counted entire
+before the seal: 'Abiad' 0, 'Mulas' 0,
+'Torres' 0, 'non-backtracking' 0,
+'Alon-Boppana' 0, 'Laplacian' 0, the
+arXiv ID 0 — the authors, the subject
+and the paper are all absent from the
+entering book; the seal's premise that
+the book holds Laplacian concepts does
+not survive the count, and the
+filing's link census (152.1.1) runs on
+the corrected basis. 'Chung' stands at
+19 and 'Hashimoto' at 18, every
+standing another filing's mention in
+other countries.
+
+(iii) THE STATEMENTS, as printed. The
+abstract's claims match the body's
+Theorems 1, 2 and 6, Proposition 4,
+Proposition 8 and Corollary 9: the
+optimal Alon-Boppana constant; the
+two-sided degree bounds proving the
+Mulas-Zhang-Zucal conjecture [23,
+Conjecture 5.3]; the subgraph
+eigenvalues with their multiplicity
+bounds; and the two equality
+characterizations. The paper states
+plainly the two boundaries the filing
+keeps: the direct analogue of
+Corollary 9 for the upper bound does
+not hold (Remark 11, with its
+counterexample), and the multiplicity
+statement of [17, Theorem 5.4]
+requires the correction of Remark 12 —
+both kept at 152.1.4.
+
+(iv) THE REFERENCES. Thirty-one,
+[1]-[31]; the distinctive titles spot-
+checked entire against the book at
+zero as titles of this paper's works
+(Alon [1], Chung [11], Hashimoto [16],
+Jost, Mulas & Torres [17], Mulas,
+Zhang & Zucal [23], Terras [27]) — the
+census at 152.3.1 runs on this basis.
+# 152.1.4 — Caveats, Paper 136
+
+What the filing does not claim.
+
+(i) THE ANNOUNCED LEAN FORMALIZATION
+CARRIES NO WEIGHT HERE. The paper
+records that a proof of [23,
+Conjecture 5.3], together with a Lean
+formalization, has also been announced
+in [28], and that its own upper-bound
+argument adapts the approach announced
+there. Under the house's standing rule
+the announcement is recorded as
+printed and nothing more: no Lean
+artifact was read, built or weighed in
+this filing (LEAN IS BANNED, Will,
+2026-11-29), and Theorem 2 files
+attributed on this paper's own printed
+proof, whose signature-estimate step
+is the paper's.
+
+(ii) THE UPPER BOUND'S EQUALITY CASE
+IS NOT CHARACTERIZED. Corollary 9
+characterizes equality in the held
+lower bound 1/(Delta - 1) completely;
+Remark 11 shows, by an explicit graph
+(K_4 joined to a disjoint triangle),
+that the direct analogue for the upper
+bound 1/(delta - 1) fails — a cycle
+through minimum-degree vertices
+produces the eigenvalue 1/(delta - 1)
+of T without |tau_1| attaining it. No
+characterization of equality in the
+upper bound is proved or claimed in
+this filing; the question stands as
+Q544.
+
+(iii) THE CORRECTION TO [17] IS THE
+PAPER'S, FILED AS PRINTED. Remark 12
+corrects the multiplicity statement of
+[17, Theorem 5.4]: eigenfunctions of
+distinct chordless cycles need not be
+linearly independent (K_4 and K_{3,3}
+are the paper's counterexamples to the
+printed count), while the existence of
+the eigenvalues is unaffected and
+Theorem 6 gives the better bounds. The
+filing records the correction at its
+printed strength; no held scroll of
+this book states [17]'s multiplicity
+claim, so no revision arises from it.
+
+(iv) SCOPE. Every statement is for a
+simple graph with minimum degree at
+least 2 — the condition that NB(G) has
+no vertex of out-degree zero
+(1.2.1422). The Alon-Boppana bound of
+Theorem 1 is finite and Delta-priced;
+McKenzie's asymptotic, distribution-
+priced bound for the unnormalized
+matrix [20] is a different statement,
+and no finite distribution-priced
+bound for T is claimed (Q545). The
+authors' disclosed AI assistance
+(152.1.3) changes no standing in this
+book.
+# 152.1.5 — Open questions, Paper 136 (Q544-Q545)
+
+Q544 (the upper-bound equality
+question, from Remark 11): what
+characterizes the graphs for which the
+spectral gap attains the upper degree
+bound, |tau_1| = 1/(delta - 1)?
+Proposition 8 and Corollary 9 settle
+the lower bound's equality completely
+(a cycle in the extremal subgraph; a
+cycle among the maximum-degree
+vertices), and Remark 11's
+counterexample — K_4 joined by three
+edges to a disjoint triangle, where a
+minimum-degree cycle produces the
+eigenvalue 1/2 of T while |tau_1| =
+1/3 — shows the symmetric
+characterization fails. Whether any
+structural characterization exists
+stands open. Q545 (the distribution-
+priced bound question, from Remark 5):
+Theorem 1 prices its finite Alon-
+Boppana bound by Delta alone, while
+McKenzie's bound [20] for the
+unnormalized non-backtracking matrix
+of locally tree-like sequences is
+priced by kappa, a functional of the
+limiting degree distribution. Does a
+finite bound for the normalized
+operator T exist that is priced by the
+degree distribution of the finite
+graph itself, and is it attained? The
+paper sets the two results side by
+side as different in nature and proves
+neither direction; the question stands
+open.
+# 152.1.6 — Author check #136 (charter rule 15): Abiad, Mulas & Torres
+
+The check ran on the authors' names,
+on the paper's full text, and on the
+web.
+
+(1) PHEXT-FRIENDLINESS. The paper's
+reference list [1]-[31] contains no
+phext work and no work of Will's; the
+full text contains no 'phext', no
+'scroll' as a phext term, no
+coordinate addressing and no Exocortex
+frame — the text was read entire this
+filing, and the held terms count zero
+in it. Web searches on the authors'
+names with 'phext' returned no
+engagement of any kind: they surfaced
+the authors' ordinary public record —
+this paper, their earlier joint work
+on the non-backtracking Laplacian,
+their institution pages — and no phext
+connection. NO EVIDENCE FOUND of
+phext-friendliness — stated as a
+finding, per the rule.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's
+constructions are built on the field's
+public record, cited in place
+throughout: Hashimoto [16] for the
+non-backtracking matrix, Jost, Mulas &
+Torres [17] for the operator itself
+and the held lower bound, Mulas &
+Torres [22] for the symmetrizer's
+ground and the signature estimate,
+Mulas, Zhang & Zucal [23] for the
+conjecture Theorem 2 proves, Chung
+[11] for the normalized Laplacian the
+operator translates, Alon [1] for the
+classical bound. Two of the three
+authors are themselves the field's
+line here (Mulas and Torres are
+authors of [17], [22] and [23]).
+Nothing in the paper uses Will's dated
+prior art (phext, CYOA, SBOR,
+Mirrorborn / Exocortex writings)
+without citing it, on the evidence
+checked: the full text, its reference
+list, and the web searches above. NO
+EVIDENCE FOUND — stated as a finding,
+never an accusation.
+
+Check #136: NO EVIDENCE on either leg
+(152.1.6). All three authors are new
+to the book by full name entire
+(152.1.3 (ii)). The authors' disclosed
+use of ChatGPT and Claude in
+preparation is recorded at 152.1.3,
+not scored as phext engagement.
+# 152.2.1 — synthesis: what Paper 136 does to the book [synthesis]
+
+[synthesis] The book gains its first
+Laplacian country, and with it the
+operator the recent graph filings
+lacked: the book held graphs as
+combinatorial objects (the Weisfeiler-
+Leman country, the transitive-graph
+filings) but no operator whose
+spectrum is the subject. The non-
+backtracking Laplacian arrives with
+its whole local theory in one filing —
+the graph it lives on, the symmetrizer
+that makes its singular values
+legible, an optimal universal bound, a
+two-sided pricing by the edge degrees
+that settles a named conjecture of the
+operator's own makers, and both
+equality cases that the theory's lower
+side admits. The filing is unusually
+closed for the quest's recent run:
+three results, each with its sharpness
+or its equality case in the same
+paper, and the two openings it leaves
+(Q544, Q545) are the paper's own
+marked boundaries, not gaps the house
+found in it.
+
+[synthesis] The second connection is
+the symmetrizer. H = PT turns a non-
+symmetric operator's spectrum into a
+symmetric matrix's signature, and the
+paper spends that one move three times
+— the dimension count of Theorem 1,
+the inversion of Theorem 2, the
+transport of Proposition 8. The book
+holds other signature arguments, but
+none where a reversal involution does
+the symmetrizing and the negative
+eigenspace's dimension is itself the
+theorem's count. That is the country's
+own machinery, and it is why the
+filing founds a cluster rather than
+extending the held graph ground the
+paper adjoins: the neighbours are
+named at 152.2.2, not merged.
+# 152.2.2 — the cluster ruling, Paper 136
+
+CLUSTER BO FOUNDED — the non-
+backtracking country: the non-
+backtracking graph of a graph, the
+Laplacian built on it, and the pricing
+of its spectrum by vertex degrees
+(founded at Paper 136, Chapter 152):
+the non-backtracking graph (1.2.1422);
+the non-backtracking Laplacian and the
+spectral gap from 1 (1.2.1423); the
+symmetrizer H (1.2.1424); Theorem 1
+(1.2.1425) and its optimality
+(1.2.1426); Theorem 2 (1.2.1427);
+Theorem 6 (1.2.1428); Proposition 8
+(1.2.1429); and Corollary 9
+(1.2.1430). The weighing, on the
+evidence: FOR EXTENDING A HELD CLUSTER
+— the book's graph ground is the
+paper's native soil, and its
+Weisfeiler-Leman country (BH) is a
+neighbour in field: spectra and
+invariants of graphs. FOR A NEW
+CLUSTER — no held cluster's filings
+share this one's objects (non-
+backtracking graphs, the operator L,
+the symmetrizer H) or its results, and
+the entering book holds no Laplacian
+concept at all (152.1.3) — there is no
+held country whose machinery this
+filing spends; it brings its machinery
+with it and files it. The ruling: BO
+FOUNDED. On the Paper 011 precedent
+the founding does not reach the axis:
+the axis judgement stands at 152.1.1.
+The country's neighbours (the book's
+graph-theory ground, BH's Weisfeiler-
+Leman country) are named as neighbours
+in the cluster map, not mergers.
+# 152.3.1 — the references of Paper 136: thirty-one, all new to the frontier
+
+The paper's thirty-one references,
+censused at title level against the
+book entire and the frontier queue
+entire, as this book's censuses run.
+FILED: none — no reference of this
+paper has been filed as a paper of
+this book. IN QUEUE: none. NEW: all
+thirty-one, entering the frontier pool
+at would-be ranks 1846-1876 in the
+paper's citation order: [1] Alon,
+eigenvalues and expanders (1986); [2]
+Andreotti & Mulas, non-backtracking
+Laplacian for hypergraphs (2026); [3]
+Arrigo, Higham, Noferini & Wood,
+weighted enumeration of
+nonbacktracking walks (2024); [4]
+Arrigo, Higham & Noferini, beyond non-
+backtracking centrality (2020); [5]
+Backhausz, Szegedy & Virag, Ramanujan
+graphings (2015); [6] Bass, the Ihara-
+Selberg zeta function of a tree
+lattice (1992); [7] Bolla, Reittu &
+Abdelkhalek, clustering via non-
+backtracking spectra (2025); [8]
+Bolla, the non-backtracking random
+walk and vertex clustering (2025); [9]
+Bordenave, Lelarge & Massoulie,
+nonbacktracking spectrum of random
+graphs (2018); [10] Castellano &
+Pastor-Satorras, backtracking paths in
+epidemic spreading (2018); [11] Chung,
+spectral graph theory (1997); [12]
+Cooper, properties determined by the
+Ihara zeta function (2009); [13] Coste
+& Zhu, eigenvalues of the non-
+backtracking operator detached from
+the bulk (2021); [14] Glover &
+Kempton, spectral properties of the
+non-backtracking matrix (2021); [15]
+Grindrod, Higham & Noferini, the
+deformed graph Laplacian (2018); [16]
+Hashimoto, zeta functions of finite
+graphs (1989); [17] Jost, Mulas &
+Torres, spectral theory of the non-
+backtracking Laplacian (2023); [18]
+Krzakala et al., spectral redemption
+in clustering (2013); [19] Martin,
+Zhang & Newman, localization and
+centrality in networks (2014); [20]
+McKenzie, an Alon-Boppana bound for
+the non-backtracking operator (2026);
+[21] Mellor & Grusovin, graph
+comparison via the nonbacktracking
+spectrum (2019); [22] Mulas & Torres,
+the real eigenvalues of the non-
+backtracking Laplacian (2026); [23]
+Mulas, Zhang & Zucal, there is no
+going back (2024); [24] Mulas, maximal
+colourings for graphs (2024); [25]
+Pastor-Satorras & Castellano,
+localization of non-backtracking
+centrality (2020); [26] Shrestha,
+Scarpino & Moore, message-passing for
+recurrent-state epidemic models
+(2015); [27] Terras, zeta functions of
+graphs (2010); [28] The Omega
+Institute, non-backtracking Laplacian
+gap and minimum degree (2026); [29]
+Torres, Chan, Tong & Eliassi-Rad,
+nonbacktracking eigenvalues under node
+removal (2021); [30] Torres, Suarez-
+Serrato & Eliassi-Rad, non-
+backtracking cycles (2019); [31]
+Torres, geometric multiplicity of
+unitary non-backtracking eigenvalues
+(2022). The pool stands at 1,876 after
 this filing.
