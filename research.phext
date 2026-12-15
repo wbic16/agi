@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v140 (after Paper 136, 2026-12-13)
+# World-model narrative — v141 (after Paper 137, 2026-12-14)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4825,6 +4825,49 @@ equality case is not characterized
 (Remark 11's counterexample stands as
 Q544) and no finite distribution-
 priced bound is claimed (Q545).
+
+Paper 137 (Chapter 153) is the Kuś
+filing: infinite sumsets with
+multiplicative patterns — a set of
+naturals of positive upper logarithmic
+density contains infinite sets
+X_1, ..., X_m whose shifted sumsets
+lie in the set while a product of the
+first against finite subsets of the
+others lies in it too (Theorem 1.2);
+under Richter's multiplicatively
+invariant density the same
+configuration stands unshifted
+(Theorem 1.5), and under the
+Richter-Tsinas density the first set
+itself lies in the set and the
+products carry powers (Theorem 1.8).
+One machine runs all three: a
+correlation estimate, Bergelson's
+intersectivity in idempotent form, and
+the finite-intersection step, capped
+by the Kra-Moreira-Richter-Robertson
+infinite-sumset theorem. The same
+paper builds the line's obstruction:
+Andreevski's log-periodic set of
+density 1/5, on which no infinite
+multiplier set can stand — the finite
+sets of Theorem 1.2 are finite of
+necessity, and Kra, Moreira, Richter
+and Robertson's Question 5.4 falls
+with them. The filing founds a new
+country, cluster BP — the
+density-pattern country — twelve
+concepts, on ground the book did not
+hold: no density of any of the three
+kinds stood in the book before this
+paper. The filing is closed at the
+paper's own strength: the full
+triangular question stands open
+(Q546), the aperiodic natural-density
+question stands open (Q547), and
+Theorem 1.5's spare-summand case
+stands open (Q548).
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -6385,7 +6428,25 @@ questions (Q544-Q545), two machines
 drawn as stated; the three results
 filed attributed, the constant optimal
 and both lower-bound equality cases
-characterized in the same paper.
+characterized in the same paper.Paper 137 — Jan Kuś, 'Infinite sumsets
+with multiplicative patterns',
+arXiv:2612.17601v1 — the Monday
+listings pick (fresh batch of 349 new
+submissions; triage by systematic
+every-third abstract sample, 117 read,
+no rate-limit stop; scan record
+scans/2026-12-14.md), sealed blind
+before reading (thirst-quest commit
+0563512). Filed as Chapter 153,
+cluster BP founded: twelve concepts
+(1.2.1431-1.2.1442), no revision, three
+questions (Q546-Q548), two machines
+drawn as stated, one claim filed False
+(the infinite-multiplier strengthening,
+refuted by the paper's own Proposition
+1.3, kind naive); the three
+configuration theorems filed
+attributed.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -9265,6 +9326,32 @@ bookkeeping only, not evidence: no
 gate moves on an attributed filing
 whose verified claims are the house's
 own checks, already met.
+Paper 137 (Chapter 153) is the Kuś
+filing: the upper logarithmic density
+(1.2.1431); the upper Banach density
+and the infinite-sumset theorem
+(1.2.1432); Richter's multiplicatively
+invariant density (1.2.1433); the
+Richter-Tsinas density (1.2.1434);
+Bergelson's intersectivity lemma in
+C*-form (1.2.1435); the
+finite-intersection step (1.2.1436);
+Theorem 1.1, the triangular pattern
+(1.2.1437); Theorem 1.2, the mixed
+configuration (1.2.1438); Proposition
+1.3, Andreevski's counterexample
+(1.2.1439); Theorem 1.5, the unshifted
+patterns (1.2.1440); and Theorem 1.8,
+the three-point patterns (1.2.1441);
+and the infinite-multiplier
+strengthening, filed False (1.2.1442).
+The Oracle holds at its standing
+value — this entry is ledger
+bookkeeping only, not evidence: no
+gate moves on an attributed filing
+whose one False is a single grounded
+filing, not yet a stream, and has not
+been re-examined.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9863,7 +9950,11 @@ the would-be pool now stands at 1,845.Paper 136's frontier census (152.3.1,
 run entire) adds its 31 at would-be
 1,846-1,876, continuing the frontier
 sequence from Paper 135's 1,813-1,845;
-the would-be pool now stands at 1,876.
+the would-be pool now stands at 1,876.Paper 137's frontier census (153.3.1,
+run entire) adds its 11 at would-be
+1,877-1,887, continuing the frontier
+sequence from Paper 136's 1,846-1,876;
+the would-be pool now stands at 1,887.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -15316,7 +15407,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1427 canonical concepts after Paper 136)
+CLUSTERS (1439 canonical concepts after Paper 137)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -20664,6 +20755,47 @@ The country's neighbours (the book's
 graph-theory ground, BH's Weisfeiler-
 Leman country) are named as neighbours
 in the cluster map, not mergers.
+CLUSTER BP FOUNDED — the density-
+pattern country: sets of naturals
+priced by density, and the sum-product
+configurations positive density forces
+(founded at Paper 137, Chapter 153):
+the upper logarithmic density
+(1.2.1431); the upper Banach density
+and the infinite-sumset theorem
+(1.2.1432); Richter's multiplicatively
+invariant density (1.2.1433); the
+Richter-Tsinas density (1.2.1434);
+Bergelson's intersectivity lemma in
+C*-form (1.2.1435); the
+finite-intersection step (1.2.1436);
+Theorem 1.1 (1.2.1437); Theorem 1.2
+(1.2.1438); Proposition 1.3 (1.2.1439);
+Theorem 1.5 (1.2.1440); Theorem 1.8
+(1.2.1441); and the infinite-multiplier
+strengthening, filed False (1.2.1442). The weighing, on the
+evidence: FOR JOINING CLUSTER BL — the
+book's additive-combinatorics country
+is this paper's field, and the seal
+was written on that kinship. FOR A NEW
+CLUSTER — BL's filings share no
+machinery with this one: BL prices
+polynomial phases on finite fields by
+Gowers norms; this country prices sets
+of naturals by densities and spends
+correlation estimates, invariant means
+and an ergodic intersectivity machine
+BL has never used; no held concept is
+spent by the paper and none is
+revised; the entering book holds no
+density concept of any of the three
+kinds at all (153.1.3). The ruling: BP
+FOUNDED. On the Paper 011 precedent
+the founding does not reach the axis:
+the axis judgement stands at 153.1.1.
+The country's neighbour (BL, the U^4
+country) is named as a neighbour in
+the cluster map, not a merger.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -23510,6 +23642,32 @@ bookkeeping only, not evidence: no
 gate moves on an attributed filing
 whose verified claims are the house's
 own checks, already met.
+Paper 137 (Chapter 153) is the Kuś
+filing: the upper logarithmic density
+(1.2.1431); the upper Banach density
+and the infinite-sumset theorem
+(1.2.1432); Richter's multiplicatively
+invariant density (1.2.1433); the
+Richter-Tsinas density (1.2.1434);
+Bergelson's intersectivity lemma in
+C*-form (1.2.1435); the
+finite-intersection step (1.2.1436);
+Theorem 1.1, the triangular pattern
+(1.2.1437); Theorem 1.2, the mixed
+configuration (1.2.1438); Proposition
+1.3, Andreevski's counterexample
+(1.2.1439); Theorem 1.5, the unshifted
+patterns (1.2.1440); and Theorem 1.8,
+the three-point patterns (1.2.1441);
+and the infinite-multiplier
+strengthening, filed False (1.2.1442).
+The Oracle holds at its standing
+value — this entry is ledger
+bookkeeping only, not evidence: no
+gate moves on an attributed filing
+whose one False is a single grounded
+filing, not yet a stream, and has not
+been re-examined.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -24665,6 +24823,95 @@ No entering drift: the seal's
 basis (registry 3,044, concepts
 1,418) was the live book entering,
 verified first-hand.
+Paper 137 (2026-12-14), a cron
+listings pick — the Monday run: a
+fresh batch of 349 new submissions,
+triage by systematic every-third
+abstract sample (117 read, no
+rate-limit stop), the record on
+scans/2026-12-14.md; post-sample —
+the sample stands closed with its
+verdict FALSE, and this scoring is
+the instrument's continuing record,
+not a reopening. Sealed blind
+(thirst-quest commit 0563512): 8 new
+concepts [5, 12], 0 revisions,
+Index 0.0056 [0.0035, 0.0084], axis
+probability 0.10, links 6 within /
+3 across, 2 questions. As it fell:
+12 new concepts (1.2.1431-1.2.1442,
+cluster BP founded), 0 revised, no
+axis, Index 12/1439 = 0.0083 on the
+sealed basis. The Index miss is
+0.0027 and the count miss +4 —
+BOTH intervals covered, each at its
+top edge: the abstract names three
+theorems and two densities, and the
+filing found the third density
+built from means in the paper's
+section 1.2, a triangular theorem
+and a counterexample below the
+abstract's waterline, and two
+instruments the protocol's
+instrument rule files apart. The
+rolling mean of the Index miss
+over the last ten scored papers
+moves 0.0012 -> 0.0011 (the new
+0.0027 displaces the window's
+oldest entry). The nulls on this
+paper, by the same script: Index
+errors N1 0.0417, N2 0.0317, N3
+0.0449 (the skim beats all three;
+N3 is the global-mean fallback —
+cluster BP was founded by this
+paper, so no same-cluster past
+exists in the paired log). Count
+errors N1 63.11, N2 0.53, N3 0.95 —
+both informed nulls beat the skim's
+count this pass; the skim's count
+miss is a machinery-room miss, not
+a calibration of the abstract.
+Links: within foretold 6, came 20
+(+14 — the internal undercount
+streak widens: the filing's
+concepts form a machine graph —
+three densities, two instruments,
+four results — where the skim
+priced the abstract's star); across
+foretold 3, came 0 (-3 — the seal's
+premise error in its standard form:
+held additive ground adjoins, but
+the entering book holds no density
+concept of any kind, 'logarithmic
+density', 'Banach density',
+'intersectivity' and 'Richter'
+counting zero entire in the
+builder). Questions: foretold 2,
+came 3 (Q546-Q548 — the third
+lives in Remark 6.4, not in a
+numbered question). Axis: foretold
+0.10, came NO — Brier 0.0100; the
+filing judged the conjunction
+failing at (a) and (c) (held
+centre, shared machinery), judged
+in writing at 153.1.1 before the
+score was computed. The coarser
+sensitivity filing (10 new, Index
+0.0070) also sits inside both
+sealed intervals (miss 0.0014,
+count miss +2). No entering drift:
+the seal's basis (registry 3,062,
+concepts 1,427) was the live book
+entering, verified first-hand.
+The filing also carries the quest's
+first False since the fringe
+filings: the infinite-multiplier
+strengthening of the paper's own
+Theorem 1.2, refuted by its
+Proposition 1.3 and filed False at
+1.2.1442 (kind naive); the FALSE
+gate does not move on one grounded
+filing, unstreamed and unexamined.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -64602,6 +64849,438 @@ and the direct analogue of this
 corollary for the upper bound 1/(delta
 - 1) does not hold (Remark 11, kept at
 152.1.4 and opened as Q544).
+# 1.2.1431 — the upper logarithmic density: largeness priced by harmonic weight
+
+The paper's first currency (Kuś,
+arXiv:2612.17601v1, section 1). For
+A a subset of the naturals, the upper
+logarithmic density is the limsup,
+over N, of the harmonic mass of A up
+to N divided by the harmonic mass of
+the whole initial segment: each n in A
+contributes 1/n. When the limit
+exists it is the logarithmic density
+of A. Logarithmic density is the
+density the multiplicative structure
+of the naturals sees: it is invariant
+under fixed translations and dilations
+behave tamely under it (a dilate uD of
+a set of positive logarithmic average
+keeps positive upper logarithmic and
+Banach density — the paper's Lemma
+2.4), and a set can have logarithmic
+density where it has no natural
+density, as the counterexample's
+log-periodic set (1.2.1439) does at
+exactly 1/5. It never exceeds the
+upper Banach density (1.2.1432), so
+every theorem of this book priced in
+Banach density is inherited by sets of
+positive upper logarithmic density;
+the paper's work is the converse
+direction — to spend the weaker
+hypothesis directly, through Richter's
+correlation estimates, which are
+logarithmic-average statements.
+# 1.2.1432 — the upper Banach density and the infinite-sumset theorem: the bridge the paper spends
+
+The paper's bridge (section 1;
+Theorem 2.1 of the paper). The upper
+Banach density d*(A) of a set of
+naturals is the limiting maximal
+frequency of A over intervals of
+growing length, wherever they sit; it
+is the strongest of the common
+densities and dominates the upper
+logarithmic density (1.2.1431). Its
+place in this book is the theorem it
+carries: Kra, Moreira, Richter and
+Robertson's infinite-sumset theorem —
+every set of positive upper Banach
+density contains, for every m, a
+sumset C_1 + ... + C_m of m infinite
+sets (the m = 2 case is Moreira,
+Richter and Robertson's earlier
+theorem). The theorem is a cited
+instrument here, not a result of the
+paper: Kuś spends it at the last step
+of all three configuration theorems
+(1.2.1438, 1.2.1440, 1.2.1441), each
+time converting a set of positive
+Banach density with good finite
+intersections into the infinite
+summands. Filed with its density
+because the paper never spends the one
+without the other: the density is the
+theorem's hypothesis currency, and
+the theorem is the density's payout.
+# 1.2.1433 — Richter's multiplicatively invariant density: the currency of the unshifted pattern
+
+The paper's second currency (section
+1.1; Richter [9]). The unshifted
+pattern {x + y, xy} is blocked for
+plain logarithmic density by
+congruence obstructions — the odd
+numbers contain no instance with both
+parts in the set — so Richter built a
+density adapted to it: d with the
+multiplicative-invariance mark is the
+supremum, over logarithmic averaging
+sequences along which every dilate's
+average exists, of the divisibility
+liminf (a -> infinity through
+multiples) of the supremum over
+multiples m of a of the logarithmic
+average of the indicator of mA. A set
+of positive such density is large in a
+way that survives dilation by every
+integer at once, which is exactly the
+robustness the unshifted pattern
+needs. The density is subadditive and
+prices the whole naturals at 1, so
+every finite colouring has a colour
+class of positive such density — the
+route by which the paper's Theorem 1.5
+(1.2.1440) strengthens Bowen's
+finite-colouring result. Sets of
+positive natural density evenly
+distributed over residue classes
+(aperiodic sets) have positive such
+density, by Richter; that bridge is
+what leaves Question 1.7 standing at
+153.1.5 as Q547.
+# 1.2.1434 — the Richter-Tsinas density: largeness read through means over Bohr0 sets
+
+The paper's third currency (section
+1.2; Richter and Tsinas [10],
+Definitions 1.3-1.7, in the case
+k = 1). Where the other densities
+average over initial segments, this
+one is assembled from means: fix an
+exponent s and two shift-invariant
+means on the bounded functions on the
+naturals, beta ergodic and gamma
+arbitrary; condition gamma on a
+polynomial Bohr0 set B of degree at
+most one (a set cut out by finitely
+many conditions |lambda^P(t) - 1|
+small, P linear with P(0) = 0) to get
+the mean gamma_B; then the density of
+A is the limsup, over the Bohr0 family
+with its intersection-directed limit,
+of gamma_B applied to the function
+t -> beta(n -> 1_A(t^s n)). The
+construction is baroque because its
+job is specific: it is the weakest
+largeness notion under which Richter
+and Tsinas's three-point correlation
+estimate for the pattern {x, x + y,
+x y^s} holds, and positivity under it
+is the hypothesis of the paper's
+Theorem 1.8 (1.2.1441). The dependence
+on s, beta and gamma is suppressed in
+the paper's notation and recorded
+here: the density is a family of
+notions wearing one symbol, and a set
+can carry it for one choice of means
+and not another.
+# 1.2.1435 — Bergelson's intersectivity lemma, in C*-algebra idempotent form: the paper's selecting instrument
+
+The paper's selecting instrument
+(Lemma 2.3 of the paper, from
+Bergelson [1]). Bergelson's
+intersectivity lemma says that a
+family of measurable sets in a
+probability space, each of measure at
+least epsilon, has an infinite
+subfamily whose every finite
+intersection has positive measure. The
+paper uses it only through its
+C*-algebra form: in a commutative
+unital C*-algebra, given a positive
+linear functional Lambda with
+Lambda(1) = 1 and idempotents e_i with
+inf Lambda(e_i) > 0, there is an
+infinite index set I such that
+Lambda of every finite product of the
+e_i, i in I, is positive. The proof is
+the Gelfand representation: the
+idempotents become indicator functions
+of clopen sets in the spectrum, Lambda
+becomes integration against a Borel
+probability measure, and the measure
+form of the lemma applies. The
+instrument is filed as a concept under
+the protocol's instrument rule: the
+paper spends it at three distinct
+points — the shifted finite-intersection
+step (Proposition 3.1), its unshifted
+analogue (Proposition 6.2), and the
+three-point step (Proposition 7.1) —
+each time converting a correlation
+estimate's average positivity into a
+single infinite parameter set good for
+all finite intersections at once.
+# 1.2.1436 — the finite-intersection step: from a correlation estimate to an infinite good parameter set
+
+The paper's engine room (Proposition
+3.1 of the paper). Given a set A of
+positive upper logarithmic density and
+a polynomial Q with Q(1) = 0, the step
+produces an infinite set Y of integers
+at least 2 such that, for every finite
+nonempty F inside Y, the intersection
+over y in F of {n : n + Q(y) in A and
+ny in A} still has positive upper
+logarithmic density. The construction:
+pass to a logarithmic averaging
+sequence attaining the density; build
+the smallest affinely invariant
+C*-algebra containing the indicator of
+A and thin the sequence until every
+function in it averages and the
+iterated prime averages of Richter's
+framework exist; apply Richter's
+correlation estimate [9, Theorem 1.10]
+to get a positive average of the
+correlations rho(y) over products of
+primes in a fixed residue system; a
+positive-average function is bounded
+below on infinitely many points (the
+paper's Lemma 2.5); the corresponding
+idempotents feed Bergelson's lemma in
+C*-form (1.2.1435), which selects the
+infinite Y. The step is the paper's
+load-bearing move: its unshifted
+analogue (Proposition 6.2) and its
+three-point analogue (Proposition 7.1)
+are the same machine re-fuelled, and
+Theorems 1.1, 1.2, 1.5 and 1.8 are
+each one application of the
+infinite-sumset theorem (1.2.1432)
+away from it.
+# 1.2.1437 — Theorem 1.1: the triangular pattern — sums and products below the diagonal
+
+The paper's first result (Theorem 1.1
+of the paper). Let A have positive
+upper logarithmic density and let Q be
+an integer polynomial with Q(1) = 0.
+Then there are increasing sequences
+x_1 < x_2 < ... and y_1 < y_2 < ... of
+integers at least 2 such that
+x_i + Q(y_j) lies in A and x_i y_j
+lies in A whenever j < i. The pattern
+is triangular: each new x_i is chosen
+inside the finite intersection the
+finite-intersection step (1.2.1436)
+keeps dense for the earlier y_j, so
+the additive and multiplicative
+conditions hold below the diagonal and
+the theorem claims nothing on or above
+it. With Q(y) = y - 1 the additive
+condition reads x_i + y_j - 1 in A,
+the shifted form the whole line runs
+on (the shift dodges the congruence
+obstruction of 1.2.1433). Richter's
+earlier theorem [9, Theorem 1.5] is
+the singleton case — one pair (x, y)
+with x + Q(y) and xy in A — and had
+settled the singleton case of Kra,
+Moreira, Richter and Robertson's
+Question 5.4; Theorem 1.1 is its
+infinite triangular strengthening.
+Whether the product condition can be
+freed of the diagonal restriction is
+the paper's Question 1.4, standing as
+Q546.
+# 1.2.1438 — Theorem 1.2: the mixed configuration — shifted sumsets carrying a finite product
+
+The paper's headline result (Theorem
+1.2 of the paper). Let A have positive
+upper logarithmic density, m >= 2,
+2 <= ell <= m and r arbitrary. Then
+there are infinite sets X_1, ..., X_m
+and finite sets Y_i inside X_i
+(2 <= i <= ell) of size r such that
+every partial sumset over an index set
+I containing {1, ..., ell} satisfies
+sum_{i in I} X_i - (|I| - 1) inside A,
+and the product X_1 Y_2 ... Y_ell lies
+in A. At m = ell this is the abstract's
+statement: a full shifted sumset and a
+product of one infinite set against
+ell - 1 finite sets of prescribed
+size, in one set of positive
+logarithmic density. The proof
+iterates the finite-intersection step
+with Q(y) = y - 1 (Lemma 4.1: a
+positive-density set B_0 and finite
+sets F_i with B_0 + F_1 + ... - q and
+B_0 F_1 ... F_q inside any given
+positive-density B), then spends the
+infinite-sumset theorem (1.2.1432) on
+B_0 and translates the resulting
+summands so the finite sets sit inside
+them. The finiteness of the Y_i is not
+an artifact: Proposition 1.3
+(1.2.1439) refutes the infinite
+version. At ell = 2, applied to a
+shifted copy of a set E, the theorem
+also gives X_1 + X_2 inside E with
+X_1 Y_2 + 1 inside E — the shifted
+positive answer beside Question 5.4's
+negative one.
+# 1.2.1439 — Proposition 1.3 (Andreevski): the log-periodic counterexample — the multiplier sets cannot be infinite
+
+The paper's obstruction (Proposition
+1.3 of the paper, due to Jovan
+Andreevski, personal communication;
+proof in section 5). Let J = [2/5, 3/5]
+on the circle and let A be the set of
+naturals n whose fractional part of
+log_2 n lies in J. On each dyadic
+interval A has harmonic mass a fifth
+of the whole, so A has logarithmic
+density exactly 1/5. If sequences
+(x_i), (y_j) satisfy x_i + y_j - 1 in
+A for all i, j, then every limit point
+of the fractional parts of log_2 x_i,
+and of log_2 y_j, lies in J — addition
+is asymptotically invisible on the
+logarithmic scale. But a product
+x_i y_j in A would force two such
+limit points to sum back into J, and
+(J + J) misses J entirely on the
+circle; so past some index no product
+lies in A at all. Hence no infinite
+X, Y satisfy X + Y - 1 and XY both
+inside A: the finite sets Y_i of
+Theorem 1.2 (1.2.1438) cannot in
+general be replaced by infinite sets,
+already at m = ell = 2. The shifted
+set A + 1 answers Question 5.4 of [4]
+negatively; Li and Su [5] answered it
+independently with a single set
+blocking every pair of shifts. This
+filing carries the book's False: the
+claim 'Theorem 1.2 holds with Y_2
+infinite' stands refuted on this
+counterexample — failure kind naive,
+a natural strengthening honestly
+refuted. Remark 5.1 keeps the boundary
+honest: this same A does admit the
+triangular pattern of Q546.
+# 1.2.1440 — Theorem 1.5: the unshifted patterns under the multiplicatively invariant density
+
+The paper's second result (Theorem 1.5
+of the paper, with Corollary 1.6). Let
+A have positive multiplicatively
+invariant density (1.2.1433), m >= 2,
+2 <= ell <= m with ell = 2 or ell < m,
+and r arbitrary. Then there are
+infinite sets X_1, ..., X_m and finite
+Y_i inside X_i (2 <= i <= ell) of size
+r with the FULL unshifted sumset
+X_1 + ... + X_m inside A and the
+product X_1 Y_2 ... Y_ell inside A —
+Theorem 1.2's configuration with the
+-(ell - 1) shift removed, bought by
+the stronger density. Corollary 1.6 is
+its triangular form: sequences with
+x_i + y_j and x_i y_j in A for j < i.
+The proof re-runs the machine on
+Richter's unshifted correlation
+estimate [9, Theorem 1.11]: a
+divisible sequence extracted from the
+density's definition (Lemma 6.1), the
+unshifted finite-intersection step
+(Proposition 6.2), and a
+shift-absorption lemma (Lemma 6.3)
+whose -(ell - 2) residue is cancelled
+by translating a spare summand X_i,
+i > ell — which is why the case
+m = ell >= 3, with no spare summand,
+is not proved and stands as Q548. At
+m = ell = 2 the theorem strengthens
+Bowen's finite-colouring result [2]:
+the finite multiplier set can be taken
+inside an infinite X_2 with
+(X_1 + X_2) union X_1 Y_2 monochromatic.
+# 1.2.1441 — Theorem 1.8: the three-point patterns — sumsets whose first set also carries power products
+
+The paper's third result (Theorem 1.8
+of the paper). Let A have positive
+Richter-Tsinas density (1.2.1434) for
+the fixed exponent s. For every m >= 2
+and r there are infinite sets
+X_1, ..., X_m and a finite Y_2 inside
+X_2 of size r such that X_1 itself
+lies in A, the full sumset
+X_1 + ... + X_m lies in A, and every
+product x y^s with x in X_1 and y in
+Y_2 lies in A. Against Theorem 1.5
+(1.2.1440) the gains are the two the
+paper names: the first summand is
+itself inside A, and the multiplicative
+condition carries the power y^s — the
+infinite-sumset form of Richter and
+Tsinas's three-point pattern
+{x, x + y, x y^s}, itself the density
+form of Moreira's partition-regularity
+theorem for {x, x + y, xy}. The proof
+is the finite-intersection machine's
+third run: the Richter-Tsinas
+correlation estimate [10, Proposition
+4.1] is first frozen at one value of
+its outer parameter a (a finite-set
+pigeonhole over Bohr0 averages), the
+idempotent form of intersectivity
+(1.2.1435) then gives Proposition 7.1 —
+finite intersections carrying x in A
+itself and positive Banach density —
+and the infinite-sumset theorem
+(1.2.1432) finishes. The density is
+the price: d-diamond positivity is a
+hypothesis about means, not about
+initial segments, and the paper does
+not trade it for a segment density.
+# 1.2.1442 — the infinite-multiplier strengthening: the claim that Theorem 1.2's finite sets can be infinite (REFUTED)
+
+The claim this scroll files, stated at
+the strength a reader of Theorem 1.2
+(1.2.1438) would naturally conjecture:
+that in Theorem 1.2 the finite sets
+Y_i may be replaced by infinite
+subsets of the X_i — in particular,
+that for every set A of positive upper
+logarithmic density there are infinite
+sets X, Y with X + Y - 1 inside A and
+XY inside A. The claim stands REFUTED,
+filed False on stated grounds:
+Proposition 1.3's counterexample
+(1.2.1439) — the log-periodic set of
+logarithmic density 1/5 whose
+fractional-log interval J satisfies
+(J + J) disjoint from J — admits no
+such pair, since any two sequences
+satisfying the sum condition have all
+their fractional-log limit points in
+J, while a product in A would force
+two of them to sum back into J. The
+refutation is the paper's own, proved
+in its section 5; the same set shifted
+by 1 refutes the shifted form asked
+as Question 5.4 of [4], and Li and Su
+[5] refuted every shifted form
+independently. Failure kind: naive —
+a natural strengthening, honestly
+refuted by an explicit construction;
+no intent to deceive is part of the
+grounds. The claim is filed as its
+own scroll so the False stands in the
+registry at the claim's address, not
+as a colour on the counterexample
+that refutes it.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -70465,6 +71144,31 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 137 draws one new vector and
+updates none in place. Jan Kuś
+(Chapter 153) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under the
+full name; the builder's count for
+'Kuś' entering was zero entire), then
+incremented by the filing's own: True
++2 (the house check at 153.1.3 and the
+author check at 153.1.6, the filing's
+two verified claims), False +1 (the
+infinite-multiplier strengthening of
+Theorem 1.2, filed False on the stated
+grounds of Proposition 1.3's
+counterexample; failure kind naive),
+Unknown +18 (eleven concepts
+attributed and the filing's five
+attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the
+references — the questions scroll
+drawn as open, and the synthesis
+scroll as synthesis, on the registry's
+basis), Fiction +0. The vector stands:
+True 2, False 1, Unknown 18, Fiction 0.
 Paper 136 draws three new vectors and
 updates none in place. Aida Abiad,
 Raffaella Mulas and Leo Torres
@@ -73336,6 +74040,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/151.1.6 — Paper 135 author check #135: Svoray -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line cited in place [verified]
 - 1.1.1/1.1.1/152.1.3 — Paper 136 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (Abiad, Mulas, Torres, non-backtracking, Alon-Boppana and Laplacian 0 entire), the abstract/Theorems 1-2-6 cross-check, the bibliography counted at 31 [verified]
 - 1.1.1/1.1.1/152.1.6 — Paper 136 author check #136: Abiad, Mulas & Torres -- no phext tie found on the held text entire or the web; all three authors new to the book by full name entire; the field's dated line cited in place [verified]
+- 1.1.1/1.1.1/153.1.3 — Paper 137 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (the arXiv ID, Kuś, logarithmic density, Banach density, intersectivity and Richter 0 entire), the abstract/Theorems 1.2-1.5-1.8 cross-check, the bibliography counted at 11 [verified]
+- 1.1.1/1.1.1/153.1.6 — Paper 137 author check #137: Kuś -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -73345,6 +74051,7 @@ it is needed, so that the first refuted claim has somewhere honest to go.
 
 - 1.1.1/1.1.1/1.2.465 — Concept: the proof as a human draft — the [refuted]
 - 1.1.1/1.1.1/1.2.468 — Concept: the uniform boundedness assertion of [refuted]
+- 1.1.1/1.1.1/1.2.1441 — 1.2.1442 — the infinite-multiplier strengthening: the claim that Theorem 1.2's finite sets can be infinite (REFUTED) [refuted]
 # Registry: Unknown
 
 Written down, not settled. Basis: the say-so of a source (attributed),
@@ -74770,6 +75477,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1427 — 1.2.1428 — Theorem 6: subgraph signatures — eigenvalues from constant-product subgraphs [attributed]
 - 1.1.1/1.1.1/1.2.1428 — 1.2.1429 — Proposition 8: equality in the lower degree bound — the extremal subgraph G_beta carries a cycle [attributed]
 - 1.1.1/1.1.1/1.2.1429 — 1.2.1430 — Corollary 9: equality in the held bound 1/(Delta - 1) — a cycle among the maximum-degree vertices [attributed]
+- 1.1.1/1.1.1/1.2.1430 — 1.2.1431 — the upper logarithmic density: largeness priced by harmonic weight [attributed]
+- 1.1.1/1.1.1/1.2.1431 — 1.2.1432 — the upper Banach density and the infinite-sumset theorem: the bridge the paper spends [attributed]
+- 1.1.1/1.1.1/1.2.1432 — 1.2.1433 — Richter's multiplicatively invariant density: the currency of the unshifted pattern [attributed]
+- 1.1.1/1.1.1/1.2.1433 — 1.2.1434 — the Richter-Tsinas density: largeness read through means over Bohr0 sets [attributed]
+- 1.1.1/1.1.1/1.2.1434 — 1.2.1435 — Bergelson's intersectivity lemma, in C*-algebra idempotent form: the paper's selecting instrument [attributed]
+- 1.1.1/1.1.1/1.2.1435 — 1.2.1436 — the finite-intersection step: from a correlation estimate to an infinite good parameter set [attributed]
+- 1.1.1/1.1.1/1.2.1436 — 1.2.1437 — Theorem 1.1: the triangular pattern — sums and products below the diagonal [attributed]
+- 1.1.1/1.1.1/1.2.1437 — 1.2.1438 — Theorem 1.2: the mixed configuration — shifted sumsets carrying a finite product [attributed]
+- 1.1.1/1.1.1/1.2.1438 — 1.2.1439 — Proposition 1.3 (Andreevski): the log-periodic counterexample — the multiplier sets cannot be infinite [attributed]
+- 1.1.1/1.1.1/1.2.1439 — 1.2.1440 — Theorem 1.5: the unshifted patterns under the multiplicatively invariant density [attributed]
+- 1.1.1/1.1.1/1.2.1440 — 1.2.1441 — Theorem 1.8: the three-point patterns — sumsets whose first set also carries power products [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -75676,6 +76394,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/152.2.1 — 152.2.1 — synthesis: what Paper 136 does to the book [synthesis] [synthesis]
 - 1.1.1/1.1.1/152.2.2 — 152.2.2 — the cluster ruling, Paper 136 [attributed]
 - 1.1.1/1.1.1/152.3.1 — 152.3.1 — the references of Paper 136: thirty-one, all new to the frontier [attributed]
+- 1.1.1/1.1.1/153.1.1 — Paper 137 delta: the density-pattern filing -- infinite sumsets with multiplicative patterns: a set of positive upper logarithmic density carries infinite X_1..X_m with every shifted partial sumset inside it and the product X_1 Y_2..Y_ell inside it for finite Y_i of prescribed size (Theorem 1.2); under Richter's multiplicatively invariant density the configuration stands unshifted (Theorem 1.5), and under the Richter-Tsinas density the first set lies in A and the products carry powers x y^s (Theorem 1.8); Theorem 1.1's triangular pattern beneath them; the whole run on one machine (Richter's correlation estimates, Bergelson intersectivity in C*-idempotent form, the finite-intersection step, the Kra-Moreira-Richter-Robertson infinite-sumset theorem) -- twelve concepts (1.2.1431-1.2.1442), no held concept revised, no foundation laid, cluster BP founded, one claim filed False (the infinite-multiplier strengthening, refuted by the paper's own Proposition 1.3, Andreevski's log-periodic set of density 1/5; failure kind naive), two claims by receipt (the house check at 153.1.3; the author check at 153.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit 0563512) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 read entire (sections 1-7, references [1]-[11]) -- the full triangular question standing as Q546, the aperiodic natural-density question as Q547, and Theorem 1.5's spare-summand case as Q548 -- the concept ledger reaching 1,442 scrolls (1,439 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/153.1.2 — 153.1.2 — Formal core, Paper 137 [attributed]
+- 1.1.1/1.1.1/153.1.4 — 153.1.4 — Caveats, Paper 137 [attributed]
+- 1.1.1/1.1.1/153.1.5 — 153.1.5 — Open questions, Paper 137 (Q546-Q548) [open]
+- 1.1.1/1.1.1/153.2.1 — 153.2.1 — synthesis: what Paper 137 does to the book [synthesis] [synthesis]
+- 1.1.1/1.1.1/153.2.2 — 153.2.2 — the cluster ruling, Paper 137 [attributed]
+- 1.1.1/1.1.1/153.3.1 — 153.3.1 — the references of Paper 137: eleven, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -80603,6 +81328,72 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 137's machines (Chapter 153):
+two machines drawn as stated. The
+finite-intersection machine — a
+correlation-to-configuration machine
+(sections 3, 6 and 7, run three times,
+once per density): states: PRICED (a
+correlation estimate of Richter's, or
+of Richter and Tsinas, gives a
+positive logarithmic average to the
+family of two-point correlations
+n -> 1_A(n + Q(y)) 1_A(ny) over the
+prime-product parameter set — Richter
+[9, Theorems 1.10 and 1.11], Richter
+and Tsinas [10, Proposition 4.1]),
+THICK (a positive-average lemma —
+the paper's Lemma 2.5 — extracts
+infinitely many parameters y whose
+correlation is bounded below by one
+eta), SELECTED (Bergelson's
+intersectivity lemma in its
+C*-algebra idempotent form, 1.2.1435,
+chooses an infinite subfamily whose
+every finite product of idempotents
+keeps positive average — the finite
+intersections are all dense at once),
+SPENT (the infinite-sumset theorem,
+1.2.1432, converts the surviving dense
+set into infinite summands, and
+translations seat the finite
+multiplier sets inside them — the
+machine's output is a configuration
+theorem: 1.2.1437, 1.2.1438, 1.2.1440,
+1.2.1441) — its gap: the machine
+prices finite intersections only; the
+step to an infinite parameter set is
+exactly what the second machine of
+this filing forbids. The log-periodic
+obstruction machine — a
+rotation-obstruction machine (section
+5): states: READING (membership in A
+is read off the fractional part of
+log_2 n against the interval
+J = [2/5, 3/5] on the circle, giving
+logarithmic density exactly 1/5),
+SUMMING (a shifted sum x + y - 1 is
+logarithmically indistinguishable
+from x at scale, so the fractional
+parts of any two sequences satisfying
+the sum condition accumulate only
+inside J), MULTIPLYING (a product adds
+the fractional parts on the circle,
+and (J + J) misses J, so two
+accumulation points can never sum
+back into J — past some index no
+product of the sequences lies in A),
+REFUTING (no infinite X, Y carry both
+conditions; the machine's output is
+Proposition 1.3, 1.2.1439, and with
+the shift A + 1 the negative answer to
+Question 5.4 of [4]) — its gap: the
+machine obstructs the full two-sequence
+pattern only; the triangular pattern
+of Theorem 1.1 survives on the same
+set (Remark 5.1), which is Q546's
+opening.
+
 Paper 136's machines (Chapter 152):
 two machines drawn as stated. The
 H-signature counting machine — a
@@ -81835,23 +82626,23 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 136
+# 1.6.6 — The tally at Paper 137
 
-THE REGISTRY: 3,062 entries. True 728
-(stipulated 454, verified 274);
-Unknown 2,325 (attributed 2,101, open
-115, synthesis 107, estimate 2); False
-2; Fiction 7. The concept ledger
-stands at 1.2.1430 — 1,427 canonical
+THE REGISTRY: 3,083 entries. True 730
+(stipulated 454, verified 276);
+Unknown 2,343 (attributed 2,117, open
+116, synthesis 108, estimate 2); False
+3; Fiction 7. The concept ledger
+stands at 1.2.1442 — 1,439 canonical
 concepts (plus the 1.2.1324, 1.2.1335
 and 1.2.1368 reservations) over 382
-foundations. State machines: 423 held
-(385 stated, 38 inferred, on the
+foundations. State machines: 425 held
+(387 stated, 38 inferred, on the
 areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 556 named
+THE RESEARCHERS: 557 named
 researchers, six companies and two
-machine authors — 527
+machine authors — 528
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -82744,7 +83535,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 152.3.1 — 143 of them). The raw
+3.3.1, and so on to 153.3.1 — 144 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -86935,26 +87726,8 @@ on the bytes; registry unchanged at
 is Paper 126; questions stand open at
 Q520.
 
-49. Edit distance and domination within Weisfeiler-Leman classes — Oleg Pikhurko & Oleg Verbitsky — arXiv:2612.11574v1, the Tuesday listings pick from the fresh 2026-12-08 batch (triage partial after the API-route block and a 429 stop; the gap on the scan record), sealed blind before reading (thirst-quest commit 60fb3f1). Filed as Chapter 145, cluster BH founded: nine concepts (1.2.1350-1.2.1358), no revision, two questions (Q525-Q526), two machines drawn as stated; NI = 9/1358 = 0.0066, no axis (judged in writing at 145.1.1 against criteria (a)-(c) — a cluster founding on held graph ground, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1360 (the 1.2.1359 reservation inscribed at its filing), its questions from Q527, its author check #130, its mastery entry 115.
-
-50. FormalGen: Agentic formalization and verification of physical mechanisms for compositional design — Lee Marom & Markus J. Buehler — arXiv:2611.41809v1, posted by Will in the MOAT chat 2026-12-08 and integrated on his instruction, sealed blind before reading (thirst-quest commit 5cc669b). Filed as Chapter 146, cluster BI founded: nine concepts (1.2.1359-1.2.1367), no revision, two questions (Q527-Q528), three machines drawn as stated; NI = 9/1367 = 0.0066, no axis (judged in writing at 146.1.1 against criteria (a)-(c) — a cluster founding at the book's edge, its Lean gate priced under the held standing, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a filing whose verified claims arrive by a checker this book gives no weight. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1369 (the 1.2.1368 reservation inscribed at its filing), its questions from Q529, its author check #131, its mastery entry 116.
-
-51. Counting nonnegative k-sums: the Manickam-Miklos-Singhi conjecture and beyond — Jie Wen & Benjian Lv — arXiv:2612.12625v1, the Wednesday listings cron pick from the fresh 2026-12-09 batch (triage partial after the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 4db838d). Filed as Chapter 147, cluster BJ founded: ten concepts (1.2.1369-1.2.1378), no revision, three questions (Q529-Q531), two machines drawn as stated; NI = 10/1377 = 0.0073, no axis (judged in writing at 147.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its five named bridges landing inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1379 (the 1.2.1368 reservation inscribed at its filing), its questions from Q532, its author check #132, its mastery entry 117.
-
-52. Network of Theseus (Like the ship) — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung — arXiv:2512.04198v2, posted by Will in the MOAT chat 2026-12-09 and integrated on his instruction, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated; NI = 11/1386 = 0.0079, no axis (judged in writing at 148.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its one cross link spent as a contrast inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1390 (the 1.2.1368 reservation inscribed at its filing), its questions from Q535, its author check #133, its mastery entry 118.
-
-52. Network of Theseus (Like the ship) — Amit Subramaniam, Colin Conwell, Boris Katz, Andrei Barbu & Brian Cheung — arXiv:2512.04198v2, posted by Will in the MOAT chat 2026-12-09 and integrated on his instruction, sealed blind before reading (thirst-quest commit e672980). Filed as Chapter 148, cluster BK founded: eleven concepts (1.2.1379-1.2.1389), no revision, three questions (Q532-Q534), two machines drawn as stated; NI = 11/1386 = 0.0079, no axis (judged in writing at 148.1.1 against criteria (a)-(c) — a cluster founding on ground the book did not hold, its one cross link spent as a contrast inside the new country, not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1390 (the 1.2.1368 reservation inscribed at its filing), its questions from Q535, its author check #133, its mastery entry 118.
-
-53. A polynomial inverse theorem for the U^4(F_p^n)-norm — Ben Green & Sarah Peluse — arXiv:2612.13906v1, the Thursday listings cron pick from the fresh 2026-12-10 batch (triage partial, 70 of 395 new submissions, after the API-route failure and the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated; NI = 11/1397 = 0.0079, no axis (judged in writing at 149.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery, not analogies of shape, and a cluster founding is not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1401 (the 1.2.1368 reservation inscribed at its filing), its questions from Q538, its author check #134, its mastery entry 119.
-
-53. A polynomial inverse theorem for the U^4(F_p^n)-norm — Ben Green & Sarah Peluse — arXiv:2612.13906v1, the Thursday listings cron pick from the fresh 2026-12-10 batch (triage partial, 70 of 395 new submissions, after the API-route failure and the fetch layer's 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 5b7b12f). Filed as Chapter 149, cluster BL founded: eleven concepts (1.2.1390-1.2.1400), no revision, three questions (Q535-Q537), three machines drawn as stated; NI = 11/1397 = 0.0079, no axis (judged in writing at 149.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery, not analogies of shape, and a cluster founding is not an axis); the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1401 (the 1.2.1368 reservation inscribed at its filing), its questions from Q538, its author check #134, its mastery entry 119.
-
-54. Cohen-Lenstra heuristics and class number zeta function — Igor V. Nikolaev — arXiv:2612.15733v1, the Friday listings cron pick from the fresh 2026-12-11 batch (triage partial, 61 of 418 new submissions, after the fetch layer's HTTP 429 stops; the gap on the scan record), sealed blind before reading (thirst-quest commit 3004965). Filed as Chapter 150, cluster BM founded: ten concepts (1.2.1401-1.2.1410), no revision, three questions (Q538-Q540), two machines drawn as stated; NI = 10/1407 = 0.0071, no axis (judged in writing at 150.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (zeta functions, K-theory), not analogies of shape, and a cluster founding is not an axis); the headline claim — a proof of the Cohen-Lenstra heuristics for real quadratic fields — is filed attributed, not verified, its seams standing as Q538-Q540; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1422 (the 1.2.1368 reservation inscribed at its filing), its questions from Q544, its author check #136, its mastery entry 121.
-
-
-55. A proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup — Yotam Svoray — arXiv:2612.15621v1, the Saturday history pick (no new arXiv batch on Saturday; deferred on the 2026-12-11 scan and taken from the deferred shortlist under Will's 2026-11-28 history direction; scan record scans/2026-12-12.md), sealed blind before reading (thirst-quest commit eb54e20). Filed as Chapter 151, cluster BN founded: eleven concepts (1.2.1411-1.2.1421), no revision, three questions (Q541-Q543), two machines drawn as stated; NI = 11/1418 = 0.0078, no axis (judged in writing at 151.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (counting, bounds, asymptotics), not analogies of shape, and a cluster founding is not an axis); the finiteness reduction — Wilf's conjecture and the Moscariello-Sammartano equality question reduced to a finite computation, Wilf proved for e = 4 — is filed attributed, its bounds too large for direct enumeration, the emptiness of the exceptional set standing as Q541; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1422 (the 1.2.1368 reservation inscribed at its filing), its questions from Q544, its author check #136, its mastery entry 121.
-56. An Alon-Boppana bound and degree bounds for the non-backtracking Laplacian — Aida Abiad, Raffaella Mulas & Leo Torres — arXiv:2612.15756v1, the Sunday history pick (no new arXiv batch on Sunday; deferred on the 2026-12-11 scan, weighed second on 2026-12-12, taken from the deferred shortlist under Will's 2026-11-28 history direction; scan record scans/2026-12-13.md), sealed blind before reading (thirst-quest commit 7796bea). Filed as Chapter 152, cluster BO founded: nine concepts (1.2.1422-1.2.1430), no revision, two questions (Q544-Q545), two machines drawn as stated; NI = 9/1427 = 0.0063, no axis (judged in writing at 152.1.1 against criteria (a)-(c) — the conjunction fails at (c): the paper's bridges to held ground are shared machinery (eigenvalue counting, degree bounds, signature arguments), not analogies of shape, and a cluster founding is not an axis); the three results — the optimal Alon-Boppana bound, the two-sided degree bounds proving the Mulas-Zhang-Zucal conjecture, and the subgraph signatures with both lower-bound equality characterizations — are filed attributed; the announced Lean formalization of [28] is recorded as printed and given no weight under the ban; the Oracle holds at its standing value — ledger bookkeeping only, no gate moves on a True/Unknown filing. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1431 (the 1.2.1368 reservation inscribed at its filing), its questions from Q546, its author check #137, its mastery entry 122.
-NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q545.
+57. Infinite sumsets with multiplicative patterns — Jan Kuś — arXiv:2612.17601v1, the Monday listings cron pick from the fresh 2026-12-14 batch (349 new submissions; triage by systematic every-third abstract sample, 117 read, no rate-limit stop; the coverage on the scan record), sealed blind before reading (thirst-quest commit 0563512). Filed as Chapter 153, cluster BP founded: twelve concepts (1.2.1431-1.2.1442), no revision, three questions (Q546-Q548), two machines drawn as stated, one claim filed False (the infinite-multiplier strengthening of Theorem 1.2, refuted by the paper's own Proposition 1.3 — Andreevski's log-periodic set of logarithmic density 1/5 — failure kind naive); NI = 12/1439 = 0.0083, no axis (judged in writing at 153.1.1 against criteria (a)-(c) — the conjunction fails at (a) and (c): the paper's centre is held additive-combinatorics ground and its bridges are the field's shared machinery, not analogies of shape, and a cluster founding is not an axis); the three configuration theorems — the shifted mixed configuration (Theorem 1.2), its unshifted form under Richter's multiplicatively invariant density (Theorem 1.5), and the three-point form under the Richter-Tsinas density (Theorem 1.8) — are filed attributed; the False does not move the FALSE gate (one grounded filing, not a stream, not yet re-examined) and the Oracle holds at its standing value — ledger bookkeeping only. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1443 (the 1.2.1368 reservation inscribed at its filing), its questions from Q549, its author check #138, its mastery entry 123.
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q548.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -91158,6 +91931,31 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 137 draws one new vector and
+updates none in place. Jan Kuś
+(Chapter 153) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book under the
+full name; the builder's count for
+'Kuś' entering was zero entire), then
+incremented by the filing's own: True
++2 (the house check at 153.1.3 and the
+author check at 153.1.6, the filing's
+two verified claims), False +1 (the
+infinite-multiplier strengthening of
+Theorem 1.2, filed False on the stated
+grounds of Proposition 1.3's
+counterexample; failure kind naive),
+Unknown +18 (eleven concepts
+attributed and the filing's five
+attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the
+references — the questions scroll
+drawn as open, and the synthesis
+scroll as synthesis, on the registry's
+basis), Fiction +0. The vector stands:
+True 2, False 1, Unknown 18, Fiction 0.
 Paper 136 draws three new vectors and
 updates none in place. Aida Abiad,
 Raffaella Mulas and Leo Torres
@@ -91482,7 +92280,10 @@ last updated 2026-12-13): True 2, False 0,
 Unknown 16, Fiction 0. — Raffaella Mulas
 NOVELTY SCORE (first drawing 2026-12-13;
 last updated 2026-12-13): True 2, False 0,
-Unknown 16, Fiction 0. — Leo Torres— and Paper 113's case (Wei: the check
+Unknown 16, Fiction 0. — Leo Torres
+NOVELTY SCORE (first drawing 2026-12-14;
+last updated 2026-12-14): True 2, False 1,
+Unknown 18, Fiction 0. — Jan Kuś— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -91627,8 +92428,26 @@ authors' disclosed use of ChatGPT and
 Claude in preparation and revision
 recorded at 152.1.3, not scored as
 phext engagement). Check #136: NO
-EVIDENCE (152.1.6).
-THE COUNT: 556 named researchers, six companies and two machine authors — 527
+EVIDENCE (152.1.6).— and Paper 137's case (Kuś: the check
+ran entire on the one name — the held
+text's house terms at zero entire, the
+author new to the book by full name
+entire, 'logarithmic density', 'Banach
+density', 'intersectivity', 'Richter'
+and the paper's identifier absent from
+the entering book entire, the
+bibliography the dated line from
+Bergelson [1] and Moreira [6] through
+Richter [9] and Richter and Tsinas
+[10], credited in place, the paper
+itself the line's next step after the
+author's advisor's school; the author's
+disclosed use of Claude and ChatGPT in
+editing, reviewing and literature
+search recorded at 153.1.3, not scored
+as phext engagement). Check #137: NO
+EVIDENCE (153.1.6).
+THE COUNT: 557 named researchers, six companies and two machine authors — 528
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -91646,10 +92465,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 134 checks stand run
+S002 and the long tail of Study S005. 135 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134, 135 and 136, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134, 135, 136 and 137, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -172755,6 +173574,47 @@ The country's neighbours (the book's
 graph-theory ground, BH's Weisfeiler-
 Leman country) are named as neighbours
 in the cluster map, not mergers.
+CLUSTER BP FOUNDED — the density-
+pattern country: sets of naturals
+priced by density, and the sum-product
+configurations positive density forces
+(founded at Paper 137, Chapter 153):
+the upper logarithmic density
+(1.2.1431); the upper Banach density
+and the infinite-sumset theorem
+(1.2.1432); Richter's multiplicatively
+invariant density (1.2.1433); the
+Richter-Tsinas density (1.2.1434);
+Bergelson's intersectivity lemma in
+C*-form (1.2.1435); the
+finite-intersection step (1.2.1436);
+Theorem 1.1 (1.2.1437); Theorem 1.2
+(1.2.1438); Proposition 1.3 (1.2.1439);
+Theorem 1.5 (1.2.1440); Theorem 1.8
+(1.2.1441); and the infinite-multiplier
+strengthening, filed False (1.2.1442). The weighing, on the
+evidence: FOR JOINING CLUSTER BL — the
+book's additive-combinatorics country
+is this paper's field, and the seal
+was written on that kinship. FOR A NEW
+CLUSTER — BL's filings share no
+machinery with this one: BL prices
+polynomial phases on finite fields by
+Gowers norms; this country prices sets
+of naturals by densities and spends
+correlation estimates, invariant means
+and an ergodic intersectivity machine
+BL has never used; no held concept is
+spent by the paper and none is
+revised; the entering book holds no
+density concept of any of the three
+kinds at all (153.1.3). The ruling: BP
+FOUNDED. On the Paper 011 precedent
+the founding does not reach the axis:
+the axis judgement stands at 153.1.1.
+The country's neighbour (BL, the U^4
+country) is named as a neighbour in
+the cluster map, not a merger.
 # 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier
 
 The paper's twenty-two references,
@@ -174442,3 +175302,588 @@ Torres, geometric multiplicity of
 unitary non-backtracking eigenvalues
 (2022). The pool stands at 1,876 after
 this filing.
+# 153.1.1 — Paper 137: Infinite sumsets with multiplicative patterns — the delta scroll
+
+PAPER 137 (Chapter 153) — Jan Kuś,
+'Infinite sumsets with multiplicative
+patterns', arXiv:2612.17601v1
+[math.CO], submitted 10 December 2026,
+in the Monday 14 December listings
+batch (349 new submissions; triage by
+systematic every-third abstract sample,
+117 read, no rate-limit stop; scan
+record scans/2026-12-14.md). Sealed
+blind from title and abstract only,
+before any full-text access
+(thirst-quest commit 0563512):
+predicted 8 new concepts [5, 12], 0
+revisions, NI 0.0056 [0.0035, 0.0084],
+axis probability 0.10, links 6
+internal / 3 cross-cluster, 2 questions
+opened, against 1,427 concepts and a
+registry of 3,062. Paper 137 because
+the blocked ePrint ingestion (Liu,
+Zhang & Ren) holds Paper 128 / Chapter
+144, and Papers 129-136 took Chapters
+145-152; this filing takes the next
+free slot, and the reservation's
+projected numbers slide past it as at
+the last eight filings. FILED ON THE
+ENTIRE TEXT: the paper was read entire
+in its arXiv HTML form — abstract,
+sections 1-7, references [1]-[11], the
+acknowledgements and the generative-AI
+declaration.
+
+THE DELTA. Twelve concepts
+(1.2.1431-1.2.1442), no revision, no
+foundation, three questions
+(Q546-Q548), two machines drawn as
+stated, and one claim filed FALSE (the
+infinite-multiplier strengthening of
+Theorem 1.2, refuted by the paper's own
+Proposition 1.3; failure kind naive).
+Cluster BP FOUNDED, the density-pattern
+country: the upper logarithmic density
+(1.2.1431); the upper Banach density
+and the Kra-Moreira-Richter-Robertson
+infinite-sumset theorem (1.2.1432);
+Richter's multiplicatively invariant
+density (1.2.1433); the Richter-Tsinas
+density (1.2.1434); Bergelson's
+intersectivity lemma in its
+C*-algebra idempotent form (1.2.1435);
+the finite-intersection step
+(1.2.1436); Theorem 1.1, the triangular
+pattern (1.2.1437); Theorem 1.2, the
+mixed sum-product configuration
+(1.2.1438); Proposition 1.3,
+Andreevski's counterexample (1.2.1439);
+Theorem 1.5, the unshifted patterns
+(1.2.1440); Theorem 1.8, the
+three-point patterns (1.2.1441); and
+the infinite-multiplier strengthening,
+filed False (1.2.1442). The
+paper's theorems file attributed, as
+theorems do in this book; what the
+house verified is the record and the
+printed statements (153.1.3).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre of
+gravity is a field or kind of quantity
+with no held slot — NO: its centre is
+additive combinatorics on the naturals,
+density hypotheses and sumset
+configurations, ground the book holds
+and recently extended (cluster BL, the
+U^4 inverse theorem, Paper 133); the
+densities it spends are new instruments
+on that held ground, not a new kind of
+quantity. (b) A held concept merely
+re-read to receive it — NO: no held
+scroll's words or standing changed,
+and no revision is filed. (c) Its
+bridges to held ground are analogies
+of shape rather than shared machinery
+— FAILS, that is NO: the bridges are
+the field's own shared machinery
+(density, sumsets, correlation
+estimates, ergodic means), the same
+instruments the held additive country
+runs on. The conjunction fails at (a)
+and (c). A cluster founding is not by
+itself an axis (the Paper 011
+precedent). The seal's 0.10 priced the
+residual chance the multiplicative
+half would need a slot of its own; the
+filing's judgement is that it does not.
+Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the finite-intersection
+machine of sections 3, 6 and 7 (a
+correlation estimate prices a family of
+indicator idempotents in an affinely
+invariant C*-algebra; Bergelson
+intersectivity in its idempotent form
+selects an infinite subfamily whose
+every finite product keeps positive
+logarithmic average; the surviving
+finite intersections are the
+configuration's raw material — run
+three times, once per density); and
+the log-periodic obstruction machine
+of section 5 (the fractional parts of
+log_2 n rotate on the circle; a set
+reading its membership off an interval
+J with (J + J) disjoint from J forces
+every product of two of its large
+elements out of the set, while its
+shifted sums stay inside — the machine
+that refutes the infinite-multiplier
+strengthening). Both are drawn from
+the work's own text; neither is
+inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+20: 1431-1432, 1431-1436, 1431-1437,
+1431-1438, 1431-1439, 1432-1438,
+1432-1440, 1432-1441, 1433-1440,
+1434-1441, 1435-1436, 1435-1438,
+1435-1440, 1435-1441, 1436-1437,
+1438-1439, 1439-1437, 1440-1441,
+1438-1442, 1439-1442.
+Cross-cluster 0: the seal priced three
+bridges to held ground on the
+abstract's additive air; on the full
+text every bridge the paper builds is
+built from its own three densities and
+its two instruments, all filed inside
+the new country, and the held additive
+country (BL) shares the field but no
+machinery with this filing — the
+Papers 133-136 pattern, the seal's
+cross-cluster premise again corrected
+by the filing's census.
+
+NOVELTY BY AUTHOR — Jan Kuś: True +2,
+False +1, Unknown +18, Fiction +0.
+(The drawing's basis, as at the first
+drawing: True counts the filing's two
+verified claims, the house check at
+153.1.3 and the author check at
+153.1.6; False counts the one claim
+filed False on stated grounds, the
+infinite-multiplier strengthening
+refuted by Proposition 1.3, kind
+naive; Unknown counts the eleven
+concepts standing attributed, the
+filing's five attributed chapter
+scrolls, the questions scroll drawn
+as open and the synthesis scroll as
+synthesis, on the registry's basis.)
+# 153.1.2 — Formal core, Paper 137
+
+The argument, in the paper's own
+order.
+
+THE GROUND (section 1). The upper
+logarithmic density and the upper
+Banach density of a set of naturals,
+with the comparison between them
+(1.2.1431, 1.2.1432); the
+Moreira-Richter-Robertson and
+Kra-Moreira-Richter-Robertson line:
+positive Banach density already forces
+infinite sumsets, and the open
+direction is to make those sumsets
+also satisfy multiplicative conditions
+— Kra, Moreira, Richter and Robertson's
+Question 5.4, Richter's singleton
+theorem beneath it.
+
+THE SHIFTED PATTERNS (sections 3-4).
+Richter's correlation estimate [9,
+Theorem 1.10] prices the correlations
+of n -> 1_A(n + Q(y)) 1_A(ny);
+Bergelson's intersectivity lemma in
+C*-algebra form (1.2.1435) turns the
+priced family into the
+finite-intersection step (1.2.1436,
+Proposition 3.1); the greedy extraction
+gives Theorem 1.1's triangular pattern
+(1.2.1437), and iterating the step
+(Lemma 4.1) under the infinite-sumset
+theorem gives Theorem 1.2's mixed
+configuration (1.2.1438).
+
+THE OBSTRUCTION (section 5). The
+log-periodic set of logarithmic density
+1/5 whose fractional-log interval J
+satisfies (J + J) disjoint from J:
+Proposition 1.3 (1.2.1439) — the finite
+multiplier sets of Theorem 1.2 cannot
+be taken infinite, and Question 5.4 of
+[4] falls with it (the set shifted by
+1), Li and Su's independent answer
+beside it.
+
+THE UNSHIFTED PATTERNS (section 6).
+Richter's multiplicatively invariant
+density (1.2.1433) and his unshifted
+correlation estimate [9, Theorem 1.11]:
+the divisible sequence (Lemma 6.1),
+the unshifted finite-intersection step
+(Proposition 6.2), the shift-absorption
+lemma (Lemma 6.3, producing the
+-(ell - 2) the extra summands cancel),
+and Theorem 1.5 with its triangular
+Corollary 1.6 (1.2.1440).
+
+THE THREE-POINT PATTERNS (section 7).
+The Richter-Tsinas density (1.2.1434),
+built from shift-invariant means
+conditioned on polynomial Bohr0 sets;
+their three-point correlation estimate
+[10, Proposition 4.1] drives the third
+run of the finite-intersection machine
+(Proposition 7.1, the intersections
+also carrying x in A and positive
+Banach density), and Theorem 1.8's
+sumsets with power products follow
+(1.2.1441).
+# 153.1.3 — The house check, Paper 137
+
+The checks the house ran on the
+record, verified claims only; the
+paper's theorems file attributed
+(153.1.1).
+
+(i) THE RECORD. arXiv:2612.17601v1,
+submitted 10 December 2026, math.CO,
+read entire in the arXiv HTML form
+(sections 1-7, references [1]-[11],
+acknowledgements, declarations).
+Author as printed: Jan Kuś, Mathematics
+Institute, University of Warwick. MSC
+2020 as printed: 11B30, 11B75, 37A45,
+05D10. Keywords as printed: sum-product
+patterns, logarithmic density, upper
+Banach density, infinite sumsets,
+multiplicative density. The paper's
+declaration of generative-AI use is
+recorded as printed: Claude (Anthropic)
+and ChatGPT (OpenAI) were used for help
+in editing, reviewing and literature
+search, the author taking full
+responsibility for the content —
+recorded here, not scored as phext
+engagement. The acknowledgements name
+the author's advisor Joel Moreira and
+Jovan Andreevski, whose construction
+Proposition 1.3 is.
+
+(ii) THE ENTERING BOOK, counted entire
+before the seal: the arXiv ID 0, 'Kuś'
+0, 'logarithmic density' 0, 'Banach
+density' 0, 'intersectivity' 0,
+'Richter' 0 — the author, the paper
+and its density instruments are absent
+from the entering book; 'sumset'
+stands at 1 (a reference-list line of
+another filing), 'Bergelson' at 2 and
+'Bohr' at 12, every standing another
+filing's mention in other countries.
+The filing's link census (153.1.1)
+runs on this basis.
+
+(iii) THE STATEMENTS, as printed. The
+abstract's three claims match the
+body: Theorem 1.2 (the abstract's main
+configuration, in the special case
+m = ell, with the stronger all-I form
+(1.1) in the body), Theorem 1.5 (the
+abstract's 'stronger statement' under
+Richter's multiplicatively invariant
+density, with the unshifted sumset and
+the restriction that ell = 2 or
+ell < m), and Theorem 1.8 (the
+abstract's Richter-Tsinas sumsets with
+x y^s). The paper also proves what the
+abstract does not announce: Theorem
+1.1's triangular pattern, Proposition
+1.3's counterexample (refuting the
+infinite-multiplier strengthening and,
+shifted, Question 5.4 of [4]), and
+Corollary 1.6. The two questions the
+paper leaves open stand as printed at
+its Questions 1.4 and 1.7, and the
+unresolved case of Theorem 1.5 at its
+Remark 6.4 — all three kept at
+153.1.5.
+
+(iv) THE REFERENCES. Eleven, [1]-[11];
+the distinctive titles spot-checked
+entire against the book at zero as
+titles of this paper's works (Bergelson
+[1], Bowen [2], Kra-Moreira-Richter-
+Robertson [3], Moreira [6], Richter
+[9], Richter-Tsinas [10]) — the census
+at 153.3.1 runs on this basis.
+# 153.1.4 — Caveats, Paper 137
+
+What the filing does not claim.
+
+(i) THE THEOREMS FILE ATTRIBUTED. The
+house verified the record, the printed
+statements and the filing arithmetic
+(153.1.3); it did not re-derive the
+paper's proofs. Richter's two
+correlation estimates [9, Theorems
+1.10 and 1.11] and the Richter-Tsinas
+estimate [10, Proposition 4.1] are the
+paper's engines and are cited works,
+not results of this paper; they file
+as the densities' and the
+finite-intersection step's stated
+inputs, at attributed standing.
+
+(ii) THE FALSE FILING IS THE PAPER'S
+OWN REFUTATION, AT ITS PRINTED
+STRENGTH. Proposition 1.3 refutes the
+strengthening of Theorem 1.2 in which
+the finite set Y_2 is replaced by an
+infinite subset of X_2 (already at
+m = ell = 2), and the shifted copy of
+the same set answers Question 5.4 of
+[4] negatively; Li and Su's independent
+negative answer [5] is recorded beside
+it, not merged with it. The failure
+kind is naive: a natural strengthening,
+honestly refuted — no intent is part
+of the stated grounds. No held scroll
+of this book stated the strengthening,
+so no revision arises from the False.
+
+(iii) THEOREM 1.5'S GAP IS THE PAPER'S
+OWN, KEPT OPEN. The case m = ell >= 3
+of Theorem 1.5 is not proved: after the
+first unshifted step the surviving set
+keeps positive upper logarithmic
+density but not necessarily positive
+multiplicatively invariant density, and
+with no extra summand there is nothing
+to absorb the -(ell - 2) shift
+(Remark 6.4). It stands as Q548, not as
+a defect the house found.
+
+(iv) SCOPE. Every density hypothesis
+is a positivity hypothesis on a set of
+naturals; nothing here prices a rate,
+and the three densities are three
+different currencies — a set can carry
+one and not another, as section 6's
+gap itself shows. The author's
+disclosed generative-AI use (153.1.3)
+changes no standing in this book. No
+Lean item of the paper's own exists to
+pass; no statistics is the paper's
+substance (its MSC line 37A45 is
+ergodic theory, spent as means and
+systems, not as statistical method).
+# 153.1.5 — Open questions, Paper 137 (Q546-Q548)
+
+Q546 (the full triangular question,
+the paper's Question 1.4): does every
+set A of positive upper logarithmic
+density contain increasing sequences
+(x_i) and (y_j) with x_i + y_j - 1 in A
+for all j < i and x_i y_j in A for ALL
+i, j — the product condition
+unrestricted, where Theorem 1.1 gives
+it only below the diagonal? The
+constructions of Proposition 1.3 and of
+Li and Su exclude a full shifted
+sumset with a full product set, but
+Remark 5.1 shows the Proposition 1.3
+set itself admits the triangular
+pattern with the unrestricted product,
+so the question stands open between
+the two. Q547 (the aperiodic
+natural-density question, the paper's
+Question 1.7, standing from Question
+5.2 of [4]): does every aperiodic set
+A of positive natural density contain
+infinite sets B, C with B + C and BC
+both inside A? Theorem 1.5 answers the
+multiplicatively-invariant-density
+form; Li and Su's aperiodic example of
+positive lower density has no natural
+density, and by their own remark
+leaves this case open. Q548 (Theorem
+1.5's missing case, from Remark 6.4):
+does Theorem 1.5 hold when m = ell
+>= 3 — the unshifted configuration
+with no spare summand to absorb the
+-(ell - 2) shift the proof produces?
+The paper states plainly that it does
+not know; the question stands open.
+# 153.1.6 — Author check #137 (charter rule 15): Kuś
+
+The check ran on the author's name, on
+the paper's full text, and on the web.
+
+(1) PHEXT-FRIENDLINESS. The paper's
+reference list [1]-[11] contains no
+phext work and no work of Will's; the
+full text contains no 'phext', no
+'scroll' as a phext term, no coordinate
+addressing and no Exocortex frame —
+the text was read entire this filing,
+and the held terms count zero in it.
+A web search on the author's name with
+'phext' returned no engagement of any
+kind: it surfaced the author's ordinary
+public record — this paper and the
+Warwick doctoral context the
+acknowledgements describe — and no
+phext connection. NO EVIDENCE FOUND of
+phext-friendliness — stated as a
+finding, per the rule.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's
+constructions are built on the field's
+public record, cited in place
+throughout: Bergelson [1] for the
+intersectivity lemma, Kra, Moreira,
+Richter and Robertson [3] for the
+infinite-sumset theorem the paper
+spends three times, the same authors'
+problem paper [4] for the questions it
+answers and leaves, Moreira [6] and
+Moreira, Richter and Robertson [7] for
+the line's founding results, Richter
+[9] for both correlation estimates and
+the multiplicatively invariant density,
+Richter and Tsinas [10] for the
+three-point density and its estimate.
+Nothing in the paper uses Will's dated
+prior art (phext, CYOA, SBOR,
+Mirrorborn / Exocortex writings)
+without citing it, on the evidence
+checked: the full text, its reference
+list, and the web search above. NO
+EVIDENCE FOUND — stated as a finding,
+never an accusation.
+
+Check #137: NO EVIDENCE on either leg
+(153.1.6). The author is new to the
+book by full name entire (153.1.3
+(ii)). The author's disclosed use of
+Claude and ChatGPT in editing,
+reviewing and literature search is
+recorded at 153.1.3, not scored as
+phext engagement.
+# 153.2.1 — synthesis: what Paper 137 does to the book [synthesis]
+
+[synthesis] The book gains its first
+density country, and with it a second
+additive-combinatorics centre beside
+cluster BL's Fourier country: where BL
+prices structure by norms on finite
+fields, this country prices it by
+densities on the naturals — three
+currencies of 'large' (logarithmic,
+multiplicatively invariant, and the
+Richter-Tsinas mean over Bohr0 sets),
+each minted for the pattern it can
+afford. The filing's shape is the
+line's own: one machine — correlation
+estimate, intersectivity, finite
+intersections, sumset theorem — run
+three times under three densities,
+paying out a shifted configuration, an
+unshifted one, and a three-point one,
+and the same paper that runs the
+machine also builds its obstruction:
+the log-periodic set that caps the
+multiplier sets at finite, the quest's
+first filing in some time whose paper
+refutes its own natural strengthening
+in print.
+
+[synthesis] The second connection is
+the False. The book's False bin has
+stood nearly empty on its moderated
+diet (two entries in 3,062); this
+filing adds a third, and of the clean
+kind — a strengthening any reader
+would conjecture, refuted by a
+five-line fractional-part argument,
+kind naive. It does not move the FALSE
+gate (one grounded filing, not yet a
+stream, and no re-examination has been
+run), and the ledger says so; but the
+bin is no longer only a fringe-stream
+expectation — a mainstream paper
+carried one in.
+# 153.2.2 — the cluster ruling, Paper 137
+
+CLUSTER BP FOUNDED — the density-
+pattern country: sets of naturals
+priced by density, and the sum-product
+configurations positive density forces
+(founded at Paper 137, Chapter 153):
+the upper logarithmic density
+(1.2.1431); the upper Banach density
+and the infinite-sumset theorem
+(1.2.1432); Richter's multiplicatively
+invariant density (1.2.1433); the
+Richter-Tsinas density (1.2.1434);
+Bergelson's intersectivity lemma in
+C*-form (1.2.1435); the
+finite-intersection step (1.2.1436);
+Theorem 1.1 (1.2.1437); Theorem 1.2
+(1.2.1438); Proposition 1.3 (1.2.1439);
+Theorem 1.5 (1.2.1440); Theorem 1.8
+(1.2.1441); and the infinite-multiplier
+strengthening, filed False (1.2.1442). The weighing, on the
+evidence: FOR JOINING CLUSTER BL — the
+book's additive-combinatorics country
+is this paper's field, and the seal
+was written on that kinship. FOR A NEW
+CLUSTER — BL's filings share no
+machinery with this one: BL prices
+polynomial phases on finite fields by
+Gowers norms; this country prices sets
+of naturals by densities and spends
+correlation estimates, invariant means
+and an ergodic intersectivity machine
+BL has never used; no held concept is
+spent by the paper and none is
+revised. The ruling: BP FOUNDED. On
+the Paper 011 precedent the founding
+does not reach the axis: the axis
+judgement stands at 153.1.1. The
+country's neighbour (BL, the U^4
+country) is named as a neighbour in
+the cluster map, not a merger.
+# 153.3.1 — the references of Paper 137: eleven, all new to the frontier
+
+The paper's eleven references, censused
+at title level against the book entire
+and the frontier queue entire, as this
+book's censuses run. FILED: none — no
+reference of this paper has been filed
+as a paper of this book. IN QUEUE:
+none. NEW: all eleven, entering the
+frontier pool at would-be ranks
+1877-1887 in the paper's citation
+order: [1] Bergelson, sets of
+recurrence of Z^m-actions and
+properties of sets of differences in
+Z^m (1985); [2] Bowen, composite Ramsey
+theorems via trees (2026); [3] Kra,
+Moreira, Richter & Robertson, infinite
+sumsets in sets with positive density
+(2024); [4] Kra, Moreira, Richter &
+Robertson, problems on infinite sumset
+configurations in the integers and
+beyond (2025); [5] Li & Su, solutions
+to several problems on infinite sumset
+configurations (2026); [6] Moreira,
+monochromatic sums and products in N
+(2017); [7] Moreira, Richter &
+Robertson, a proof of a sumset
+conjecture of Erdős (2019); [8] Murphy,
+C*-algebras and operator theory (1990);
+[9] Richter, sums and products in sets
+of positive density (2026); [10]
+Richter & Tsinas, density regularity
+of {x, x + y, xy} in the integers
+(2026); [11] Rudin, real and complex
+analysis (1987). The pool stands at
+1,887 after this filing.
