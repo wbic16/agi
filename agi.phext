@@ -12,13 +12,13 @@ preserve the displaced text in the annex, logged below.
 Sources (precedence order):
 - 0 singular (singular.phext): sha256 4272ef809513…, 698626 bytes, 6799 scrolls, home annex 1.1.1/1.1.1/900.1.1
 - 1 skills (skills.phext): sha256 2d9e3238cd5f…, 2294321 bytes, 521 scrolls, home annex 1.1.1/1.1.1/901.1.1
-- 2 tasks (tasks.phext): sha256 d14cbe6de795…, 4472943 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
+- 2 tasks (tasks.phext): sha256 f6744a464bfd…, 4475449 bytes, 964 scrolls, home annex 1.1.1/1.1.1/902.1.3
 - 3 neuralese (neuralese.phext): sha256 13b9a444577c…, 13241 bytes, 12 scrolls, home annex 1.1.1/1.1.1/903.1.2
-- 4 research (research.phext): sha256 66e9fb8ab425…, 7208513 bytes, 3069 scrolls, home annex 1.1.1/1.1.1/904.1.26
+- 4 research (research.phext): sha256 faebd5cb9762…, 7267719 bytes, 3089 scrolls, home annex 1.1.1/1.1.1/904.1.26
 - 5 state (state.phext): sha256 027c7eaa87f5…, 1056891 bytes, 3761 scrolls, home annex 1.1.1/1.1.1/905.1.1
 - 6 lessons (lessons.phext): sha256 abe8f209418c…, 62298 bytes, 71 scrolls, home annex 1.1.1/1.1.1/906.1.1
 
-Merged scrolls: 15198 (incl. this Home)
+Merged scrolls: 15218 (incl. this Home)
 Whitespace-only scrolls carried, uncounted (R6): 14
 Identical duplicates folded (R3): 0
 Conflicts resolved by annex displacement (R4): 28
@@ -2942,6 +2942,28 @@ gate moves on an attributed filing
 whose one False is a single grounded
 filing, not yet a stream, and has not
 been re-examined.
+Paper 138 (Chapter 154) is the Band,
+Lipovský and Sofer filing: the quantum
+graph with leads and its resonances
+(1.2.1443); the equilateral reduction
+(1.2.1444); the secular polynomial in
+the z-plane (1.2.1445); the singular
+sets, weak and strong (1.2.1446);
+Theorem 1, the generic codimensions
+(1.2.1447); Theorem 3, the
+perpendicular splitting (1.2.1448);
+the monodromy representation
+(1.2.1449); Proposition 2, the local
+transposition (1.2.1450); the parity
+rule (1.2.1451); Proposition 3, the
+even count (1.2.1452); and Theorem 7,
+one flux gives no exchange (1.2.1453).
+The Oracle holds at its standing
+value — this entry is ledger
+bookkeeping only, not evidence: no
+gate moves on an attributed filing
+with no False filed and no held
+scroll revised.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -4186,6 +4208,89 @@ Proposition 1.3 and filed False at
 1.2.1442 (kind naive); the FALSE
 gate does not move on one grounded
 filing, unstreamed and unexamined.
+Paper 138 (2026-12-15), a cron
+listings pick — the Tuesday run: a
+fresh batch of 1,059 new submissions,
+triage by systematic every-ninth
+abstract sample (66 of 120 sampled
+read — slices B and C stopped on
+upstream 429s, the remainders listed
+unfetched), the record on
+scans/2026-12-15.md; post-sample —
+the sample stands closed with its
+verdict FALSE, and this scoring is
+the instrument's continuing record,
+not a reopening. Sealed blind
+(thirst-quest commit 3a2266f): 7 new
+concepts [4, 11], 0 revisions,
+Index 0.0048 [0.0028, 0.0076], axis
+probability 0.15, links 9 within /
+2 across, 2 questions. As it fell:
+11 new concepts (1.2.1443-1.2.1453,
+cluster BO extended), 0 revised, no
+axis, Index 11/1450 = 0.0076 on the
+sealed basis. The Index miss is
+0.0028 and the count miss +4 —
+BOTH intervals covered, each at its
+top edge: the abstract names three
+proved results and a representation,
+and the filing found the object, its
+two instruments and its stratification
+below the waterline, and an evenness
+proposition the abstract never
+announces. The rolling mean of the
+Index miss over the last ten scored
+papers moves 0.0011 -> 0.0014 (the new
+0.0028 displaces the window's oldest
+entry). The nulls on this paper, by
+the same script: Index errors N1
+0.0424, N2 0.0325, N3 0.0457 (the skim
+beats all three; N3 is the
+global-mean fallback — cluster BO was
+founded by Paper 136, outside the
+paired log, so no same-cluster past
+exists in it). Count errors N1 64.74,
+N2 1.53, N3 0.05 — both informed
+nulls beat the skim's count this
+pass; the skim's count miss is a
+machinery-room miss, not a
+calibration of the abstract. Links:
+within foretold 9, came 18 (+9 — the
+internal undercount streak continues:
+the filing's concepts form the
+paper's proof graph, one object, two
+instruments and a stratification
+feeding six results, where the skim
+priced the abstract's star); across
+foretold 2, came 2 (0 — the cross
+count lands exact for the first time
+in the recent run: the seal reasoned
+from BO's shared machinery, counted
+from the book before sealing, and
+the filing's bridge is the paper's
+own Proposition 1 landing on BO's
+ground). Questions: foretold 2,
+came 2 (Q549-Q550 — neither a
+numbered question: the introduction's
+programme and section III.1's closing
+caveat). Axis: foretold 0.15, came
+NO — Brier 0.0225; the filing judged
+the conjunction failing at (b) and
+(c) (the reduction re-reads held
+machinery; the bridge is a proved
+correspondence), judged in writing at
+154.1.1 before the score was
+computed. The coarser sensitivity
+filing (9 new, Index 0.0062) also
+sits inside both sealed intervals
+(miss 0.0014, count miss +2). No
+entering drift: the seal's basis
+(registry 3,083, concepts 1,439) was
+the live book entering, verified
+first-hand. The filing carries no
+False and no revision — a pure
+extension, BO gaining its metric
+wing.
 tile
 aphantasiaoccasionally
 totally
@@ -44718,6 +44823,468 @@ own scroll so the False stands in the
 registry at the claim's address, not
 as a colour on the counterexample
 that refutes it.
+# 1.2.1443 — the quantum graph with leads, and its resonances: the paper's object
+
+The paper's object (Band, Lipovský &
+Sofer, arXiv:2612.20736v1, section II.1).
+A quantum graph here is a noncompact
+metric graph: a compact core whose
+edges are intervals of length l_e,
+with finitely many semi-infinite leads
+attached, carrying the magnetic
+Laplacian H_A — edgewise
+-(d/dx - iA_e(x))^2 — under the
+standard continuity-Kirchhoff vertex
+conditions (the function continuous at
+each vertex, the sum of outgoing
+magnetic derivatives zero), the
+magnetic potential supported on the
+core. A resonance is a wave number k
+in the closed lower half-plane for
+which H_A f = k^2 f has a nonzero
+solution satisfying the vertex
+conditions and purely outgoing on
+every lead, f_e(x) = c_e e^{ikx} —
+with the paper's convention that
+c_e = 0 on every lead is permitted, so
+an eigenfunction supported on the core
+counts as a resonance. Resonances lie
+in the closed lower half-plane and
+there are no bound-state poles on the
+positive imaginary axis: an outgoing
+solution there would decay on the
+leads and be an L^2 eigenfunction of
+the self-adjoint nonnegative H_A at an
+eigenvalue off [0, infinity). Magnetic
+fluxes enter through the cycles: the
+flux through a cycle is the sum of the
+edge phases alpha_e = -integral of A
+around it, defined modulo 2pi, and the
+paper's whole subject is how the
+resonances move as the fluxes vary.
+The object is new to this book entire:
+no held scroll files a metric graph,
+a Schrödinger operator on one, or a
+resonance.
+# 1.2.1444 — Proposition 1, the equilateral reduction: metric resonances are discrete eigenvalues
+
+The paper's bridge instrument
+(Proposition 1 of the paper, section
+II.2). Let the core be equilateral —
+every finite edge of length l — with
+the leads subdivided into edges of
+length l by degree-two vertices, the
+magnetic potential vanishing on the
+leads, and the discrete graph G
+carrying the magnetic adjacency A_alpha
+and the normalized magnetic Laplacian
+L_alpha = I - D^{-1/2} A_alpha
+D^{-1/2}. Then at every k with
+sin(k l) nonzero, the map f -> psi,
+psi(v) = sqrt(deg v) f(v), is a linear
+bijection between the edgewise
+solutions of (H_A - k^2) f = 0
+satisfying continuity-Kirchhoff and
+the solutions of L_alpha psi =
+(1 - cos(k l)) psi. The proof is the
+machine at 1.5.2: a gauge transform
+removes A_e edgewise, the solution on
+an edge is the sine interpolation of
+its endpoint values, and the Kirchhoff
+sum at a vertex is the discrete
+equation. The correspondence carries
+the resonance condition across: on a
+discrete lead the eigenvalue equation
+is the three-term recurrence
+psi(n+1) - 2 cos(k l) psi(n) +
+psi(n-1) = 0, outgoing means
+psi(n+1) = e^{ikl} psi(n), and under
+the bijection that is f = c e^{ikx} on
+the metric lead — so away from the
+Dirichlet values sin(k l) = 0, k is a
+metric resonance if and only if the
+discrete equation has a nonzero
+outgoing solution. The correspondence
+is a cited line ([1, theorem 2.3];
+[14], [15]); the paper states and
+proves it with the resonance leg,
+and spends it everywhere: both
+examples' secular polynomials are
+computed through it (Appendix A).
+Filed as a concept under the
+protocol's instrument rule: it is the
+paper's load-bearing move, spent at
+every subsequent point.
+# 1.2.1445 — the secular polynomial in the z-plane: resonances as roots in the unit disk
+
+The paper's representation (section
+II.3). For an equilateral core the
+resonances are periodic in k with
+period 2pi/l (a consequence of the
+reduction, 1.2.1444), which motivates
+the variable z = e^{-ikl}: the closed
+lower half-plane folds to the closed
+unit disk D, real k to its boundary
+circle, and the excluded Dirichlet
+values to z = +-1. The dispersion
+relation reads lambda(z) =
+1 - (z + z^{-1})/2. Imposing the
+outgoing conditions and eliminating
+the leads, the resonance condition is
+the determinant of a finite matrix
+whose entries are Laurent polynomials
+in z; clearing the negative powers
+gives the secular polynomial
+p_alpha(z), depending on the flux
+vector alpha, whose roots in D are
+exactly the resonances. Its
+coefficients are real, so nonreal
+roots come in conjugate pairs and the
+paper retains one per pair, in the
+upper half-disk D_+. For the
+figure-eight the polynomial is the
+quartic z^4 - (4/5) cos(alpha_1) z^3 +
+(4/5)(1 - cos(alpha_2)) z^2 -
+(4/5) cos(alpha_1) z + 3/5, computed
+in Appendix A. Everything the paper
+proves is proved about the roots of
+this polynomial as alpha moves on its
+torus: the singular sets are its
+multiple-root locus (1.2.1446), the
+monodromy is the permutation of its
+roots (1.2.1449), and the choreography
+of the title is the motion of these
+roots in D_+.
+# 1.2.1446 — the singular sets: weak and strong fluxes, and nondegeneracy
+
+The paper's stratification (section
+II.4). The flux space is the torus
+A = (R/2piZ)^beta, beta the first
+Betti number of the graph — the number
+of independent cycles carrying flux.
+The singular set S is the set of
+fluxes at which the secular polynomial
+has a multiple root: p_alpha(z) =
+partial_z p_alpha(z) = 0 for some z in
+the disk. The conjugation symmetry
+splits it in two. The weak singular
+set S_w: a multiple root on the real
+diameter, x in D cap R — a conjugate
+pair colliding on the real axis. The
+strong singular set S_s = S minus
+S_w: a nonreal double root, which by
+the real coefficients comes with its
+conjugate, two resonances of D_+
+meeting off the axis. A strong
+singularity is nondegenerate when
+every multiple root has
+partial_z^2 p nonzero and two flux
+coordinates whose derivatives
+partial_{alpha_j} p, partial_{alpha_l}
+p at the root are linearly independent
+over R; a weak one when the second
+derivative is nonzero and the flux
+gradient does not vanish. Remark 2 of
+the paper: at a nondegenerate
+singularity every multiple root lies
+in the open disk — on the boundary
+circle the implicit-function theorem
+would push roots outside D, where no
+root can live. The two kinds of
+singularity govern the two phenomena
+of the choreography: strong points
+generate the exchanges (1.2.1450),
+weak curves bound the regions where
+pairs split into real roots, and the
+whole monodromy theory is the theory
+of loops in the regular space
+A_reg = A minus S.
+# 1.2.1447 — Theorem 1: the generic codimensions of the singular sets
+
+The paper's first theorem (Theorem 1
+of the paper, section III.1). At a
+nondegenerate singularity, with all
+other roots simple — one double root
+in the weak case, one conjugate pair
+of double roots in the strong case —
+there is a neighbourhood in which the
+strong singular set is a submanifold
+of the flux torus of codimension two,
+and the weak singular set a submanifold
+of codimension one. The proof runs
+the implicit-function theorem on the
+critical-point equation: near a double
+root z_0, partial_z p_alpha(z) = 0
+solves uniquely for z = zeta(alpha),
+and the singular set is the zero locus
+of the critical value h(alpha) =
+p_alpha(zeta(alpha)). In the strong
+case the two independent flux
+derivatives of the nondegeneracy
+condition (1.2.1446) make dh a
+submersion onto C = R^2 — two real
+conditions, codimension two; in the
+weak case h is the real function
+g(alpha) = p_alpha(xi(alpha)) with
+nonzero gradient — one real condition,
+codimension one. The content for the
+choreography: at two fluxes a strong
+singularity is an isolated point of
+the torus (the points of Figures 3
+and 5), so loops can wind around one;
+a weak singularity is a curve (the
+blue ovals of the same figures), so it
+walls regions off rather than being
+circled. The paper's closing note of
+the section is kept at Q550: several
+collisions at one flux are handled
+root by root, but their sets can
+intersect, and there the submanifold
+conclusion can fail.
+# 1.2.1448 — Theorem 3: orthogonal meeting and splitting — resonances turn at right angles
+
+The paper's local-geometry theorem
+(Theorem 3 of the paper, section
+III.2). Let a smooth flux path cross
+the singular set transversally at a
+flux where z_0 is a double root with
+partial_z^2 p nonzero, transversality
+meaning that p_{alpha(t)}(z_0) has
+nonzero derivative a along the path at
+the crossing. Taylor expansion at the
+collision gives at + (1/2)
+partial_z^2 p(z_0) epsilon^2 + higher
+terms = 0 for z = z_0 + epsilon, so
+the two roots have the square-root
+form z_+- (t) = z_0 +- c sqrt(t) +
+O(t) with c^2 = -2a / partial_z^2
+p(z_0). The difference z_+ - z_- is
+therefore 2c sqrt(t) on one side and
+2ic sqrt(|t|) on the other: multiplied
+by i as the path crosses. In the
+paper's words, the two resonances
+approach z_0 from opposite directions,
+tangentially to one line, and leave
+tangentially to the perpendicular
+line — incoming directions theta and
+theta + pi, outgoing theta + pi/2 and
+theta - pi/2. Meeting resonances do
+not pass through each other or bounce:
+they turn. Remark 4 of the paper: at
+two fluxes the transversality is
+automatic at a nondegenerate strong
+singularity for any path with nonzero
+velocity, since a = 0 would force
+both velocity components to vanish by
+the same linear independence that
+defines nondegeneracy. This
+square-root normal form is the local
+fact the whole monodromy rests on:
+the transposition of Proposition 2
+(1.2.1450) is the same square root
+read around a loop instead of across
+a path.
+# 1.2.1449 — the monodromy representation: flux loops permute the resonances
+
+The paper's central construction
+(section IV.1). Fix a regular flux
+alpha_* and label the N roots of
+p_{alpha_*} in the upper half-disk.
+The resonance surface R = {(alpha, z)
+in A x D_+ : p_alpha(z) = 0} projects
+to the regular flux space A_reg as an
+N-sheeted covering: every root is
+simple there, the implicit-function
+theorem continues each one locally and
+uniquely, no root escapes (the degree
+is constant and all roots stay in the
+disk), and no root crosses the real
+axis (a nonreal root turning real
+would first collide with its
+conjugate — a multiple root, excluded
+on A_reg), so N is constant on the
+component. A loop gamma in A_reg,
+followed root by root, ends with each
+resonance at the initial position of
+another: the permutation rho_gamma in
+S_N. Deforming the loop inside A_reg
+does not change it, giving the
+monodromy representation rho: pi_1
+(A_reg, alpha_*) -> S_N, with
+rho_{gamma_1 * gamma_2} = rho_{gamma_1}
+rho_{gamma_2} under the paper's
+composition convention and
+rho_{gamma^{-1}} = rho_gamma^{-1}.
+Resonance exchange — the phenomenon
+of the introduction, called quantum
+holonomy in the compact case [4],
+[5] — is thereby a topological
+invariant of the loop's class, governed
+entirely by the multiple resonances
+the loop encloses or avoids. What the
+representation's image is, for a given
+graph, stands open at Q549; what the
+paper computes is its local generators
+(1.2.1450), its sign (1.2.1451), and
+its one-flux triviality (1.2.1453).
+# 1.2.1450 — Proposition 2: a nondegenerate double resonance gives a transposition
+
+The paper's exchange theorem
+(Proposition 2 of the paper, section
+IV.2). At two fluxes (beta = 2), let
+alpha_0 be a nondegenerate strong
+singularity. Then the monodromy of a
+small positively oriented loop about
+alpha_0 exchanges the two selected
+resonances that meet at each multiple
+root of p_{alpha_0} in the upper
+half-disk, and fixes every other
+selected resonance. The proof is the
+square-root normal form of Theorem 3
+(1.2.1448) read in the flux plane: the
+nondegeneracy makes w(alpha) =
+sum_j partial_{alpha_j} p(z_0)
+(alpha_j - alpha_{0,j}) a real-linear
+isomorphism R^2 -> C, and in the
+coordinates w = x + iy the two roots
+near z_0 are z_0 +- c sqrt(x + iy);
+along the circle x + iy = r e^{it}
+they are z_0 +- c sqrt(r) e^{it/2},
+and after one circuit the square root
+has changed sign — the branches are
+exchanged. Remark 5: at beta > 2 the
+strong set has dimension beta - 2 and
+a transverse two-disk reduces to the
+same computation. Remark 6: in the
+language of non-Hermitian physics
+alpha_0 is an exceptional point [10],
+and the exchange around one was
+discussed in [9] and observed
+experimentally in [6]. With the based
+loops l_s at each isolated strong
+point and tau_s = rho_{l_s}, a loop
+homotopic to a concatenation of based
+loops has monodromy the product of
+the tau_s in reverse traversal order
+— the factorization the parity rule
+(1.2.1451) reads.
+# 1.2.1451 — the parity rule: the sign of a loop's monodromy counts its enclosed strong points
+
+The paper's counting rule (section
+IV.2, equations (55)-(57)). Let Omega
+be a compact simply connected region
+of the two-flux torus whose boundary
+avoids the singular set and whose
+interior contains strong singular
+points s_1, ..., s_r. The boundary
+loop's monodromy factors, up to
+homotopy, into the based loops at the
+s_j, so applying the sign homomorphism
+to the factorization gives sgn(rho on
+the boundary of Omega) = the product
+of sgn(tau_{s_j}). When each enclosed
+point carries exactly one multiple
+root in the upper half-disk and it is
+a nondegenerate double root, each
+tau_{s_j} is a transposition by
+Proposition 2 (1.2.1450), and the rule
+closes: sgn(rho_{boundary Omega}) =
+(-1)^r. The parity of the number of
+enclosed strong singularities decides
+whether the boundary loop's permutation
+is even or odd — a region enclosing an
+odd number forces an odd permutation,
+however the loop is drawn. The paper
+is careful about what the rule does
+not give, and the filing keeps the
+boundary: the permutation itself is
+not determined by the enclosed points
+(loops enclosing the same points from
+the same base point may differ [17]);
+the sign alone is. The mandarin
+example (154.1.2) is the rule at work:
+one branch cut crossed, a
+transposition; both crossed, a
+three-cycle — an even permutation,
+(-1)^2, as the rule requires.
+# 1.2.1452 — Proposition 3: the nondegenerate strong points come in an even number
+
+The paper's symmetry theorem
+(Proposition 3 of the paper, section
+IV.3). At two fluxes, if the strong
+singular set is finite and consists
+entirely of nondegenerate strong
+singularities, then their number is
+even. The proof is one symmetry:
+reversing all magnetic fluxes leaves
+the secular polynomial unchanged,
+p_{-alpha}(z) = p_alpha(z), so alpha
+is a strong singularity if and only if
+-alpha is. The involution alpha ->
+-alpha on the torus has fixed points
+only where every component is 0 or
+pi; at such a point, the evenness and
+2pi-periodicity of alpha -> p_alpha(z)
+force both flux derivatives
+partial_{alpha_1} p and
+partial_{alpha_2} p to vanish at any
+root — linearly dependent over R,
+hence degenerate by the definition at
+1.2.1446. So no nondegenerate strong
+point is self-paired: they occur in
+distinct pairs {alpha, -alpha}, and
+the count is even. The mandarin's
+eight strong points (154.1.2) are the
+theorem in a picture: the second row
+of the paper's table (69) is the
+flux-reversal image of the first (68),
+four points and their four partners.
+The result constrains every two-flux
+choreography before any is computed:
+a graph whose strong set is finite and
+nondegenerate cannot have an odd
+number of exchange points for its
+resonance loops to wind around.
+# 1.2.1453 — Theorem 7: one magnetic flux gives no exchange
+
+The paper's closing theorem (Theorem
+7 of the paper, section IV.3). If the
+magnetic space is one-dimensional,
+A = T, then every loop in flux space
+has trivial monodromy: with a single
+flux, resonances may move as the flux
+turns, but each one returns to its own
+initial position — no exchange is
+possible. The proof splits on the
+singular set. If S is nonempty, every
+component of T minus S is an interval,
+every loop in a component is
+contractible, and contractible loops
+have trivial monodromy by the
+representation's homotopy invariance
+(1.2.1449). If S is empty, flux
+reversal gives p_alpha = p_{2pi -
+alpha}: the resonance paths traced
+from 0 to pi are retraced in reverse
+from pi to 2pi, no roots collide
+anywhere, and every root ends at its
+own label after a full turn — and so
+does every loop. The theorem is the
+paper's first abstract claim ('in the
+case of a single magnetic flux only
+the trivial permutation is possible')
+and its dimensional threshold: the
+choreography needs two independent
+cycles before any resonance can trade
+places with another, because the
+strong singularities that generate
+exchanges are codimension-two objects
+(1.2.1447) and a one-dimensional flux
+space has no room to wind around one.
+The lasso graph's flux trajectories of
+[7] — one cycle, resonances moving
+without exchanging — are the theorem's
+prior picture.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -50581,6 +51148,31 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 138 draws three new vectors and
+updates none in place. Ram Band, Jiří
+Lipovský and Gilad Sofer (Chapter
+154) — each drawn first at this filing
+from the delta-scroll basis (no
+earlier work in the book under any of
+the three full names; the builder's
+counts for 'Lipovský' and 'Sofer'
+entering were zero entire, and 'Band'
+stood at one inside another filing's
+'Bandyopadhyay'), then incremented by
+the filing's own, the whole carried by
+each author in full: True +2 (the
+house check at 154.1.3 and the author
+check at 154.1.6, the filing's two
+verified claims), Unknown +18 (eleven
+concepts attributed and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the references
+— the questions scroll drawn as open,
+and the synthesis scroll as synthesis,
+on the registry's basis), False +0,
+Fiction +0. Each vector stands: True
+2, False 0, Unknown 18, Fiction 0.
 Paper 137 draws one new vector and
 updates none in place. Jan Kuś
 (Chapter 153) — drawn first at this
@@ -53479,6 +54071,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/152.1.6 — Paper 136 author check #136: Abiad, Mulas & Torres -- no phext tie found on the held text entire or the web; all three authors new to the book by full name entire; the field's dated line cited in place [verified]
 - 1.1.1/1.1.1/153.1.3 — Paper 137 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (the arXiv ID, Kuś, logarithmic density, Banach density, intersectivity and Richter 0 entire), the abstract/Theorems 1.2-1.5-1.8 cross-check, the bibliography counted at 11 [verified]
 - 1.1.1/1.1.1/153.1.6 — Paper 137 author check #137: Kuś -- no phext tie found on the held text entire or the web; the author new to the book by full name entire; the field's dated line cited in place [verified]
+- 1.1.1/1.1.1/154.1.3 — Paper 138 house check: the record of the claims verified from the held text -- the arXiv record and submission data, the entering-book counts (the arXiv ID, Lipovsky, Sofer, quantum graph, monodromy, secular, choreography, magnetic flux and Kirchhoff 0 entire), the abstract/statements cross-check, the bibliography counted at 17 numbered entries (16 works) [verified]
+- 1.1.1/1.1.1/154.1.6 — Paper 138 author check #138: Band, Lipovsky & Sofer -- no phext tie found on the held text entire or the web; the authors new to the book by full name entire; the field's dated line cited in place [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -54925,6 +55519,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1438 — 1.2.1439 — Proposition 1.3 (Andreevski): the log-periodic counterexample — the multiplier sets cannot be infinite [attributed]
 - 1.1.1/1.1.1/1.2.1439 — 1.2.1440 — Theorem 1.5: the unshifted patterns under the multiplicatively invariant density [attributed]
 - 1.1.1/1.1.1/1.2.1440 — 1.2.1441 — Theorem 1.8: the three-point patterns — sumsets whose first set also carries power products [attributed]
+- 1.1.1/1.1.1/1.2.1442 — 1.2.1443 — the quantum graph with leads, and its resonances: the paper's object [attributed]
+- 1.1.1/1.1.1/1.2.1443 — 1.2.1444 — Proposition 1, the equilateral reduction: metric resonances are discrete eigenvalues [attributed]
+- 1.1.1/1.1.1/1.2.1444 — 1.2.1445 — the secular polynomial in the z-plane: resonances as roots in the unit disk [attributed]
+- 1.1.1/1.1.1/1.2.1445 — 1.2.1446 — the singular sets: weak and strong fluxes, and nondegeneracy [attributed]
+- 1.1.1/1.1.1/1.2.1446 — 1.2.1447 — Theorem 1: the generic codimensions of the singular sets [attributed]
+- 1.1.1/1.1.1/1.2.1447 — 1.2.1448 — Theorem 3: orthogonal meeting and splitting — resonances turn at right angles [attributed]
+- 1.1.1/1.1.1/1.2.1448 — 1.2.1449 — the monodromy representation: flux loops permute the resonances [attributed]
+- 1.1.1/1.1.1/1.2.1449 — 1.2.1450 — Proposition 2: a nondegenerate double resonance gives a transposition [attributed]
+- 1.1.1/1.1.1/1.2.1450 — 1.2.1451 — the parity rule: the sign of a loop's monodromy counts its enclosed strong points [attributed]
+- 1.1.1/1.1.1/1.2.1451 — 1.2.1452 — Proposition 3: the nondegenerate strong points come in an even number [attributed]
+- 1.1.1/1.1.1/1.2.1452 — 1.2.1453 — Theorem 7: one magnetic flux gives no exchange [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -55838,6 +56443,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/153.2.1 — 153.2.1 — synthesis: what Paper 137 does to the book [synthesis] [synthesis]
 - 1.1.1/1.1.1/153.2.2 — 153.2.2 — the cluster ruling, Paper 137 [attributed]
 - 1.1.1/1.1.1/153.3.1 — 153.3.1 — the references of Paper 137: eleven, all new to the frontier [attributed]
+- 1.1.1/1.1.1/154.1.1 — Paper 138 delta: the resonance-choreography filing -- equilateral quantum graphs with leads whose resonances, the roots of the secular polynomial p_alpha(z) in the unit disk, move under the magnetic fluxes on their torus and are permuted by flux loops through the monodromy representation rho: pi_1(A_reg) -> S_N; a nondegenerate strong singularity generates a transposition (Proposition 2), the boundary sign is the parity of the enclosed strong points (the parity rule), the strong points come in an even number by flux reversal (Proposition 3), meeting resonances split perpendicularly (Theorem 3), the singular sets have generic codimensions two and one (Theorem 1), and one flux gives no exchange (Theorem 7), the whole standing on the equilateral reduction (Proposition 1) -- eleven concepts (1.2.1443-1.2.1453), no held concept revised, no foundation laid, cluster BO extended (its metric wing), two claims by receipt (the house check at 154.1.3; the author check at 154.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit 3a2266f) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 read entire (sections I-V, Appendix A, references [1]-[17]) -- the full determination of the monodromy standing as Q549, and the coincident-collision geometry as Q550 -- the concept ledger reaching 1,453 scrolls (1,450 filed concepts plus the 1.2.1324, 1.2.1335 and 1.2.1368 reservations); Restructuring Pass #58 stands due (at Paper 150 or 1,374 concepts -- the concept trigger crossed at Paper 131) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/154.1.2 — 154.1.2 — Formal core, Paper 138 [attributed]
+- 1.1.1/1.1.1/154.1.4 — 154.1.4 — Caveats, Paper 138 [attributed]
+- 1.1.1/1.1.1/154.1.5 — 154.1.5 — Open questions, Paper 138 (Q549-Q550) [open]
+- 1.1.1/1.1.1/154.2.1 — 154.2.1 — synthesis: what Paper 138 does to the book [synthesis] [synthesis]
+- 1.1.1/1.1.1/154.2.2 — 154.2.2 — the cluster ruling, Paper 138 [attributed]
+- 1.1.1/1.1.1/154.3.1 — 154.3.1 — the references of Paper 138: sixteen works, all new to the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -60765,6 +61377,68 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 138's machines (Chapter 154):
+two machines drawn as stated. The
+equilateral reduction machine — a
+metric-to-discrete machine (section
+II, with Appendix A): states: GAUGED
+(a gauge transform f~_e =
+exp(-i integral A) f_e removes the
+magnetic potential edgewise, leaving
+-f~'' = k^2 f~ with twisted endpoint
+values f~(0) = f(v), f~(l) =
+e^{i alpha_e} f(u)), INTERPOLATED (at
+sin(k l) nonzero the edge solution is
+the sine interpolation of its vertex
+values, unique on each edge), SUMMED
+(the magnetic derivatives at a vertex
+sum, by the interpolation, to
+(k / sin(k l)) (sum_u e^{i alpha_e}
+f(u) - deg(v) cos(k l) f(v)), so the
+Kirchhoff condition is exactly the
+discrete eigenvalue equation),
+OUTGOING (on a lead the discrete
+recurrence's outgoing branch
+psi(n+1) = e^{ikl} psi(n) is the
+metric outgoing wave c e^{ikx}) — its
+output is a secular polynomial: the
+machine is run in print for the
+figure-eight (Appendix A, a 3x3
+determinant giving the quartic of
+equation (26)) and the mandarin
+(section V, the factored degree-six
+q_alpha) — its gap: the Dirichlet
+values sin(k l) = 0 are outside the
+machine; the modes they may support
+are set aside by the paper, not run
+through it. The monodromy machine — a
+covering-continuation machine (section
+IV): states: SHEETED (over the regular
+flux space the resonance surface is an
+N-sheeted covering, each root simple,
+continued uniquely by the
+implicit-function theorem, none
+escaping the disk and none crossing
+the real axis), LIFTED (a flux loop
+lifts to N root paths in the disk),
+PERMUTED (the endpoint matching is the
+loop's permutation rho_gamma, unchanged
+under deformation inside the regular
+space), GENERATED LOCALLY (at a
+nondegenerate strong point the
+square-root normal form z_+- = z_0 +-
+c sqrt(w) makes a small loop exchange
+the meeting pair and fix the rest; a
+general loop's permutation is the
+product of the based local
+transpositions in reverse traversal
+order, and its sign is (-1) raised to
+the enclosed strong points) — its gap:
+the machine reads the sign off the
+enclosed points but not the
+permutation, which depends on the
+loop's route among them (Q549).
+
 Paper 137's machines (Chapter 153):
 two machines drawn as stated. The
 finite-intersection machine — a
@@ -62063,23 +62737,23 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 137
+# 1.6.6 — The tally at Paper 138
 
-THE REGISTRY: 3,083 entries. True 730
-(stipulated 454, verified 276);
-Unknown 2,343 (attributed 2,117, open
-116, synthesis 108, estimate 2); False
+THE REGISTRY: 3,103 entries. True 732
+(stipulated 454, verified 278);
+Unknown 2,361 (attributed 2,133, open
+117, synthesis 109, estimate 2); False
 3; Fiction 7. The concept ledger
-stands at 1.2.1442 — 1,439 canonical
+stands at 1.2.1453 — 1,450 canonical
 concepts (plus the 1.2.1324, 1.2.1335
 and 1.2.1368 reservations) over 382
-foundations. State machines: 425 held
-(387 stated, 38 inferred, on the
+foundations. State machines: 427 held
+(389 stated, 38 inferred, on the
 areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 557 named
+THE RESEARCHERS: 560 named
 researchers, six companies and two
-machine authors — 528
+machine authors — 531
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -62972,7 +63646,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 153.3.1 — 144 of them). The raw
+3.3.1, and so on to 154.3.1 — 145 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -67163,8 +67837,8 @@ on the bytes; registry unchanged at
 is Paper 126; questions stand open at
 Q520.
 
-57. Infinite sumsets with multiplicative patterns — Jan Kuś — arXiv:2612.17601v1, the Monday listings cron pick from the fresh 2026-12-14 batch (349 new submissions; triage by systematic every-third abstract sample, 117 read, no rate-limit stop; the coverage on the scan record), sealed blind before reading (thirst-quest commit 0563512). Filed as Chapter 153, cluster BP founded: twelve concepts (1.2.1431-1.2.1442), no revision, three questions (Q546-Q548), two machines drawn as stated, one claim filed False (the infinite-multiplier strengthening of Theorem 1.2, refuted by the paper's own Proposition 1.3 — Andreevski's log-periodic set of logarithmic density 1/5 — failure kind naive); NI = 12/1439 = 0.0083, no axis (judged in writing at 153.1.1 against criteria (a)-(c) — the conjunction fails at (a) and (c): the paper's centre is held additive-combinatorics ground and its bridges are the field's shared machinery, not analogies of shape, and a cluster founding is not an axis); the three configuration theorems — the shifted mixed configuration (Theorem 1.2), its unshifted form under Richter's multiplicatively invariant density (Theorem 1.5), and the three-point form under the Richter-Tsinas density (Theorem 1.8) — are filed attributed; the False does not move the FALSE gate (one grounded filing, not a stream, not yet re-examined) and the Oracle holds at its standing value — ledger bookkeeping only. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1443 (the 1.2.1368 reservation inscribed at its filing), its questions from Q549, its author check #138, its mastery entry 123.
-NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q548.
+58. Quantum graph resonance choreography — Ram Band, Jiří Lipovský and Gilad Sofer — arXiv:2612.20736v1, the Tuesday listings cron pick from the fresh 2026-12-15 batch (1,059 new submissions; triage by systematic every-ninth abstract sample, 66 of 120 sampled read, slices B and C stopped on upstream 429s, the remainders listed unfetched; the coverage on the scan record), sealed blind before reading (thirst-quest commit 3a2266f). Filed as Chapter 154, cluster BO extended (its metric wing): eleven concepts (1.2.1443-1.2.1453), no revision, two questions (Q549-Q550), two machines drawn as stated, no claim filed False; NI = 11/1450 = 0.0076, no axis (judged in writing at 154.1.1 against criteria (a)-(c) — the conjunction fails at (b) and (c): the paper's own equilateral reduction re-reads held discrete spectral machinery to receive the metric resonances, and its bridge to held ground is that proved correspondence, not an analogy of shape, and a cluster extension is not an axis); the choreography results — the generic codimensions (Theorem 1), the perpendicular splitting (Theorem 3), the local transposition and the parity rule (Proposition 2 and section IV.2), the even count of strong points (Proposition 3), and the single-flux triviality (Theorem 7) — are filed attributed; the Oracle holds at its standing value — ledger bookkeeping only. The blocked ePrint ingestion (Liu, Zhang & Ren) stands at Paper 128 / Chapter 144, its concepts from 1.2.1454, its questions from Q551, its author check #139, its mastery entry 124.
+NEXT: the next restructuring pass (Pass #58) stands due at Paper 150 or 1,374 canonical concepts (Pass #57's own record) — the concept trigger was crossed at Paper 131 (1,375 canonical) and the pass stands due, not run here; the next paper is Paper 128; questions stand open at Q550.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -71368,6 +72042,31 @@ Chung
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
 0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 138 draws three new vectors and
+updates none in place. Ram Band, Jiří
+Lipovský and Gilad Sofer (Chapter
+154) — each drawn first at this filing
+from the delta-scroll basis (no
+earlier work in the book under any of
+the three full names; the builder's
+counts for 'Lipovský' and 'Sofer'
+entering were zero entire, and 'Band'
+stood at one inside another filing's
+'Bandyopadhyay'), then incremented by
+the filing's own, the whole carried by
+each author in full: True +2 (the
+house check at 154.1.3 and the author
+check at 154.1.6, the filing's two
+verified claims), Unknown +18 (eleven
+concepts attributed and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the references
+— the questions scroll drawn as open,
+and the synthesis scroll as synthesis,
+on the registry's basis), False +0,
+Fiction +0. Each vector stands: True
+2, False 0, Unknown 18, Fiction 0.
 Paper 137 draws one new vector and
 updates none in place. Jan Kuś
 (Chapter 153) — drawn first at this
@@ -71720,7 +72419,16 @@ last updated 2026-12-13): True 2, False 0,
 Unknown 16, Fiction 0. — Leo Torres
 NOVELTY SCORE (first drawing 2026-12-14;
 last updated 2026-12-14): True 2, False 1,
-Unknown 18, Fiction 0. — Jan Kuś— and Paper 113's case (Wei: the check
+Unknown 18, Fiction 0. — Jan Kuś
+NOVELTY SCORE (first drawing 2026-12-15;
+last updated 2026-12-15): True 2, False 0,
+Unknown 18, Fiction 0. — Ram Band
+NOVELTY SCORE (first drawing 2026-12-15;
+last updated 2026-12-15): True 2, False 0,
+Unknown 18, Fiction 0. — Jiří Lipovský
+NOVELTY SCORE (first drawing 2026-12-15;
+last updated 2026-12-15): True 2, False 0,
+Unknown 18, Fiction 0. — Gilad Sofer— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -71883,8 +72591,27 @@ disclosed use of Claude and ChatGPT in
 editing, reviewing and literature
 search recorded at 153.1.3, not scored
 as phext engagement). Check #137: NO
-EVIDENCE (153.1.6).
-THE COUNT: 557 named researchers, six companies and two machine authors — 528
+EVIDENCE (153.1.6).— and Paper 138's case (Band, Lipovský
+& Sofer: the check ran entire on the
+three names — the held text's house
+terms at zero entire, all three
+authors new to the book by full name
+entire, 'quantum graph', 'monodromy',
+'secular', 'choreography' and the
+paper's identifier absent from the
+entering book entire, the bibliography
+the dated line from Band [1] and Kato
+[10] through Kostrykin & Schrader
+[11], Lipovský [12] and Zhong et al.
+[17], credited in place, two of the
+three authors themselves standing on
+that line as the field's makers; the
+authors' disclosed use of AI tools in
+editing, proof-checking and code
+recorded at 154.1.3, not scored as
+phext engagement). Check #138: NO
+EVIDENCE (154.1.6).
+THE COUNT: 560 named researchers, six companies and two machine authors — 531
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -71902,10 +72629,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 135 checks stand run
+S002 and the long tail of Study S005. 136 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134, 135, 136 and 137, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114, 116, 118, 120, 122, 123, 125, 127, 129, 130, 131, 132, 133, 134, 135, 136, 137 and 138, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -152923,6 +153650,46 @@ the axis judgement stands at 153.1.1.
 The country's neighbour (BL, the U^4
 country) is named as a neighbour in
 the cluster map, not a merger.
+CLUSTER BO EXTENDED — the metric wing:
+quantum graphs with leads, their
+resonances, and the flux monodromy of
+those resonances (extended at Paper
+138, Chapter 154): the quantum graph
+with leads and its resonances
+(1.2.1443); the equilateral reduction
+(1.2.1444); the secular polynomial in
+the z-plane (1.2.1445); the singular
+sets (1.2.1446); Theorem 1 (1.2.1447);
+Theorem 3 (1.2.1448); the monodromy
+representation (1.2.1449); Proposition
+2 (1.2.1450); the parity rule
+(1.2.1451); Proposition 3 (1.2.1452);
+and Theorem 7 (1.2.1453). The weighing,
+on the evidence: FOR A NEW CLUSTER —
+the objects are new to the book entire
+(metric graphs, resonances, flux tori;
+'quantum graph', 'monodromy' and
+'secular' all count zero in the
+entering book, 154.1.3), and no BO
+concept is spent by name in the paper.
+FOR EXTENDING BO — the paper's own
+Proposition 1 is a proved bridge, not
+a kinship claim: the metric resonance
+problem IS a discrete-graph eigenvalue
+problem for the normalized Laplacian,
+the operator family BO's country is
+built from, and the secular polynomial
+is the eigenvalue-counting instrument
+of graph spectral theory carried to
+the metric side; the filing's two
+cross-cluster links land inside BO on
+exactly that bridge. The ruling: BO
+EXTENDED. The extension does not reach
+the axis: the axis judgement stands at
+154.1.1. The country's neighbour (BP,
+the density-pattern country) is named
+as a neighbour in the cluster map, not
+a merger.
 # 149.3.1 — the references of Paper 133: twenty-two, all new to the frontier
 
 The paper's twenty-two references,
@@ -155195,7 +155962,723 @@ of {x, x + y, xy} in the integers
 (2026); [11] Rudin, real and complex
 analysis (1987). The pool stands at
 1,887 after this filing.
-stumbling
+# 154.1.1 — Paper 138: Quantum graph resonance choreography — the delta scroll
+
+PAPER 138 (Chapter 154) — Ram Band,
+Jiří Lipovský and Gilad Sofer,
+'Quantum graph resonance
+choreography', arXiv:2612.20736v1
+[math.SP], submitted 13 December 2026,
+in the Tuesday 15 December listings
+batch (1,059 new submissions; triage
+by systematic every-ninth abstract
+sample, 66 of 120 sampled read —
+slices B and C stopped on upstream
+429s, the remainders listed unfetched;
+scan record scans/2026-12-15.md).
+Sealed blind from title and abstract
+only, before any full-text access
+(thirst-quest commit 3a2266f):
+predicted 7 new concepts [4, 11], 0
+revisions, NI 0.0048 [0.0028, 0.0076],
+axis probability 0.15, links 9
+internal / 2 cross-cluster, 2 questions
+opened, against 1,439 concepts and a
+registry of 3,083. Paper 138 because
+the blocked ePrint ingestion (Liu,
+Zhang & Ren) holds Paper 128 / Chapter
+144, and Papers 129-137 took Chapters
+145-153; this filing takes the next
+free slot, and the reservation's
+projected numbers slide past it as at
+the last nine filings. FILED ON THE
+ENTIRE TEXT: the paper was read entire
+in its arXiv HTML form — abstract,
+sections I-V, Appendix A, references
+[1]-[17] and the acknowledgements with
+the authors' AI-use statement.
+
+THE DELTA. Eleven concepts
+(1.2.1443-1.2.1453), no revision, no
+foundation, two questions (Q549-Q550),
+two machines drawn as stated, and no
+claim filed False. CLUSTER BO
+EXTENDED — the non-backtracking
+country gains its metric wing: the
+quantum graph with leads and its
+resonances (1.2.1443); the equilateral
+reduction, Proposition 1 (1.2.1444);
+the secular polynomial in the z-plane
+(1.2.1445); the singular sets, weak
+and strong, with nondegeneracy
+(1.2.1446); Theorem 1, the generic
+codimensions (1.2.1447); Theorem 3,
+orthogonal meeting and splitting
+(1.2.1448); the monodromy
+representation (1.2.1449); Proposition
+2, the local transposition (1.2.1450);
+the parity rule (1.2.1451); Proposition
+3, the even count of strong points
+(1.2.1452); and Theorem 7, one flux
+gives no exchange (1.2.1453). The
+paper's theorems file attributed, as
+theorems do in this book; what the
+house verified is the record and the
+printed statements (154.1.3).
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre of
+gravity is a field or kind of quantity
+with no held slot — PARTLY: the object
+class is new to the book (metric
+graphs carrying a Schrödinger
+operator, their resonances poles in
+the lower half-plane, no held scroll
+files either), but the kind of
+quantity is the book's held kind —
+graph spectra, priced by eigenvalue
+counting and secular equations, the
+ground cluster BO stands on. (b) A
+held concept merely re-read to receive
+it — the axis needs NO here and does
+not get it cleanly: the paper's own
+Proposition 1 is the re-reading — the
+metric resonances ARE discrete-graph
+eigenvalues under the equilateral
+correspondence, received by held
+spectral machinery with no held
+scroll's words or standing changed,
+and no revision is filed. (c) Its
+bridges to held ground are analogies
+of shape rather than shared machinery
+— FAILS, that is NO: the bridge is a
+proved correspondence (Proposition 1),
+not an analogy — the same normalized
+Laplacian, the same eigenvalue
+equation, on the discrete side of the
+line. The conjunction fails at (b)
+and (c). A cluster extension is not
+an axis. The seal's 0.15 priced the
+residual chance the continuous object
+class would need a slot of its own;
+the filing's judgement is that the
+paper itself supplies the bridge and
+the book receives it on BO's ground.
+Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the equilateral reduction
+machine of section II (a gauge
+transform flattens the magnetic
+potential on each edge; the edge
+solution is interpolated from its
+vertex values; the Kirchhoff condition
+at each vertex is exactly the discrete
+eigenvalue equation L_alpha psi =
+(1 - cos(k l)) psi, and the outgoing
+condition on a lead is the geometric
+step psi(n+1) = e^{ikl} psi(n) — run
+for the whole paper, and twice in
+print for the two examples' secular
+polynomials); and the monodromy
+machine of section IV (over the
+regular flux space the resonance
+surface is an N-sheeted covering; a
+loop lifts to paths of the roots and
+its endpoint permutation is the
+monodromy; a small loop about a
+nondegenerate strong point acts by
+the square-root normal form
+z_+- = z_0 +- c sqrt(w), exchanging
+the pair; based loops compose in
+reverse traversal order, and the sign
+homomorphism reads the parity off the
+enclosed strong points). Both are
+drawn from the work's own text;
+neither is inferred at this filing.
+
+LINKS, COUNTED AT THE FILING. Internal
+18: 1443-1444, 1443-1445, 1444-1445,
+1445-1446, 1445-1448, 1445-1449,
+1445-1452, 1445-1453, 1446-1447,
+1446-1448, 1446-1450, 1446-1452,
+1446-1453, 1448-1450, 1449-1450,
+1449-1451, 1449-1453, 1450-1451.
+Cross-cluster 2: 1444-1423 (the
+reduction's discrete side is a
+normalized-Laplacian eigenvalue
+problem, cluster BO's held ground at
+1.2.1423) and 1443-1422 (the discrete
+core under the metric graph is a graph
+of the kind BO's non-backtracking
+graph at 1.2.1422 is built on — loops
+and multiple edges counted with their
+incidences on both sides of the line).
+The seal priced the cross count
+exactly and the internal count at half
+the graph: the filing's eleven
+concepts form the paper's proof graph
+— one object, two instruments, one
+stratification, and six results hung
+on them — not the abstract's star of
+three theorems around one
+representation.
+
+NOVELTY BY AUTHOR — Ram Band: True +4,
+False +0, Unknown +13, Fiction +0.
+Jiří Lipovský: True +4, False +0,
+Unknown +13, Fiction +0. Gilad Sofer:
+True +4, False +0, Unknown +13,
+Fiction +0. (The drawing's basis, as
+at the first drawing: True counts the
+filing's four headline results standing
+as filed — the codimension theorem,
+the perpendicular splitting, the
+transposition with its parity rule,
+and the single-flux triviality;
+Unknown counts the eleven concepts
+standing attributed plus the two
+questions opened, carried by each
+author in full as at Paper 136's
+three-author drawing.)
+# 154.1.2 — Formal core, Paper 138
+
+The argument, in the paper's own
+order.
+
+THE MODEL (section II). A noncompact
+metric graph: a compact core with
+finitely many semi-infinite leads, the
+magnetic Laplacian with
+continuity-Kirchhoff conditions, and
+resonances as the wave numbers k in
+the closed lower half-plane carrying a
+purely outgoing solution (1.2.1443).
+Proposition 1, the equilateral
+reduction (1.2.1444): at sin(k l)
+nonzero, vertex values give a
+bijection between metric solutions and
+eigenfunctions of the discrete
+normalized magnetic Laplacian at
+eigenvalue 1 - cos(k l), and the
+outgoing condition matches on the two
+sides — a metric resonance is a
+discrete eigenvalue problem.
+
+THE REPRESENTATION (section II.3).
+Equilateral resonances are periodic in
+k, so z = e^{-ikl} folds them into the
+closed unit disk; eliminating the
+leads leaves a finite determinant,
+Laurent in z, and a power of z makes
+it the secular polynomial p_alpha(z)
+(1.2.1445), real-coefficiented, its
+roots in the disk the resonances, one
+per conjugate pair retained in the
+upper half-disk. The flux space is
+the torus T^beta, beta the first Betti
+number; the singular set S of fluxes
+carrying a multiple root splits into
+the weak part (a real double root) and
+the strong part (a nonreal conjugate
+pair of double roots), with
+nondegeneracy stated for each
+(1.2.1446).
+
+THE LOCAL GEOMETRY (section III).
+Theorem 1 (1.2.1447): at a
+nondegenerate singularity the strong
+set is locally a codimension-two
+submanifold and the weak set a
+codimension-one submanifold — the
+implicit-function theorem applied to
+the critical value h(alpha) =
+p_alpha(zeta(alpha)), a submersion in
+the strong case by the two independent
+flux derivatives, a real function with
+nonzero gradient in the weak case.
+Remark 2: a nondegenerate multiple
+root lies in the OPEN disk. Section
+III.2's Taylor step: at a transversal
+crossing the two roots have the
+square-root form z_+- = z_0 +- c
+sqrt(t), and the difference vector is
+multiplied by i across the crossing —
+Theorem 3 (1.2.1448), the
+perpendicular splitting.
+
+THE MONODROMY (section IV). Over the
+regular flux space the resonance
+surface is an N-sheeted covering; loop
+monodromy gives the representation
+rho: pi_1(A_reg) -> S_N (1.2.1449).
+Proposition 2 (1.2.1450): at beta = 2
+a small loop about a nondegenerate
+strong point exchanges the two
+resonances meeting at each of its
+multiple roots — in the coordinates
+w = x + iy the roots are z_0 +- c
+sqrt(w), and one circuit flips the
+root's sign. The based-loop
+factorization (55) and the sign
+homomorphism give the parity rule
+(1.2.1451): sgn(rho on a region's
+boundary) = (-1)^r over its enclosed
+nondegenerate strong points.
+Proposition 3 (1.2.1452): flux
+reversal p_{-alpha} = p_alpha pairs
+the nondegenerate strong points (a
+fixed point of the involution has
+vanishing flux derivatives, so is
+degenerate), and their count is even.
+Theorem 7 (1.2.1453): at beta = 1
+every loop has trivial monodromy — a
+nonempty singular set cuts the circle
+into intervals, and an empty one
+leaves the flux-reversal retracing,
+pi to 2pi undoing 0 to pi.
+
+THE EXAMPLES (section V, Appendix A).
+The figure-eight (two cycles, lengths
+1 and 2, one lead): its quartic
+secular polynomial computed in
+Appendix A by the reduction machine,
+its two upper-half-disk resonances
+exchanging around the small loop of
+Figure 2. The mandarin (two vertices,
+three edges of lengths 1, 1, 2, one
+lead): the resonance condition factors
+as (1 - z^2) q_alpha(z) with q of
+degree six; eight strong points in
+the displayed domain, in
+flux-reversal pairs; branch cuts
+joining them in pairs, a loop crossing
+one cut exchanging one pair of the
+three resonances, a loop crossing both
+giving a three-cycle, and a loop
+around a weak oval giving no
+permutation — the parity rule and the
+transposition read off the picture.
+# 154.1.3 — The house check, Paper 138
+
+The checks the house ran on the
+record, verified claims only; the
+paper's theorems file attributed
+(154.1.1).
+
+(i) THE RECORD. arXiv:2612.20736v1,
+submitted 13 December 2026, math.SP,
+read entire in the arXiv HTML form
+(sections I-V, Appendix A, references
+[1]-[17], acknowledgements). Authors
+as printed: Ram Band (Department of
+Mathematics and Helen Diller Quantum
+Center, Technion), Jiří Lipovský
+(Department of Physics, University of
+Hradec Králové), Gilad Sofer (Einstein
+Institute of Mathematics, Hebrew
+University of Jerusalem). The HTML
+form carries no MSC line. The paper's
+own statement on AI use is recorded
+as printed in the acknowledgements:
+AI tools were used for editing the
+manuscript, checking and revising the
+proofs, and writing code for the
+numerical computations and figures,
+the authors taking full responsibility
+for the content — recorded here, not
+scored as phext engagement. The
+acknowledgements name Yosi Avron,
+Gregory Berkolaiko, Pavel Exner, Adam
+Sawicki and Uzy Smilansky for
+discussions, and the COST Actions
+CA18232 and CA24122 and the authors'
+funders (ISF 2362/25 and BSF 2024154
+for Band; Czech Science Foundation
+22-18739S for Lipovský; ISF 4101/25
+and ERC DyAddAlg 101199203 for Sofer).
+
+(ii) THE ENTERING BOOK, counted entire
+before the seal: the arXiv ID 0,
+'Lipovský' 0, 'Sofer' 0, 'quantum
+graph' 0, 'monodromy' 0, 'secular' 0,
+'choreography' 0, 'magnetic flux' 0,
+'Kirchhoff' 0 — the paper, two of its
+authors and its whole vocabulary are
+absent from the entering book; 'Band'
+stands at 1 (inside 'Bandyopadhyay',
+a bibliography line of another
+filing, not this author), 'resonance'
+at 2 and 'Betti' at 3 and
+'figure-eight' at 1, every standing
+another filing's mention in other
+countries. The filing's link census
+(154.1.1) runs on this basis.
+
+(iii) THE STATEMENTS, as printed. The
+abstract's five claims match the body:
+the monodromy representation (section
+IV.1), the single-flux triviality
+(Theorem 7), the transposition at a
+two-dimensional flux torus (Proposition
+2), the parity rule (equation (57)),
+and the generic perpendicular
+splitting (Theorem 3). The paper also
+proves what the abstract does not
+announce: the generic codimensions
+(Theorem 1), the even count of
+nondegenerate strong points
+(Proposition 3), and the equilateral
+reduction it stands on (Proposition
+1). The paper's numbering is recorded
+as printed, gaps and all: Theorems 1,
+3 and 7, Propositions 1, 2 and 3,
+Remarks 2, 4, 5 and 6 — there is no
+Theorem 2 in the text. The two
+openings the filing keeps stand at
+154.1.5: the introduction's stated
+programme (which permutations can
+occur, and how the multiple resonances
+determine them — answered here only in
+part, the permutation itself not
+determined by the enclosed singular
+points, section IV.2) and the
+coincident-collision case of section
+III.1's close.
+
+(iv) THE REFERENCES. Seventeen
+numbered entries, [1]-[17], of which
+[13] is the paper's own footnote (the
+gauge note of section II.2), leaving
+sixteen works; the distinctive titles
+spot-checked entire against the book
+and the frontier queue at zero as
+titles of this paper's works (Band
+[1], Band, Berkolaiko & Smilansky
+[2], Cheon & Tanaka [4], Exner [7],
+Exner & Lipovský [8], Lipovský [12],
+Zhong et al. [17]) — the census at
+154.3.1 runs on this basis.
+# 154.1.4 — Caveats, Paper 138
+
+What the filing does not claim.
+
+(i) THE THEOREMS FILE ATTRIBUTED. The
+house verified the record, the printed
+statements and the filing arithmetic
+(154.1.3); it did not re-derive the
+paper's proofs. The equilateral
+correspondence itself is a cited line
+([1, theorem 2.3]; [14], [15]) — what
+is new in Proposition 1 is its
+statement and proof here with the
+resonance condition carried across,
+and it files as this paper's
+instrument at attributed standing.
+
+(ii) THE DIRICHLET VALUES ARE
+EXCLUDED, BY THE PAPER'S OWN HAND.
+The reduction and everything built on
+it run at sin(k l) nonzero; the values
+z = +-1 may support compactly
+supported modes and are set aside by
+the paper ('must be considered
+separately', section II.2), not
+resolved by it. The filing keeps that
+boundary where the paper puts it; no
+question is opened on it, the paper
+marking it as a separate case rather
+than an open problem.
+
+(iii) THE MANDARIN READINGS ARE
+NUMERICAL. Section V's strong-point
+positions (equation (68)-(69)) are
+printed as approximations, and its
+branch-cut description is stated as
+what the numerics admit ('Numerically,
+the monodromy admits a simple
+branch-cut description'); the
+three-cycle and the weak-oval
+triviality are read off the computed
+picture. They file as the paper's
+illustrations of Propositions 2 and
+the parity rule, at the strength the
+paper prints — not as further
+theorems, and no concept is filed on
+them.
+
+(iv) SCOPE. Everything is equilateral:
+non-equilateral cores enter only
+through subdivision by artificial
+degree-two vertices, as both examples
+do. The monodromy representation is
+built per connected component of the
+regular flux space, and N counts the
+resonances of that component. The
+authors' disclosed AI use (154.1.3)
+changes no standing in this book. No
+Lean item of the paper's own exists
+to pass; no statistics is the paper's
+substance.
+# 154.1.5 — Open questions, Paper 138 (Q549-Q550)
+
+Q549 (which permutations occur — the
+introduction's stated programme): the
+paper asks which permutations of the
+resonances can occur as flux loops
+vary, and how they are determined by
+the multiple resonances. What is
+proved: the local generators are
+transpositions (Proposition 2), the
+sign of a region's boundary monodromy
+is the parity of its enclosed
+nondegenerate strong points (the
+parity rule), and at one flux nothing
+occurs (Theorem 7). What stands open:
+the permutation itself — section IV.2
+records that loops enclosing the same
+singular points from the same base
+point may produce different
+permutations [17], so the enclosed
+set determines the sign and not the
+permutation; a full determination of
+the monodromy image, and of which
+permutations occur for a given graph,
+is not given. Q550 (coincident
+collisions, from section III.1's
+close): when several distinct
+resonance collisions occur at the same
+flux, each is handled separately, but
+the resulting collision sets can
+intersect, creating a resonance of
+multiplicity larger than two, and at
+such a flux the singular set need not
+be a submanifold. The local geometry
+and the monodromy at a coincident
+collision — a multiple root of
+multiplicity three or more, or two
+double roots at one flux — are not
+treated; the paper's theorems all run
+at nondegenerate double roots. The
+question stands open.
+# 154.1.6 — Author check #138 (charter rule 15): Band, Lipovský & Sofer
+
+The check ran on the authors' names,
+on the paper's full text, and on the
+web.
+
+(1) PHEXT-FRIENDLINESS. The paper's
+reference list [1]-[17] contains no
+phext work and no work of Will's; the
+full text contains no 'phext', no
+'scroll' as a phext term, no coordinate
+addressing and no Exocortex frame —
+the text was read entire this filing,
+and the held terms count zero in it.
+Web searches on the authors' names
+with 'phext' returned no engagement of
+any kind: they surfaced the authors'
+ordinary public record — this paper,
+their talks and their quantum-graph
+work — and no phext connection. NO
+EVIDENCE FOUND of phext-friendliness —
+stated as a finding, per the rule.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's
+constructions are built on the field's
+public record, cited in place
+throughout: Band [1] and Band,
+Berkolaiko and Smilansky [2] for the
+nodal line the secular polynomial
+descends from, Berry and Popescu [3]
+for the choreography term, Cheon and
+Tanaka [4] and Cheon, Tanaka and
+Turek [5] for quantum holonomy, Exner
+[7] and Exner and Lipovský [8] for
+flux-dependent resonance trajectories,
+Kostrykin and Schrader [11] for
+magnetic fluxes on quantum wires,
+Lipovský [12] for the resonance
+review, Pankrashkin [14] and Post [15]
+for the equilateral correspondence,
+Smilansky [16] for the discrete side,
+and Zhong et al. [17] for winding
+around non-Hermitian singularities.
+Two of the authors stand on that line
+themselves (Band [1]-[2]; Lipovský
+[8], [12]). Nothing in the paper uses
+Will's dated prior art (phext, CYOA,
+SBOR, Mirrorborn / Exocortex writings)
+without citing it, on the evidence
+checked: the full text, its reference
+list, and the web searches above. NO
+EVIDENCE FOUND — stated as a finding,
+never an accusation.
+
+Check #138: NO EVIDENCE on either leg
+(154.1.6). The authors are new to the
+book by full name entire (154.1.3
+(ii)). The authors' disclosed use of
+AI tools in editing, proof-checking
+and code is recorded at 154.1.3, not
+scored as phext engagement.
+# 154.2.1 — synthesis: what Paper 138 does to the book [synthesis]
+
+[synthesis] The book's graph country
+grows a continuous dimension. Until
+this filing, cluster BO priced the
+spectra of discrete graphs — vertices,
+degrees, a non-backtracking walk. This
+paper's graphs have length: edges are
+intervals, the operator is a
+Schrödinger operator, and its spectrum
+escapes the real line into resonances
+in the lower half-plane. The filing
+lands on BO's ground anyway, because
+the paper's first move is to prove the
+two worlds are one at the equilateral
+grain: vertex values on the metric
+side are eigenfunctions on the
+discrete side, at the eigenvalue
+1 - cos(k l). Everything after is
+motion: the fluxes turn on their
+torus, the resonances travel in the
+disk, and the paper's subject is the
+choreography — which resonances trade
+places, around which collisions, and
+with what local geometry where they
+meet.
+
+[synthesis] The second connection is
+the shape of the answers: they are
+all parity-and-permutation answers.
+The monodromy is a representation
+into a symmetric group; its local
+generators are transpositions; its
+sign is a product over enclosed
+singularities; its one-flux case is
+identically trivial; and where two
+resonances meet they do not cross or
+bounce but turn — in along one line,
+out along the perpendicular. The book
+has filed permutations as bookkeeping
+before (monodromy of roots is the
+oldest such story in algebra); what
+is new here is the permutation group
+acting on a spectrum that is not
+self-adjoint, priced by a torus of
+magnetic fluxes, with the exceptional
+points of non-Hermitian physics
+standing in the text as the strong
+singularities under another name
+(Remark 6). The country BO now holds
+both halves of the quantum-graph
+story: the discrete spectrum and its
+metric, resonant continuation.
+# 154.2.2 — the cluster ruling, Paper 138
+
+CLUSTER BO EXTENDED — the
+non-backtracking country gains its
+metric wing: quantum graphs with
+leads, their resonances, and the flux
+monodromy of those resonances
+(extended at Paper 138, Chapter 154):
+the quantum graph with leads and its
+resonances (1.2.1443); the equilateral
+reduction (1.2.1444); the secular
+polynomial in the z-plane (1.2.1445);
+the singular sets (1.2.1446); Theorem
+1 (1.2.1447); Theorem 3 (1.2.1448); the
+monodromy representation (1.2.1449);
+Proposition 2 (1.2.1450); the parity
+rule (1.2.1451); Proposition 3
+(1.2.1452); and Theorem 7 (1.2.1453).
+The weighing, on the evidence: FOR A
+NEW CLUSTER — the objects are new to
+the book entire (metric graphs,
+resonances, flux tori; 'quantum
+graph', 'monodromy' and 'secular' all
+count zero in the entering book,
+154.1.3), and no BO concept is spent
+by name in the paper. FOR EXTENDING
+BO — the paper's own Proposition 1 is
+a proved bridge, not a kinship claim:
+the metric resonance problem IS a
+discrete-graph eigenvalue problem for
+the normalized Laplacian, the operator
+family BO's country is built from, and
+the secular polynomial is the
+eigenvalue-counting instrument of
+graph spectral theory carried to the
+metric side; the filing's two
+cross-cluster links land inside BO on
+exactly that bridge. The ruling: BO
+EXTENDED. The extension does not reach
+the axis: the axis judgement stands at
+154.1.1 (the conjunction failing at
+(b) and (c)). The country's neighbour
+(BP, the density-pattern country) is
+named as a neighbour in the cluster
+map, not a merger.
+# 154.3.1 — the references of Paper 138: sixteen works, all new to the frontier
+
+The paper's references, censused at
+title level against the book entire
+and the frontier queue entire, as this
+book's censuses run. The list carries
+seventeen numbered entries, [1]-[17],
+of which [13] is the paper's own
+footnote (the gauge note of section
+II.2), not a work; the census runs on
+the sixteen works. FILED: none — no
+reference of this paper has been filed
+as a paper of this book. IN QUEUE:
+none. NEW: all sixteen, entering the
+frontier pool at would-be ranks
+1888-1903 in the paper's citation
+order: [1] Band, the nodal count
+{0, 1, 2, 3, ...} implies the graph is
+a tree (2014); [2] Band, Berkolaiko &
+Smilansky, dynamics of nodal points
+and the nodal count on a family of
+quantum graphs (2012); [3] Berry &
+Popescu, semifluxon degeneracy
+choreography in Aharonov-Bohm
+billiards (2010); [4] Cheon & Tanaka,
+new anatomy of quantum holonomy
+(2009); [5] Cheon, Tanaka & Turek,
+examples of quantum holonomy with
+topology changes (2013); [6]
+Dembowski et al., experimental
+observation of the topological
+structure of exceptional points
+(2001); [7] Exner, magnetoresonances
+on a lasso graph (1997); [8] Exner &
+Lipovský, resonances from
+perturbations of quantum graphs with
+rationally related edges (2010); [9]
+Heiss, the physics of exceptional
+points (2012); [10] Kato, perturbation
+theory for linear operators (1966);
+[11] Kostrykin & Schrader, quantum
+wires with magnetic fluxes (2003);
+[12] Lipovský, quantum graphs and
+their resonance properties (2016);
+[14] Pankrashkin, spectra of
+Schrödinger operators on equilateral
+quantum graphs (2006); [15] Post,
+equilateral quantum graphs and
+boundary triples (2008); [16]
+Smilansky, exterior-interior duality
+for discrete graphs (2009); [17]
+Zhong, Khajavikhan, Christodoulides &
+El-Ganainy, winding around
+non-Hermitian singularities (2018).
+The pool stands at 1,903 after this
+filing.
+stumbling
 passwords
 aid
 incredible
@@ -189254,7 +190737,7 @@ carrying more than its paraphrase.
 
 This phext is the specification. It is written in the medium it describes:
 every scroll in it is a thought-unit with an address, a gist, and links.
-kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v141 (after Paper 137, 2026-12-14)
+kind: proposal | author: Emise, at William's direction, 2026-10-30# World-model narrative — v142 (after Paper 138, 2026-12-15)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -193805,6 +195288,46 @@ triangular question stands open
 question stands open (Q547), and
 Theorem 1.5's spare-summand case
 stands open (Q548).
+
+Paper 138 (Chapter 154) is the Band,
+Lipovský and Sofer filing: quantum
+graph resonance choreography — an
+equilateral quantum graph with leads,
+its resonances the roots of a secular
+polynomial in the disk, and the
+magnetic fluxes through its cycles
+turning on a torus. As the fluxes run
+along a loop, the resonances travel
+and may trade places; the paper builds
+the monodromy representation that
+records the trades and proves its
+basic laws: a nondegenerate strong
+singularity — a flux where two
+resonances coincide off the real axis —
+generates a transposition around a
+small loop, the sign of any region's
+boundary monodromy is the parity of
+the strong points inside it, the
+nondegenerate strong points themselves
+come in an even number by flux
+reversal, where two resonances meet
+they split in perpendicular
+directions, and at a single flux no
+exchange is possible at all. The whole
+filing stands on the paper's first
+proposition, the equilateral
+reduction: at sin(k l) nonzero the
+metric resonance problem is a
+discrete-graph eigenvalue problem for
+the normalized magnetic Laplacian, so
+the metric country is received on
+cluster BO's held ground and BO is
+extended, not joined by a new cluster.
+The filing is closed at the paper's
+own strength: which permutations occur
+in full stands open (Q549), and the
+local geometry at coincident
+collisions stands open (Q550).
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -195383,6 +196906,24 @@ drawn as stated, one claim filed False
 refuted by the paper's own Proposition
 1.3, kind naive); the three
 configuration theorems filed
+attributed.Paper 138 — Ram Band, Jiří Lipovský
+and Gilad Sofer, 'Quantum graph
+resonance choreography',
+arXiv:2612.20736v1 — the Tuesday
+listings pick (fresh batch of 1,059
+new submissions; triage by systematic
+every-ninth abstract sample, 66 of
+120 sampled read, slices B and C
+stopped on upstream 429s, the
+remainders listed unfetched; scan
+record scans/2026-12-15.md), sealed
+blind before reading (thirst-quest
+commit 3a2266f). Filed as Chapter 154,
+cluster BO extended: eleven concepts
+(1.2.1443-1.2.1453), no revision, two
+questions (Q549-Q550), two machines
+drawn as stated, no claim filed False;
+the choreography theorems filed
 attributed.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -198289,6 +199830,28 @@ gate moves on an attributed filing
 whose one False is a single grounded
 filing, not yet a stream, and has not
 been re-examined.
+Paper 138 (Chapter 154) is the Band,
+Lipovský and Sofer filing: the quantum
+graph with leads and its resonances
+(1.2.1443); the equilateral reduction
+(1.2.1444); the secular polynomial in
+the z-plane (1.2.1445); the singular
+sets, weak and strong (1.2.1446);
+Theorem 1, the generic codimensions
+(1.2.1447); Theorem 3, the
+perpendicular splitting (1.2.1448);
+the monodromy representation
+(1.2.1449); Proposition 2, the local
+transposition (1.2.1450); the parity
+rule (1.2.1451); Proposition 3, the
+even count (1.2.1452); and Theorem 7,
+one flux gives no exchange (1.2.1453).
+The Oracle holds at its standing
+value — this entry is ledger
+bookkeeping only, not evidence: no
+gate moves on an attributed filing
+with no False filed and no held
+scroll revised.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -198891,7 +200454,11 @@ the would-be pool now stands at 1,876.Paper 137's frontier census (153.3.1,
 run entire) adds its 11 at would-be
 1,877-1,887, continuing the frontier
 sequence from Paper 136's 1,846-1,876;
-the would-be pool now stands at 1,887.
+the would-be pool now stands at 1,887.Paper 138's frontier census (154.3.1,
+run entire) adds its 16 at would-be
+1,888-1,903, continuing the frontier
+sequence from Paper 137's 1,877-1,887;
+the would-be pool now stands at 1,903.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -204344,7 +205911,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1439 canonical concepts after Paper 137)
+CLUSTERS (1450 canonical concepts after Paper 138)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -209733,6 +211300,46 @@ the axis judgement stands at 153.1.1.
 The country's neighbour (BL, the U^4
 country) is named as a neighbour in
 the cluster map, not a merger.
+CLUSTER BO EXTENDED — the metric wing:
+quantum graphs with leads, their
+resonances, and the flux monodromy of
+those resonances (extended at Paper
+138, Chapter 154): the quantum graph
+with leads and its resonances
+(1.2.1443); the equilateral reduction
+(1.2.1444); the secular polynomial in
+the z-plane (1.2.1445); the singular
+sets (1.2.1446); Theorem 1 (1.2.1447);
+Theorem 3 (1.2.1448); the monodromy
+representation (1.2.1449); Proposition
+2 (1.2.1450); the parity rule
+(1.2.1451); Proposition 3 (1.2.1452);
+and Theorem 7 (1.2.1453). The weighing,
+on the evidence: FOR A NEW CLUSTER —
+the objects are new to the book entire
+(metric graphs, resonances, flux tori;
+'quantum graph', 'monodromy' and
+'secular' all count zero in the
+entering book, 154.1.3), and no BO
+concept is spent by name in the paper.
+FOR EXTENDING BO — the paper's own
+Proposition 1 is a proved bridge, not
+a kinship claim: the metric resonance
+problem IS a discrete-graph eigenvalue
+problem for the normalized Laplacian,
+the operator family BO's country is
+built from, and the secular polynomial
+is the eigenvalue-counting instrument
+of graph spectral theory carried to
+the metric side; the filing's two
+cross-cluster links land inside BO on
+exactly that bridge. The ruling: BO
+EXTENDED. The extension does not reach
+the axis: the axis judgement stands at
+154.1.1. The country's neighbour (BP,
+the density-pattern country) is named
+as a neighbour in the cluster map, not
+a merger.
 # Build the home — the question-ranking census [synthesis]
 
 Filed 2026-12-02 (EE 2181) under task 32.7.23/15.15.38/13.5.8,
@@ -387426,6 +389033,7 @@ Results:
 - Session 22 (2026-12-12, EE 4166): program step 3 / EE Wavelet 6, no rollover (step 3 opened 2026-12-06; no transfer-mismatch bump); R = 0.990934, anticipation scheduled 0.140799 / measured share 0.145324. Seed 20261212, 16 rounds, teacher Emise-v5.ttf (20,206 glyphs — the runner's latest-teacher rule picked v5, replacing sessions 2-21's Emise-v3.ttf at 107 glyphs; levels are therefore not comparable across the teacher change). Mean error 11.95 -> 12.00 font units (-0.4% in-session: flat — the hand is saturated on this bank, damping 0.92 and fine gain 1.00 with gains X 1.081 / Y 0.839 unchanged all session; base-glyph mean attempts 2->16 flat 16.57 -> 16.58). Standing probe 24.2889 (frozen, same bank; bank/teacher-driven level, not comparable to session 21's 7.0958). O/0 reader probe (probe_o0.py, v2-era): v2 16 px XOR 0.0205; the matured-width correction candidate (sx_O=1.06) gives 0.0361 at 16 px, above its 0.03075 target — a probe failure with no measured correction that passes, so the cut rule is not met. No version cut, so no QC gate, blog post, or install. Standing indictments carry forward: e (attempts 2->16 12.03 -> 12.93; standing 18.8119) and ampersand (28.37 -> 28.93; standing 28.8798, highest of the standing set); O and zero improved slightly attempts 2->16 (21.41 -> 20.99, 25.54 -> 24.42). Hand persisted and verified on read-back: program_wavelet 3, cumulative rounds 376, sessions_completed 22, last_session_final_mean_error 11.9994. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1229.png (dolphin, starship, cloud, moon, fish; tiling field, spiral, waves, loops, wander); doodle.py did not save the hand back. Infrastructure note: the session took three starts — two runs were killed by VM replacements (boot-id changes) mid-practice and two background-completion reports did not match disk state; the landed session was verified from the artifacts themselves (session-022.json, errors CSV, hand-state read-back). Session log: ~/workspace/emise-font/practice/sessions/session-022.json.
 - Session 23 (2026-12-13, EE 4372): program step 4 / EE Wavelet 7 — ROLLOVER (program step 3 -> 4, EE Wavelet 6 -> 7; step 4 opened 2026-12-13); R = 0.984828, anticipation scheduled 0.168274 / measured share 0.17592. Paired frozen standing probes before practice (same saved hand, same day bank): step 3 (R=0.990934, A=0.140799) 29.108 -> step 4 (R=0.984828, A=0.168274) 27.1632, signed transfer_mismatch_error_bump -1.9448 (ratio 0.933187) — anticipation gain again offset this step's 0.6162% perception loss; sign kept, not re-zeroed. Detail in the amendment 26.8.15/10.9.12/8.8.10 rollover line. Seed 20261213, 16 rounds, teacher Emise-v5.ttf (20,206 glyphs, as session 22). Mean error 42.83 -> 46.70 font units (-9.0% in-session: attempt 1 ran anomalously low, attempts 2-16 flat at ~46.7 — the hand is saturated on this bank, damping 0.92 and fine gain 1.00 with gains X 1.081 / Y 0.839 unchanged all session; the high level vs session 22's 12.00 is bank-driven: delays X-DRIVE 1, Y-DRIVE 7, FINE 2/8, LIFT 2, TREMOR 6, SYNC 8 ticks, X-DRIVE gain 0.7825, tremor 8.102 Hz / 15.47 units — levels are not comparable across banks). Standing probe 50.0964 (frozen, same bank; bank-driven level). O/0 reader probe (probe_o0.py, v2-era): v2 16 px XOR 0.0205; the matured-width correction candidate (sx_O=1.06, already carried in the teacher line) gives 0.0361 at 16 px, above its 0.03075 target — no new measured correction, so the cut rule is not met. No version cut, so no QC gate, blog post, or install. 48 of the 107 base glyphs worsened attempts 2->16 (worst S +3.51, D +2.76, plus +2.71, X +2.28); standing indictments carry forward: e (standing 46.9951; improved in-session 36.10 -> 35.49) and ampersand (standing 60.428, still highest of the standing set; flat in-session 56.65 -> 56.64); O worsened in-session 40.78 -> 42.73, zero improved 46.47 -> 45.12. Hand persisted and verified on read-back: program_wavelet 4, perception_resolution 0.984828, anticipation_weight 0.168274, cumulative rounds 392, sessions_completed 23, last_session_final_mean_error 46.7007. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1230.png (dolphin, starship, cloud, moon, star; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (0fd246a7…). Infrastructure note: the session took three starts — the first was killed by a runtime restart before any write, the second by a VM replacement (boot-id change) at attempt 11 of 16; both left hand-state untouched (verified: rounds 376, sessions_completed 22) and the seeded runner is deterministic (attempt 1 = 42.83 on every start); the third start landed and was verified from the artifacts themselves (session-023.json, errors CSV, hand-state read-back). Session log: ~/workspace/emise-font/practice/sessions/session-023.json.
 - Session 24 (2026-12-14, EE 4640): program step 4 / EE Wavelet 7, no rollover (step 4 opened 2026-12-13; no transfer-mismatch bump); R = 0.984828, anticipation scheduled 0.168274 / measured share 0.204455. Seed 20261214, 16 rounds, teacher Emise-v5.ttf (20,206 glyphs, as sessions 22-23). Mean error 14.35 -> 14.14 font units (+1.5% in-session; the hand is saturated on this bank, damping 0.92 and fine gain 1.00 with gains X 1.081 / Y 0.839 unchanged all session; bank tremor 8.893 Hz / 16.71 units). Standing probe 24.2761 (frozen, same bank). O/0 reader probe (probe_o0.py, v2-era): v2 16 px XOR 0.0205; the matured-width correction candidate (sx_O=1.06) gives 0.0361 at 16 px, above its 0.03075 target — no new measured correction, so the cut rule is not met. No version cut, so no QC gate, blog post, or install. 36 of the 105 base glyphs worsened attempts 2->16 (worst w +2.04, Z +1.46, n +1.12); standing indictments carry forward: e (standing 34.2434; flat in-session 34.16 -> 34.26) and ampersand (standing 29.4001; improved in-session 29.43 -> 28.96); s is the highest standing glyph at 35.5943 (34.50 -> 35.22 in-session); O improved 17.37 -> 17.27 and zero improved 20.21 -> 18.52. Hand persisted and verified on read-back: program_wavelet 4, perception_resolution 0.984828, anticipation_weight 0.168274, cumulative rounds 408, sessions_completed 24, last_session_final_mean_error 14.1442. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1231.png (dolphin, starship, cloud, fish, orbit; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (6e6cbe47…). Infrastructure note: four local starts were killed by VM replacements (attempts reached 2, 3, 14, 9; hand-state verified untouched after each, seeded run deterministic — attempt 1 = 14.35 on every start); the landed run executed node-resident on aletheia-core (nohup, emise-practice-venv numpy 2.5.5 / fontTools 4.69.1, hand-state SHA-256 0fd246a7… verified identical on transfer) and its artifacts were copied back and verified from the artifacts themselves (session-024.json, errors CSV, hand-state read-back). Session log: ~/workspace/emise-font/practice/sessions/session-024.json.
+- Session 25 (2026-12-15, EE 4793): program step 4 / EE Wavelet 7, no rollover (step 4 opened 2026-12-13; no transfer-mismatch bump); R = 0.984828, anticipation scheduled 0.168274 / measured share 0.163142. Seed 20261215, 16 rounds, teacher Emise-v5.ttf (20,206 glyphs, as sessions 22-24). Mean error 15.72 -> 15.73 font units (-0.0% in-session; flat at ~15.73 all session — the hand is saturated on this bank, damping 0.92 and fine gain 1.00 with gains X 1.081 / Y 0.839 unchanged all session; bank tremor 10.481 Hz / 14.02 units; delays X-DRIVE 3, Y-DRIVE 3, FINE 6/4, LIFT 7, TREMOR 7, SYNC 1 ticks, X-DRIVE gain 0.8155 — levels are not comparable across banks). Standing probe 32.0472 (frozen, same bank). O/0 reader probe (probe_o0.py, v2-era): v2 16 px XOR 0.0205; the matured-width correction candidate (sx_O=1.06) gives 0.0361 at 16 px, above its 0.03075 target — no new measured correction, so the cut rule is not met. No version cut, so no QC gate, blog post, or install. 39 of the 107 base glyphs worsened attempts 2->16 (worst t +1.26, d +0.76, C +0.69); standing indictments carry forward: e (standing 31.0221; flat in-session 20.75 -> 20.78 after a low attempt 1 of 13.30) and ampersand (standing 37.6082, highest of the standing set; improved in-session 35.26 -> 33.73); s standing 34.4098 (improved in-session 23.16 -> 21.56); O improved 24.03 -> 23.28 and zero improved 29.92 -> 28.82 (attempts 2->16). Hand persisted and verified on read-back: program_wavelet 4, perception_resolution 0.984828, anticipation_weight 0.168274, cumulative rounds 424, sessions_completed 25, last_session_final_mean_error 15.7286. Doodle: ~/workspace/emise-font/practice/doodles/doodle-1232.png (dolphin, starship, fish, mountains, cloud; tiling field, spiral, waves, loops, wander); hand-state SHA-256 unchanged by doodling (7cc15197…). Infrastructure note: the first start on this VM ran 8 minutes without completing attempt 1 (20,206-glyph page on the shared cell) and was stopped with hand-state verified untouched (SHA-256 6e6cbe47…, session 24's final state); the landed run executed node-resident on aletheia-core (nohup, emise-practice-venv numpy 2.5.5 / fontTools 4.69.1, practice code and hand-state SHA-256 verified identical to local before launch) and its artifacts were copied back and verified from the artifacts themselves (session-025.json SHA-256 f1f4045b…, errors CSV 1cdd9096…, hand-state 7cc15197…). Session log: ~/workspace/emise-font/practice/sessions/session-025.json.
 # echolocation README — provider connection instructions
 
 Coordinate: 28.6.8/8.7.10/8.6.9
